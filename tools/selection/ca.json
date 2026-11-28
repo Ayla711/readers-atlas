@@ -12,7 +12,7 @@
   "D": "thegreatestbooks.org 总榜前 2000 名（前 500 → 2，前 2000 → 1）",
   "E": "Goodreads 评分人数（自动补全接口，11-28）"
  },
- "size_note": "规则 v2。加拿大第一次按 v2 评。候选：CBC 100 全部、LRC 100 里的文学和叙事类、吉勒奖全部得主、英联邦作家奖加拿大和加勒比区得主、总督奖英语小说里 Goodreads 过万或进 D 的书、应用里已有的 41 本。总督奖法语小说得主除《Ru》外 Goodreads 都不到 4,000，1960 年前的英语小说得主都不到 1,100，吉勒奖其余得主不到 1 万，都只有奖项一项，不逐本列。LRC 100 里还有 Combat Journal for Place d'Armes、Red Lights on the Prairies、Ten Lost Years、The Siren Years、A New Athens、The Ecstasy of Rita Joe、Leaving Home、In Praise of Older Women、Lampman 诗集，Goodreads 都不到 2,600，只有一项。写外国的书标「不算加拿大」；《使女的故事》写马萨诸塞，放到美国复核。CBC 那份「100 true stories」非虚构名单页面打不开（403），没用。11-28 用户定：够线的 42 本新书全部收下（标「地点待核」的几本，建数据时找不到真实地点就不收，再告诉用户）；零项的三本旧书先定全删；作家故居必须挂代表作，道森的瑟维斯小屋只挂 Songs of a Sourdough，用户改定「算了都留着吧」，这本破例收（场景和小屋都保留），另两本（Barometer Rising、I Heard the Owl Call My Name）删除。用户追问后再核：只有一类证据的旧书 10 本，用户逐本看，删 3 本（Dance of the Happy Shades、St. Urbain's Horseman、The Manticore，作者都有更够格的书），其余 7 本保留；Life of Pi 在加拿大只有多伦多插叙，和 Do Not Say We Have Nothing 同样判不算加拿大，删除。已有 41 本最后保留 35 本。原始数据：verify/src_1128/ca_1128.txt。",
+ "size_note": "规则 v2。加拿大第一次按 v2 评。候选：CBC 100 全部、LRC 100 里的文学和叙事类、吉勒奖全部得主、英联邦作家奖加拿大和加勒比区得主、总督奖英语小说里 Goodreads 过万或进 D 的书、应用里已有的 41 本。总督奖法语小说得主除《Ru》外 Goodreads 都不到 4,000，1960 年前的英语小说得主都不到 1,100，吉勒奖其余得主不到 1 万，都只有奖项一项，不逐本列。LRC 100 里还有 Combat Journal for Place d'Armes、Red Lights on the Prairies、Ten Lost Years、The Siren Years、A New Athens、The Ecstasy of Rita Joe、Leaving Home、In Praise of Older Women、Lampman 诗集，Goodreads 都不到 2,600，只有一项。写外国的书标「不算加拿大」；《使女的故事》写马萨诸塞，放到美国复核。CBC 那份「100 true stories」非虚构名单页面打不开（403），没用。11-28 用户定：够线的 42 本新书全部收下（标「地点待核」的几本，建数据时找不到真实地点就不收，再告诉用户）；零项的三本旧书先定全删；作家故居必须挂代表作，道森的瑟维斯小屋只挂 Songs of a Sourdough，用户改定「算了都留着吧」，这本破例收（场景和小屋都保留），另两本（Barometer Rising、I Heard the Owl Call My Name）删除。用户追问后再核：只有一类证据的旧书 10 本，用户逐本看，删 3 本（Dance of the Happy Shades、St. Urbain's Horseman、The Manticore，作者都有更够格的书），其余 7 本保留；Life of Pi 在加拿大只有多伦多插叙，和 Do Not Say We Have Nothing 同样判不算加拿大，删除。已有 41 本最后保留 35 本。建数据时（11-28）：Galore、Crow Lake、Whale Music、How to Pronounce Knife、Pick a Colour 找不到真实地点，改标「没有真实地点」；Skim、Elizabeth and After、Green Grass, Running Water、Runaway、Hateship 只能挂邻近的真实地方，用户没有选，不收。实际新增 32 本。原始数据：verify/src_1128/ca_1128.txt。",
  "rows": [
   {
    "title": "419",
@@ -370,9 +370,9 @@
     "E"
    ],
    "in_app": null,
-   "decision": "新增",
-   "first_draft": "",
-   "note": "CBC 100 · Goodreads 30,163；安大略北部"
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "CBC 100 · Goodreads 30,163；安大略北部；克罗湖和斯特鲁安都是虚构的北安大略地方（11-28）"
   },
   {
    "title": "De Niro's Game",
@@ -406,9 +406,9 @@
     "C"
    ],
    "in_app": null,
-   "decision": "新增",
-   "first_draft": "",
-   "note": "CBC 100 · 总督奖 1999 · Goodreads 574；安大略小镇"
+   "decision": "用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选）",
+   "first_draft": "用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选）",
+   "note": "CBC 100 · 总督奖 1999 · Goodreads 574；安大略小镇；西格尔镇是虚构的，在金斯顿以北"
   },
   {
    "title": "The Collected Essex County",
@@ -568,9 +568,9 @@
     "C"
    ],
    "in_app": null,
-   "decision": "新增",
-   "first_draft": "",
-   "note": "CBC 100 · 英联邦作家奖（加拿大和加勒比区） · Goodreads 5,929；纽芬兰"
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "CBC 100 · 英联邦作家奖（加拿大和加勒比区） · Goodreads 5,929；纽芬兰；纽芬兰渔村天堂深湾和峡口都是虚构的，没有找到对应的真实地点（11-28）"
   },
   {
    "title": "Generation X",
@@ -620,9 +620,9 @@
     "A2"
    ],
    "in_app": null,
-   "decision": "新增",
-   "first_draft": "",
-   "note": "CBC 100 · LRC 100 · Goodreads 8,570；阿尔伯塔南部；小镇布洛瑟姆是虚构的，地点待核"
+   "decision": "用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选）",
+   "first_draft": "用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选）",
+   "note": "CBC 100 · LRC 100 · Goodreads 8,570；阿尔伯塔南部；小镇布洛瑟姆是虚构的，地点待核；布洛瑟姆是虚构的阿尔伯塔小镇"
   },
   {
    "title": "Half-Blood Blues",
@@ -1076,9 +1076,9 @@
     "E"
    ],
    "in_app": null,
-   "decision": "新增",
-   "first_draft": "",
-   "note": "CBC 100 · Goodreads 17,433；图像小说；多伦多，地点待核"
+   "decision": "用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选）",
+   "first_draft": "用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选）",
+   "note": "CBC 100 · Goodreads 17,433；图像小说；多伦多，地点待核；可挂多伦多"
   },
   {
    "title": "Spin",
@@ -1782,9 +1782,9 @@
     "C"
    ],
    "in_app": null,
-   "decision": "新增",
-   "first_draft": "",
-   "note": "CBC 100 · 总督奖 1989 · Goodreads 811；地点待核"
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "CBC 100 · 总督奖 1989 · Goodreads 811；地点待核；书里只写海边豪宅，没有地名（11-28）"
   },
   {
    "title": "What the Body Remembers",
@@ -2352,9 +2352,9 @@
     "I"
    ],
    "in_app": null,
-   "decision": "新增",
-   "first_draft": "",
-   "note": "吉勒奖 2004 · 英联邦作家奖（加拿大和加勒比区） · D 1524 · Goodreads 28,759；短篇集，多数写安大略；地点待核"
+   "decision": "用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选）",
+   "first_draft": "用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选）",
+   "note": "吉勒奖 2004 · 英联邦作家奖（加拿大和加勒比区） · D 1524 · Goodreads 28,759；短篇集，多数写安大略；地点待核；短篇集，可挂温厄姆，分量弱"
   },
   {
    "title": "Bloodletting & Miraculous Cures",
@@ -2460,9 +2460,9 @@
     "E"
    ],
    "in_app": null,
-   "decision": "新增",
-   "first_draft": "",
-   "note": "吉勒奖 2020 · Goodreads 21,570；老挝移民短篇集，城市多不点名；地点待核"
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "吉勒奖 2020 · Goodreads 21,570；老挝移民短篇集，城市多不点名；地点待核；各篇城市大多不点名（11-28）"
   },
   {
    "title": "What Strange Paradise",
@@ -2532,9 +2532,9 @@
     "E"
    ],
    "in_app": null,
-   "decision": "新增",
-   "first_draft": "",
-   "note": "吉勒奖 2025 · Goodreads 13,383；地点待核"
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "吉勒奖 2025 · Goodreads 13,383；地点待核；没有找到点名的真实地点（11-28）"
   },
   {
    "title": "Such a Long Journey",
@@ -2848,9 +2848,9 @@
     "E"
    ],
    "in_app": null,
-   "decision": "新增",
-   "first_draft": "",
-   "note": "英联邦作家奖（加拿大和加勒比区） · Goodreads 23,967；短篇集，多写安大略西南部；地点待核"
+   "decision": "用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选）",
+   "first_draft": "用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选）",
+   "note": "英联邦作家奖（加拿大和加勒比区） · Goodreads 23,967；短篇集，多写安大略西南部；地点待核；短篇集，可挂温厄姆，分量弱"
   },
   {
    "title": "Cat's Eye",

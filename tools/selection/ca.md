@@ -39,32 +39,32 @@
 | 21 | The Book of Negroes | Lawrence Hill | 本国 | A1+3 C+2 E+1 | 6 | 3 | 是 | 保留 |  | CBC 100 · 英联邦作家奖总奖 · Goodreads 93,641；CBC 名单用的是美国版书名 Someone Knows My Name |
 | 22 | The Blind Assassin | Margaret Atwood | 本国 | C+2 D+1 E+2 | 5 | 3 | 是 | 保留 |  | 布克奖 2000 · D 1226 · Goodreads 168,346 |
 | 23 | Station Eleven | Emily St. John Mandel | 本国 | C+2 D+1 E+2 | 5 | 3 |  | 新增 |  | 克拉克奖 2015 · D 1366 · Goodreads 657,999；开场在多伦多的埃尔金剧院，后面大半写密歇根一带 |
-| 24 | Runaway | Alice Munro | 本国 | C+2 D+1 E+1 | 4 | 3 |  | 新增 |  | 吉勒奖 2004 · 英联邦作家奖（加拿大和加勒比区） · D 1524 · Goodreads 28,759；短篇集，多数写安大略；地点待核 |
-| 25 | Green Grass, Running Water | Thomas King | 本国 | A1+3 A2+3 | 6 | 2 |  | 新增 |  | CBC 100 · LRC 100 · Goodreads 8,570；阿尔伯塔南部；小镇布洛瑟姆是虚构的，地点待核 |
+| 24 | Runaway | Alice Munro | 本国 | C+2 D+1 E+1 | 4 | 3 |  | 用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选） | 用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选） | 吉勒奖 2004 · 英联邦作家奖（加拿大和加勒比区） · D 1524 · Goodreads 28,759；短篇集，多数写安大略；地点待核；短篇集，可挂温厄姆，分量弱 |
+| 25 | Green Grass, Running Water | Thomas King | 本国 | A1+3 A2+3 | 6 | 2 |  | 用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选） | 用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选） | CBC 100 · LRC 100 · Goodreads 8,570；阿尔伯塔南部；小镇布洛瑟姆是虚构的，地点待核；布洛瑟姆是虚构的阿尔伯塔小镇 |
 | 26 | Sunshine Sketches of a Little Town | Stephen Leacock | 本国 | A1+3 A2+3 | 6 | 2 |  | 新增 |  | CBC 100 · LRC 100 · Goodreads 3,940；马里波萨＝奥里利亚 |
 | 27 | The Colony of Unrequited Dreams | Wayne Johnston | 本国 | A1+3 A2+3 | 6 | 2 |  | 新增 |  | CBC 100 · LRC 100 · Goodreads 7,812；纽芬兰 |
 | 28 | The Jade Peony | Wayson Choy | 本国 | A1+3 A2+3 | 6 | 2 |  | 新增 |  | CBC 100 · LRC 100 · Goodreads 5,718；温哥华唐人街 |
 | 29 | A Tale for the Time Being | Ruth Ozeki | 本国 | A1+3 E+2 | 5 | 2 |  | 新增 |  | CBC 100 · Goodreads 141,528；一半写不列颠哥伦比亚的科尔特斯岛，一半写日本 |
-| 30 | Elizabeth and After | Matt Cohen | 本国 | A1+3 C+2 | 5 | 2 |  | 新增 |  | CBC 100 · 总督奖 1999 · Goodreads 574；安大略小镇 |
-| 31 | Galore | Michael Crummey | 本国 | A1+3 C+2 | 5 | 2 |  | 新增 |  | CBC 100 · 英联邦作家奖（加拿大和加勒比区） · Goodreads 5,929；纽芬兰 |
+| 30 | Elizabeth and After | Matt Cohen | 本国 | A1+3 C+2 | 5 | 2 |  | 用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选） | 用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选） | CBC 100 · 总督奖 1999 · Goodreads 574；安大略小镇；西格尔镇是虚构的，在金斯顿以北 |
+| 31 | Galore | Michael Crummey | 本国 | A1+3 C+2 | 5 | 2 |  | 没有真实地点 | 没有真实地点 | CBC 100 · 英联邦作家奖（加拿大和加勒比区） · Goodreads 5,929；纽芬兰；纽芬兰渔村天堂深湾和峡口都是虚构的，没有找到对应的真实地点（11-28） |
 | 32 | Mercy Among the Children | David Adams Richards | 本国 | A1+3 C+2 | 5 | 2 | 是 | 保留 |  | CBC 100 · 吉勒奖 2000（与《阿尼尔的幽灵》并列） · Goodreads 6,061 |
 | 33 | Scott Pilgrim's Precious Little Life | Bryan Lee O'Malley | 本国 | A1+3 E+2 | 5 | 2 |  | 新增 |  | CBC 100 · Goodreads 223,378；图像小说；多伦多 |
 | 34 | Still Life | Louise Penny | 本国 | A1+3 E+2 | 5 | 2 |  | 新增 |  | CBC 100 · Goodreads 300,962；魁北克东镇；三松村是虚构的，地点待核 |
 | 35 | The Bishop's Man | Linden MacIntyre | 本国 | A1+3 C+2 | 5 | 2 | 是 | 保留 |  | CBC 100 · 吉勒奖 2009 · Goodreads 8,226 |
 | 36 | The Englishman's Boy | Guy Vanderhaeghe | 本国 | A1+3 C+2 | 5 | 2 | 是 | 保留 |  | CBC 100 · 总督奖 1996 · Goodreads 5,039 |
-| 37 | Whale Music | Paul Quarrington | 本国 | A1+3 C+2 | 5 | 2 |  | 新增 |  | CBC 100 · 总督奖 1989 · Goodreads 811；地点待核 |
+| 37 | Whale Music | Paul Quarrington | 本国 | A1+3 C+2 | 5 | 2 |  | 没有真实地点 | 没有真实地点 | CBC 100 · 总督奖 1989 · Goodreads 811；地点待核；书里只写海边豪宅，没有地名（11-28） |
 | 38 | The Tin Flute | Gabrielle Roy | 本国 | A2+3 C+2 | 5 | 2 |  | 新增 |  | LRC 100 · 总督奖 1947 · 费米娜奖 1947 · Goodreads 5,273；蒙特利尔圣亨利区；法文原名 Bonheur d'occasion |
 | 39 | The Last Spike | Pierre Berton | 本国 | A2+3 C+2 | 5 | 2 | 是 | 保留 |  | LRC 100 · 总督奖非虚构 1971 · Goodreads 702 |
 | 40 | The Temptations of Big Bear | Rudy Wiebe | 本国 | A2+3 C+2 | 5 | 2 |  | 新增 |  | LRC 100 · 总督奖 1973 · Goodreads 189；萨斯喀彻温（弗罗格湖、皮特堡） |
 | 41 | Solomon Gursky Was Here | Mordecai Richler | 本国 | A2+3 C+2 | 5 | 2 |  | 新增 |  | LRC 100 · 英联邦作家奖总奖 · Goodreads 3,227；蒙特利尔和北极 |
 | 42 | Annabel | Kathleen Winter | 本国 | A1+3 E+1 | 4 | 2 |  | 新增 |  | CBC 100 · Goodreads 12,112；拉布拉多 |
-| 43 | Crow Lake | Mary Lawson | 本国 | A1+3 E+1 | 4 | 2 |  | 新增 |  | CBC 100 · Goodreads 30,163；安大略北部 |
+| 43 | Crow Lake | Mary Lawson | 本国 | A1+3 E+1 | 4 | 2 |  | 没有真实地点 | 没有真实地点 | CBC 100 · Goodreads 30,163；安大略北部；克罗湖和斯特鲁安都是虚构的北安大略地方（11-28） |
 | 44 | The Collected Essex County | Jeff Lemire | 本国 | A1+3 E+1 | 4 | 2 |  | 新增 |  | CBC 100 · Goodreads 13,384；图像小说；安大略埃塞克斯县 |
 | 45 | In the Skin of a Lion | Michael Ondaatje | 本国 | A1+3 E+1 | 4 | 2 |  | 新增 |  | CBC 100 · Goodreads 19,716；多伦多 |
 | 46 | Indian Horse | Richard Wagamese | 本国 | A1+3 E+1 | 4 | 2 | 是 | 保留 |  | CBC 100 · Goodreads 36,685 |
 | 47 | Lullabies for Little Criminals | Heather O'Neill | 本国 | A1+3 E+1 | 4 | 2 |  | 新增 |  | CBC 100 · Goodreads 31,225；蒙特利尔 |
 | 48 | Monkey Beach | Eden Robinson | 本国 | A1+3 E+1 | 4 | 2 |  | 新增 |  | CBC 100 · Goodreads 11,239；不列颠哥伦比亚的基塔马特 |
-| 49 | Skim | Mariko Tamaki | 本国 | A1+3 E+1 | 4 | 2 |  | 新增 |  | CBC 100 · Goodreads 17,433；图像小说；多伦多，地点待核 |
+| 49 | Skim | Mariko Tamaki | 本国 | A1+3 E+1 | 4 | 2 |  | 用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选） | 用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选） | CBC 100 · Goodreads 17,433；图像小说；多伦多，地点待核；可挂多伦多 |
 | 50 | The Best Laid Plans | Terry Fallis | 本国 | A1+3 E+1 | 4 | 2 |  | 新增 |  | CBC 100 · Goodreads 11,421；渥太华 |
 | 51 | The Birth House | Ami McKay | 本国 | A1+3 E+1 | 4 | 2 |  | 新增 |  | CBC 100 · Goodreads 47,343；新斯科舍的斯科茨湾 |
 | 52 | The Orenda | Joseph Boyden | 本国 | A1+3 E+1 | 4 | 2 |  | 新增 |  | CBC 100 · Goodreads 19,489；休伦尼亚（乔治亚湾） |
@@ -76,16 +76,16 @@
 | 58 | Through Black Spruce | Joseph Boyden | 本国 | C+2 E+1 | 3 | 2 | 是 | 保留 |  | 吉勒奖 2008 · Goodreads 15,732 |
 | 59 | Fifteen Dogs | André Alexis | 本国 | C+2 E+1 | 3 | 2 |  | 新增 |  | 吉勒奖 2015 · Goodreads 29,721；多伦多 |
 | 60 | Washington Black | Esi Edugyan | 本国 | C+2 E+1 | 3 | 2 | 是 | 保留 |  | 吉勒奖 2018 · Goodreads 74,974 |
-| 61 | How to Pronounce Knife | Souvankham Thammavongsa | 本国 | C+2 E+1 | 3 | 2 |  | 新增 |  | 吉勒奖 2020 · Goodreads 21,570；老挝移民短篇集，城市多不点名；地点待核 |
+| 61 | How to Pronounce Knife | Souvankham Thammavongsa | 本国 | C+2 E+1 | 3 | 2 |  | 没有真实地点 | 没有真实地点 | 吉勒奖 2020 · Goodreads 21,570；老挝移民短篇集，城市多不点名；地点待核；各篇城市大多不点名（11-28） |
 | 62 | Study for Obedience | Sarah Bernstein | 本国 | C+2 E+1 | 3 | 2 |  | 没有真实地点 | 没有真实地点 | 吉勒奖 2023 · Goodreads 14,823；不点名的北方国家 |
-| 63 | Pick a Colour | Souvankham Thammavongsa | 本国 | C+2 E+1 | 3 | 2 |  | 新增 |  | 吉勒奖 2025 · Goodreads 13,383；地点待核 |
+| 63 | Pick a Colour | Souvankham Thammavongsa | 本国 | C+2 E+1 | 3 | 2 |  | 没有真实地点 | 没有真实地点 | 吉勒奖 2025 · Goodreads 13,383；地点待核；没有找到点名的真实地点（11-28） |
 | 64 | Pure Colour | Sheila Heti | 本国 | C+2 E+1 | 3 | 2 |  | 没有真实地点 | 没有真实地点 | 总督奖 2022 · Goodreads 22,290 |
 | 65 | Five Little Indians | Michelle Good | 本国 | C+2 E+1 | 3 | 2 | 是 | 保留 |  | 总督奖 2020 · Goodreads 49,725 |
 | 66 | The Diviners | Margaret Laurence | 本国 | C+2 D+1 | 3 | 2 | 是 | 保留 |  | 总督奖 1974 · D 1868 · Goodreads 8,166 |
 | 67 | Who Do You Think You Are? | Alice Munro | 本国 | C+2 D+1 | 3 | 2 |  | 新增 |  | 总督奖 1978 · D 1724 · Goodreads 7,609；汉拉蒂＝安大略的温厄姆一带 |
 | 68 | The Engineer of Human Souls | Josef Škvorecký | 本国 | C+2 D+1 | 3 | 2 |  | 新增 |  | 总督奖 1984 · D 1783 · Goodreads 1,118；多伦多的学院和捷克两头写 |
 | 69 | The Robber Bride | Margaret Atwood | 本国 | C+2 E+1 | 3 | 2 |  | 新增 |  | 英联邦作家奖（加拿大和加勒比区） · Goodreads 51,176；多伦多 |
-| 70 | Hateship, Friendship, Courtship, Loveship, Marriage | Alice Munro | 本国 | C+2 E+1 | 3 | 2 |  | 新增 |  | 英联邦作家奖（加拿大和加勒比区） · Goodreads 23,967；短篇集，多写安大略西南部；地点待核 |
+| 70 | Hateship, Friendship, Courtship, Loveship, Marriage | Alice Munro | 本国 | C+2 E+1 | 3 | 2 |  | 用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选） | 用户定不收：地点只能挂邻近的真实地方（11-28 用户没有选） | 英联邦作家奖（加拿大和加勒比区） · Goodreads 23,967；短篇集，多写安大略西南部；地点待核；短篇集，可挂温厄姆，分量弱 |
 | 71 | Cat's Eye | Margaret Atwood | 本国 | D+1 E+1 | 2 | 2 |  | 新增 |  | D 1616 · Goodreads 75,245；多伦多 |
 | 72 | The Beauty of the Husband | Anne Carson | 本国 | D+1 E+1 | 2 | 2 |  | 没有真实地点 | 没有真实地点 | D 1669 · Goodreads 10,461；诗集 |
 | 73 | Away | Jane Urquhart | 本国 | A1+3 | 3 | 1 |  | 不收 |  | CBC 100 · Goodreads 6,358 |
@@ -196,4 +196,4 @@
 | 178 | The Call of the Wild | Jack London | 他国书目 |  | 0 | 0 | 是 | 属于 us 的书，挂在这里，不在此评 |  |  |
 
 ## 说明
-规则 v2。加拿大第一次按 v2 评。候选：CBC 100 全部、LRC 100 里的文学和叙事类、吉勒奖全部得主、英联邦作家奖加拿大和加勒比区得主、总督奖英语小说里 Goodreads 过万或进 D 的书、应用里已有的 41 本。总督奖法语小说得主除《Ru》外 Goodreads 都不到 4,000，1960 年前的英语小说得主都不到 1,100，吉勒奖其余得主不到 1 万，都只有奖项一项，不逐本列。LRC 100 里还有 Combat Journal for Place d'Armes、Red Lights on the Prairies、Ten Lost Years、The Siren Years、A New Athens、The Ecstasy of Rita Joe、Leaving Home、In Praise of Older Women、Lampman 诗集，Goodreads 都不到 2,600，只有一项。写外国的书标「不算加拿大」；《使女的故事》写马萨诸塞，放到美国复核。CBC 那份「100 true stories」非虚构名单页面打不开（403），没用。11-28 用户定：够线的 42 本新书全部收下（标「地点待核」的几本，建数据时找不到真实地点就不收，再告诉用户）；零项的三本旧书先定全删；作家故居必须挂代表作，道森的瑟维斯小屋只挂 Songs of a Sourdough，用户改定「算了都留着吧」，这本破例收（场景和小屋都保留），另两本（Barometer Rising、I Heard the Owl Call My Name）删除。用户追问后再核：只有一类证据的旧书 10 本，用户逐本看，删 3 本（Dance of the Happy Shades、St. Urbain's Horseman、The Manticore，作者都有更够格的书），其余 7 本保留；Life of Pi 在加拿大只有多伦多插叙，和 Do Not Say We Have Nothing 同样判不算加拿大，删除。已有 41 本最后保留 35 本。原始数据：verify/src_1128/ca_1128.txt。
+规则 v2。加拿大第一次按 v2 评。候选：CBC 100 全部、LRC 100 里的文学和叙事类、吉勒奖全部得主、英联邦作家奖加拿大和加勒比区得主、总督奖英语小说里 Goodreads 过万或进 D 的书、应用里已有的 41 本。总督奖法语小说得主除《Ru》外 Goodreads 都不到 4,000，1960 年前的英语小说得主都不到 1,100，吉勒奖其余得主不到 1 万，都只有奖项一项，不逐本列。LRC 100 里还有 Combat Journal for Place d'Armes、Red Lights on the Prairies、Ten Lost Years、The Siren Years、A New Athens、The Ecstasy of Rita Joe、Leaving Home、In Praise of Older Women、Lampman 诗集，Goodreads 都不到 2,600，只有一项。写外国的书标「不算加拿大」；《使女的故事》写马萨诸塞，放到美国复核。CBC 那份「100 true stories」非虚构名单页面打不开（403），没用。11-28 用户定：够线的 42 本新书全部收下（标「地点待核」的几本，建数据时找不到真实地点就不收，再告诉用户）；零项的三本旧书先定全删；作家故居必须挂代表作，道森的瑟维斯小屋只挂 Songs of a Sourdough，用户改定「算了都留着吧」，这本破例收（场景和小屋都保留），另两本（Barometer Rising、I Heard the Owl Call My Name）删除。用户追问后再核：只有一类证据的旧书 10 本，用户逐本看，删 3 本（Dance of the Happy Shades、St. Urbain's Horseman、The Manticore，作者都有更够格的书），其余 7 本保留；Life of Pi 在加拿大只有多伦多插叙，和 Do Not Say We Have Nothing 同样判不算加拿大，删除。已有 41 本最后保留 35 本。建数据时（11-28）：Galore、Crow Lake、Whale Music、How to Pronounce Knife、Pick a Colour 找不到真实地点，改标「没有真实地点」；Skim、Elizabeth and After、Green Grass, Running Water、Runaway、Hateship 只能挂邻近的真实地方，用户没有选，不收。实际新增 32 本。原始数据：verify/src_1128/ca_1128.txt。
