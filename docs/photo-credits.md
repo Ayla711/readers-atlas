@@ -1875,3 +1875,5 @@
 | Chinatown and Waverly Place, San Francisco | Dannsandrade | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Chinatown,_Waverly_Pl._San_Francisco.jpg) |
 | Hollywood Boulevard, Los Angeles | Tichnor Brothers (postcard publisher) | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File:Looking_east_on_Hollywood_Boulevard,_Hollywood,_California_(62696).jpg) |
 | Occidental College, Eagle Rock, Los Angeles | The Port of Authority | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Occidental_Thorne_Hall.jpg) |
+| Butte, Montana | terkel110 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Uptown_Butte_(9743766152).jpg) |
+| Sandpoint, Idaho | WaterArchives.org | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:-IDAHO-C-0049-_Lake_Pend_Oreille_-_Sandpoint_(50525460518).jpg) |
