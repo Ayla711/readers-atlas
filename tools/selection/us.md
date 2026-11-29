@@ -39,7 +39,7 @@
 | 19 | The Age of Innocence | Edith Wharton | 本国 | A2+3 C+2 D+2 E+2 | 9 | 4 | 是 | 保留 |  | ML100 第 58 · 普利策小说奖 1921 · D 95 · Goodreads 206,691 |
 | 20 | The Adventures of Augie March | Saul Bellow | 本国 | A2+3 C+2 D+2 E+1 N+1 | 9 | 4 | 是 | 保留 |  | ML100 第 81 · 美国国家图书奖小说 1954 · D 273 · Goodreads 19,243 · 诺贝尔奖 1976（作者）；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；芝加哥 |
 | 21 | The Brief Wondrous Life of Oscar Wao | Junot Díaz | 本国 | A3+3 C+2 D+2 E+2 | 9 | 4 | 是 | 保留 |  | PBS 第 93 · 普利策小说奖 2008 · D 385 · Goodreads 284,671；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；新泽西帕特森和多米尼加 |
-| 22 | Atlas Shrugged | Ayn Rand | 本国 | A1+3 A3+3 D+1 E+2 | 9 | 4 |  | 新增 |  | LoC 名单 · PBS 第 20 · D 516 · Goodreads 413,681；纽约和虚构的科罗拉多山谷（地点待核） |
+| 22 | Atlas Shrugged | Ayn Rand | 本国 | A1+3 A3+3 D+1 E+2 | 9 | 4 |  | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | LoC 名单 · PBS 第 20 · D 516 · Goodreads 413,681；纽约和虚构的科罗拉多山谷（地点待核） |
 | 23 | Gilead | Marilynne Robinson | 本国 | A3+3 C+2 D+2 E+2 | 9 | 4 |  | 新增 |  | PBS 第 84 · 普利策小说奖 2005 · D 461 · Goodreads 132,746；虚构的爱荷华基列镇（原型塔博尔） |
 | 24 | The Giver | Lois Lowry | 本国 | A3+3 C+2 D+1 E+3 | 9 | 4 |  | 没有真实地点 | 没有真实地点 | PBS 第 44 · 纽伯瑞奖 1994 · D 1852 · Goodreads 2,926,256 |
 | 25 | Rabbit Angstrom (Rabbit, Run and sequels) | John Updike | 本国 | A4+4 C+2 D+2 E+1 | 9 | 4 |  | 新增 |  | NYT 2006 第 3（并列） · 普利策小说奖 1982（Rabbit Is Rich） · 普利策小说奖 1991（Rabbit at Rest） · 美国国家图书奖小说 1982（Rabbit Is Rich） · D 170 · Goodreads 65,161；NYT 名单上是《兔子》四部曲；Goodreads 和 D 按第一本 Rabbit, Run 计，奖项是后两本得的；虚构的布鲁尔（原型宾州雷丁） |
@@ -53,16 +53,16 @@
 | 33 | Angle of Repose | Wallace Stegner | 本国 | A2+3 C+2 D+1 E+1 | 7 | 4 | 是 | 保留 |  | ML100 第 82 · 普利策小说奖 1972 · D 631 · Goodreads 63,648 |
 | 34 | The Magnificent Ambersons | Booth Tarkington | 本国 | A2+3 C+2 D+1 E+1 | 7 | 4 | 是 | 保留 |  | ML100 第 100 · 普利策小说奖 1919 · D 1191 · Goodreads 12,531 |
 | 35 | Sophie's Choice | William Styron | 本国 | A2+3 C+2 D+1 E+1 | 7 | 4 | 是 | 保留 |  | ML100 第 96 · 美国国家图书奖小说 1980 · D 781 · Goodreads 95,947 |
-| 36 | The Known World | Edward P. Jones | 本国 | A4+3 C+2 D+1 E+1 | 7 | 4 | 是 | 保留 |  | NYT 2006 第 6（并列） · 普利策小说奖 2004 · D 556 · Goodreads 46,783；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到） |
+| 36 | The Known World | Edward P. Jones | 本国 | A4+3 C+2 D+1 E+1 | 7 | 4 | 是 | 用户定不收：没有真实地点可挂（11-29 逐本看后定），数据里删除 | 用户定不收：没有真实地点可挂（11-29 逐本看后定），数据里删除 | NYT 2006 第 6（并列） · 普利策小说奖 2004 · D 556 · Goodreads 46,783；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到） |
 | 37 | From Here to Eternity | James Jones | 本国 | A2+3 C+2 D+1 E+1 | 7 | 4 | 是 | 保留 |  | ML100 第 62 · 美国国家图书奖小说 1952 · D 660 · Goodreads 18,397；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；夏威夷斯科菲尔德兵营 |
 | 38 | Independence Day | Richard Ford | 本国 | A4+3 C+2 D+1 E+1 | 7 | 4 |  | 新增 |  | NYT 2006 第 6（并列） · 普利策小说奖 1996 · D 1451 · Goodreads 17,067；虚构的哈达姆（新泽西） |
-| 39 | Sabbath's Theater | Philip Roth | 本国 | A4+3 C+2 D+1 E+1 | 7 | 4 |  | 新增 |  | NYT 2006 第 6（并列） · 美国国家图书奖小说 1995 · D 1719 · Goodreads 12,786；新泽西海边和纽约 |
+| 39 | Sabbath's Theater | Philip Roth | 本国 | A4+3 C+2 D+1 E+1 | 7 | 4 |  | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | NYT 2006 第 6（并列） · 美国国家图书奖小说 1995 · D 1719 · Goodreads 12,786；新泽西海边和纽约 |
 | 40 | Main Street | Sinclair Lewis | 本国 | A2+3 D+1 E+1 N+1 | 6 | 4 |  | 新增 |  | ML100 第 68 · D 557 · Goodreads 27,345 · 诺贝尔奖 1930（作者）；虚构的地鼠草原镇（原型明尼苏达索克森特） |
 | 41 | The Adventures of Tom Sawyer | Mark Twain | 本国 | A3+3 D+2 E+3 | 8 | 3 | 是 | 保留 |  | PBS 第 17 · D 251 · Goodreads 1,052,407 |
 | 42 | Adventures of Huckleberry Finn | Mark Twain | 本国 | A1+3 D+2 E+3 | 8 | 3 | 是 | 保留 |  | LoC 名单 · D 22 · Goodreads 1,358,794 |
 | 43 | Fahrenheit 451 | Ray Bradbury | 本国 | A1+3 D+2 E+3 | 8 | 3 |  | 没有真实地点 | 没有真实地点 | LoC 名单 · D 157 · Goodreads 3,031,301；未来的无名城市 |
 | 44 | Where the Wild Things Are | Maurice Sendak | 本国 | A1+3 D+2 E+3 | 8 | 3 |  | 没有真实地点 | 没有真实地点 | LoC 名单 · D 329 · Goodreads 1,094,692 |
-| 45 | Lolita | Vladimir Nabokov | 本国（作者入籍美国） | A2+4 D+2 E+2 | 8 | 3 |  | 新增 |  | ML100 第 4 · D 11 · Goodreads 988,038；横穿美国的公路旅行；拉姆斯代尔、比尔兹利是虚构的（地点待核） |
+| 45 | Lolita | Vladimir Nabokov | 本国（作者入籍美国） | A2+4 D+2 E+2 | 8 | 3 |  | 新增 |  | ML100 第 4 · D 11 · Goodreads 988,038；横穿美国的公路旅行；拉姆斯代尔、比尔兹利是虚构的；11-29 用户定挂在：康奈尔大学戈德温·史密斯楼（作家足迹：他在康奈尔任教时写成此书） |
 | 46 | Dune | Frank Herbert | 本国 | A3+3 D+2 E+3 | 8 | 3 |  | 没有真实地点 | 没有真实地点 | PBS 第 35 · D 101 · Goodreads 1,733,116 |
 | 47 | Blood Meridian | Cormac McCarthy | 本国 | A4+4 D+2 E+2 | 8 | 3 |  | 新增 |  | NYT 2006 第 3（并列） · D 180 · Goodreads 252,950；得克萨斯—墨西哥边境 |
 | 48 | Walden | Henry David Thoreau | 本国 | A1+3 D+2 E+2 | 7 | 3 | 是 | 保留 |  | LoC 名单 · D 106 · Goodreads 209,902 |
@@ -70,7 +70,7 @@
 | 50 | The Scarlet Letter | Nathaniel Hawthorne | 本国 | A1+3 D+2 E+2 | 7 | 3 | 是 | 保留 |  | LoC 名单 · D 68 · Goodreads 947,705 |
 | 51 | Leaves of Grass | Walt Whitman | 本国 | A1+3 D+2 E+2 | 7 | 3 | 是 | 保留 |  | LoC 名单 · D 85 · Goodreads 120,481；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；诗集 |
 | 52 | Poems | Emily Dickinson | 本国 | A1+3 D+2 E+2 | 7 | 3 | 是 | 保留 |  | LoC 名单 · D 164 · Goodreads 108,519；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；诗集；D 按 Poems of Emily Dickinson |
-| 53 | The Wonderful Wizard of Oz | L. Frank Baum | 本国 | A1+3 D+2 E+2 | 7 | 3 | 是 | 保留 |  | LoC 名单 · D 395 · Goodreads 528,712；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；开头在堪萨斯，主体在虚构的奥兹国 |
+| 53 | The Wonderful Wizard of Oz | L. Frank Baum | 本国 | A1+3 D+2 E+2 | 7 | 3 | 是 | 用户定不收：不补故事地点，照旧只挂在作家故居上（11-29 用户定：多萝西在堪萨斯的农场，书里没写具体地方） | 用户定不收：不补故事地点，照旧只挂在作家故居上（11-29 用户定：多萝西在堪萨斯的农场，书里没写具体地方） | LoC 名单 · D 395 · Goodreads 528,712；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；开头在堪萨斯，主体在虚构的奥兹国 |
 | 54 | The Education of Henry Adams | Henry Adams | 本国 | A1+3 C+2 D+2 | 7 | 3 | 是 | 保留 |  | LoC 名单 · 普利策传记奖 1919 · D 401 · Goodreads 5,071；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；自传 |
 | 55 | As I Lay Dying | William Faulkner | 本国 | A2+3 D+2 E+2 | 7 | 3 | 是 | 保留 |  | ML100 第 35 · D 86 · Goodreads 197,091；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；虚构的约克纳帕塔法县（原型拉斐特县） |
 | 56 | The House of Mirth | Edith Wharton | 本国 | A2+3 D+2 E+2 | 7 | 3 | 是 | 保留 |  | ML100 第 69 · D 208 · Goodreads 110,319；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；纽约 |
@@ -84,7 +84,7 @@
 | 64 | The Outsiders | S. E. Hinton | 本国 | A3+3 D+1 E+3 | 7 | 3 |  | 新增 |  | PBS 第 32 · D 791 · Goodreads 1,710,529；塔尔萨 |
 | 65 | The Godfather | Mario Puzo | 本国 | A3+3 D+2 E+2 | 7 | 3 |  | 新增 |  | PBS 第 53 · D 246 · Goodreads 483,276；纽约 |
 | 66 | The Lovely Bones | Alice Sebold | 本国 | A3+3 D+1 E+3 | 7 | 3 |  | 新增 |  | PBS 第 69 · D 1705 · Goodreads 2,495,448；宾州诺里斯敦一带（地点待核） |
-| 67 | Gone Girl | Gillian Flynn | 本国 | A3+3 D+1 E+3 | 7 | 3 |  | 新增 |  | PBS 第 78 · D 779 · Goodreads 3,587,120；虚构的北迦太基（电影取景地密苏里开普吉拉多） |
+| 67 | Gone Girl | Gillian Flynn | 本国 | A3+3 D+1 E+3 | 7 | 3 |  | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | PBS 第 78 · D 779 · Goodreads 3,587,120；虚构的北迦太基（电影取景地密苏里开普吉拉多） |
 | 68 | The Hunger Games | Suzanne Collins | 本国 | A3+3 D+1 E+3 | 7 | 3 |  | 没有真实地点 | 没有真实地点 | PBS 第 40 · D 1391 · Goodreads 10,391,919；虚构的施惠国 |
 | 69 | Underworld | Don DeLillo | 本国 | A4+4 D+2 E+1 | 7 | 3 |  | 新增 |  | NYT 2006 第 2 · D 397 · Goodreads 35,206；布朗克斯等 |
 | 70 | A Wrinkle in Time | Madeleine L'Engle | 本国 | C+2 D+2 E+3 | 7 | 3 |  | 没有真实地点 | 没有真实地点 | 纽伯瑞奖 1963 · D 303 · Goodreads 1,321,059；奇幻 |
@@ -96,8 +96,8 @@
 | 76 | The Goldfinch | Donna Tartt | 本国 | C+2 D+1 E+3 | 6 | 3 | 是 | 保留 |  | 普利策小说奖 2014 · D 728 · Goodreads 1,096,985 |
 | 77 | The Amazing Adventures of Kavalier & Clay | Michael Chabon | 本国 | C+2 D+2 E+2 | 6 | 3 | 是 | 保留 |  | 普利策小说奖 2001 · D 305 · Goodreads 217,866 |
 | 78 | The Fire Next Time | James Baldwin | 本国 | A1+3 D+1 E+2 | 6 | 3 | 是 | 保留 |  | LoC 名单 · D 844 · Goodreads 132,731；散文 |
-| 79 | A Visit from the Goon Squad | Jennifer Egan | 本国 | C+2 D+2 E+2 | 6 | 3 | 是 | 保留 |  | 普利策小说奖 2011 · D 408 · Goodreads 258,033；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到） |
-| 80 | The Snowy Day | Ezra Jack Keats | 本国 | A1+3 D+1 E+2 | 6 | 3 | 是 | 保留 |  | LoC 名单 · D 939 · Goodreads 120,797；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到） |
+| 79 | A Visit from the Goon Squad | Jennifer Egan | 本国 | C+2 D+2 E+2 | 6 | 3 | 是 | 用户定不收：没有真实地点可挂（11-29 逐本看后定），数据里删除 | 用户定不收：没有真实地点可挂（11-29 逐本看后定），数据里删除 | 普利策小说奖 2011 · D 408 · Goodreads 258,033；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到） |
+| 80 | The Snowy Day | Ezra Jack Keats | 本国 | A1+3 D+1 E+2 | 6 | 3 | 是 | 用户定不收：没有真实地点可挂（11-29 逐本看后定），数据里删除 | 用户定不收：没有真实地点可挂（11-29 逐本看后定），数据里删除 | LoC 名单 · D 939 · Goodreads 120,797；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到） |
 | 81 | Narrative of the Life of Frederick Douglass | Frederick Douglass | 本国 | A1+3 D+1 E+2 | 6 | 3 | 是 | 保留 |  | LoC 名单 · D 888 · Goodreads 140,841；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；自传，马里兰的农场和巴尔的摩 |
 | 82 | The Red Badge of Courage | Stephen Crane | 本国 | A1+3 D+1 E+2 | 6 | 3 | 是 | 保留 |  | LoC 名单 · D 531 · Goodreads 112,518；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；钱斯勒斯维尔战役（书里没点名） |
 | 83 | An American Tragedy | Theodore Dreiser | 本国 | A2+3 D+2 E+1 | 6 | 3 | 是 | 保留 |  | ML100 第 16 · D 181 · Goodreads 39,690；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；纽约州的大比特恩湖（原型） |
@@ -110,41 +110,41 @@
 | 90 | Goodnight Moon | Margaret Wise Brown | 本国 | A1+3 D+1 E+2 | 6 | 3 |  | 没有真实地点 | 没有真实地点 | LoC 名单 · D 749 · Goodreads 402,761 |
 | 91 | Silent Spring | Rachel Carson | 本国 | A1+3 D+2 E+1 | 6 | 3 |  | 没有真实地点 | 没有真实地点 | LoC 名单 · D 158 · Goodreads 57,860；科普；开篇的小镇是虚构的寓言 |
 | 92 | Portnoy's Complaint | Philip Roth | 本国 | A2+3 D+2 E+1 | 6 | 3 |  | 新增 |  | ML100 第 52 · D 244 · Goodreads 76,362；纽瓦克 |
-| 93 | The Wapshot Chronicle | John Cheever | 本国 | A2+3 C+2 D+1 | 6 | 3 |  | 新增 |  | ML100 第 63 · 美国国家图书奖小说 1958 · D 1115 · Goodreads 7,717；虚构的圣博托尔夫斯（原型马萨诸塞昆西） |
+| 93 | The Wapshot Chronicle | John Cheever | 本国 | A2+3 C+2 D+1 | 6 | 3 |  | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | ML100 第 63 · 美国国家图书奖小说 1958 · D 1115 · Goodreads 7,717；虚构的圣博托尔夫斯（原型马萨诸塞昆西） |
 | 94 | The Day of the Locust | Nathanael West | 本国 | A2+3 D+2 E+1 | 6 | 3 |  | 新增 |  | ML100 第 73 · D 373 · Goodreads 24,940；好莱坞 |
 | 95 | Ragtime | E. L. Doctorow | 本国 | A2+3 D+2 E+1 | 6 | 3 |  | 新增 |  | ML100 第 86 · D 390 · Goodreads 48,681；纽约、新罗谢尔 |
-| 96 | The Postman Always Rings Twice | James M. Cain | 本国 | A2+3 D+2 E+1 | 6 | 3 |  | 新增 |  | ML100 第 98 · D 451 · Goodreads 51,610；洛杉矶郊外公路边的小饭店（地点待核） |
+| 96 | The Postman Always Rings Twice | James M. Cain | 本国 | A2+3 D+2 E+1 | 6 | 3 |  | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | ML100 第 98 · D 451 · Goodreads 51,610；洛杉矶郊外公路边的小饭店（地点待核） |
 | 97 | Pale Fire | Vladimir Nabokov | 本国（作者入籍美国） | A2+3 D+2 E+1 | 6 | 3 |  | 没有真实地点 | 没有真实地点 | ML100 第 53 · D 70 · Goodreads 61,381；虚构的纽怀镇和赞布拉 |
 | 98 | A Prayer for Owen Meany | John Irving | 本国 | A3+3 D+1 E+2 | 6 | 3 |  | 新增 |  | PBS 第 26 · D 511 · Goodreads 346,590；虚构的格雷夫森德（原型新罕布什尔埃克塞特） |
 | 99 | The Joy Luck Club | Amy Tan | 本国 | A3+3 D+1 E+2 | 6 | 3 |  | 新增 |  | PBS 第 42 · D 725 · Goodreads 721,086；旧金山和中国 |
-| 100 | The Hunt for Red October | Tom Clancy | 本国 | A3+3 D+1 E+2 | 6 | 3 |  | 新增 |  | PBS 第 59 · D 1039 · Goodreads 394,354；大西洋上的潜艇（地点待核） |
+| 100 | The Hunt for Red October | Tom Clancy | 本国 | A3+3 D+1 E+2 | 6 | 3 |  | 新增 |  | PBS 第 59 · D 1039 · Goodreads 394,354；大西洋上的潜艇；11-29 用户定挂在：弗吉尼亚州诺福克 |
 | 101 | A Separate Peace | John Knowles | 本国 | A3+3 D+1 E+2 | 6 | 3 |  | 新增 |  | PBS 第 67 · D 1794 · Goodreads 237,595；虚构的德文学校（原型新罕布什尔埃克塞特学院） |
 | 102 | The Sirens of Titan | Kurt Vonnegut | 本国 | A3+3 D+1 E+2 | 6 | 3 |  | 没有真实地点 | 没有真实地点 | PBS 第 87 · D 785 · Goodreads 165,672 |
 | 103 | Housekeeping | Marilynne Robinson | 本国 | A4+3 D+2 E+1 | 6 | 3 |  | 新增 |  | NYT 2006 第 6（并列） · D 319 · Goodreads 61,202；虚构的芬格博恩（原型爱达荷桑德波因特） |
-| 104 | The Human Stain | Philip Roth | 本国 | A4+3 D+2 E+1 | 6 | 3 |  | 新增 |  | NYT 2006 第 6（并列） · D 410 · Goodreads 47,646；伯克希尔的虚构学院 |
+| 104 | The Human Stain | Philip Roth | 本国 | A4+3 D+2 E+1 | 6 | 3 |  | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | NYT 2006 第 6（并列） · D 410 · Goodreads 47,646；伯克希尔的虚构学院 |
 | 105 | Middlesex | Jeffrey Eugenides | 本国 | C+2 D+2 E+2 | 6 | 3 | 是 | 用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补） | 用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补） | 普利策小说奖 2003 · D 406 · Goodreads 675,459；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；底特律、格罗斯波因特 |
-| 106 | The World According to Garp | John Irving | 本国 | C+2 D+2 E+2 | 6 | 3 |  | 新增 |  | 美国国家图书奖小说 1980 · D 394 · Goodreads 243,734；新英格兰虚构的斯蒂林学院和维也纳（地点待核） |
-| 107 | The Corrections | Jonathan Franzen | 本国 | C+2 D+2 E+2 | 6 | 3 |  | 新增 |  | 美国国家图书奖小说 2001 · D 231 · Goodreads 205,942；虚构的中西部城市圣裘德、纽约、费城（地点待核） |
+| 106 | The World According to Garp | John Irving | 本国 | C+2 D+2 E+2 | 6 | 3 |  | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 美国国家图书奖小说 1980 · D 394 · Goodreads 243,734；新英格兰虚构的斯蒂林学院和维也纳（地点待核） |
+| 107 | The Corrections | Jonathan Franzen | 本国 | C+2 D+2 E+2 | 6 | 3 |  | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 美国国家图书奖小说 2001 · D 231 · Goodreads 205,942；虚构的中西部城市圣裘德、纽约、费城（地点待核） |
 | 108 | The Year of Magical Thinking | Joan Didion | 本国 | C+2 D+2 E+2 | 6 | 3 |  | 新增 |  | 美国国家图书奖非虚构 2005 · D 376 · Goodreads 328,539；回忆录；纽约 |
 | 109 | Long Day's Journey into Night | Eugene O'Neill | 本国 | C+2 D+1 E+1 N+1 | 5 | 3 | 是 | 保留 |  | 普利策戏剧奖 1957 · D 1271 · Goodreads 44,052 · 诺贝尔奖 1936（作者）；剧本 |
 | 110 | Herzog | Saul Bellow | 本国 | C+2 D+2 E+1 | 5 | 3 | 是 | 保留 |  | 美国国家图书奖小说 1965 · D 316 · Goodreads 23,504 |
 | 111 | From the Mixed-up Files of Mrs. Basil E. Frankweiler | E. L. Konigsburg | 本国 | C+2 D+1 E+2 | 5 | 3 | 是 | 保留 |  | 纽伯瑞奖 1968 · D 1904 · Goodreads 223,104 |
 | 112 | The Souls of Black Folk | W. E. B. Du Bois | 本国 | A1+3 D+1 E+1 | 5 | 3 | 是 | 保留 |  | LoC 名单 · D 629 · Goodreads 46,220；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；散文，佐治亚的黑带 |
 | 113 | Red Harvest | Dashiell Hammett | 本国 | A1+3 D+1 E+1 | 5 | 3 |  | 新增 |  | LoC 名单 · D 520 · Goodreads 31,013；虚构的珀森维尔（原型蒙大拿的比尤特，地点待核） |
-| 114 | Riders of the Purple Sage | Zane Grey | 本国 | A1+3 D+1 E+1 | 5 | 3 |  | 新增 |  | LoC 名单 · D 1069 · Goodreads 15,674；犹他南部（地点待核） |
+| 114 | Riders of the Purple Sage | Zane Grey | 本国 | A1+3 D+1 E+1 | 5 | 3 |  | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | LoC 名单 · D 1069 · Goodreads 15,674；犹他南部（地点待核） |
 | 115 | The Autobiography of Benjamin Franklin | Benjamin Franklin | 本国 | A1+3 D+1 E+1 | 5 | 3 |  | 新增 |  | LoC 名单 · D 661 · Goodreads 94,863；LoC 名单上是 1793 年版 The Private Life of the Late Benjamin Franklin；费城、波士顿 |
 | 116 | Deliverance | James Dickey | 本国 | A2+3 D+1 E+1 | 5 | 3 |  | 新增 |  | ML100 第 42 · D 901 · Goodreads 34,581；虚构的卡胡拉瓦西河（电影取景地查图加河） |
-| 117 | Tobacco Road | Erskine Caldwell | 本国 | A2+3 D+1 E+1 | 5 | 3 |  | 新增 |  | ML100 第 91 · D 905 · Goodreads 16,265；佐治亚奥古斯塔附近 |
+| 117 | Tobacco Road | Erskine Caldwell | 本国 | A2+3 D+1 E+1 | 5 | 3 |  | 新增 |  | ML100 第 91 · D 905 · Goodreads 16,265；佐治亚奥古斯塔附近；11-29 用户定挂在：佐治亚州奥古斯塔 |
 | 118 | Tales of the City | Armistead Maupin | 本国 | A3+3 D+1 E+1 | 5 | 3 |  | 新增 |  | PBS 第 74 · D 691 · Goodreads 49,285；旧金山（巴巴里巷原型麦康德雷巷） |
 | 119 | Bless Me, Ultima | Rudolfo Anaya | 本国 | A3+3 D+1 E+1 | 5 | 3 |  | 新增 |  | PBS 第 91 · D 1527 · Goodreads 38,628；新墨西哥虚构的瓜达卢佩（原型圣罗莎） |
-| 120 | Swan Song | Robert McCammon | 本国 | A3+3 D+1 E+1 | 5 | 3 |  | 新增 |  | PBS 第 94 · D 1835 · Goodreads 79,850；核战后的美国（地点待核） |
-| 121 | Where I'm Calling From | Raymond Carver | 本国 | A4+3 D+1 E+1 | 5 | 3 |  | 新增 |  | NYT 2006 第 6（并列） · D 900 · Goodreads 22,752；短篇集（地点待核） |
+| 120 | Swan Song | Robert McCammon | 本国 | A3+3 D+1 E+1 | 5 | 3 |  | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | PBS 第 94 · D 1835 · Goodreads 79,850；核战后的美国（地点待核） |
+| 121 | Where I'm Calling From | Raymond Carver | 本国 | A4+3 D+1 E+1 | 5 | 3 |  | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | NYT 2006 第 6（并列） · D 900 · Goodreads 22,752；短篇集（地点待核） |
 | 122 | Winter's Tale | Mark Helprin | 本国 | A4+3 D+1 E+1 | 5 | 3 |  | 新增 |  | NYT 2006 第 6（并列） · D 1347 · Goodreads 29,877；奇幻化的纽约 |
-| 123 | Jesus' Son | Denis Johnson | 本国 | A4+3 D+1 E+1 | 5 | 3 |  | 新增 |  | NYT 2006 第 6（并列） · D 943 · Goodreads 43,900；短篇集；爱荷华城等 |
+| 123 | Jesus' Son | Denis Johnson | 本国 | A4+3 D+1 E+1 | 5 | 3 |  | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | NYT 2006 第 6（并列） · D 943 · Goodreads 43,900；短篇集；爱荷华城等 |
 | 124 | The Plot Against America | Philip Roth | 本国 | A4+3 D+1 E+1 | 5 | 3 |  | 新增 |  | NYT 2006 第 6（并列） · D 893 · Goodreads 72,435；纽瓦克威夸希克 |
-| 125 | The Hours | Michael Cunningham | 本国 | C+2 D+1 E+2 | 5 | 3 |  | 新增 |  | 普利策小说奖 1999 · D 1574 · Goodreads 152,656；三条线：伦敦里士满、洛杉矶、纽约 |
-| 126 | Interpreter of Maladies | Jhumpa Lahiri | 本国（一半写印度） | C+2 D+1 E+2 | 5 | 3 |  | 新增 |  | 普利策小说奖 2000 · D 1735 · Goodreads 212,862；短篇集；美国部分在波士顿一带（地点待核） |
-| 127 | Olive Kitteridge | Elizabeth Strout | 本国 | C+2 D+1 E+2 | 5 | 3 |  | 新增 |  | 普利策小说奖 2009 · D 1327 · Goodreads 285,721；缅因虚构的克罗斯比镇（地点待核） |
+| 125 | The Hours | Michael Cunningham | 本国 | C+2 D+1 E+2 | 5 | 3 |  | 新增 |  | 普利策小说奖 1999 · D 1574 · Goodreads 152,656；三条线：伦敦里士满、洛杉矶、纽约；11-29 用户定挂在：英国里士满霍加斯宅（伍尔夫那条线） |
+| 126 | Interpreter of Maladies | Jhumpa Lahiri | 本国（一半写印度） | C+2 D+1 E+2 | 5 | 3 |  | 新增 |  | 普利策小说奖 2000 · D 1735 · Goodreads 212,862；短篇集；美国部分在波士顿一带；11-29 用户定挂在：麻省理工学院（《第三块也是最后一块大陆》） |
+| 127 | Olive Kitteridge | Elizabeth Strout | 本国 | C+2 D+1 E+2 | 5 | 3 |  | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 普利策小说奖 2009 · D 1327 · Goodreads 285,721；缅因虚构的克罗斯比镇（地点待核） |
 | 128 | The Sympathizer | Viet Thanh Nguyen | 本国（一半写越南） | C+2 D+1 E+2 | 5 | 3 |  | 新增 |  | 普利策小说奖 2016 · D 907 · Goodreads 146,391；美国部分在洛杉矶 |
 | 129 | The Underground Railroad | Colson Whitehead | 本国 | C+2 D+1 E+2 | 5 | 3 | 是 | 用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补） | 用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补） | 普利策小说奖 2017 · 美国国家图书奖小说 2016 · D 750 · Goodreads 464,630；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；佐治亚、南北卡、印第安纳 |
 | 130 | The Overstory | Richard Powers | 本国 | C+2 D+1 E+2 | 5 | 3 | 是 | 用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补） | 用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补） | 普利策小说奖 2019 · D 1073 · Goodreads 212,637；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；多处 |
@@ -153,8 +153,8 @@
 | 133 | Let the Great World Spin | Colum McCann | 本国 | C+2 D+1 E+2 | 5 | 3 | 是 | 用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补） | 用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补） | 美国国家图书奖小说 2009 · D 1922 · Goodreads 112,459；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；纽约 |
 | 134 | Sing, Unburied, Sing | Jesmyn Ward | 本国 | C+2 D+1 E+2 | 5 | 3 | 是 | 用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补） | 用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补） | 美国国家图书奖小说 2017 · D 1617 · Goodreads 153,193；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；密西西比和帕奇曼监狱 |
 | 135 | Between the World and Me | Ta-Nehisi Coates | 本国 | C+2 D+1 E+2 | 5 | 3 | 是 | 用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补） | 用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补） | 美国国家图书奖非虚构 2015 · D 1272 · Goodreads 379,015；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；散文；巴尔的摩、霍华德大学 |
-| 136 | Roll of Thunder, Hear My Cry | Mildred D. Taylor | 本国 | C+2 D+1 E+2 | 5 | 3 |  | 新增 |  | 纽伯瑞奖 1977 · D 1274 · Goodreads 133,259；密西西比（地点待核） |
-| 137 | The Collected Poems of Wallace Stevens | Wallace Stevens | 本国 | C+2 D+2 E+1 | 5 | 3 |  | 新增 |  | 美国国家图书奖诗歌 1955 · D 447 · Goodreads 11,731；诗集（地点待核）；D 按 Collected Poems |
+| 136 | Roll of Thunder, Hear My Cry | Mildred D. Taylor | 本国 | C+2 D+1 E+2 | 5 | 3 |  | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 纽伯瑞奖 1977 · D 1274 · Goodreads 133,259；密西西比（地点待核） |
+| 137 | The Collected Poems of Wallace Stevens | Wallace Stevens | 本国 | C+2 D+2 E+1 | 5 | 3 |  | 新增 |  | 美国国家图书奖诗歌 1955 · D 447 · Goodreads 11,731；诗集；D 按 Collected Poems；11-29 用户定挂在：基韦斯特卡萨玛丽娜（《基韦斯特的秩序观念》） |
 | 138 | Guns, Germs, and Steel | Jared Diamond | 本国 | C+2 D+1 E+2 | 5 | 3 |  | 没有真实地点 | 没有真实地点 | 普利策一般非虚构奖 1998 · D 1646 · Goodreads 477,097；通史 |
 | 139 | The Emperor of All Maladies | Siddhartha Mukherjee | 本国 | C+2 D+1 E+2 | 5 | 3 |  | 没有真实地点 | 没有真实地点 | 普利策一般非虚构奖 2011 · D 1939 · Goodreads 119,602；医学史 |
 | 140 | Evicted | Matthew Desmond | 本国 | C+2 D+1 E+2 | 5 | 3 |  | 新增 |  | 普利策一般非虚构奖 2017 · D 1378 · Goodreads 119,478；非虚构；密尔沃基 |
@@ -163,8 +163,8 @@
 | 143 | The Optimist's Daughter | Eudora Welty | 本国 | C+2 D+1 E+1 | 4 | 3 | 是 | 用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补） | 用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补） | 普利策小说奖 1973 · D 1279 · Goodreads 16,364；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；新奥尔良和密西西比虚构的芒特萨卢斯 |
 | 144 | The Killer Angels | Michael Shaara | 本国 | C+2 D+1 E+1 | 4 | 3 |  | 新增 |  | 普利策小说奖 1975 · D 689 · Goodreads 95,095；葛底斯堡 |
 | 145 | Humboldt's Gift | Saul Bellow | 本国 | C+2 D+1 E+1 | 4 | 3 | 是 | 用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补） | 用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补） | 普利策小说奖 1976 · D 639 · Goodreads 10,399；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；芝加哥 |
-| 146 | The Stories of John Cheever | John Cheever | 本国 | C+2 D+1 E+1 | 4 | 3 |  | 新增 |  | 普利策小说奖 1979 · 美国国家图书奖小说 1981 · D 650 · Goodreads 16,077；短篇集；纽约和郊区（地点待核） |
-| 147 | A Thousand Acres | Jane Smiley | 本国 | C+2 D+1 E+1 | 4 | 3 |  | 新增 |  | 普利策小说奖 1992 · D 974 · Goodreads 74,440；爱荷华虚构的泽布伦县（地点待核） |
+| 146 | The Stories of John Cheever | John Cheever | 本国 | C+2 D+1 E+1 | 4 | 3 |  | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 普利策小说奖 1979 · 美国国家图书奖小说 1981 · D 650 · Goodreads 16,077；短篇集；纽约和郊区（地点待核） |
+| 147 | A Thousand Acres | Jane Smiley | 本国 | C+2 D+1 E+1 | 4 | 3 |  | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 用户定不收：没有真实地点可挂（11-29 逐本看后定） | 普利策小说奖 1992 · D 974 · Goodreads 74,440；爱荷华虚构的泽布伦县（地点待核） |
 | 148 | Collected Stories of William Faulkner | William Faulkner | 本国 | C+2 D+1 E+1 | 4 | 3 |  | 新增 |  | 美国国家图书奖小说 1951 · D 1438 · Goodreads 15,202；短篇集；多数在约克纳帕塔法县（地点待核） |
 | 149 | So Long, See You Tomorrow | William Maxwell | 本国 | C+2 D+1 E+1 | 4 | 3 |  | 新增 |  | 美国国家图书奖小说 1982 · D 522 · Goodreads 20,999；伊利诺伊林肯镇 |
 | 150 | Salvage the Bones | Jesmyn Ward | 本国 | C+2 D+1 E+1 | 4 | 3 |  | 新增 |  | 美国国家图书奖小说 2011 · D 1342 · Goodreads 76,845；密西西比虚构的博伊斯索瓦日（原型德莱尔，地点待核） |
@@ -172,7 +172,7 @@
 | 152 | Gödel, Escher, Bach | Douglas R. Hofstadter | 本国 | C+2 D+1 E+1 | 4 | 3 |  | 没有真实地点 | 没有真实地点 | 普利策一般非虚构奖 1980 · 美国国家图书奖非虚构 1980 · D 1363 · Goodreads 54,407；科普 |
 | 153 | The Making of the Atomic Bomb | Richard Rhodes | 本国 | C+2 D+1 E+1 | 4 | 3 |  | 没有真实地点 | 没有真实地点 | 普利策一般非虚构奖 1988 · 美国国家图书奖非虚构 1987 · D 1711 · Goodreads 25,394；科学史，写多国 |
 | 154 | The Power Broker | Robert A. Caro | 本国 | C+2 D+1 E+1 | 4 | 3 |  | 新增 |  | 普利策传记奖 1975 · D 1865 · Goodreads 32,614；传记；纽约 |
-| 155 | Barbarian Days | William Finnegan | 本国 | C+2 D+1 E+1 | 4 | 3 |  | 新增 |  | 普利策传记奖 2016 · D 1967 · Goodreads 43,787；冲浪回忆录；夏威夷、旧金山和世界各地（地点待核） |
+| 155 | Barbarian Days | William Finnegan | 本国 | C+2 D+1 E+1 | 4 | 3 |  | 新增 |  | 普利策传记奖 2016 · D 1967 · Goodreads 43,787；冲浪回忆录；夏威夷、旧金山和世界各地；11-29 用户定挂在：旧金山海洋海滩 |
 | 156 | In Our Time | Ernest Hemingway | 本国 | D+1 E+1 N+1 | 3 | 3 | 是 | 保留 |  | D 826 · Goodreads 28,517 · 诺贝尔奖 1954（作者）；短篇集 |
 | 157 | Looking for Alaska | John Green | 本国 | A3+3 E+3 | 6 | 2 | 是 | 保留 |  | PBS 第 92 · Goodreads 1,797,248；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；虚构的卡尔弗溪寄宿学校（原型阿拉巴马的印第安泉学校） |
 | 158 | The Help | Kathryn Stockett | 本国 | A3+3 E+3 | 6 | 2 |  | 用户定不收：新书只收三项以上证据的（11-28 用户定） | 用户定不收：新书只收三项以上证据的（11-28 用户定） | PBS 第 16 · Goodreads 3,117,197；密西西比杰克逊 |
@@ -181,7 +181,7 @@
 | 161 | Ready Player One | Ernest Cline | 本国 | A3+3 E+3 | 6 | 2 |  | 用户定不收：新书只收三项以上证据的（11-28 用户定） | 用户定不收：新书只收三项以上证据的（11-28 用户定） | PBS 第 76 · Goodreads 1,356,189；俄克拉何马城和虚拟世界（地点待核） |
 | 162 | New Hampshire | Robert Frost | 本国 | A1+3 C+2 | 5 | 2 | 是 | 保留 |  | LoC 名单 · 普利策诗歌奖 1924 · Goodreads 1,332；诗集 |
 | 163 | The Shining | Stephen King | 本国 | D+2 E+3 | 5 | 2 | 是 | 保留 |  | D 387 · Goodreads 1,792,514 |
-| 164 | Holes | Louis Sachar | 本国 | C+2 E+3 | 5 | 2 | 是 | 保留 |  | 纽伯瑞奖 1999 · 美国国家图书奖青少年文学 1998 · Goodreads 1,408,698；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到） |
+| 164 | Holes | Louis Sachar | 本国 | C+2 E+3 | 5 | 2 | 是 | 用户定不收：没有真实地点可挂（11-29 逐本看后定），数据里删除 | 用户定不收：没有真实地点可挂（11-29 逐本看后定），数据里删除 | 纽伯瑞奖 1999 · 美国国家图书奖青少年文学 1998 · Goodreads 1,408,698；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到） |
 | 165 | Howl | Allen Ginsberg | 本国 | A1+3 E+2 | 5 | 2 |  | 用户定不收：新书只收三项以上证据的（11-28 用户定） | 用户定不收：新书只收三项以上证据的（11-28 用户定） | LoC 名单 · Goodreads 121,868；诗；旧金山城市之光书店出版 |
 | 166 | The Legend of Sleepy Hollow | Washington Irving | 本国 | A1+3 E+2 | 5 | 2 |  | 用户定不收：新书只收三项以上证据的（11-28 用户定） | 用户定不收：新书只收三项以上证据的（11-28 用户定） | LoC 名单 · Goodreads 161,967；短篇；纽约州沉睡谷 |
 | 167 | U.S.A. | John Dos Passos | 本国 | A2+3 D+2 | 5 | 2 |  | 用户定不收：新书只收三项以上证据的（11-28 用户定） | 用户定不收：新书只收三项以上证据的（11-28 用户定） | ML100 第 23 · D 187 · Goodreads 8,120；三部曲；D 按 U.S.A. Trilogy；Goodreads 按第一部 The 42nd Parallel |
@@ -195,7 +195,7 @@
 | 175 | My Ántonia | Willa Cather | 本国 | D+2 E+2 | 4 | 2 | 是 | 保留 |  | D 151 · Goodreads 153,658 |
 | 176 | East of Eden | John Steinbeck | 本国 | D+2 E+2 | 4 | 2 | 是 | 保留 |  | D 223 · Goodreads 784,275 |
 | 177 | The Nickel Boys | Colson Whitehead | 本国 | C+2 E+2 | 4 | 2 | 是 | 保留 |  | 普利策小说奖 2020 · Goodreads 331,975 |
-| 178 | The Westing Game | Ellen Raskin | 本国 | C+2 E+2 | 4 | 2 | 是 | 保留 |  | 纽伯瑞奖 1979 · Goodreads 244,192；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到） |
+| 178 | The Westing Game | Ellen Raskin | 本国 | C+2 E+2 | 4 | 2 | 是 | 用户定不收：没有真实地点可挂（11-29 逐本看后定），数据里删除 | 用户定不收：没有真实地点可挂（11-29 逐本看后定），数据里删除 | 纽伯瑞奖 1979 · Goodreads 244,192；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到） |
 | 179 | The Absolutely True Diary of a Part-Time Indian | Sherman Alexie | 本国 | C+2 E+2 | 4 | 2 | 是 | 保留 |  | 美国国家图书奖青少年文学 2007 · Goodreads 290,215；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到） |
 | 180 | The Iceman Cometh | Eugene O'Neill | 本国 | A1+3 E+1 | 4 | 2 |  | 用户定不收：新书只收三项以上证据的（11-28 用户定） | 用户定不收：新书只收三项以上证据的（11-28 用户定） | LoC 名单 · Goodreads 10,505；剧本；纽约下城的酒馆（原型 Jimmy the Priest's） |
 | 181 | The Weary Blues | Langston Hughes | 本国 | A1+3 D+1 | 4 | 2 |  | 用户定不收：新书只收三项以上证据的（11-28 用户定） | 用户定不收：新书只收三项以上证据的（11-28 用户定） | LoC 名单 · D 1771 · Goodreads 3,475；诗集；哈莱姆 |
@@ -360,7 +360,7 @@
 | 340 | The Virginian | Owen Wister | 本国 | D+1 E+1 | 2 | 2 | 是 | 保留 |  | D 1411 · Goodreads 10,457 |
 | 341 | The Sea-Wolf | Jack London | 本国 | D+1 E+1 | 2 | 2 | 是 | 保留 |  | D 1664 · Goodreads 35,179 |
 | 342 | The Complete Poems 1927-1979 | Elizabeth Bishop | 本国 | D+1 E+1 | 2 | 2 |  | 用户定不收：新书只收三项以上证据的（11-28 用户定） | 用户定不收：新书只收三项以上证据的（11-28 用户定） | D 618 · Goodreads 13,174；诗集；新斯科舍、巴西、基韦斯特（地点待核）；D 按 Complete Poems |
-| 343 | The Secret Life of Bees | Sue Monk Kidd | 本国 | E+3 | 3 | 1 | 是 | 保留（只有一类证据） |  | Goodreads 1,377,476；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到） |
+| 343 | The Secret Life of Bees | Sue Monk Kidd | 本国 | E+3 | 3 | 1 | 是 | 用户定不收：没有真实地点可挂（11-29 逐本看后定），数据里删除 | 用户定不收：没有真实地点可挂（11-29 逐本看后定），数据里删除 | Goodreads 1,377,476；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到） |
 | 344 | Educated | Tara Westover | 本国 | E+3 | 3 | 1 | 是 | 保留（只有一类证据） |  | Goodreads 2,005,376；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到） |
 | 345 | Spring and All | William Carlos Williams | 本国 | A1+3 | 3 | 1 |  | 不收 |  | LoC 名单 · Goodreads 2,441；诗集 |
 | 346 | A Street in Bronzeville | Gwendolyn Brooks | 本国 | A1+3 | 3 | 1 |  | 不收 |  | LoC 名单 · Goodreads 368；诗集；芝加哥布朗兹维尔 |
@@ -381,7 +381,7 @@
 | 361 | The Crucible | Arthur Miller | 本国 | E+2 | 2 | 1 | 是 | 保留（只有一类证据） |  | Goodreads 481,546；剧本 |
 | 362 | The Dharma Bums | Jack Kerouac | 本国 | E+2 | 2 | 1 | 是 | 保留（只有一类证据） |  | Goodreads 104,550 |
 | 363 | Just Mercy | Bryan Stevenson | 本国 | E+2 | 2 | 1 | 是 | 保留（只有一类证据） |  | Goodreads 274,965；非虚构 |
-| 364 | Arctic Dreams | Barry Lopez | 本国 | C+2 | 2 | 1 | 是 | 保留（只有一类证据） |  | 美国国家图书奖非虚构 1986 · Goodreads 9,423；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到） |
+| 364 | Arctic Dreams | Barry Lopez | 本国 | C+2 | 2 | 1 | 是 | 用户定不收：没有真实地点可挂（11-29 逐本看后定），数据里删除 | 用户定不收：没有真实地点可挂（11-29 逐本看后定），数据里删除 | 美国国家图书奖非虚构 1986 · Goodreads 9,423；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到） |
 | 365 | Roughing It | Mark Twain | 本国 | E+1 | 1 | 1 | 是 | 用户定不收：只有一类证据（11-28 逐本看后定），数据里删除 | 用户定不收：只有一类证据（11-28 逐本看后定），数据里删除 | Goodreads 10,627 |
 | 366 | The Entailed Hat | George Alfred Townsend | 本国 |  | 0 | 0 | 是 | 删除（零项，复核后用户同意删） | 用户同意删（11-28：美国零项的七本全部删除） | Goodreads 35；第二遍查 Library of America、课程书目：没有找到 |
 | 367 | Travels in Alaska | John Muir | 本国 |  | 0 | 0 | 是 | 删除（零项，复核后用户同意删） | 用户同意删（11-28：美国零项的七本全部删除） | Goodreads 2,708；第二遍查 Library of America：缪尔的 LOA #92 Nature Writings 不收这本 |

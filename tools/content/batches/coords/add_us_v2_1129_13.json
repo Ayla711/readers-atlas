@@ -1,0 +1,8 @@
+{
+ "us-goldwin-smith-hall": {"lat": 42.449037526596264, "lon": -76.48350721456318, "st": "Wikidata Q108938698 \"Goldwin Smith Hall\" P625", "su": "https://www.wikidata.org/wiki/Q108938698"},
+ "us-augusta-ga": {"lat": 33.47, "lon": -81.975, "st": "en.wikipedia \"Augusta, Georgia\" coordinates (city level)", "su": "https://en.wikipedia.org/wiki/Augusta,_Georgia"},
+ "us-norfolk-va": {"lat": 36.84694444, "lon": -76.28527778, "st": "en.wikipedia \"Norfolk, Virginia\" coordinates (city level; the novel names only Norfolk)", "su": "https://en.wikipedia.org/wiki/Norfolk,_Virginia"},
+ "us-mit": {"lat": 42.3597, "lon": -71.0919, "st": "en.wikipedia \"Massachusetts Institute of Technology\" coordinates", "su": "https://en.wikipedia.org/wiki/Massachusetts_Institute_of_Technology"},
+ "us-ocean-beach-sf": {"lat": 37.75944444, "lon": -122.51083333, "st": "en.wikipedia \"Ocean Beach, San Francisco\" coordinates", "su": "https://en.wikipedia.org/wiki/Ocean_Beach,_San_Francisco"},
+ "us-casa-marina-key-west": {"lat": 24.5509, "lon": -81.7931, "st": "Wikidata Q1046400 \"Casa Marina\" P625, the Key West neighbourhood named after Flagler's hotel (the hotel itself has no coordinate on Wikipedia or Wikidata)", "su": "https://www.wikidata.org/wiki/Q1046400"}
+}

@@ -1882,3 +1882,9 @@
 | Caddie Woodlawn Historical Park, Dunn County, Wisconsin | Aarongunnar | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Dunnvillebarrens3.jpg) |
 | Clifton, Franklin County, Idaho | JF Hobbs | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Weekday_on_the_Lake_-_panoramio.jpg) |
 | Wellpinit, Spokane Indian Reservation, Washington | Greg Goebel | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Ylhki_1b_(16617372327).jpg) |
+| Goldwin Smith Hall, Cornell University, Ithaca | 颐园居 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Cornell_University_Goldwin_Smith_Hall_20240526.jpg) |
+| Augusta, Georgia | Thomson200 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Savannah_River_Augusta_July_2024_2.jpg) |
+| Norfolk, Virginia | Christopher B. Stoltz, U.S. Navy | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File:US_Navy_110707-N-XZ912-104_An_aerial_view_of_Norfolk_Naval_Station,_the_largest_naval_base_in_the_world.jpg) |
+| Massachusetts Institute of Technology, Cambridge | Madcoverboy | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:MIT_Killian_Court.jpg) |
+| Ocean Beach, San Francisco | Nemo bis | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:2015-19_views_of_San_Francisco.jpg) |
+| Casa Marina, Key West | Florida Keys Public Libraries | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Casa_Marina_Hotel,_Key_West_Florida,_1936_-_From_the_Sea.jpg) |
