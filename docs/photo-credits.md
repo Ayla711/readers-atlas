@@ -208,13 +208,8 @@
 | Pittsburgh | Whpq ( https://commons.wikimedia.org/wiki/User:Whpq ) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ADuquesne_Incline_in_operation_%28cropped%29.jpg) |
 | Orchard House | User:victorgrigas | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AOrchard_House_from_Little_Women.jpeg) |
 | Great Neck | D. Benjamin Miller | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3AMiddle_Neck_Road%2C_Great_Neck%2C_New_York.jpg) |
-| Sullivan’s Island | Thomson200 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3ASullivan%27s_Island_viewed_from_Fort_Moultrie.JPG) |
-| Charleston | Something Original ( talk ) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ARainbow_Row_Panorama.jpg) |
-| Wilmington | NCDOTcommunications | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABRIDGE_2024-05-07_Cape_Fear_Memorial_Bridge_Press_Conf-831-155_%28cropped%29.jpg) |
 | Clyde | User:OHWiki | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5) | [Commons](https://commons.wikimedia.org/wiki/File%3AClyde_Ohio.JPG) |
 | Franconia | Ascended Dreamer | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AFranconia_NH_8-2-2025.jpg) |
-| Georgetown | Eli Pousson | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASussex_County_Courthouse.jpg) |
-| Seattle | User:Cmglee modification of original by User:Spicypepper999 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASeattle_Downtown_Aerial%2C_July_2025_%28zoomed_and_perspective_corrected%29.jpg) |
 | Mark Twain Boyhood Home | Andrew Balet | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMark_Twain_Boyhood_Home_1.jpg) |
 | Edgar Allan Poe National Historic Site | Midnightdreary | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AEDAL-NHS.jpg) |
 | Fort Smith | Brandonrush | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AFort_Smith%2C_AR_003.jpg) |
