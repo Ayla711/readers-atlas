@@ -1,0 +1,5 @@
+{
+ "us-caddie-woodlawn-park": {"lat": 44.725277777778, "lon": -91.932222222222, "st": "Wikidata Q49476497 \"Caddie Woodlawn Park\" P625; English Wikipedia has no article for the park", "su": "https://www.wikidata.org/wiki/Q49476497"},
+ "us-clifton-idaho": {"lat": 42.18555556, "lon": -112.00166667, "st": "en.wikipedia \"Clifton, Idaho\" coordinates (town level; the Westover home beneath Buck's Peak is private and is not pinned)", "su": "https://en.wikipedia.org/wiki/Clifton,_Idaho"},
+ "us-wellpinit": {"lat": 47.88805556, "lon": -117.98805556, "st": "en.wikipedia \"Wellpinit, Washington\" coordinates", "su": "https://en.wikipedia.org/wiki/Wellpinit,_Washington"}
+}
