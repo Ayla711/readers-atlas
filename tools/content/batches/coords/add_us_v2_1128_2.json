@@ -1,0 +1,8 @@
+{
+ "us-williamsburg": {"lat": 40.71, "lon": -73.96, "st": "en.wikipedia \"Williamsburg, Brooklyn\" coordinates", "su": "https://en.wikipedia.org/wiki/Williamsburg,_Brooklyn"},
+ "us-long-beach-ny": {"lat": 40.58805556, "lon": -73.68805556, "st": "en.wikipedia \"Long Beach, New York\" coordinates", "su": "https://en.wikipedia.org/wiki/Long_Beach,_New_York"},
+ "us-upper-east-side": {"lat": 40.769, "lon": -73.966, "st": "en.wikipedia \"Upper East Side\" coordinates", "su": "https://en.wikipedia.org/wiki/Upper_East_Side"},
+ "us-rfk-bridge": {"lat": 40.78, "lon": -73.926666666667, "st": "Wikidata Q125450 (Robert F. Kennedy Bridge) P625; the en.wikipedia article gives no single coordinate", "su": "https://www.wikidata.org/wiki/Q125450"},
+ "us-weequahic-high": {"lat": 40.70916667, "lon": -74.22027778, "st": "en.wikipedia \"Weequahic High School\" coordinates", "su": "https://en.wikipedia.org/wiki/Weequahic_High_School"},
+ "us-baseball-hall-of-fame": {"lat": 42.7, "lon": -74.92333333, "st": "en.wikipedia \"National Baseball Hall of Fame and Museum\" coordinates", "su": "https://en.wikipedia.org/wiki/National_Baseball_Hall_of_Fame_and_Museum"}
+}
