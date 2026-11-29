@@ -1,0 +1,6 @@
+{
+ "us-columbus-ga": {"lat": 32.49222222, "lon": -84.94027778, "st": "en.wikipedia \"Columbus, Georgia\" coordinates", "su": "https://en.wikipedia.org/wiki/Columbus,_Georgia"},
+ "us-carters-lake": {"lat": 34.6072, "lon": -84.6332, "st": "en.wikipedia \"Carters Lake\" coordinates", "su": "https://en.wikipedia.org/wiki/Carters_Lake"},
+ "us-big-scrub": {"lat": 29.17361111, "lon": -81.82166667, "st": "en.wikipedia \"Ocala National Forest\" coordinates (the Big Scrub lies within the forest and has no coordinate of its own)", "su": "https://en.wikipedia.org/wiki/Ocala_National_Forest"},
+ "us-courtland": {"lat": 36.71583333, "lon": -77.06611111, "st": "en.wikipedia \"Courtland, Virginia\" coordinates", "su": "https://en.wikipedia.org/wiki/Courtland,_Virginia"}
+}
