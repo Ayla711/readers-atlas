@@ -1855,3 +1855,5 @@
 | Reading, Pennsylvania | BigCheddah | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:ReadingPennsylvaniaSkyline.jpg) |
 | Norristown, Pennsylvania | Montgomery County Planning Commission | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Train_at_Norristown_Main_Street_next_to_Route_202,_October_2014.jpg) |
 | Little Round Top, Gettysburg | Northern-Virginia-Photographer | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:View_from_Little_Round_Top,_looking_West.jpg) |
+| D. H. Holmes clock, Canal Street, New Orleans | Customcraft Adv. & Dist. Co. (postcard publisher) | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File:CanalStreetPostcardIgnatiusEraHolmses.jpg) |
+| DeLisle, Mississippi | NatalieMaynor | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Bay_St._Louis_MS_October_2005,_aftermath_of_Hurricane_Katrina_-_01.jpg) |
