@@ -1836,3 +1836,8 @@
 | Frank Slide, Crowsnest Pass | Marek Ślusarczyk (Tupungato) | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) | [Commons](https://commons.wikimedia.org/wiki/File:Frank_Slide,_Canada.jpg) |
 | Neepawa, Manitoba | JTbuer at English Wikipedia | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File:Hamilton_Street_%26_Museum,_Neepawa,_Manitoba.jpg) |
 | Frog Lake Massacre site | Grapher78 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Frog_Lake_National_Historic_Site.JPG) |
+| Grand Central Terminal, Manhattan | Axel Tschentscher | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Grand_Central_Terminal_Main_Concourse_2019-10-03_20-02.jpg) |
+| Central Park Carousel | Ajay Suresh | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Central_Park_Carousel_(49019860351).jpg) |
+| The Morgan Library & Museum, Manhattan | Ajay Suresh | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Morgan_Library_%26_Museum_(51877263417).jpg) |
+| Site of the Polo Grounds, Manhattan | Magnus Bäck | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Polo_Grounds_Towers_at_W_155th_St,_Manhattan.jpg) |
+| Audubon Ballroom, Washington Heights | Ajay Suresh | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:The_Malcolm_X_%26_Dr_Betty_Shabazz_Memorial_and_Educational_Center_(51241365958).jpg) |

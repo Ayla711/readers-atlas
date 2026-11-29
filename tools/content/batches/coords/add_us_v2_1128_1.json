@@ -1,0 +1,7 @@
+{
+ "us-grand-central": {"lat": 40.7528, "lon": -73.9772, "st": "en.wikipedia \"Grand Central Terminal\" coordinates", "su": "https://en.wikipedia.org/wiki/Grand_Central_Terminal"},
+ "us-central-park-carousel": {"lat": 40.769939, "lon": -73.975261, "st": "en.wikipedia \"Central Park Carousel\" coordinates", "su": "https://en.wikipedia.org/wiki/Central_Park_Carousel"},
+ "us-morgan-library": {"lat": 40.74916667, "lon": -73.98138889, "st": "en.wikipedia \"The Morgan Library & Museum\" coordinates", "su": "https://en.wikipedia.org/wiki/The_Morgan_Library_%26_Museum"},
+ "us-polo-grounds": {"lat": 40.83166667, "lon": -73.93722222, "st": "en.wikipedia \"Polo Grounds\" coordinates", "su": "https://en.wikipedia.org/wiki/Polo_Grounds"},
+ "us-audubon-ballroom": {"lat": 40.83916667, "lon": -73.94055556, "st": "en.wikipedia \"Audubon Ballroom\" coordinates", "su": "https://en.wikipedia.org/wiki/Audubon_Ballroom"}
+}
