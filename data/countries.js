@@ -2056,4 +2056,4 @@ window.RA_COUNTRIES = [
  }
 ];
 // Totals over every open country, for the world page.
-window.RA_WORLD_STATS = {"countries": 66, "books": 1859, "lines": 1780, "places": 2031};
+window.RA_WORLD_STATS = {"countries": 66, "books": 1863, "lines": 1787, "places": 2035};

@@ -1847,3 +1847,7 @@
 | Robert F. Kennedy (Triborough) Bridge | Metropolitan Transportation Authority / Patrick Cashin | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Bridge_(7263771416).jpg) |
 | Weequahic High School, Newark | Zeete | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Weequahic_High_School,_Newark,_NJ.jpg) |
 | National Baseball Hall of Fame and Museum, Cooperstown | Kenneth C. Zirkel | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:National_Baseball_Hall_of_Fame_and_Museum,_Cooperstown,_NY.jpg) |
+| Widener Library, Harvard University | Kenneth C. Zirkel | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Widener_Library,_Harvard_University.jpg) |
+| Phillips Exeter Academy, Exeter | Transmarinus | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Phillips_Exeter_Academy_building.jpg) |
+| E. B. White's farm, Brooklin, Maine | Unknown photographer | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File:View_at_Brooklin,_ME.jpg) |
+| St. Agnes Cemetery, Menands | ronmcc | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Fall_leaves_in_St._Agnes_cemetery_(Menands,_NY)_-_panoramio.jpg) |

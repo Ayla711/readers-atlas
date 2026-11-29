@@ -1,0 +1,6 @@
+{
+ "us-widener-library": {"lat": 42.37344444, "lon": -71.1165, "st": "en.wikipedia \"Widener Library\" coordinates", "su": "https://en.wikipedia.org/wiki/Widener_Library"},
+ "us-phillips-exeter": {"lat": 42.98, "lon": -70.951111111111, "st": "Wikidata Q1426464 (Phillips Exeter Academy) P625; the en.wikipedia article gives no coordinate", "su": "https://www.wikidata.org/wiki/Q1426464"},
+ "us-eb-white-house": {"lat": 44.29416667, "lon": -68.555, "st": "en.wikipedia \"E. B. White House\" coordinates", "su": "https://en.wikipedia.org/wiki/E._B._White_House"},
+ "us-st-agnes-cemetery": {"lat": 42.70216944, "lon": -73.72800833, "st": "en.wikipedia \"St. Agnes Cemetery\" coordinates", "su": "https://en.wikipedia.org/wiki/St._Agnes_Cemetery"}
+}
