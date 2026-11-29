@@ -1861,3 +1861,8 @@
 | Carters Lake (the dammed Coosawattee River), Georgia | Adrien Lamarre, U.S. Army Corps of Engineers | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File:USACE_Carters_Lake_and_Dam.jpg) |
 | The Big Scrub, Ocala National Forest, Florida | Chris M Morris | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Juniper_Prairie_(5746805599).jpg) |
 | Courtland (formerly Jerusalem), Virginia | Ser Amantio di Nicolao | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Downtown_Courtland,_Virginia.jpg) |
+| Union Stock Yard Gate, Chicago | Alfred Holzman Co. (postcard) | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File:Union_Stock_Yards,_Chicago,_Illinois,_circa_1901-1907.jpg) |
+| Lincoln, Illinois | David Wilson | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Lincoln,_Illinois_(2015).jpg) |
+| Sauk Centre, Minnesota | Myotus | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Commercial_buildings_on_the_west_side_of_Sauk_Centre%27s_main_street_looking_south.jpg) |
+| Tabor, Iowa | Jim Roberts | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Reverend_John_Todd_House.jpg) |
+| Milwaukee, Wisconsin | Michael Barera | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Milwaukee_June_2022_28_(skyline).jpg) |

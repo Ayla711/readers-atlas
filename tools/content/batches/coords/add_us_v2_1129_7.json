@@ -1,0 +1,7 @@
+{
+ "us-stock-yard-gate": {"lat": 41.81861, "lon": -87.64851, "st": "en.wikipedia \"Union Stock Yard Gate\" coordinates", "su": "https://en.wikipedia.org/wiki/Union_Stock_Yard_Gate"},
+ "us-lincoln-il": {"lat": 40.14777778, "lon": -89.36361111, "st": "en.wikipedia \"Lincoln, Illinois\" coordinates", "su": "https://en.wikipedia.org/wiki/Lincoln,_Illinois"},
+ "us-sauk-centre": {"lat": 45.73583333, "lon": -94.95222222, "st": "en.wikipedia \"Sauk Centre, Minnesota\" coordinates", "su": "https://en.wikipedia.org/wiki/Sauk_Centre,_Minnesota"},
+ "us-tabor-iowa": {"lat": 40.895, "lon": -95.67361111, "st": "en.wikipedia \"Tabor, Iowa\" coordinates", "su": "https://en.wikipedia.org/wiki/Tabor,_Iowa"},
+ "us-milwaukee": {"lat": 43.05, "lon": -87.95, "st": "en.wikipedia \"Milwaukee\" coordinates", "su": "https://en.wikipedia.org/wiki/Milwaukee"}
+}
