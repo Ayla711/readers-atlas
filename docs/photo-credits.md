@@ -1866,3 +1866,7 @@
 | Sauk Centre, Minnesota | Myotus | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Commercial_buildings_on_the_west_side_of_Sauk_Centre%27s_main_street_looking_south.jpg) |
 | Tabor, Iowa | Jim Roberts | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Reverend_John_Todd_House.jpg) |
 | Milwaukee, Wisconsin | Michael Barera | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Milwaukee_June_2022_28_(skyline).jpg) |
+| Holcomb, Kansas | chief_huddleston | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Trains_and_planes.jpg) |
+| Tulsa, Oklahoma | Jordan Michael Winn | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Downtown_Tulsa_Skyline.jpg) |
+| Santa Rosa, New Mexico | U.S. Department of Agriculture (Nicole King) | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File:Downtown_Santa_Rosa,_New_Mexico,_February_1,_2024_-_3.jpg) |
+| Yuma Crossing, Colorado River | Marine 69-71 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Yuma-Ocean_to_Ocean_Bridge-1914-1.jpg) |

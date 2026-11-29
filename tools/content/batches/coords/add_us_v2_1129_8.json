@@ -1,0 +1,6 @@
+{
+ "us-holcomb": {"lat": 37.98611111, "lon": -100.99361111, "st": "en.wikipedia \"Holcomb, Kansas\" coordinates", "su": "https://en.wikipedia.org/wiki/Holcomb,_Kansas"},
+ "us-tulsa": {"lat": 36.13138889, "lon": -95.93722222, "st": "en.wikipedia \"Tulsa, Oklahoma\" coordinates", "su": "https://en.wikipedia.org/wiki/Tulsa,_Oklahoma"},
+ "us-santa-rosa-nm": {"lat": 34.93611111, "lon": -104.67694444, "st": "en.wikipedia \"Santa Rosa, New Mexico\" coordinates", "su": "https://en.wikipedia.org/wiki/Santa_Rosa,_New_Mexico"},
+ "us-yuma-crossing": {"lat": 32.72861111, "lon": -114.61555556, "st": "en.wikipedia \"Yuma Crossing\" coordinates", "su": "https://en.wikipedia.org/wiki/Yuma_Crossing"}
+}
