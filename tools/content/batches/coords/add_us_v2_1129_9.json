@@ -1,0 +1,7 @@
+{
+ "us-johns-grill": {"lat": 37.7853391, "lon": -122.4069331, "st": "en.wikipedia \"John's Grill\" coordinates", "su": "https://en.wikipedia.org/wiki/John%27s_Grill"},
+ "us-macondray-lane": {"lat": 37.799203, "lon": -122.415116, "st": "en.wikipedia \"Macondray Lane\" coordinates", "su": "https://en.wikipedia.org/wiki/Macondray_Lane"},
+ "us-sf-chinatown": {"lat": 37.79416667, "lon": -122.40694444, "st": "en.wikipedia \"Chinatown, San Francisco\" coordinates (Waverly Place has no coordinate of its own)", "su": "https://en.wikipedia.org/wiki/Chinatown,_San_Francisco"},
+ "us-hollywood-blvd": {"lat": 34.101389, "lon": -118.326667, "st": "Wikidata Q868616 (Hollywood Boulevard) P625; neither the Hollywood nor the Hollywood Boulevard article on en.wikipedia gives a coordinate", "su": "https://www.wikidata.org/wiki/Q868616"},
+ "us-occidental-college": {"lat": 34.1271, "lon": -118.2109, "st": "en.wikipedia \"Occidental College\" coordinates", "su": "https://en.wikipedia.org/wiki/Occidental_College"}
+}
