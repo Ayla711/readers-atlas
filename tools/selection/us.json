@@ -1,0 +1,8989 @@
+{
+ "cc": "us",
+ "name": "美国",
+ "date": "2026-11-28",
+ "rule": "v2",
+ "sources": {
+  "A1": "美国国会图书馆「Books That Shaped America」（2012，88 本，按出版年排，不排名）。loc.gov 展览页 11-28 打不开，按 2012 年公布名单的转载抄（见原始数据）。约 30 项是烹饪、识字课本、科学、自助、政论、指南等非文学，不算候选",
+  "A2": "Modern Library「100 Best Novels」编委会名单（1998，排名；sites.prh.com/modern-library-top-100）。只收 20 世纪英语小说，写外国的美国小说标「不算美国」",
+  "A3": "PBS「The Great American Read」（2018 年全国读者投票，前 100 名次；pbs.org）。只列写美国的书和写外国的美国作家作品；系列按第一本计",
+  "A4": "《纽约时报书评》2006「过去 25 年最佳美国小说」（124 人投票）。第 1–5 名算前 10；第 6 名起 17 部并列，不算前 10",
+  "B": "没有全国统一的课本书目（各州自定）；Library of America 全集没有查到完整卷目（维基百科条目只有概述），第一遍此类空缺。按第 11 节第 5 步，零项的旧书第二遍逐本查 Library of America 卷目，查到的记 B（只查了这几本）",
+  "C": "普利策小说、戏剧、诗歌、一般非虚构、传记奖；美国国家图书奖小说、非虚构、诗歌、青少年文学；纽伯瑞奖（只算金奖）。均按维基百科各奖条目 wikitext（11-28 抓取，原始表见 verify/src_1128/us_1128.txt）",
+  "N": "诺贝尔奖：辛克莱·刘易斯、奥尼尔、赛珍珠、福克纳、海明威、斯坦贝克、贝娄、辛格、莫里森、格丽克；各加在本表里该作者得分最高、算美国的一本",
+  "D": "thegreatestbooks.org 总榜前 2000 名（11-28 逐页重读 80 页；前 500 → 2，前 2000 → 1）",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，11-28）"
+ },
+ "size_note": "规则 v2。美国第一次按 v2 复核（11-28）。候选：四份 A 名单里写美国的书，以及写外国的美国作家作品（标「不算美国」）；普利策小说、戏剧、诗歌、一般非虚构、传记奖，国家图书奖小说、非虚构、诗歌、青少年文学奖，纽伯瑞金奖的得主里 Goodreads 过万的书（其余得主只有奖项一项，不逐本列；国家图书奖非虚构 1935–1979 年的分类奖、纽伯瑞早期写外国的得主没有查 Goodreads）；应用里已有的书：有摘句的 67 本，加上 books.js 里有、但没有摘句也没挂地点的 10 本。只挂在作家故居上的书，凡进了 A 名单或得过上面的奖、又写美国的，也列进表（说明里写「目前只挂在作家故居上」），其余照第 11 节不评；写外国或没有真实地点的故居书（《五号屠场》《老人与海》《长路》等）不列。音乐剧（《吉屋出租》《汉密尔顿》）不算书。Time 杂志「100 部最佳英语小说」页面打不开，没用。零项的旧书第二遍查 Library of America 卷目：5 本查到（记 B），7 本仍是零项。11-28 用户定：新书按规则 189 本够格，只收三项以上证据的 70 本，其余 119 本写「用户定不收」；只挂在作家故居上、按规则够格的 46 本，只给进 A 名单的 22 本补故事地点和摘句，其余 24 本照旧只挂在故居上；零项的 7 本全部删除；只有一类证据的 15 本逐本看，删 4 本（Roughing It、Life in the Iron-Mills、The Gold-Bug、The Marrow of Tradition），保留 11 本。The Gold-Bug 删除后，巴尔的摩和费城两处坡故居要改挂 Tales。新书里标「地点待核」的，建数据时找不到真实地点就不收，再告诉用户。原始数据：verify/src_1128/us_1128.txt。",
+ "rows": [
+  {
+   "title": "Moby-Dick",
+   "author": "Herman Melville",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A3": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 10,
+   "cats": [
+    "A1",
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": "moby-dick",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · PBS 第 46 · D 6 · Goodreads 640,635"
+  },
+  {
+   "title": "Walden",
+   "author": "Henry David Thoreau",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": "walden",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · D 106 · Goodreads 209,902"
+  },
+  {
+   "title": "Specimen Days",
+   "author": "Walt Whitman",
+   "kind": "本国",
+   "points": {
+    "B": 2
+   },
+   "score": 2,
+   "cats": [
+    "B"
+   ],
+   "in_app": "specimen-days",
+   "decision": "保留（只有一类证据）",
+   "first_draft": "",
+   "note": "Library of America #3 Whitman: Poetry and Prose（收 Specimen Days and Collect，loa.org/books/76）（零项旧书第二遍查到） · Goodreads 272；散文"
+  },
+  {
+   "title": "Little Women",
+   "author": "Louisa May Alcott",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A3": 4,
+    "D": 2,
+    "E": 3
+   },
+   "score": 12,
+   "cats": [
+    "A1",
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": "little-women",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · PBS 第 8 · D 90 · Goodreads 2,564,449"
+  },
+  {
+   "title": "The Great Gatsby",
+   "author": "F. Scott Fitzgerald",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A2": 4,
+    "A3": 3,
+    "D": 2,
+    "E": 3
+   },
+   "score": 15,
+   "cats": [
+    "A1",
+    "A2",
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": "great-gatsby",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · ML100 第 2 · PBS 第 15 · D 3 · Goodreads 6,197,426"
+  },
+  {
+   "title": "The Gold-Bug",
+   "author": "Edgar Allan Poe",
+   "kind": "本国",
+   "points": {
+    "B": 2
+   },
+   "score": 2,
+   "cats": [
+    "B"
+   ],
+   "in_app": "gold-bug",
+   "decision": "用户定不收：只有一类证据（11-28 逐本看后定），数据里删除",
+   "first_draft": "用户定不收：只有一类证据（11-28 逐本看后定），数据里删除",
+   "note": "Library of America #19 Poe: Poetry and Tales（德州农工大学图书馆目录）（零项旧书第二遍查到） · Goodreads 7,842；短篇"
+  },
+  {
+   "title": "The Marrow of Tradition",
+   "author": "Charles W. Chesnutt",
+   "kind": "本国",
+   "points": {
+    "B": 2
+   },
+   "score": 2,
+   "cats": [
+    "B"
+   ],
+   "in_app": "marrow-of-tradition",
+   "decision": "用户定不收：只有一类证据（11-28 逐本看后定），数据里删除",
+   "first_draft": "用户定不收：只有一类证据（11-28 逐本看后定），数据里删除",
+   "note": "Library of America #131 Chesnutt: Stories, Novels, and Essays（loa.org/books/176）（零项旧书第二遍查到） · Goodreads 3,753"
+  },
+  {
+   "title": "Winesburg, Ohio",
+   "author": "Sherwood Anderson",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": "winesburg-ohio",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "ML100 第 24 · D 301 · Goodreads 38,101"
+  },
+  {
+   "title": "New Hampshire",
+   "author": "Robert Frost",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "C": 2
+   },
+   "score": 5,
+   "cats": [
+    "A1",
+    "C"
+   ],
+   "in_app": "new-hampshire",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · 普利策诗歌奖 1924 · Goodreads 1,332；诗集"
+  },
+  {
+   "title": "The Entailed Hat",
+   "author": "George Alfred Townsend",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "entailed-hat",
+   "decision": "删除（零项，复核后用户同意删）",
+   "first_draft": "用户同意删（11-28：美国零项的七本全部删除）",
+   "note": "Goodreads 35；第二遍查 Library of America、课程书目：没有找到"
+  },
+  {
+   "title": "Life on the Mississippi",
+   "author": "Mark Twain",
+   "kind": "本国",
+   "points": {
+    "D": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": "life-on-mississippi",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "D 1390 · Goodreads 15,862"
+  },
+  {
+   "title": "Uncle Tom's Cabin",
+   "author": "Harriet Beecher Stowe",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": "uncle-toms-cabin",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · D 173 · Goodreads 248,555"
+  },
+  {
+   "title": "Sister Carrie",
+   "author": "Theodore Dreiser",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": "sister-carrie",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "ML100 第 33 · D 323 · Goodreads 42,531"
+  },
+  {
+   "title": "Little House in the Big Woods",
+   "author": "Laura Ingalls Wilder",
+   "kind": "本国",
+   "points": {
+    "D": 1,
+    "E": 2
+   },
+   "score": 3,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": "little-house-in-big-woods",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "D 1413 · Goodreads 294,783"
+  },
+  {
+   "title": "To Kill a Mockingbird",
+   "author": "Harper Lee",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A3": 4,
+    "C": 2,
+    "D": 2,
+    "E": 3
+   },
+   "score": 14,
+   "cats": [
+    "A1",
+    "A3",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "to-kill-a-mockingbird",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · PBS 第 1 · 普利策小说奖 1961 · D 16 · Goodreads 7,180,365"
+  },
+  {
+   "title": "The Color Purple",
+   "author": "Alice Walker",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "C": 2,
+    "D": 2,
+    "E": 2
+   },
+   "score": 9,
+   "cats": [
+    "A3",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "color-purple",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "PBS 第 27 · 普利策小说奖 1983 · 美国国家图书奖小说 1983 · D 152 · Goodreads 778,634"
+  },
+  {
+   "title": "The Sound and the Fury",
+   "author": "William Faulkner",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A2": 4,
+    "D": 2,
+    "E": 2,
+    "N": 1
+   },
+   "score": 12,
+   "cats": [
+    "A1",
+    "A2",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "sound-and-fury",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · ML100 第 6 · D 9 · Goodreads 203,387 · 诺贝尔奖 1949（作者）"
+  },
+  {
+   "title": "Their Eyes Were Watching God",
+   "author": "Zora Neale Hurston",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A3": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 10,
+   "cats": [
+    "A1",
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": "their-eyes-were-watching-god",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · PBS 第 51 · D 64 · Goodreads 404,428"
+  },
+  {
+   "title": "Lonesome Dove",
+   "author": "Larry McMurtry",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 8,
+   "cats": [
+    "A3",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "lonesome-dove",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "PBS 第 22 · 普利策小说奖 1986 · D 607 · Goodreads 302,410"
+  },
+  {
+   "title": "Roughing It",
+   "author": "Mark Twain",
+   "kind": "本国",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": "roughing-it",
+   "decision": "用户定不收：只有一类证据（11-28 逐本看后定），数据里删除",
+   "first_draft": "用户定不收：只有一类证据（11-28 逐本看后定），数据里删除",
+   "note": "Goodreads 10,627"
+  },
+  {
+   "title": "Travels in Alaska",
+   "author": "John Muir",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "travels-in-alaska",
+   "decision": "删除（零项，复核后用户同意删）",
+   "first_draft": "用户同意删（11-28：美国零项的七本全部删除）",
+   "note": "Goodreads 2,708；第二遍查 Library of America：缪尔的 LOA #92 Nature Writings 不收这本"
+  },
+  {
+   "title": "The Virginian",
+   "author": "Owen Wister",
+   "kind": "本国",
+   "points": {
+    "D": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": "virginian",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "D 1411 · Goodreads 10,457"
+  },
+  {
+   "title": "My Ántonia",
+   "author": "Willa Cather",
+   "kind": "本国",
+   "points": {
+    "D": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": "my-antonia",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "D 151 · Goodreads 153,658"
+  },
+  {
+   "title": "Main-Travelled Roads",
+   "author": "Hamlin Garland",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "main-travelled-roads",
+   "decision": "删除（零项，复核后用户同意删）",
+   "first_draft": "用户同意删（11-28：美国零项的七本全部删除）",
+   "note": "Goodreads 380；第二遍查 Library of America：只在 2025 年短篇选集里收了其中一篇 The Return of a Private，整本没有收，不算"
+  },
+  {
+   "title": "The Grapes of Wrath",
+   "author": "John Steinbeck",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A2": 4,
+    "A3": 3,
+    "C": 2,
+    "D": 2,
+    "E": 3,
+    "N": 1
+   },
+   "score": 18,
+   "cats": [
+    "A1",
+    "A2",
+    "A3",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "grapes-of-wrath",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · ML100 第 10 · PBS 第 12 · 普利策小说奖 1940 · D 27 · Goodreads 1,038,470 · 诺贝尔奖 1962（作者）"
+  },
+  {
+   "title": "On the Road",
+   "author": "Jack Kerouac",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A2": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 10,
+   "cats": [
+    "A1",
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": "on-the-road",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · ML100 第 55 · D 41 · Goodreads 463,349"
+  },
+  {
+   "title": "Travels with Charley",
+   "author": "John Steinbeck",
+   "kind": "本国",
+   "points": {
+    "E": 2
+   },
+   "score": 2,
+   "cats": [
+    "E"
+   ],
+   "in_app": "travels-with-charley",
+   "decision": "保留（只有一类证据）",
+   "first_draft": "",
+   "note": "Goodreads 114,115"
+  },
+  {
+   "title": "Angle of Repose",
+   "author": "Wallace Stegner",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 7,
+   "cats": [
+    "A2",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "angle-of-repose",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "ML100 第 82 · 普利策小说奖 1972 · D 631 · Goodreads 63,648"
+  },
+  {
+   "title": "The Scarlet Letter",
+   "author": "Nathaniel Hawthorne",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": "scarlet-letter",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · D 68 · Goodreads 947,705"
+  },
+  {
+   "title": "The Age of Innocence",
+   "author": "Edith Wharton",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "C": 2,
+    "D": 2,
+    "E": 2
+   },
+   "score": 9,
+   "cats": [
+    "A2",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "age-of-innocence",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "ML100 第 58 · 普利策小说奖 1921 · D 95 · Goodreads 206,691"
+  },
+  {
+   "title": "American Notes",
+   "author": "Charles Dickens",
+   "kind": "外国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "american-notes",
+   "decision": "删除（零项，复核后用户同意删）",
+   "first_draft": "用户同意删（11-28：美国零项的七本全部删除）",
+   "note": "Goodreads 1,205；游记；外国作家游记；第二遍没有找到别的来源"
+  },
+  {
+   "title": "Life in the Iron-Mills",
+   "author": "Rebecca Harding Davis",
+   "kind": "本国",
+   "points": {
+    "B": 2
+   },
+   "score": 2,
+   "cats": [
+    "B"
+   ],
+   "in_app": "life-in-iron-mills",
+   "decision": "用户定不收：只有一类证据（11-28 逐本看后定），数据里删除",
+   "first_draft": "用户定不收：只有一类证据（11-28 逐本看后定），数据里删除",
+   "note": "Library of America #394 The American Short Story: The Nineteenth Century 第一卷（2025）（零项旧书第二遍查到） · Goodreads 1,482"
+  },
+  {
+   "title": "Letters of Emily Dickinson",
+   "author": "Emily Dickinson",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "letters-emily-dickinson",
+   "decision": "删除（零项，复核后用户同意删）",
+   "first_draft": "用户同意删（11-28：美国零项的七本全部删除）",
+   "note": "Goodreads 1,244；书信；狄金森诗集 Poems 进 LoC 名单，单算在 Poems（只挂故居）上；Goodreads 没有单独的书信条目，最接近的是 Selected Poems & Letters（1,244）；第二遍查 Library of America：没有狄金森书信卷"
+  },
+  {
+   "title": "The Call of the Wild",
+   "author": "Jack London",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A2": 3,
+    "A3": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 13,
+   "cats": [
+    "A1",
+    "A2",
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": "us-call-of-the-wild",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · ML100 第 88 · PBS 第 37 · D 228 · Goodreads 491,379；开头在加州圣克拉拉谷，主体在育空"
+  },
+  {
+   "title": "The Sea-Wolf",
+   "author": "Jack London",
+   "kind": "本国",
+   "points": {
+    "D": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": "us-sea-wolf",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "D 1664 · Goodreads 35,179"
+  },
+  {
+   "title": "Steep Trails",
+   "author": "John Muir",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "us-steep-trails",
+   "decision": "删除（零项，复核后用户同意删）",
+   "first_draft": "用户同意删（11-28：美国零项的七本全部删除）",
+   "note": "Goodreads 查不到；Goodreads 按书名和作者查不到这本，缪尔名下最接近的是 The Mountains of California（1,248）；第二遍查 Library of America：缪尔的 LOA #92 Nature Writings 不收这本"
+  },
+  {
+   "title": "Rolling Stones",
+   "author": "O. Henry",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "us-rolling-stones",
+   "decision": "删除（零项，复核后用户同意删）",
+   "first_draft": "用户同意删（11-28：美国零项的七本全部删除）",
+   "note": "Goodreads 139；短篇集；第二遍查 Library of America：欧·亨利卷是选本，没有整本收这部集子"
+  },
+  {
+   "title": "Death Comes for the Archbishop",
+   "author": "Willa Cather",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": "us-death-comes-for-the-archbishop",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "ML100 第 61 · D 383 · Goodreads 46,266"
+  },
+  {
+   "title": "Little House on the Prairie",
+   "author": "Laura Ingalls Wilder",
+   "kind": "本国",
+   "points": {
+    "D": 1,
+    "E": 2
+   },
+   "score": 3,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": "us-little-house-on-the-prairie",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "D 668 · Goodreads 308,187"
+  },
+  {
+   "title": "Gone with the Wind",
+   "author": "Margaret Mitchell",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A3": 4,
+    "C": 2,
+    "D": 2,
+    "E": 3
+   },
+   "score": 14,
+   "cats": [
+    "A1",
+    "A3",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "usgone-with-wind",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · PBS 第 6 · 普利策小说奖 1937 · D 67 · Goodreads 1,275,743"
+  },
+  {
+   "title": "The Magnificent Ambersons",
+   "author": "Booth Tarkington",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 7,
+   "cats": [
+    "A2",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "usmagnificent-ambersons",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "ML100 第 100 · 普利策小说奖 1919 · D 1191 · Goodreads 12,531"
+  },
+  {
+   "title": "In Our Time",
+   "author": "Ernest Hemingway",
+   "kind": "本国",
+   "points": {
+    "D": 1,
+    "E": 1,
+    "N": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "in-our-time",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "D 826 · Goodreads 28,517 · 诺贝尔奖 1954（作者）；短篇集"
+  },
+  {
+   "title": "The Adventures of Tom Sawyer",
+   "author": "Mark Twain",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "D": 2,
+    "E": 3
+   },
+   "score": 8,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": "ustom-sawyer",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "PBS 第 17 · D 251 · Goodreads 1,052,407"
+  },
+  {
+   "title": "Adventures of Huckleberry Finn",
+   "author": "Mark Twain",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 2,
+    "E": 3
+   },
+   "score": 8,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": "ushuckleberry-finn",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · D 22 · Goodreads 1,358,794"
+  },
+  {
+   "title": "The Shunned House",
+   "author": "H. P. Lovecraft",
+   "kind": "本国",
+   "points": {
+    "B": 2
+   },
+   "score": 2,
+   "cats": [
+    "B"
+   ],
+   "in_app": "us-shunned-house",
+   "decision": "保留（只有一类证据）",
+   "first_draft": "",
+   "note": "Library of America #155 Lovecraft: Tales（第 97–124 页，hplovecraft.com 书目）（零项旧书第二遍查到） · Goodreads 6,910；短篇"
+  },
+  {
+   "title": "Rita Hayworth and Shawshank Redemption",
+   "author": "Stephen King",
+   "kind": "本国",
+   "points": {
+    "E": 2
+   },
+   "score": 2,
+   "cats": [
+    "E"
+   ],
+   "in_app": "us-shawshank",
+   "decision": "保留（只有一类证据）",
+   "first_draft": "",
+   "note": "Goodreads 227,696；中篇，收在 Different Seasons；Goodreads 按收录它的 Different Seasons 计"
+  },
+  {
+   "title": "East of Eden",
+   "author": "John Steinbeck",
+   "kind": "本国",
+   "points": {
+    "D": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": "east-of-eden",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "D 223 · Goodreads 784,275"
+  },
+  {
+   "title": "Our Town",
+   "author": "Thornton Wilder",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "C": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "C",
+    "E"
+   ],
+   "in_app": "our-town",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · 普利策戏剧奖 1938 · Goodreads 61,160；剧本"
+  },
+  {
+   "title": "Long Day's Journey into Night",
+   "author": "Eugene O'Neill",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1,
+    "N": 1
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "long-days-journey",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "普利策戏剧奖 1957 · D 1271 · Goodreads 44,052 · 诺贝尔奖 1936（作者）；剧本"
+  },
+  {
+   "title": "All the King's Men",
+   "author": "Robert Penn Warren",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "C": 2,
+    "D": 2,
+    "E": 1
+   },
+   "score": 8,
+   "cats": [
+    "A2",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "all-kings-men",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "ML100 第 36 · 普利策小说奖 1947 · D 148 · Goodreads 68,254"
+  },
+  {
+   "title": "A Streetcar Named Desire",
+   "author": "Tennessee Williams",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 8,
+   "cats": [
+    "A1",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "streetcar",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · 普利策戏剧奖 1948 · D 655 · Goodreads 343,502；剧本"
+  },
+  {
+   "title": "The Glass Menagerie",
+   "author": "Tennessee Williams",
+   "kind": "本国",
+   "points": {
+    "E": 2
+   },
+   "score": 2,
+   "cats": [
+    "E"
+   ],
+   "in_app": "glass-menagerie",
+   "decision": "保留（只有一类证据）",
+   "first_draft": "",
+   "note": "Goodreads 146,576；剧本"
+  },
+  {
+   "title": "Death of a Salesman",
+   "author": "Arthur Miller",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 2,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "death-of-salesman",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "普利策戏剧奖 1949 · D 415 · Goodreads 268,780；剧本"
+  },
+  {
+   "title": "The Crucible",
+   "author": "Arthur Miller",
+   "kind": "本国",
+   "points": {
+    "E": 2
+   },
+   "score": 2,
+   "cats": [
+    "E"
+   ],
+   "in_app": "crucible",
+   "decision": "保留（只有一类证据）",
+   "first_draft": "",
+   "note": "Goodreads 481,546；剧本"
+  },
+  {
+   "title": "Invisible Man",
+   "author": "Ralph Ellison",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A2": 3,
+    "A3": 3,
+    "C": 2,
+    "D": 2,
+    "E": 2
+   },
+   "score": 15,
+   "cats": [
+    "A1",
+    "A2",
+    "A3",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "invisible-man",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · ML100 第 19 · PBS 第 72 · 美国国家图书奖小说 1953 · D 33 · Goodreads 208,076"
+  },
+  {
+   "title": "The Dharma Bums",
+   "author": "Jack Kerouac",
+   "kind": "本国",
+   "points": {
+    "E": 2
+   },
+   "score": 2,
+   "cats": [
+    "E"
+   ],
+   "in_app": "dharma-bums",
+   "decision": "保留（只有一类证据）",
+   "first_draft": "",
+   "note": "Goodreads 104,550"
+  },
+  {
+   "title": "Sophie's Choice",
+   "author": "William Styron",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 7,
+   "cats": [
+    "A2",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "sophies-choice",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "ML100 第 96 · 美国国家图书奖小说 1980 · D 781 · Goodreads 95,947"
+  },
+  {
+   "title": "Beloved",
+   "author": "Toni Morrison",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A3": 3,
+    "A4": 4,
+    "C": 2,
+    "D": 2,
+    "E": 2,
+    "N": 1
+   },
+   "score": 17,
+   "cats": [
+    "A1",
+    "A3",
+    "A4",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "beloved",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · PBS 第 60 · NYT 2006 第 1 · 普利策小说奖 1988 · D 45 · Goodreads 522,117 · 诺贝尔奖 1993（作者）"
+  },
+  {
+   "title": "The Goldfinch",
+   "author": "Donna Tartt",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 3
+   },
+   "score": 6,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "goldfinch",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "普利策小说奖 2014 · D 728 · Goodreads 1,096,985"
+  },
+  {
+   "title": "The Amazing Adventures of Kavalier & Clay",
+   "author": "Michael Chabon",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 2,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "kavalier-clay",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "普利策小说奖 2001 · D 305 · Goodreads 217,866"
+  },
+  {
+   "title": "The Nickel Boys",
+   "author": "Colson Whitehead",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "nickel-boys",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "普利策小说奖 2020 · Goodreads 331,975"
+  },
+  {
+   "title": "The Shining",
+   "author": "Stephen King",
+   "kind": "本国",
+   "points": {
+    "D": 2,
+    "E": 3
+   },
+   "score": 5,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": "shining",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "D 387 · Goodreads 1,792,514"
+  },
+  {
+   "title": "A Death in the Family",
+   "author": "James Agee",
+   "kind": "本国",
+   "points": {
+    "D": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": "death-in-family",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "D 448 · Goodreads 18,467"
+  },
+  {
+   "title": "Herzog",
+   "author": "Saul Bellow",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 2,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "herzog",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "美国国家图书奖小说 1965 · D 316 · Goodreads 23,504"
+  },
+  {
+   "title": "The Fire Next Time",
+   "author": "James Baldwin",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 1,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": "fire-next-time",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · D 844 · Goodreads 132,731；散文"
+  },
+  {
+   "title": "Just Mercy",
+   "author": "Bryan Stevenson",
+   "kind": "本国",
+   "points": {
+    "E": 2
+   },
+   "score": 2,
+   "cats": [
+    "E"
+   ],
+   "in_app": "just-mercy",
+   "decision": "保留（只有一类证据）",
+   "first_draft": "",
+   "note": "Goodreads 274,965；非虚构"
+  },
+  {
+   "title": "From the Mixed-up Files of Mrs. Basil E. Frankweiler",
+   "author": "E. L. Konigsburg",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "mixed-up-files",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "纽伯瑞奖 1968 · D 1904 · Goodreads 223,104"
+  },
+  {
+   "title": "The Secret Life of Bees",
+   "author": "Sue Monk Kidd",
+   "kind": "本国",
+   "points": {
+    "E": 3
+   },
+   "score": 3,
+   "cats": [
+    "E"
+   ],
+   "in_app": "secret-life-bees",
+   "decision": "保留（只有一类证据）",
+   "first_draft": "",
+   "note": "Goodreads 1,377,476；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到）"
+  },
+  {
+   "title": "A Visit from the Goon Squad",
+   "author": "Jennifer Egan",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 2,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "goon-squad",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "普利策小说奖 2011 · D 408 · Goodreads 258,033；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到）"
+  },
+  {
+   "title": "The Known World",
+   "author": "Edward P. Jones",
+   "kind": "本国",
+   "points": {
+    "A4": 3,
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 7,
+   "cats": [
+    "A4",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "known-world",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "NYT 2006 第 6（并列） · 普利策小说奖 2004 · D 556 · Goodreads 46,783；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到）"
+  },
+  {
+   "title": "Arctic Dreams",
+   "author": "Barry Lopez",
+   "kind": "本国",
+   "points": {
+    "C": 2
+   },
+   "score": 2,
+   "cats": [
+    "C"
+   ],
+   "in_app": "arctic-dreams",
+   "decision": "保留（只有一类证据）",
+   "first_draft": "",
+   "note": "美国国家图书奖非虚构 1986 · Goodreads 9,423；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到）"
+  },
+  {
+   "title": "Educated",
+   "author": "Tara Westover",
+   "kind": "本国",
+   "points": {
+    "E": 3
+   },
+   "score": 3,
+   "cats": [
+    "E"
+   ],
+   "in_app": "educated",
+   "decision": "保留（只有一类证据）",
+   "first_draft": "",
+   "note": "Goodreads 2,005,376；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到）"
+  },
+  {
+   "title": "The Snowy Day",
+   "author": "Ezra Jack Keats",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 1,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": "snowy-day",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · D 939 · Goodreads 120,797；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到）"
+  },
+  {
+   "title": "Caddie Woodlawn",
+   "author": "Carol Ryrie Brink",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "caddie-woodlawn",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "纽伯瑞奖 1936 · Goodreads 54,694；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到）"
+  },
+  {
+   "title": "The Westing Game",
+   "author": "Ellen Raskin",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "westing-game",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "纽伯瑞奖 1979 · Goodreads 244,192；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到）"
+  },
+  {
+   "title": "Holes",
+   "author": "Louis Sachar",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 3
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "holes",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "纽伯瑞奖 1999 · 美国国家图书奖青少年文学 1998 · Goodreads 1,408,698；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到）"
+  },
+  {
+   "title": "The Absolutely True Diary of a Part-Time Indian",
+   "author": "Sherman Alexie",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "absolutely-true-diary",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "美国国家图书奖青少年文学 2007 · Goodreads 290,215；在 books.js 里，但没有摘句、没有挂在地点上（应用里看不到）"
+  },
+  {
+   "title": "Narrative of the Life of Frederick Douglass",
+   "author": "Frederick Douglass",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 1,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": "douglass-narrative",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · D 888 · Goodreads 140,841；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；自传，马里兰的农场和巴尔的摩"
+  },
+  {
+   "title": "Leaves of Grass",
+   "author": "Walt Whitman",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": "leaves-of-grass",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · D 85 · Goodreads 120,481；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；诗集"
+  },
+  {
+   "title": "Poems",
+   "author": "Emily Dickinson",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": "dickinson-poems",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · D 164 · Goodreads 108,519；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；诗集；D 按 Poems of Emily Dickinson"
+  },
+  {
+   "title": "The Red Badge of Courage",
+   "author": "Stephen Crane",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 1,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": "red-badge",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · D 531 · Goodreads 112,518；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；钱斯勒斯维尔战役（书里没点名）"
+  },
+  {
+   "title": "The Wonderful Wizard of Oz",
+   "author": "L. Frank Baum",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": "wizard-of-oz",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · D 395 · Goodreads 528,712；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；开头在堪萨斯，主体在虚构的奥兹国"
+  },
+  {
+   "title": "The Souls of Black Folk",
+   "author": "W. E. B. Du Bois",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 1,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": "souls-black-folk",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · D 629 · Goodreads 46,220；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；散文，佐治亚的黑带"
+  },
+  {
+   "title": "The Education of Henry Adams",
+   "author": "Henry Adams",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "C": 2,
+    "D": 2
+   },
+   "score": 7,
+   "cats": [
+    "A1",
+    "C",
+    "I"
+   ],
+   "in_app": "education-adams",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · 普利策传记奖 1919 · D 401 · Goodreads 5,071；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；自传"
+  },
+  {
+   "title": "Native Son",
+   "author": "Richard Wright",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A2": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 10,
+   "cats": [
+    "A1",
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": "native-son",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "LoC 名单 · ML100 第 20 · D 111 · Goodreads 108,435；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；芝加哥南区"
+  },
+  {
+   "title": "An American Tragedy",
+   "author": "Theodore Dreiser",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": "american-tragedy",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "ML100 第 16 · D 181 · Goodreads 39,690；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；纽约州的大比特恩湖（原型）"
+  },
+  {
+   "title": "As I Lay Dying",
+   "author": "William Faulkner",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": "as-i-lay-dying",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "ML100 第 35 · D 86 · Goodreads 197,091；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；虚构的约克纳帕塔法县（原型拉斐特县）"
+  },
+  {
+   "title": "Light in August",
+   "author": "William Faulkner",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": "light-in-august",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "ML100 第 54 · D 182 · Goodreads 69,207；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；虚构的约克纳帕塔法县"
+  },
+  {
+   "title": "Go Tell It on the Mountain",
+   "author": "James Baldwin",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": "go-tell-it",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "ML100 第 39 · D 342 · Goodreads 89,484；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；哈莱姆"
+  },
+  {
+   "title": "The Moviegoer",
+   "author": "Walker Percy",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "C": 2,
+    "D": 2,
+    "E": 1
+   },
+   "score": 8,
+   "cats": [
+    "A2",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "moviegoer",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "ML100 第 60 · 美国国家图书奖小说 1962 · D 178 · Goodreads 32,339；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；新奥尔良的让蒂伊"
+  },
+  {
+   "title": "From Here to Eternity",
+   "author": "James Jones",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 7,
+   "cats": [
+    "A2",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "from-here-eternity",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "ML100 第 62 · 美国国家图书奖小说 1952 · D 660 · Goodreads 18,397；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；夏威夷斯科菲尔德兵营"
+  },
+  {
+   "title": "The House of Mirth",
+   "author": "Edith Wharton",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": "house-of-mirth",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "ML100 第 69 · D 208 · Goodreads 110,319；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；纽约"
+  },
+  {
+   "title": "The Adventures of Augie March",
+   "author": "Saul Bellow",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "C": 2,
+    "D": 2,
+    "E": 1,
+    "N": 1
+   },
+   "score": 9,
+   "cats": [
+    "A2",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "augie-march",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "ML100 第 81 · 美国国家图书奖小说 1954 · D 273 · Goodreads 19,243 · 诺贝尔奖 1976（作者）；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；芝加哥"
+  },
+  {
+   "title": "Ironweed",
+   "author": "William Kennedy",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "C": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "C",
+    "E"
+   ],
+   "in_app": "ironweed",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "ML100 第 92 · 普利策小说奖 1984 · Goodreads 18,075；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；奥尔巴尼"
+  },
+  {
+   "title": "All the Pretty Horses",
+   "author": "Cormac McCarthy",
+   "kind": "本国",
+   "points": {
+    "A4": 3,
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 8,
+   "cats": [
+    "A4",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "all-pretty-horses",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "NYT 2006 第 6（并列） · 美国国家图书奖小说 1992 · D 727 · Goodreads 159,260；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；开头在得克萨斯圣安杰洛一带，主体在墨西哥；NYT 2006 并列第 6 的是《边境三部曲》"
+  },
+  {
+   "title": "A Confederacy of Dunces",
+   "author": "John Kennedy Toole",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "A4": 3,
+    "C": 2,
+    "D": 2,
+    "E": 2
+   },
+   "score": 12,
+   "cats": [
+    "A3",
+    "A4",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "PBS 第 58 · NYT 2006 第 6（并列） · 普利策小说奖 1981 · D 206 · Goodreads 311,353；新奥尔良"
+  },
+  {
+   "title": "Another Country",
+   "author": "James Baldwin",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": "another-country",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "PBS 第 90 · D 492 · Goodreads 38,206；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；纽约格林尼治村和哈莱姆"
+  },
+  {
+   "title": "The Brief Wondrous Life of Oscar Wao",
+   "author": "Junot Díaz",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "C": 2,
+    "D": 2,
+    "E": 2
+   },
+   "score": 9,
+   "cats": [
+    "A3",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "oscar-wao",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "PBS 第 93 · 普利策小说奖 2008 · D 385 · Goodreads 284,671；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；新泽西帕特森和多米尼加"
+  },
+  {
+   "title": "Looking for Alaska",
+   "author": "John Green",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "E": 3
+   },
+   "score": 6,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": "looking-alaska",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "PBS 第 92 · Goodreads 1,797,248；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；虚构的卡尔弗溪寄宿学校（原型阿拉巴马的印第安泉学校）"
+  },
+  {
+   "title": "The Stand",
+   "author": "Stephen King",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": "stand-king",
+   "decision": "保留",
+   "first_draft": "",
+   "note": "PBS 第 24 · D 271 · Goodreads 871,438；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；博尔德、拉斯维加斯等"
+  },
+  {
+   "title": "The Autobiography of Malcolm X",
+   "author": "Malcolm X",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "LoC 名单 · D 336 · Goodreads 303,280；自传；哈莱姆、兰辛、波士顿"
+  },
+  {
+   "title": "Bury My Heart at Wounded Knee",
+   "author": "Dee Brown",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 1,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "LoC 名单 · D 771 · Goodreads 107,483；非虚构历史"
+  },
+  {
+   "title": "In Cold Blood",
+   "author": "Truman Capote",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "LoC 名单 · D 125 · Goodreads 763,802；非虚构；堪萨斯霍尔科姆"
+  },
+  {
+   "title": "The Catcher in the Rye",
+   "author": "J. D. Salinger",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A2": 3,
+    "A3": 3,
+    "D": 2,
+    "E": 3
+   },
+   "score": 14,
+   "cats": [
+    "A1",
+    "A2",
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "LoC 名单 · ML100 第 64 · PBS 第 30 · D 5 · Goodreads 4,042,423；纽约"
+  },
+  {
+   "title": "Charlotte's Web",
+   "author": "E. B. White",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A3": 4,
+    "D": 2,
+    "E": 3
+   },
+   "score": 12,
+   "cats": [
+    "A1",
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "LoC 名单 · PBS 第 7 · D 102 · Goodreads 2,119,500；农场没有写明地点；原型是怀特在缅因州布鲁克林的农场（地点待核）"
+  },
+  {
+   "title": "Howl",
+   "author": "Allen Ginsberg",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "A1",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "LoC 名单 · Goodreads 121,868；诗；旧金山城市之光书店出版"
+  },
+  {
+   "title": "The Iceman Cometh",
+   "author": "Eugene O'Neill",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "A1",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "LoC 名单 · Goodreads 10,505；剧本；纽约下城的酒馆（原型 Jimmy the Priest's）"
+  },
+  {
+   "title": "The Jungle",
+   "author": "Upton Sinclair",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "LoC 名单 · D 198 · Goodreads 159,052；芝加哥屠宰场区"
+  },
+  {
+   "title": "The Legend of Sleepy Hollow",
+   "author": "Washington Irving",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "A1",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "LoC 名单 · Goodreads 161,967；短篇；纽约州沉睡谷"
+  },
+  {
+   "title": "Red Harvest",
+   "author": "Dashiell Hammett",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 1,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "LoC 名单 · D 520 · Goodreads 31,013；虚构的珀森维尔（原型蒙大拿的比尤特，地点待核）"
+  },
+  {
+   "title": "Riders of the Purple Sage",
+   "author": "Zane Grey",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 1,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "LoC 名单 · D 1069 · Goodreads 15,674；犹他南部（地点待核）"
+  },
+  {
+   "title": "Spring and All",
+   "author": "William Carlos Williams",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "LoC 名单 · Goodreads 2,441；诗集"
+  },
+  {
+   "title": "A Street in Bronzeville",
+   "author": "Gwendolyn Brooks",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "LoC 名单 · Goodreads 368；诗集；芝加哥布朗兹维尔"
+  },
+  {
+   "title": "A Tree Grows in Brooklyn",
+   "author": "Betty Smith",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A3": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 10,
+   "cats": [
+    "A1",
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "LoC 名单 · PBS 第 13 · D 284 · Goodreads 539,525；布鲁克林威廉斯堡"
+  },
+  {
+   "title": "The Weary Blues",
+   "author": "Langston Hughes",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 1
+   },
+   "score": 4,
+   "cats": [
+    "A1",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "LoC 名单 · D 1771 · Goodreads 3,475；诗集；哈莱姆"
+  },
+  {
+   "title": "Atlas Shrugged",
+   "author": "Ayn Rand",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A3": 3,
+    "D": 1,
+    "E": 2
+   },
+   "score": 9,
+   "cats": [
+    "A1",
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "LoC 名单 · PBS 第 20 · D 516 · Goodreads 413,681；纽约和虚构的科罗拉多山谷（地点待核）"
+  },
+  {
+   "title": "History of the Expedition Under the Command of Captains Lewis and Clark",
+   "author": "Meriwether Lewis",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "LoC 名单 · Goodreads 5,503；探险记"
+  },
+  {
+   "title": "How the Other Half Lives",
+   "author": "Jacob Riis",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "LoC 名单 · Goodreads 3,241；非虚构；纽约下东区"
+  },
+  {
+   "title": "And the Band Played On",
+   "author": "Randy Shilts",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "A1",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "LoC 名单 · Goodreads 30,160；非虚构；旧金山等"
+  },
+  {
+   "title": "Harriet, the Moses of Her People",
+   "author": "Sarah H. Bradford",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "LoC 名单 · Goodreads 1,495；传记"
+  },
+  {
+   "title": "Mark, the Match Boy",
+   "author": "Horatio Alger Jr.",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "LoC 名单 · Goodreads 177；纽约"
+  },
+  {
+   "title": "The Autobiography of Benjamin Franklin",
+   "author": "Benjamin Franklin",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 1,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "LoC 名单 · D 661 · Goodreads 94,863；LoC 名单上是 1793 年版 The Private Life of the Late Benjamin Franklin；费城、波士顿"
+  },
+  {
+   "title": "Tarzan of the Apes",
+   "author": "Edgar Rice Burroughs",
+   "kind": "本国（写非洲）",
+   "points": {
+    "A1": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "LoC 名单 · D 326 · Goodreads 49,184"
+  },
+  {
+   "title": "For Whom the Bell Tolls",
+   "author": "Ernest Hemingway",
+   "kind": "本国（写西班牙）",
+   "points": {
+    "A1": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "LoC 名单 · D 103 · Goodreads 330,195"
+  },
+  {
+   "title": "Catch-22",
+   "author": "Joseph Heller",
+   "kind": "本国（写意大利）",
+   "points": {
+    "A1": 3,
+    "A2": 4,
+    "A3": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 14,
+   "cats": [
+    "A1",
+    "A2",
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "LoC 名单 · ML100 第 7 · PBS 第 47 · D 35 · Goodreads 909,618；皮亚诺萨岛"
+  },
+  {
+   "title": "Fahrenheit 451",
+   "author": "Ray Bradbury",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 2,
+    "E": 3
+   },
+   "score": 8,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "LoC 名单 · D 157 · Goodreads 3,031,301；未来的无名城市"
+  },
+  {
+   "title": "Stranger in a Strange Land",
+   "author": "Robert A. Heinlein",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "LoC 名单 · D 386 · Goodreads 331,968；科幻"
+  },
+  {
+   "title": "The Cat in the Hat",
+   "author": "Dr. Seuss",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 1,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "LoC 名单 · D 896 · Goodreads 602,222"
+  },
+  {
+   "title": "Goodnight Moon",
+   "author": "Margaret Wise Brown",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 1,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "LoC 名单 · D 749 · Goodreads 402,761"
+  },
+  {
+   "title": "Where the Wild Things Are",
+   "author": "Maurice Sendak",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 2,
+    "E": 3
+   },
+   "score": 8,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "LoC 名单 · D 329 · Goodreads 1,094,692"
+  },
+  {
+   "title": "Silent Spring",
+   "author": "Rachel Carson",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "LoC 名单 · D 158 · Goodreads 57,860；科普；开篇的小镇是虚构的寓言"
+  },
+  {
+   "title": "The Heart Is a Lonely Hunter",
+   "author": "Carson McCullers",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "ML100 第 17 · D 113 · Goodreads 125,758；佐治亚无名的磨坊小镇（原型哥伦布）"
+  },
+  {
+   "title": "Appointment in Samarra",
+   "author": "John O'Hara",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "A2",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "ML100 第 22 · Goodreads 16,788；虚构的吉布斯维尔（原型宾州波茨维尔）"
+  },
+  {
+   "title": "U.S.A.",
+   "author": "John Dos Passos",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 2
+   },
+   "score": 5,
+   "cats": [
+    "A2",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "ML100 第 23 · D 187 · Goodreads 8,120；三部曲；D 按 U.S.A. Trilogy；Goodreads 按第一部 The 42nd Parallel"
+  },
+  {
+   "title": "Studs Lonigan",
+   "author": "James T. Farrell",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 1
+   },
+   "score": 4,
+   "cats": [
+    "A2",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "ML100 第 29 · D 1435 · Goodreads 2,368；三部曲；芝加哥南区"
+  },
+  {
+   "title": "Deliverance",
+   "author": "James Dickey",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 1,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "ML100 第 42 · D 901 · Goodreads 34,581；虚构的卡胡拉瓦西河（电影取景地查图加河）"
+  },
+  {
+   "title": "Portnoy's Complaint",
+   "author": "Philip Roth",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "ML100 第 52 · D 244 · Goodreads 76,362；纽瓦克"
+  },
+  {
+   "title": "Lolita",
+   "author": "Vladimir Nabokov",
+   "kind": "本国（作者入籍美国）",
+   "points": {
+    "A2": 4,
+    "D": 2,
+    "E": 2
+   },
+   "score": 8,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "ML100 第 4 · D 11 · Goodreads 988,038；横穿美国的公路旅行；拉姆斯代尔、比尔兹利是虚构的（地点待核）"
+  },
+  {
+   "title": "The Maltese Falcon",
+   "author": "Dashiell Hammett",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "ML100 第 56 · D 143 · Goodreads 120,292；旧金山"
+  },
+  {
+   "title": "The Wapshot Chronicle",
+   "author": "John Cheever",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "C": 2,
+    "D": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "C",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "ML100 第 63 · 美国国家图书奖小说 1958 · D 1115 · Goodreads 7,717；虚构的圣博托尔夫斯（原型马萨诸塞昆西）"
+  },
+  {
+   "title": "Main Street",
+   "author": "Sinclair Lewis",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 1,
+    "E": 1,
+    "N": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "ML100 第 68 · D 557 · Goodreads 27,345 · 诺贝尔奖 1930（作者）；虚构的地鼠草原镇（原型明尼苏达索克森特）"
+  },
+  {
+   "title": "The Day of the Locust",
+   "author": "Nathanael West",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "ML100 第 73 · D 373 · Goodreads 24,940；好莱坞"
+  },
+  {
+   "title": "Ragtime",
+   "author": "E. L. Doctorow",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "ML100 第 86 · D 390 · Goodreads 48,681；纽约、新罗谢尔"
+  },
+  {
+   "title": "Tobacco Road",
+   "author": "Erskine Caldwell",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 1,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "ML100 第 91 · D 905 · Goodreads 16,265；佐治亚奥古斯塔附近"
+  },
+  {
+   "title": "The Postman Always Rings Twice",
+   "author": "James M. Cain",
+   "kind": "本国",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "ML100 第 98 · D 451 · Goodreads 51,610；洛杉矶郊外公路边的小饭店（地点待核）"
+  },
+  {
+   "title": "Henderson the Rain King",
+   "author": "Saul Bellow",
+   "kind": "本国（写非洲）",
+   "points": {
+    "A2": 3,
+    "D": 1,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "ML100 第 21 · D 730 · Goodreads 16,463"
+  },
+  {
+   "title": "The Wings of the Dove",
+   "author": "Henry James",
+   "kind": "本国（写伦敦、威尼斯）",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "ML100 第 26 · D 255 · Goodreads 17,817"
+  },
+  {
+   "title": "The Ambassadors",
+   "author": "Henry James",
+   "kind": "本国（写巴黎）",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "ML100 第 27 · D 227 · Goodreads 13,245"
+  },
+  {
+   "title": "Tender Is the Night",
+   "author": "F. Scott Fitzgerald",
+   "kind": "本国（写法国）",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "ML100 第 28 · D 163 · Goodreads 155,235"
+  },
+  {
+   "title": "The Golden Bowl",
+   "author": "Henry James",
+   "kind": "本国（写英国）",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "ML100 第 32 · D 366 · Goodreads 12,037"
+  },
+  {
+   "title": "The Bridge of San Luis Rey",
+   "author": "Thornton Wilder",
+   "kind": "本国（写秘鲁）",
+   "points": {
+    "A2": 3,
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 7,
+   "cats": [
+    "A2",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "ML100 第 37 · 普利策小说奖 1928 · D 608 · Goodreads 40,200"
+  },
+  {
+   "title": "The Sun Also Rises",
+   "author": "Ernest Hemingway",
+   "kind": "本国（写法国、西班牙）",
+   "points": {
+    "A2": 3,
+    "A3": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 10,
+   "cats": [
+    "A2",
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "ML100 第 45 · PBS 第 65 · D 57 · Goodreads 515,899"
+  },
+  {
+   "title": "Tropic of Cancer",
+   "author": "Henry Miller",
+   "kind": "本国（写巴黎）",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "ML100 第 50 · D 233 · Goodreads 80,618"
+  },
+  {
+   "title": "The Naked and the Dead",
+   "author": "Norman Mailer",
+   "kind": "本国（写太平洋岛屿）",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "ML100 第 51 · D 405 · Goodreads 26,984"
+  },
+  {
+   "title": "A Farewell to Arms",
+   "author": "Ernest Hemingway",
+   "kind": "本国（写意大利、瑞士）",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "ML100 第 74 · D 71 · Goodreads 370,840"
+  },
+  {
+   "title": "The Sheltering Sky",
+   "author": "Paul Bowles",
+   "kind": "本国（写北非）",
+   "points": {
+    "A2": 3,
+    "D": 1,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "ML100 第 97 · D 596 · Goodreads 32,028"
+  },
+  {
+   "title": "Pale Fire",
+   "author": "Vladimir Nabokov",
+   "kind": "本国（作者入籍美国）",
+   "points": {
+    "A2": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A2",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "ML100 第 53 · D 70 · Goodreads 61,381；虚构的纽怀镇和赞布拉"
+  },
+  {
+   "title": "The Help",
+   "author": "Kathryn Stockett",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "E": 3
+   },
+   "score": 6,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "PBS 第 16 · Goodreads 3,117,197；密西西比杰克逊"
+  },
+  {
+   "title": "A Prayer for Owen Meany",
+   "author": "John Irving",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "D": 1,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "PBS 第 26 · D 511 · Goodreads 346,590；虚构的格雷夫森德（原型新罕布什尔埃克塞特）"
+  },
+  {
+   "title": "Where the Red Fern Grows",
+   "author": "Wilson Rawls",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "PBS 第 31 · Goodreads 453,469；俄克拉何马欧扎克山区"
+  },
+  {
+   "title": "The Outsiders",
+   "author": "S. E. Hinton",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "D": 1,
+    "E": 3
+   },
+   "score": 7,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "PBS 第 32 · D 791 · Goodreads 1,710,529；塔尔萨"
+  },
+  {
+   "title": "The Handmaid's Tale",
+   "author": "Margaret Atwood",
+   "kind": "外国",
+   "points": {
+    "A3": 3,
+    "D": 2,
+    "E": 3
+   },
+   "score": 8,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "PBS 第 34 · D 133 · Goodreads 2,595,694；基列国的原型是马萨诸塞剑桥（哈佛）；加拿大复核时说好放到美国"
+  },
+  {
+   "title": "The Joy Luck Club",
+   "author": "Amy Tan",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "D": 1,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "PBS 第 42 · D 725 · Goodreads 721,086；旧金山和中国"
+  },
+  {
+   "title": "The Godfather",
+   "author": "Mario Puzo",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "PBS 第 53 · D 246 · Goodreads 483,276；纽约"
+  },
+  {
+   "title": "The Notebook",
+   "author": "Nicholas Sparks",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "E": 3
+   },
+   "score": 6,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "PBS 第 56 · Goodreads 1,880,344；北卡新伯尔尼"
+  },
+  {
+   "title": "The Shack",
+   "author": "William P. Young",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "PBS 第 57 · Goodreads 710,635；俄勒冈（木屋是虚构的，地点待核）"
+  },
+  {
+   "title": "The Hunt for Red October",
+   "author": "Tom Clancy",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "D": 1,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "PBS 第 59 · D 1039 · Goodreads 394,354；大西洋上的潜艇（地点待核）"
+  },
+  {
+   "title": "A Separate Peace",
+   "author": "John Knowles",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "D": 1,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "PBS 第 67 · D 1794 · Goodreads 237,595；虚构的德文学校（原型新罕布什尔埃克塞特学院）"
+  },
+  {
+   "title": "The Lovely Bones",
+   "author": "Alice Sebold",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "D": 1,
+    "E": 3
+   },
+   "score": 7,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "PBS 第 69 · D 1705 · Goodreads 2,495,448；宾州诺里斯敦一带（地点待核）"
+  },
+  {
+   "title": "Twilight",
+   "author": "Stephenie Meyer",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "E": 3
+   },
+   "score": 6,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "PBS 第 73 · Goodreads 7,565,698；华盛顿州福克斯"
+  },
+  {
+   "title": "Tales of the City",
+   "author": "Armistead Maupin",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "D": 1,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "PBS 第 74 · D 691 · Goodreads 49,285；旧金山（巴巴里巷原型麦康德雷巷）"
+  },
+  {
+   "title": "Ready Player One",
+   "author": "Ernest Cline",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "E": 3
+   },
+   "score": 6,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "PBS 第 76 · Goodreads 1,356,189；俄克拉何马城和虚拟世界（地点待核）"
+  },
+  {
+   "title": "Left Behind",
+   "author": "Tim LaHaye",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "PBS 第 77 · Goodreads 252,015；芝加哥一带（地点待核）"
+  },
+  {
+   "title": "Gone Girl",
+   "author": "Gillian Flynn",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "D": 1,
+    "E": 3
+   },
+   "score": 7,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "PBS 第 78 · D 779 · Goodreads 3,587,120；虚构的北迦太基（电影取景地密苏里开普吉拉多）"
+  },
+  {
+   "title": "Watchers",
+   "author": "Dean Koontz",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "PBS 第 79 · Goodreads 175,589；加州（地点待核）"
+  },
+  {
+   "title": "Along Came a Spider",
+   "author": "James Patterson",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "PBS 第 81 · Goodreads 503,201；PBS 名单上是《亚历克斯·克罗斯》系列，按第一本计；华盛顿特区"
+  },
+  {
+   "title": "Gilead",
+   "author": "Marilynne Robinson",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "C": 2,
+    "D": 2,
+    "E": 2
+   },
+   "score": 9,
+   "cats": [
+    "A3",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "PBS 第 84 · 普利策小说奖 2005 · D 461 · Goodreads 132,746；虚构的爱荷华基列镇（原型塔博尔）"
+  },
+  {
+   "title": "Flowers in the Attic",
+   "author": "V. C. Andrews",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "PBS 第 85 · Goodreads 248,926；弗吉尼亚虚构的福克斯沃思庄园（地点待核）"
+  },
+  {
+   "title": "Fifty Shades of Grey",
+   "author": "E. L. James",
+   "kind": "外国",
+   "points": {
+    "A3": 3,
+    "E": 3
+   },
+   "score": 6,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "PBS 第 86 · Goodreads 2,941,673；西雅图"
+  },
+  {
+   "title": "This Present Darkness",
+   "author": "Frank E. Peretti",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "PBS 第 88 · Goodreads 117,932；虚构的阿什顿镇"
+  },
+  {
+   "title": "Americanah",
+   "author": "Chimamanda Ngozi Adichie",
+   "kind": "外国（尼日利亚书，一部分写美国）",
+   "points": {
+    "A3": 3,
+    "D": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "PBS 第 89 · D 436 · Goodreads 429,819；已在尼日利亚数据里（挂拉各斯）；美国部分在普林斯顿、费城、巴尔的摩"
+  },
+  {
+   "title": "Bless Me, Ultima",
+   "author": "Rudolfo Anaya",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "D": 1,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "PBS 第 91 · D 1527 · Goodreads 38,628；新墨西哥虚构的瓜达卢佩（原型圣罗莎）"
+  },
+  {
+   "title": "Swan Song",
+   "author": "Robert McCammon",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "D": 1,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "PBS 第 94 · D 1835 · Goodreads 79,850；核战后的美国（地点待核）"
+  },
+  {
+   "title": "The Coldest Winter Ever",
+   "author": "Sister Souljah",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "PBS 第 98 · Goodreads 45,194；布鲁克林"
+  },
+  {
+   "title": "Ghost",
+   "author": "Jason Reynolds",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "PBS 第 97 · Goodreads 55,114；城市没有写明"
+  },
+  {
+   "title": "The Intuitionist",
+   "author": "Colson Whitehead",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "PBS 第 99 · Goodreads 17,361；没有写名字的城市"
+  },
+  {
+   "title": "Mind Invaders",
+   "author": "Dave Hunt",
+   "kind": "本国",
+   "points": {
+    "A3": 3
+   },
+   "score": 3,
+   "cats": [
+    "A3"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "PBS 第 95 · Goodreads 343"
+  },
+  {
+   "title": "The Hunger Games",
+   "author": "Suzanne Collins",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "D": 1,
+    "E": 3
+   },
+   "score": 7,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "PBS 第 40 · D 1391 · Goodreads 10,391,919；虚构的施惠国"
+  },
+  {
+   "title": "The Giver",
+   "author": "Lois Lowry",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "C": 2,
+    "D": 1,
+    "E": 3
+   },
+   "score": 9,
+   "cats": [
+    "A3",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "PBS 第 44 · 纽伯瑞奖 1994 · D 1852 · Goodreads 2,926,256"
+  },
+  {
+   "title": "The Sirens of Titan",
+   "author": "Kurt Vonnegut",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "D": 1,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "PBS 第 87 · D 785 · Goodreads 165,672"
+  },
+  {
+   "title": "Outlander",
+   "author": "Diana Gabaldon",
+   "kind": "外国（写苏格兰）",
+   "points": {
+    "A3": 4,
+    "D": 1,
+    "E": 3
+   },
+   "score": 8,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "PBS 第 2 · D 853 · Goodreads 1,194,133"
+  },
+  {
+   "title": "The Da Vinci Code",
+   "author": "Dan Brown",
+   "kind": "本国（写巴黎、伦敦）",
+   "points": {
+    "A3": 3,
+    "D": 1,
+    "E": 3
+   },
+   "score": 7,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "PBS 第 33 · D 1216 · Goodreads 2,599,599"
+  },
+  {
+   "title": "Memoirs of a Geisha",
+   "author": "Arthur Golden",
+   "kind": "本国（写日本）",
+   "points": {
+    "A3": 3,
+    "E": 3
+   },
+   "score": 6,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "PBS 第 45 · Goodreads 2,153,774"
+  },
+  {
+   "title": "Jurassic Park",
+   "author": "Michael Crichton",
+   "kind": "本国（写哥斯达黎加的虚构岛）",
+   "points": {
+    "A3": 3,
+    "D": 1,
+    "E": 3
+   },
+   "score": 7,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "PBS 第 52 · D 1534 · Goodreads 1,109,385"
+  },
+  {
+   "title": "The Martian",
+   "author": "Andy Weir",
+   "kind": "本国（写火星）",
+   "points": {
+    "A3": 3,
+    "E": 3
+   },
+   "score": 6,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "PBS 第 61 · Goodreads 1,400,137"
+  },
+  {
+   "title": "Hatchet",
+   "author": "Gary Paulsen",
+   "kind": "本国（写加拿大北部）",
+   "points": {
+    "A3": 3,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "PBS 第 71 · Goodreads 469,805"
+  },
+  {
+   "title": "The Clan of the Cave Bear",
+   "author": "Jean M. Auel",
+   "kind": "本国（写史前欧洲）",
+   "points": {
+    "A3": 3,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "PBS 第 38 · Goodreads 289,413"
+  },
+  {
+   "title": "Dune",
+   "author": "Frank Herbert",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "D": 2,
+    "E": 3
+   },
+   "score": 8,
+   "cats": [
+    "A3",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "PBS 第 35 · D 101 · Goodreads 1,733,116"
+  },
+  {
+   "title": "Underworld",
+   "author": "Don DeLillo",
+   "kind": "本国",
+   "points": {
+    "A4": 4,
+    "D": 2,
+    "E": 1
+   },
+   "score": 7,
+   "cats": [
+    "A4",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "NYT 2006 第 2 · D 397 · Goodreads 35,206；布朗克斯等"
+  },
+  {
+   "title": "Blood Meridian",
+   "author": "Cormac McCarthy",
+   "kind": "本国",
+   "points": {
+    "A4": 4,
+    "D": 2,
+    "E": 2
+   },
+   "score": 8,
+   "cats": [
+    "A4",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "NYT 2006 第 3（并列） · D 180 · Goodreads 252,950；得克萨斯—墨西哥边境"
+  },
+  {
+   "title": "Rabbit Angstrom (Rabbit, Run and sequels)",
+   "author": "John Updike",
+   "kind": "本国",
+   "points": {
+    "A4": 4,
+    "C": 2,
+    "D": 2,
+    "E": 1
+   },
+   "score": 9,
+   "cats": [
+    "A4",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "NYT 2006 第 3（并列） · 普利策小说奖 1982（Rabbit Is Rich） · 普利策小说奖 1991（Rabbit at Rest） · 美国国家图书奖小说 1982（Rabbit Is Rich） · D 170 · Goodreads 65,161；NYT 名单上是《兔子》四部曲；Goodreads 和 D 按第一本 Rabbit, Run 计，奖项是后两本得的；虚构的布鲁尔（原型宾州雷丁）"
+  },
+  {
+   "title": "American Pastoral",
+   "author": "Philip Roth",
+   "kind": "本国",
+   "points": {
+    "A4": 4,
+    "C": 2,
+    "D": 2,
+    "E": 1
+   },
+   "score": 9,
+   "cats": [
+    "A4",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "NYT 2006 第 5 · 普利策小说奖 1998 · D 379 · Goodreads 92,307；纽瓦克和新泽西乡间"
+  },
+  {
+   "title": "Where I'm Calling From",
+   "author": "Raymond Carver",
+   "kind": "本国",
+   "points": {
+    "A4": 3,
+    "D": 1,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "A4",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "NYT 2006 第 6（并列） · D 900 · Goodreads 22,752；短篇集（地点待核）"
+  },
+  {
+   "title": "White Noise",
+   "author": "Don DeLillo",
+   "kind": "本国",
+   "points": {
+    "A4": 3,
+    "C": 2,
+    "D": 2,
+    "E": 2
+   },
+   "score": 9,
+   "cats": [
+    "A4",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "NYT 2006 第 6（并列） · 美国国家图书奖小说 1985 · D 358 · Goodreads 133,080；虚构的山上学院小镇"
+  },
+  {
+   "title": "Libra",
+   "author": "Don DeLillo",
+   "kind": "本国",
+   "points": {
+    "A4": 3,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "A4",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "NYT 2006 第 6（并列） · Goodreads 26,071；达拉斯、新奥尔良"
+  },
+  {
+   "title": "Independence Day",
+   "author": "Richard Ford",
+   "kind": "本国",
+   "points": {
+    "A4": 3,
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 7,
+   "cats": [
+    "A4",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "NYT 2006 第 6（并列） · 普利策小说奖 1996 · D 1451 · Goodreads 17,067；虚构的哈达姆（新泽西）"
+  },
+  {
+   "title": "Winter's Tale",
+   "author": "Mark Helprin",
+   "kind": "本国",
+   "points": {
+    "A4": 3,
+    "D": 1,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "A4",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "NYT 2006 第 6（并列） · D 1347 · Goodreads 29,877；奇幻化的纽约"
+  },
+  {
+   "title": "Jesus' Son",
+   "author": "Denis Johnson",
+   "kind": "本国",
+   "points": {
+    "A4": 3,
+    "D": 1,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "A4",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "NYT 2006 第 6（并列） · D 943 · Goodreads 43,900；短篇集；爱荷华城等"
+  },
+  {
+   "title": "The Things They Carried",
+   "author": "Tim O'Brien",
+   "kind": "本国（主体写越南）",
+   "points": {
+    "A4": 3,
+    "D": 1,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "A4",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "NYT 2006 第 6（并列） · D 623 · Goodreads 359,001"
+  },
+  {
+   "title": "Housekeeping",
+   "author": "Marilynne Robinson",
+   "kind": "本国",
+   "points": {
+    "A4": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A4",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "NYT 2006 第 6（并列） · D 319 · Goodreads 61,202；虚构的芬格博恩（原型爱达荷桑德波因特）"
+  },
+  {
+   "title": "The Counterlife",
+   "author": "Philip Roth",
+   "kind": "本国（一半写以色列、英国）",
+   "points": {
+    "A4": 3
+   },
+   "score": 3,
+   "cats": [
+    "A4"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "NYT 2006 第 6（并列） · Goodreads 5,726；地点待核"
+  },
+  {
+   "title": "Operation Shylock",
+   "author": "Philip Roth",
+   "kind": "本国（写以色列）",
+   "points": {
+    "A4": 3
+   },
+   "score": 3,
+   "cats": [
+    "A4"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "NYT 2006 第 6（并列） · Goodreads 5,788"
+  },
+  {
+   "title": "Sabbath's Theater",
+   "author": "Philip Roth",
+   "kind": "本国",
+   "points": {
+    "A4": 3,
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 7,
+   "cats": [
+    "A4",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "NYT 2006 第 6（并列） · 美国国家图书奖小说 1995 · D 1719 · Goodreads 12,786；新泽西海边和纽约"
+  },
+  {
+   "title": "The Human Stain",
+   "author": "Philip Roth",
+   "kind": "本国",
+   "points": {
+    "A4": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A4",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "NYT 2006 第 6（并列） · D 410 · Goodreads 47,646；伯克希尔的虚构学院"
+  },
+  {
+   "title": "The Plot Against America",
+   "author": "Philip Roth",
+   "kind": "本国",
+   "points": {
+    "A4": 3,
+    "D": 1,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "A4",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "NYT 2006 第 6（并列） · D 893 · Goodreads 72,435；纽瓦克威夸希克"
+  },
+  {
+   "title": "Mating",
+   "author": "Norman Rush",
+   "kind": "本国（写博茨瓦纳）",
+   "points": {
+    "A4": 3,
+    "C": 2,
+    "D": 1
+   },
+   "score": 6,
+   "cats": [
+    "A4",
+    "C",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "NYT 2006 第 6（并列） · 美国国家图书奖小说 1991 · D 1162 · Goodreads 5,576"
+  },
+  {
+   "title": "One of Ours",
+   "author": "Willa Cather",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策小说奖 1923 · Goodreads 10,666；前半写内布拉斯加，后半写法国战场"
+  },
+  {
+   "title": "So Big",
+   "author": "Edna Ferber",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策小说奖 1925 · Goodreads 15,253；芝加哥南边的荷兰移民农庄（High Prairie，原型南霍兰）"
+  },
+  {
+   "title": "The Good Earth",
+   "author": "Pearl S. Buck",
+   "kind": "本国（写中国）",
+   "points": {
+    "C": 2,
+    "D": 2,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策小说奖 1932 · D 274 · Goodreads 267,515"
+  },
+  {
+   "title": "The Yearling",
+   "author": "Marjorie Kinnan Rawlings",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "普利策小说奖 1939 · D 889 · Goodreads 31,279；佛罗里达大斯克拉布（今奥卡拉国家森林）"
+  },
+  {
+   "title": "Tales of the South Pacific",
+   "author": "James A. Michener",
+   "kind": "本国（写南太平洋）",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策小说奖 1948 · D 1352 · Goodreads 16,954"
+  },
+  {
+   "title": "The Caine Mutiny",
+   "author": "Herman Wouk",
+   "kind": "本国（写太平洋战场）",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策小说奖 1952 · D 702 · Goodreads 27,793"
+  },
+  {
+   "title": "Advise and Consent",
+   "author": "Allen Drury",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策小说奖 1960 · Goodreads 10,206；华盛顿特区国会"
+  },
+  {
+   "title": "The Keepers of the House",
+   "author": "Shirley Ann Grau",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策小说奖 1965 · Goodreads 14,370；阿拉巴马（地点待核）"
+  },
+  {
+   "title": "The Fixer",
+   "author": "Bernard Malamud",
+   "kind": "本国（写基辅）",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策小说奖 1967 · 美国国家图书奖小说 1967 · D 1679 · Goodreads 12,271"
+  },
+  {
+   "title": "The Confessions of Nat Turner",
+   "author": "William Styron",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "普利策小说奖 1968 · D 1509 · Goodreads 15,419；弗吉尼亚南安普敦县"
+  },
+  {
+   "title": "House Made of Dawn",
+   "author": "N. Scott Momaday",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策小说奖 1969 · Goodreads 10,983；新墨西哥杰梅斯普韦布洛和洛杉矶"
+  },
+  {
+   "title": "The Optimist's Daughter",
+   "author": "Eudora Welty",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "optimists-daughter",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "普利策小说奖 1973 · D 1279 · Goodreads 16,364；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；新奥尔良和密西西比虚构的芒特萨卢斯"
+  },
+  {
+   "title": "The Killer Angels",
+   "author": "Michael Shaara",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "普利策小说奖 1975 · D 689 · Goodreads 95,095；葛底斯堡"
+  },
+  {
+   "title": "Humboldt's Gift",
+   "author": "Saul Bellow",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "humboldt",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "普利策小说奖 1976 · D 639 · Goodreads 10,399；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；芝加哥"
+  },
+  {
+   "title": "The Stories of John Cheever",
+   "author": "John Cheever",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "普利策小说奖 1979 · 美国国家图书奖小说 1981 · D 650 · Goodreads 16,077；短篇集；纽约和郊区（地点待核）"
+  },
+  {
+   "title": "The Executioner's Song",
+   "author": "Norman Mailer",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策小说奖 1980 · Goodreads 24,529；非虚构小说；犹他普罗沃、奥勒姆和州立监狱"
+  },
+  {
+   "title": "Foreign Affairs",
+   "author": "Alison Lurie",
+   "kind": "本国（写伦敦）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策小说奖 1985 · Goodreads 13,292"
+  },
+  {
+   "title": "Breathing Lessons",
+   "author": "Anne Tyler",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策小说奖 1989 · Goodreads 35,022；巴尔的摩"
+  },
+  {
+   "title": "The Mambo Kings Play Songs of Love",
+   "author": "Oscar Hijuelos",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策小说奖 1990 · Goodreads 12,941；纽约"
+  },
+  {
+   "title": "A Thousand Acres",
+   "author": "Jane Smiley",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "普利策小说奖 1992 · D 974 · Goodreads 74,440；爱荷华虚构的泽布伦县（地点待核）"
+  },
+  {
+   "title": "The Shipping News",
+   "author": "Annie Proulx",
+   "kind": "本国（写加拿大纽芬兰）",
+   "points": {
+    "C": 2,
+    "D": 2,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策小说奖 1994 · 美国国家图书奖小说 1993 · D 468 · Goodreads 156,284；已在加拿大数据里"
+  },
+  {
+   "title": "The Stone Diaries",
+   "author": "Carol Shields",
+   "kind": "外国（加拿大书）",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策小说奖 1995 · D 1657 · Goodreads 43,059；已在加拿大评"
+  },
+  {
+   "title": "Martin Dressler",
+   "author": "Steven Millhauser",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策小说奖 1997 · Goodreads 10,815；纽约"
+  },
+  {
+   "title": "The Hours",
+   "author": "Michael Cunningham",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "普利策小说奖 1999 · D 1574 · Goodreads 152,656；三条线：伦敦里士满、洛杉矶、纽约"
+  },
+  {
+   "title": "Interpreter of Maladies",
+   "author": "Jhumpa Lahiri",
+   "kind": "本国（一半写印度）",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "普利策小说奖 2000 · D 1735 · Goodreads 212,862；短篇集；美国部分在波士顿一带（地点待核）"
+  },
+  {
+   "title": "Empire Falls",
+   "author": "Richard Russo",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策小说奖 2002 · Goodreads 128,690；缅因虚构的帝国瀑布镇（原型沃特维尔一带，地点待核）"
+  },
+  {
+   "title": "Middlesex",
+   "author": "Jeffrey Eugenides",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 2,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "middlesex",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "普利策小说奖 2003 · D 406 · Goodreads 675,459；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；底特律、格罗斯波因特"
+  },
+  {
+   "title": "March",
+   "author": "Geraldine Brooks",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策小说奖 2006 · Goodreads 82,310；南北战争时的弗吉尼亚、路易斯安那和康科德"
+  },
+  {
+   "title": "Olive Kitteridge",
+   "author": "Elizabeth Strout",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "普利策小说奖 2009 · D 1327 · Goodreads 285,721；缅因虚构的克罗斯比镇（地点待核）"
+  },
+  {
+   "title": "Tinkers",
+   "author": "Paul Harding",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策小说奖 2010 · Goodreads 40,741；新英格兰（地点待核）"
+  },
+  {
+   "title": "The Orphan Master's Son",
+   "author": "Adam Johnson",
+   "kind": "本国（写朝鲜）",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策小说奖 2013 · Goodreads 106,750"
+  },
+  {
+   "title": "All the Light We Cannot See",
+   "author": "Anthony Doerr",
+   "kind": "本国（写法国、德国）",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 3
+   },
+   "score": 6,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策小说奖 2015 · D 1404 · Goodreads 2,090,358"
+  },
+  {
+   "title": "The Sympathizer",
+   "author": "Viet Thanh Nguyen",
+   "kind": "本国（一半写越南）",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "普利策小说奖 2016 · D 907 · Goodreads 146,391；美国部分在洛杉矶"
+  },
+  {
+   "title": "The Underground Railroad",
+   "author": "Colson Whitehead",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "underground-railroad",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "普利策小说奖 2017 · 美国国家图书奖小说 2016 · D 750 · Goodreads 464,630；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；佐治亚、南北卡、印第安纳"
+  },
+  {
+   "title": "Less",
+   "author": "Andrew Sean Greer",
+   "kind": "本国（主体写海外旅行）",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策小说奖 2018 · Goodreads 234,079"
+  },
+  {
+   "title": "The Overstory",
+   "author": "Richard Powers",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "overstory",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "普利策小说奖 2019 · D 1073 · Goodreads 212,637；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；多处"
+  },
+  {
+   "title": "The Night Watchman",
+   "author": "Louise Erdrich",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策小说奖 2021 · Goodreads 101,322；北达科他龟山保留地"
+  },
+  {
+   "title": "The Netanyahus",
+   "author": "Joshua Cohen",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策小说奖 2022 · Goodreads 20,504；纽约州北部虚构的科尔宾学院（地点待核）"
+  },
+  {
+   "title": "Demon Copperhead",
+   "author": "Barbara Kingsolver",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "demon-copperhead",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "普利策小说奖 2023 · Goodreads 936,046；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；弗吉尼亚李县"
+  },
+  {
+   "title": "Trust",
+   "author": "Hernan Diaz",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策小说奖 2023 · Goodreads 198,290；纽约"
+  },
+  {
+   "title": "Night Watch",
+   "author": "Jayne Anne Phillips",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策小说奖 2024 · Goodreads 29,027；西弗吉尼亚韦斯顿的跨阿勒格尼精神病院"
+  },
+  {
+   "title": "James",
+   "author": "Percival Everett",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "james-everett",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "普利策小说奖 2025 · 美国国家图书奖小说 2024 · Goodreads 620,800；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；密苏里汉尼拔和密西西比河"
+  },
+  {
+   "title": "Angel Down",
+   "author": "Daniel Kraus",
+   "kind": "本国（写一战法国）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策小说奖 2026 · Goodreads 30,891"
+  },
+  {
+   "title": "Cat on a Hot Tin Roof",
+   "author": "Tennessee Williams",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "cat-hot-tin-roof",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "普利策戏剧奖 1955 · Goodreads 66,038；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；剧本；密西西比三角洲的庄园（虚构）"
+  },
+  {
+   "title": "Harvey",
+   "author": "Mary Chase",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "普利策戏剧奖 1945 · Goodreads 10,204；剧本；没有写明的西部小城"
+  },
+  {
+   "title": "Buried Child",
+   "author": "Sam Shepard",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策戏剧奖 1979 · Goodreads 10,321；剧本；伊利诺伊的农舍（地点待核）"
+  },
+  {
+   "title": "'night, Mother",
+   "author": "Marsha Norman",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "普利策戏剧奖 1983 · Goodreads 12,820；剧本；乡下的一栋房子"
+  },
+  {
+   "title": "Glengarry Glen Ross",
+   "author": "David Mamet",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策戏剧奖 1984 · Goodreads 19,021；剧本；芝加哥"
+  },
+  {
+   "title": "Fences",
+   "author": "August Wilson",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策戏剧奖 1987 · Goodreads 32,094；剧本；匹兹堡希尔区"
+  },
+  {
+   "title": "Driving Miss Daisy",
+   "author": "Alfred Uhry",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策戏剧奖 1988 · Goodreads 20,821；剧本；亚特兰大"
+  },
+  {
+   "title": "The Piano Lesson",
+   "author": "August Wilson",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策戏剧奖 1990 · Goodreads 10,766；剧本；匹兹堡希尔区"
+  },
+  {
+   "title": "Angels in America",
+   "author": "Tony Kushner",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策戏剧奖 1993 · Goodreads 25,855；剧本；纽约"
+  },
+  {
+   "title": "Rent",
+   "author": "Jonathan Larson",
+   "kind": "音乐剧",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算（音乐剧，不是书）",
+   "first_draft": "不算（音乐剧，不是书）",
+   "note": "普利策戏剧奖 1996 · Goodreads 11,469"
+  },
+  {
+   "title": "Wit",
+   "author": "Margaret Edson",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "普利策戏剧奖 1999 · Goodreads 17,962；剧本；医院病房"
+  },
+  {
+   "title": "Proof",
+   "author": "David Auburn",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策戏剧奖 2001 · Goodreads 20,938；剧本；芝加哥（地点待核）"
+  },
+  {
+   "title": "Doubt",
+   "author": "John Patrick Shanley",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策戏剧奖 2005 · Goodreads 21,634；剧本；布朗克斯的教会学校（虚构）"
+  },
+  {
+   "title": "August: Osage County",
+   "author": "Tracy Letts",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策戏剧奖 2008 · Goodreads 19,919；剧本；俄克拉何马波哈斯卡"
+  },
+  {
+   "title": "Hamilton",
+   "author": "Lin-Manuel Miranda",
+   "kind": "音乐剧",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算（音乐剧，不是书）",
+   "first_draft": "不算（音乐剧，不是书）",
+   "note": "普利策戏剧奖 2016 · Goodreads 55,723"
+  },
+  {
+   "title": "Collected Stories of William Faulkner",
+   "author": "William Faulkner",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "美国国家图书奖小说 1951 · D 1438 · Goodreads 15,202；短篇集；多数在约克纳帕塔法县（地点待核）"
+  },
+  {
+   "title": "Goodbye, Columbus",
+   "author": "Philip Roth",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "goodbye-columbus",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "美国国家图书奖小说 1960 · Goodreads 22,560；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；纽瓦克、肖特希尔斯"
+  },
+  {
+   "title": "The Complete Stories",
+   "author": "Flannery O'Connor",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 2,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "oconnor-stories",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "美国国家图书奖小说 1972 · D 337 · Goodreads 41,716；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；短篇集；佐治亚；D 按 The Complete Stories of Flannery O'Connor"
+  },
+  {
+   "title": "Augustus",
+   "author": "John Williams",
+   "kind": "本国（写古罗马）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "美国国家图书奖小说 1973 · Goodreads 23,234"
+  },
+  {
+   "title": "Gravity's Rainbow",
+   "author": "Thomas Pynchon",
+   "kind": "本国（写欧洲）",
+   "points": {
+    "C": 2,
+    "D": 2,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "美国国家图书奖小说 1974 · D 245 · Goodreads 50,796"
+  },
+  {
+   "title": "Going After Cacciato",
+   "author": "Tim O'Brien",
+   "kind": "本国（写越南）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "美国国家图书奖小说 1979 · Goodreads 15,068"
+  },
+  {
+   "title": "The World According to Garp",
+   "author": "John Irving",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 2,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "美国国家图书奖小说 1980 · D 394 · Goodreads 243,734；新英格兰虚构的斯蒂林学院和维也纳（地点待核）"
+  },
+  {
+   "title": "So Long, See You Tomorrow",
+   "author": "William Maxwell",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "美国国家图书奖小说 1982 · D 522 · Goodreads 20,999；伊利诺伊林肯镇"
+  },
+  {
+   "title": "Cold Mountain",
+   "author": "Charles Frazier",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "cold-mountain",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "美国国家图书奖小说 1997 · D 1842 · Goodreads 253,389；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；北卡"
+  },
+  {
+   "title": "Charming Billy",
+   "author": "Alice McDermott",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖小说 1998 · Goodreads 12,500；皇后区和长岛"
+  },
+  {
+   "title": "Waiting",
+   "author": "Ha Jin",
+   "kind": "本国（写中国）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "美国国家图书奖小说 1999 · Goodreads 24,212"
+  },
+  {
+   "title": "The Corrections",
+   "author": "Jonathan Franzen",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 2,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "美国国家图书奖小说 2001 · D 231 · Goodreads 205,942；虚构的中西部城市圣裘德、纽约、费城（地点待核）"
+  },
+  {
+   "title": "Three Junes",
+   "author": "Julia Glass",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖小说 2002 · Goodreads 45,739；苏格兰、希腊、纽约（地点待核）"
+  },
+  {
+   "title": "The Echo Maker",
+   "author": "Richard Powers",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖小说 2006 · Goodreads 13,019；内布拉斯加卡尼和普拉特河"
+  },
+  {
+   "title": "Tree of Smoke",
+   "author": "Denis Johnson",
+   "kind": "本国（写越南、菲律宾）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "美国国家图书奖小说 2007 · Goodreads 16,439"
+  },
+  {
+   "title": "Let the Great World Spin",
+   "author": "Colum McCann",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "great-world-spin",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "美国国家图书奖小说 2009 · D 1922 · Goodreads 112,459；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；纽约"
+  },
+  {
+   "title": "Salvage the Bones",
+   "author": "Jesmyn Ward",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "美国国家图书奖小说 2011 · D 1342 · Goodreads 76,845；密西西比虚构的博伊斯索瓦日（原型德莱尔，地点待核）"
+  },
+  {
+   "title": "The Round House",
+   "author": "Louise Erdrich",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "round-house",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "美国国家图书奖小说 2012 · Goodreads 128,411；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；北达科他的保留地"
+  },
+  {
+   "title": "The Good Lord Bird",
+   "author": "James McBride",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖小说 2013 · Goodreads 40,013；堪萨斯和哈珀斯费里"
+  },
+  {
+   "title": "Redeployment",
+   "author": "Phil Klay",
+   "kind": "本国（写伊拉克）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "美国国家图书奖小说 2014 · Goodreads 25,406"
+  },
+  {
+   "title": "Fortune Smiles",
+   "author": "Adam Johnson",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖小说 2015 · Goodreads 11,311；短篇集（地点待核）"
+  },
+  {
+   "title": "Sing, Unburied, Sing",
+   "author": "Jesmyn Ward",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "sing-unburied",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "美国国家图书奖小说 2017 · D 1617 · Goodreads 153,193；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；密西西比和帕奇曼监狱"
+  },
+  {
+   "title": "The Friend",
+   "author": "Sigrid Nunez",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖小说 2018 · Goodreads 64,944；纽约"
+  },
+  {
+   "title": "Trust Exercise",
+   "author": "Susan Choi",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖小说 2019 · Goodreads 41,291；没有写名字的南方城市（地点待核）"
+  },
+  {
+   "title": "Interior Chinatown",
+   "author": "Charles Yu",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖小说 2020 · Goodreads 76,910；洛杉矶唐人街"
+  },
+  {
+   "title": "Hell of a Book",
+   "author": "Jason Mott",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖小说 2021 · Goodreads 29,675；全美签售之旅（地点待核）"
+  },
+  {
+   "title": "The Rabbit Hutch",
+   "author": "Tess Gunty",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖小说 2022 · Goodreads 40,604；印第安纳虚构的瓦卡谷（地点待核）"
+  },
+  {
+   "title": "Blackouts",
+   "author": "Justin Torres",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖小说 2023 · Goodreads 13,960；地点待核"
+  },
+  {
+   "title": "The True True Story of Raja the Gullible",
+   "author": "Rabih Alameddine",
+   "kind": "本国（写贝鲁特）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "美国国家图书奖小说 2025 · Goodreads 16,379"
+  },
+  {
+   "title": "The Rise and Fall of the Third Reich",
+   "author": "William L. Shirer",
+   "kind": "本国（写德国）",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "美国国家图书奖非虚构 1961 · Goodreads 154,590"
+  },
+  {
+   "title": "The Lives of a Cell",
+   "author": "Lewis Thomas",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "美国国家图书奖非虚构 1975 · Goodreads 10,522；科普随笔"
+  },
+  {
+   "title": "The Path Between the Seas",
+   "author": "David McCullough",
+   "kind": "本国（写巴拿马）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "美国国家图书奖非虚构 1978 · Goodreads 24,256"
+  },
+  {
+   "title": "The Snow Leopard",
+   "author": "Peter Matthiessen",
+   "kind": "本国（写尼泊尔）",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "美国国家图书奖非虚构 1979 · 美国国家图书奖非虚构 1980 · D 1184 · Goodreads 21,850"
+  },
+  {
+   "title": "Mornings on Horseback",
+   "author": "David McCullough",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖非虚构 1982 · Goodreads 36,505；传记；纽约和达科他（地点待核）"
+  },
+  {
+   "title": "The Right Stuff",
+   "author": "Tom Wolfe",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖非虚构 1980 · Goodreads 57,580；非虚构；爱德华兹空军基地、卡纳维拉尔角"
+  },
+  {
+   "title": "A Distant Mirror",
+   "author": "Barbara W. Tuchman",
+   "kind": "本国（写中世纪欧洲）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "美国国家图书奖非虚构 1980 · Goodreads 45,891"
+  },
+  {
+   "title": "The Gnostic Gospels",
+   "author": "Elaine Pagels",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "美国国家图书奖非虚构 1980 · Goodreads 20,980；宗教史"
+  },
+  {
+   "title": "A Severe Mercy",
+   "author": "Sheldon Vanauken",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖非虚构 1980 · Goodreads 24,810；回忆录；弗吉尼亚和牛津（地点待核）"
+  },
+  {
+   "title": "The Dancing Wu Li Masters",
+   "author": "Gary Zukav",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "美国国家图书奖非虚构 1980 · Goodreads 11,033；科普"
+  },
+  {
+   "title": "From Beirut to Jerusalem",
+   "author": "Thomas L. Friedman",
+   "kind": "本国（写中东）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "美国国家图书奖非虚构 1989 · Goodreads 13,429"
+  },
+  {
+   "title": "The House of Morgan",
+   "author": "Ron Chernow",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "美国国家图书奖非虚构 1990 · Goodreads 13,364；金融史"
+  },
+  {
+   "title": "American Sphinx",
+   "author": "Joseph J. Ellis",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖非虚构 1997 · Goodreads 29,415；杰斐逊传；蒙蒂塞洛（地点待核）"
+  },
+  {
+   "title": "In the Heart of the Sea",
+   "author": "Nathaniel Philbrick",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖非虚构 2000 · Goodreads 124,657；非虚构；楠塔基特和太平洋"
+  },
+  {
+   "title": "The Noonday Demon",
+   "author": "Andrew Solomon",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "美国国家图书奖非虚构 2001 · Goodreads 16,421"
+  },
+  {
+   "title": "The Year of Magical Thinking",
+   "author": "Joan Didion",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 2,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "美国国家图书奖非虚构 2005 · D 376 · Goodreads 328,539；回忆录；纽约"
+  },
+  {
+   "title": "Legacy of Ashes",
+   "author": "Tim Weiner",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "美国国家图书奖非虚构 2007 · Goodreads 16,436；中情局史"
+  },
+  {
+   "title": "Just Kids",
+   "author": "Patti Smith",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "just-kids",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "美国国家图书奖非虚构 2010 · Goodreads 390,765；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；回忆录；纽约切尔西酒店"
+  },
+  {
+   "title": "Behind the Beautiful Forevers",
+   "author": "Katherine Boo",
+   "kind": "本国（写孟买）",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "美国国家图书奖非虚构 2012 · D 1461 · Goodreads 119,962"
+  },
+  {
+   "title": "The Unwinding",
+   "author": "George Packer",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖非虚构 2013 · Goodreads 12,582；非虚构；坦帕、扬斯敦等"
+  },
+  {
+   "title": "Between the World and Me",
+   "author": "Ta-Nehisi Coates",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": "between-world-me",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "美国国家图书奖非虚构 2015 · D 1272 · Goodreads 379,015；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；散文；巴尔的摩、霍华德大学"
+  },
+  {
+   "title": "Stamped from the Beginning",
+   "author": "Ibram X. Kendi",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "美国国家图书奖非虚构 2016 · Goodreads 39,545；思想史"
+  },
+  {
+   "title": "The Yellow House",
+   "author": "Sarah M. Broom",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖非虚构 2019 · Goodreads 25,886；回忆录；新奥尔良东区"
+  },
+  {
+   "title": "One Day, Everyone Will Have Always Been Against This",
+   "author": "Omar El Akkad",
+   "kind": "本国（写加沙等）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "美国国家图书奖非虚构 2025 · Goodreads 86,638"
+  },
+  {
+   "title": "The Complete Poems 1927-1979",
+   "author": "Elizabeth Bishop",
+   "kind": "本国",
+   "points": {
+    "D": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "D 618 · Goodreads 13,174；诗集；新斯科舍、巴西、基韦斯特（地点待核）；D 按 Complete Poems"
+  },
+  {
+   "title": "New and Selected Poems",
+   "author": "Mary Oliver",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "oliver-poems",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "美国国家图书奖诗歌 1992 · Goodreads 15,101；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；诗集；普罗温斯敦"
+  },
+  {
+   "title": "The Great Gilly Hopkins",
+   "author": "Katherine Paterson",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖青少年文学 1979 · Goodreads 24,175；马里兰（地点待核）"
+  },
+  {
+   "title": "A Swiftly Tilting Planet",
+   "author": "Madeleine L'Engle",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "美国国家图书奖青少年文学 1980 · Goodreads 113,275；穿越时空的奇幻"
+  },
+  {
+   "title": "Ramona and Her Mother",
+   "author": "Beverly Cleary",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖青少年文学 1981 · Goodreads 28,326；波特兰克利基塔特街"
+  },
+  {
+   "title": "Miss Rumphius",
+   "author": "Barbara Cooney",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖青少年文学 1983 · Goodreads 28,955；图画书；缅因海边（地点待核）"
+  },
+  {
+   "title": "The House of the Scorpion",
+   "author": "Nancy Farmer",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "美国国家图书奖青少年文学 2002 · Goodreads 98,509；美墨边境虚构的鸦片国"
+  },
+  {
+   "title": "The Penderwicks",
+   "author": "Jeanne Birdsall",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖青少年文学 2005 · Goodreads 67,075；伯克希尔虚构的阿伦德尔庄园（地点待核）"
+  },
+  {
+   "title": "The Astonishing Life of Octavian Nothing",
+   "author": "M. T. Anderson",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖青少年文学 2006 · Goodreads 16,283；独立战争时的波士顿"
+  },
+  {
+   "title": "What I Saw and How I Lied",
+   "author": "Judy Blundell",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖青少年文学 2008 · Goodreads 15,359；佛罗里达棕榈滩"
+  },
+  {
+   "title": "Mockingbird",
+   "author": "Kathryn Erskine",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "",
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖青少年文学 2010 · Goodreads 36,206；弗吉尼亚（地点待核）"
+  },
+  {
+   "title": "Brown Girl Dreaming",
+   "author": "Jacqueline Woodson",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖青少年文学 2014 · Goodreads 95,519；诗体回忆录；南卡格林维尔和布鲁克林"
+  },
+  {
+   "title": "Challenger Deep",
+   "author": "Neal Shusterman",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "美国国家图书奖青少年文学 2015 · Goodreads 35,532"
+  },
+  {
+   "title": "Far from the Tree",
+   "author": "Robin Benway",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖青少年文学 2017 · Goodreads 50,799；加州（地点待核）"
+  },
+  {
+   "title": "The Poet X",
+   "author": "Elizabeth Acevedo",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖青少年文学 2018 · Goodreads 147,249；哈莱姆"
+  },
+  {
+   "title": "King and the Dragonflies",
+   "author": "Kacen Callender",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖青少年文学 2020 · Goodreads 10,349；路易斯安那的小镇（地点待核）"
+  },
+  {
+   "title": "Last Night at the Telegraph Club",
+   "author": "Malinda Lo",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖青少年文学 2021 · Goodreads 132,432；旧金山唐人街和北滩"
+  },
+  {
+   "title": "All My Rage",
+   "author": "Sabaa Tahir",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "美国国家图书奖青少年文学 2022 · Goodreads 69,353；加州莫哈韦的虚构小镇朱尼珀和拉合尔（地点待核）"
+  },
+  {
+   "title": "Call It Courage",
+   "author": "Armstrong Sperry",
+   "kind": "本国（写波利尼西亚）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "纽伯瑞奖 1941 · Goodreads 14,973"
+  },
+  {
+   "title": "Johnny Tremain",
+   "author": "Esther Forbes",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 1944 · Goodreads 52,953；独立战争前夕的波士顿"
+  },
+  {
+   "title": "Strawberry Girl",
+   "author": "Lois Lenski",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 1946 · Goodreads 14,251；佛罗里达奥基乔比湖一带"
+  },
+  {
+   "title": "The Twenty-One Balloons",
+   "author": "William Pène du Bois",
+   "kind": "本国（写喀拉喀托）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "纽伯瑞奖 1948 · Goodreads 26,491"
+  },
+  {
+   "title": "King of the Wind",
+   "author": "Marguerite Henry",
+   "kind": "本国（写摩洛哥、英国）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "纽伯瑞奖 1949 · Goodreads 28,087"
+  },
+  {
+   "title": "Amos Fortune, Free Man",
+   "author": "Elizabeth Yates",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 1951 · Goodreads 12,133；新罕布什尔贾弗里"
+  },
+  {
+   "title": "Ginger Pye",
+   "author": "Eleanor Estes",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 1952 · Goodreads 13,871；康涅狄格虚构的克兰伯里（地点待核）"
+  },
+  {
+   "title": "Carry On, Mr. Bowditch",
+   "author": "Jean Lee Latham",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 1956 · Goodreads 21,382；塞勒姆"
+  },
+  {
+   "title": "Miracles on Maple Hill",
+   "author": "Virginia Sorensen",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 1957 · Goodreads 12,165；宾州（地点待核）"
+  },
+  {
+   "title": "Rifles for Watie",
+   "author": "Harold Keith",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 1958 · Goodreads 11,182；南北战争时的堪萨斯和印第安领地"
+  },
+  {
+   "title": "The Witch of Blackbird Pond",
+   "author": "Elizabeth George Speare",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "blackbird-pond",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "纽伯瑞奖 1959 · Goodreads 163,784；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；康涅狄格韦瑟斯菲尔德"
+  },
+  {
+   "title": "Island of the Blue Dolphins",
+   "author": "Scott O'Dell",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 1961 · Goodreads 356,571；加州圣尼古拉斯岛"
+  },
+  {
+   "title": "A Wrinkle in Time",
+   "author": "Madeleine L'Engle",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 2,
+    "E": 3
+   },
+   "score": 7,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "纽伯瑞奖 1963 · D 303 · Goodreads 1,321,059；奇幻"
+  },
+  {
+   "title": "Sounder",
+   "author": "William H. Armstrong",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "纽伯瑞奖 1970 · Goodreads 31,874；没有写明的南方乡下"
+  },
+  {
+   "title": "The Summer of the Swans",
+   "author": "Betsy Byars",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 1971 · Goodreads 11,127；西弗吉尼亚（地点待核）"
+  },
+  {
+   "title": "Mrs. Frisby and the Rats of NIMH",
+   "author": "Robert C. O'Brien",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "纽伯瑞奖 1972 · Goodreads 188,510"
+  },
+  {
+   "title": "Julie of the Wolves",
+   "author": "Jean Craighead George",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 1973 · Goodreads 62,182；阿拉斯加北坡"
+  },
+  {
+   "title": "The Slave Dancer",
+   "author": "Paula Fox",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 1974 · Goodreads 10,663；新奥尔良和奴隶船（地点待核）"
+  },
+  {
+   "title": "Roll of Thunder, Hear My Cry",
+   "author": "Mildred D. Taylor",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "纽伯瑞奖 1977 · D 1274 · Goodreads 133,259；密西西比（地点待核）"
+  },
+  {
+   "title": "Bridge to Terabithia",
+   "author": "Katherine Paterson",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "terabithia",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "纽伯瑞奖 1978 · Goodreads 607,442；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；弗吉尼亚乡下"
+  },
+  {
+   "title": "Jacob Have I Loved",
+   "author": "Katherine Paterson",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 1981 · Goodreads 36,660；切萨皮克湾虚构的拉斯岛（原型史密斯岛，地点待核）"
+  },
+  {
+   "title": "Dicey's Song",
+   "author": "Cynthia Voigt",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 1983 · Goodreads 19,533；马里兰东岸（地点待核）"
+  },
+  {
+   "title": "Dear Mr. Henshaw",
+   "author": "Beverly Cleary",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 1984 · Goodreads 42,514；加州（地点待核）"
+  },
+  {
+   "title": "Sarah, Plain and Tall",
+   "author": "Patricia MacLachlan",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 1986 · Goodreads 92,773；大草原（地点待核）"
+  },
+  {
+   "title": "The Whipping Boy",
+   "author": "Sid Fleischman",
+   "kind": "本国（写虚构王国）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "纽伯瑞奖 1987 · Goodreads 29,067"
+  },
+  {
+   "title": "Lincoln: A Photobiography",
+   "author": "Russell Freedman",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 1988 · Goodreads 11,089；传记；斯普林菲尔德等（地点待核）"
+  },
+  {
+   "title": "Number the Stars",
+   "author": "Lois Lowry",
+   "kind": "本国（写丹麦）",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "纽伯瑞奖 1990 · Goodreads 641,323"
+  },
+  {
+   "title": "Maniac Magee",
+   "author": "Jerry Spinelli",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 1991 · Goodreads 129,852；宾州虚构的两磨镇（原型诺里斯敦，地点待核）"
+  },
+  {
+   "title": "Shiloh",
+   "author": "Phyllis Reynolds Naylor",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "shiloh",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "纽伯瑞奖 1992 · Goodreads 91,996；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；西弗吉尼亚弗兰德利"
+  },
+  {
+   "title": "Missing May",
+   "author": "Cynthia Rylant",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 1993 · Goodreads 14,098；西弗吉尼亚（地点待核）"
+  },
+  {
+   "title": "Walk Two Moons",
+   "author": "Sharon Creech",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "walk-two-moons",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "纽伯瑞奖 1995 · Goodreads 176,281；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；从俄亥俄到爱达荷的公路旅行"
+  },
+  {
+   "title": "The Midwife's Apprentice",
+   "author": "Karen Cushman",
+   "kind": "本国（写中世纪英国）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "纽伯瑞奖 1996 · Goodreads 43,939"
+  },
+  {
+   "title": "The View from Saturday",
+   "author": "E. L. Konigsburg",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "纽伯瑞奖 1997 · Goodreads 47,044；纽约州虚构的小镇"
+  },
+  {
+   "title": "Out of the Dust",
+   "author": "Karen Hesse",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "out-of-dust",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "纽伯瑞奖 1998 · Goodreads 81,163；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；俄克拉何马狭长地带"
+  },
+  {
+   "title": "Bud, Not Buddy",
+   "author": "Christopher Paul Curtis",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "bud-not-buddy",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "纽伯瑞奖 2000 · Goodreads 117,527；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；弗林特和大急流城"
+  },
+  {
+   "title": "A Year Down Yonder",
+   "author": "Richard Peck",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 2001 · Goodreads 31,401；伊利诺伊小镇（地点待核）"
+  },
+  {
+   "title": "A Single Shard",
+   "author": "Linda Sue Park",
+   "kind": "本国（写朝鲜半岛）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "纽伯瑞奖 2002 · Goodreads 43,829"
+  },
+  {
+   "title": "Crispin: The Cross of Lead",
+   "author": "Avi",
+   "kind": "本国（写中世纪英国）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "纽伯瑞奖 2003 · Goodreads 29,076"
+  },
+  {
+   "title": "The Tale of Despereaux",
+   "author": "Kate DiCamillo",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "纽伯瑞奖 2004 · Goodreads 220,556"
+  },
+  {
+   "title": "Kira-Kira",
+   "author": "Cynthia Kadohata",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 2005 · Goodreads 28,629；爱荷华和佐治亚"
+  },
+  {
+   "title": "The Higher Power of Lucky",
+   "author": "Susan Patron",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "纽伯瑞奖 2007 · Goodreads 14,235；加州虚构的哈德潘"
+  },
+  {
+   "title": "The Graveyard Book",
+   "author": "Neil Gaiman",
+   "kind": "外国（写英国）",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "纽伯瑞奖 2009 · Goodreads 573,783"
+  },
+  {
+   "title": "When You Reach Me",
+   "author": "Rebecca Stead",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 2010 · Goodreads 119,322；纽约上西区"
+  },
+  {
+   "title": "Moon Over Manifest",
+   "author": "Clare Vanderpool",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 2011 · Goodreads 37,103；堪萨斯虚构的曼尼费斯特（原型弗兰特纳克，地点待核）"
+  },
+  {
+   "title": "Dead End in Norvelt",
+   "author": "Jack Gantos",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 2012 · Goodreads 22,611；宾州诺维尔特"
+  },
+  {
+   "title": "The One and Only Ivan",
+   "author": "Katherine Applegate",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 2013 · Goodreads 219,412；商场里的大猩猩（原型塔科马 B&I 商场，地点待核）"
+  },
+  {
+   "title": "Flora & Ulysses",
+   "author": "Kate DiCamillo",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "纽伯瑞奖 2014 · Goodreads 54,525"
+  },
+  {
+   "title": "The Crossover",
+   "author": "Kwame Alexander",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "纽伯瑞奖 2015 · Goodreads 70,657"
+  },
+  {
+   "title": "Last Stop on Market Street",
+   "author": "Matt de la Peña",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "纽伯瑞奖 2016 · Goodreads 19,156；图画书，城市没有写明"
+  },
+  {
+   "title": "The Girl Who Drank the Moon",
+   "author": "Kelly Barnhill",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "纽伯瑞奖 2017 · Goodreads 121,308"
+  },
+  {
+   "title": "Hello, Universe",
+   "author": "Erin Entrada Kelly",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "纽伯瑞奖 2018 · Goodreads 26,485"
+  },
+  {
+   "title": "New Kid",
+   "author": "Jerry Craft",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "纽伯瑞奖 2020 · Goodreads 63,232；图像小说；纽约华盛顿高地和虚构的私校"
+  },
+  {
+   "title": "When You Trap a Tiger",
+   "author": "Tae Keller",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "纽伯瑞奖 2021 · Goodreads 21,310"
+  },
+  {
+   "title": "The Last Cuentista",
+   "author": "Donna Barba Higuera",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "纽伯瑞奖 2022 · Goodreads 30,767"
+  },
+  {
+   "title": "The Eyes and the Impossible",
+   "author": "Dave Eggers",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "纽伯瑞奖 2024 · Goodreads 16,908"
+  },
+  {
+   "title": "Collected Poems",
+   "author": "Robert Frost",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策诗歌奖 1931 · Goodreads 49,879；诗集（1930）；新英格兰（地点待核）"
+  },
+  {
+   "title": "The Collected Poems of Wallace Stevens",
+   "author": "Wallace Stevens",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 2,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "美国国家图书奖诗歌 1955 · D 447 · Goodreads 11,731；诗集（地点待核）；D 按 Collected Poems"
+  },
+  {
+   "title": "The Collected Poems",
+   "author": "Sylvia Plath",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策诗歌奖 1982 · Goodreads 52,240；诗集；多写英国德文郡，少数写波士顿一带（地点待核）"
+  },
+  {
+   "title": "The Wild Iris",
+   "author": "Louise Glück",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1,
+    "N": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": "wild-iris",
+   "decision": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "first_draft": "用户定不收：不补故事地点，照旧只挂在作家故居上（11-28 用户定：只给进 A 名单的故居书补）",
+   "note": "普利策诗歌奖 1993 · Goodreads 17,055 · 诺贝尔奖 2020（作者）；目前只挂在作家故居上；够格的话，建数据时要补故事地点和摘句；诗集；佛蒙特普兰菲尔德的花园"
+  },
+  {
+   "title": "Life on Mars",
+   "author": "Tracy K. Smith",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "普利策诗歌奖 2012 · Goodreads 11,186；诗集"
+  },
+  {
+   "title": "The Tradition",
+   "author": "Jericho Brown",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "普利策诗歌奖 2020 · Goodreads 10,794；诗集"
+  },
+  {
+   "title": "The Guns of August",
+   "author": "Barbara W. Tuchman",
+   "kind": "本国（写一战欧洲）",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策一般非虚构奖 1963 · D 1557 · Goodreads 88,482"
+  },
+  {
+   "title": "The Denial of Death",
+   "author": "Ernest Becker",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "普利策一般非虚构奖 1974 · Goodreads 17,312；心理学"
+  },
+  {
+   "title": "Pilgrim at Tinker Creek",
+   "author": "Annie Dillard",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "普利策一般非虚构奖 1975 · D 1523 · Goodreads 31,409；自然散文；弗吉尼亚罗阿诺克的廷克溪"
+  },
+  {
+   "title": "The Dragons of Eden",
+   "author": "Carl Sagan",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "普利策一般非虚构奖 1978 · Goodreads 21,944；科普"
+  },
+  {
+   "title": "Gödel, Escher, Bach",
+   "author": "Douglas R. Hofstadter",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "普利策一般非虚构奖 1980 · 美国国家图书奖非虚构 1980 · D 1363 · Goodreads 54,407；科普"
+  },
+  {
+   "title": "The Making of the Atomic Bomb",
+   "author": "Richard Rhodes",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "普利策一般非虚构奖 1988 · 美国国家图书奖非虚构 1987 · D 1711 · Goodreads 25,394；科学史，写多国"
+  },
+  {
+   "title": "A Bright Shining Lie",
+   "author": "Neil Sheehan",
+   "kind": "本国（写越南）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策一般非虚构奖 1989 · 美国国家图书奖非虚构 1988 · Goodreads 12,838"
+  },
+  {
+   "title": "The Prize",
+   "author": "Daniel Yergin",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "普利策一般非虚构奖 1992 · Goodreads 13,483；石油史，写多国"
+  },
+  {
+   "title": "The Beak of the Finch",
+   "author": "Jonathan Weiner",
+   "kind": "本国（写加拉帕戈斯）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策一般非虚构奖 1995 · Goodreads 10,213"
+  },
+  {
+   "title": "Guns, Germs, and Steel",
+   "author": "Jared Diamond",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "普利策一般非虚构奖 1998 · D 1646 · Goodreads 477,097；通史"
+  },
+  {
+   "title": "A Problem from Hell",
+   "author": "Samantha Power",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "普利策一般非虚构奖 2003 · Goodreads 11,189；政论"
+  },
+  {
+   "title": "Gulag: A History",
+   "author": "Anne Applebaum",
+   "kind": "本国（写苏联）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "Goodreads 14,550"
+  },
+  {
+   "title": "Ghost Wars",
+   "author": "Steve Coll",
+   "kind": "本国（写阿富汗）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策一般非虚构奖 2005 · Goodreads 19,919"
+  },
+  {
+   "title": "The Looming Tower",
+   "author": "Lawrence Wright",
+   "kind": "本国（主体写中东）",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策一般非虚构奖 2007 · D 1850 · Goodreads 40,280"
+  },
+  {
+   "title": "The Emperor of All Maladies",
+   "author": "Siddhartha Mukherjee",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "普利策一般非虚构奖 2011 · D 1939 · Goodreads 119,602；医学史"
+  },
+  {
+   "title": "The Swerve",
+   "author": "Stephen Greenblatt",
+   "kind": "本国（写意大利文艺复兴）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策一般非虚构奖 2012 · 美国国家图书奖非虚构 2011 · Goodreads 36,375"
+  },
+  {
+   "title": "Devil in the Grove",
+   "author": "Gilbert King",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策一般非虚构奖 2013 · Goodreads 16,876；非虚构；佛罗里达格罗夫兰"
+  },
+  {
+   "title": "The Sixth Extinction",
+   "author": "Elizabeth Kolbert",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "普利策一般非虚构奖 2015 · Goodreads 83,231；科普，写多国"
+  },
+  {
+   "title": "Black Flags",
+   "author": "Joby Warrick",
+   "kind": "本国（写中东）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策一般非虚构奖 2016 · Goodreads 16,877"
+  },
+  {
+   "title": "Evicted",
+   "author": "Matthew Desmond",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "普利策一般非虚构奖 2017 · D 1378 · Goodreads 119,478；非虚构；密尔沃基"
+  },
+  {
+   "title": "Invisible Child",
+   "author": "Andrea Elliott",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策一般非虚构奖 2022 · Goodreads 20,575；非虚构；布鲁克林格林堡"
+  },
+  {
+   "title": "A Day in the Life of Abed Salama",
+   "author": "Nathan Thrall",
+   "kind": "本国（写巴勒斯坦）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策一般非虚构奖 2024 · Goodreads 14,617"
+  },
+  {
+   "title": "There Is No Place for Us",
+   "author": "Brian Goldstone",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策一般非虚构奖 2026 · Goodreads 12,019；非虚构；亚特兰大"
+  },
+  {
+   "title": "Profiles in Courage",
+   "author": "John F. Kennedy",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点",
+   "first_draft": "没有真实地点",
+   "note": "普利策传记奖 1957 · Goodreads 15,272；人物随笔集"
+  },
+  {
+   "title": "The Power Broker",
+   "author": "Robert A. Caro",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "普利策传记奖 1975 · D 1865 · Goodreads 32,614；传记；纽约"
+  },
+  {
+   "title": "The Rise of Theodore Roosevelt",
+   "author": "Edmund Morris",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策传记奖 1980 · Goodreads 63,559；传记；纽约、达科他（地点待核）"
+  },
+  {
+   "title": "Peter the Great",
+   "author": "Robert K. Massie",
+   "kind": "本国（写俄国）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策传记奖 1981 · Goodreads 23,542"
+  },
+  {
+   "title": "Truman",
+   "author": "David McCullough",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策传记奖 1993 · Goodreads 93,529；传记；密苏里独立城（地点待核）"
+  },
+  {
+   "title": "Angela's Ashes",
+   "author": "Frank McCourt",
+   "kind": "本国（写爱尔兰利默里克）",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 2
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策传记奖 1997 · D 1608 · Goodreads 672,957"
+  },
+  {
+   "title": "Personal History",
+   "author": "Katharine Graham",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策传记奖 1998 · Goodreads 25,329；回忆录；华盛顿特区（地点待核）"
+  },
+  {
+   "title": "John Adams",
+   "author": "David McCullough",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策传记奖 2002 · Goodreads 387,884；传记；昆西（地点待核）"
+  },
+  {
+   "title": "Master of the Senate",
+   "author": "Robert A. Caro",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策传记奖 2003 · 美国国家图书奖非虚构 2002 · Goodreads 24,998；传记；华盛顿特区（地点待核）"
+  },
+  {
+   "title": "American Prometheus",
+   "author": "Kai Bird",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策传记奖 2006 · Goodreads 64,149；传记；洛斯阿拉莫斯（地点待核）"
+  },
+  {
+   "title": "American Lion",
+   "author": "Jon Meacham",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策传记奖 2009 · Goodreads 58,532；传记；白宫（地点待核）"
+  },
+  {
+   "title": "Washington: A Life",
+   "author": "Ron Chernow",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策传记奖 2011 · Goodreads 88,287；传记；弗农山庄（地点待核）"
+  },
+  {
+   "title": "The Black Count",
+   "author": "Tom Reiss",
+   "kind": "本国（写法国）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策传记奖 2013 · Goodreads 22,927"
+  },
+  {
+   "title": "Barbarian Days",
+   "author": "William Finnegan",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "普利策传记奖 2016 · D 1967 · Goodreads 43,787；冲浪回忆录；夏威夷、旧金山和世界各地（地点待核）"
+  },
+  {
+   "title": "The Return",
+   "author": "Hisham Matar",
+   "kind": "外国（写利比亚）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算美国",
+   "first_draft": "不算美国",
+   "note": "普利策传记奖 2017 · Goodreads 17,306"
+  },
+  {
+   "title": "Prairie Fires",
+   "author": "Caroline Fraser",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策传记奖 2018 · Goodreads 23,286；劳拉·英格尔斯·怀德传（地点待核）"
+  },
+  {
+   "title": "King: A Life",
+   "author": "Jonathan Eig",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策传记奖 2024 · Goodreads 14,348；马丁·路德·金传；亚特兰大、蒙哥马利（地点待核）"
+  },
+  {
+   "title": "Master Slave Husband Wife",
+   "author": "Ilyon Woo",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "first_draft": "用户定不收：新书只收三项以上证据的（11-28 用户定）",
+   "note": "普利策传记奖 2024 · Goodreads 20,126；非虚构；从佐治亚梅肯逃到费城"
+  },
+  {
+   "title": "O Pioneers!",
+   "author": "Willa Cather",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "o-pioneers",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Flipped",
+   "author": "Wendelin Van Draanen",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "us-flipped",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Evangeline",
+   "author": "Henry Wadsworth Longfellow",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "evangeline",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "The House of the Seven Gables",
+   "author": "Nathaniel Hawthorne",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "seven-gables",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Bartleby, the Scrivener",
+   "author": "Herman Melville",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "bartleby",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Tales",
+   "author": "Edgar Allan Poe",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "poe-tales",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Washington Square",
+   "author": "Henry James",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "washington-square",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "The Bostonians",
+   "author": "Henry James",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "bostonians",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "The Awakening",
+   "author": "Kate Chopin",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "awakening",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "The Last of the Mohicans",
+   "author": "James Fenimore Cooper",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "last-of-mohicans",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Martin Eden",
+   "author": "Jack London",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "martin-eden",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "The Gift of the Magi",
+   "author": "O. Henry",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "gift-of-magi",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "My First Summer in the Sierra",
+   "author": "John Muir",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "my-first-summer",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "North of Boston",
+   "author": "Robert Frost",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "north-of-boston",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "The Beautiful and Damned",
+   "author": "F. Scott Fitzgerald",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "beautiful-and-damned",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "The Old Man and the Sea",
+   "author": "Ernest Hemingway",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "old-man-sea",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "On the Banks of Plum Creek",
+   "author": "Laura Ingalls Wilder",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "plum-creek",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Black Boy",
+   "author": "Richard Wright",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "black-boy",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "The Call of Cthulhu",
+   "author": "H. P. Lovecraft",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "call-of-cthulhu",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Wise Blood",
+   "author": "Flannery O'Connor",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "wise-blood",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Slaughterhouse-Five",
+   "author": "Kurt Vonnegut",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "slaughterhouse",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "The Bluest Eye",
+   "author": "Toni Morrison",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "bluest-eye",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "A Sand County Almanac",
+   "author": "Aldo Leopold",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "sand-county",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Love Medicine",
+   "author": "Louise Erdrich",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "love-medicine",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "The Road",
+   "author": "Cormac McCarthy",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "the-road",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "The Secret History",
+   "author": "Donna Tartt",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "secret-history",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Where the Crawdads Sing",
+   "author": "Delia Owens",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "crawdads",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Martin Chuzzlewit",
+   "author": "Charles Dickens",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "martin-chuzzlewit",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "American Gods",
+   "author": "Neil Gaiman",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "american-gods",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Stoner",
+   "author": "John Williams",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "stoner",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "No Country for Old Men",
+   "author": "Cormac McCarthy",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "no-country",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Little Fires Everywhere",
+   "author": "Celeste Ng",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "little-fires",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "The Bean Trees",
+   "author": "Barbara Kingsolver",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "bean-trees",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "The Country of the Pointed Firs",
+   "author": "Sarah Orne Jewett",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "country-pointed-firs",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Incidents in the Life of a Slave Girl",
+   "author": "Harriet Jacobs",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "incidents-slave-girl",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "The Worst Hard Time",
+   "author": "Timothy Egan",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "worst-hard-time",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "The Glass Castle",
+   "author": "Jeannette Walls",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "glass-castle",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "The Boys in the Boat",
+   "author": "Daniel James Brown",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "boys-in-boat",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "The Hate U Give",
+   "author": "Angie Thomas",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "hate-u-give",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Aristotle and Dante Discover the Secrets of the Universe",
+   "author": "Benjamin Alire Sáenz",
+   "kind": "作家故居",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "aristotle-dante",
+   "decision": "作家故居、纪念地标注的代表作，不按选书规则评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Out of Mind",
+   "author": "J. Bernlef",
+   "kind": "他国书目",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "hersenschimmen",
+   "decision": "属于 nl 的书，挂在这里，不在此评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "White Shroud",
+   "author": "Antanas Škėma",
+   "kind": "他国书目",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "balta-drobule",
+   "decision": "属于 lt 的书，挂在这里，不在此评",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Journey to the End of the Night",
+   "author": "Louis-Ferdinand Céline",
+   "kind": "他国书目",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "fr-journey-end-of-night",
+   "decision": "属于 fr 的书，挂在这里，不在此评",
+   "first_draft": "",
+   "note": ""
+  }
+ ]
+}
