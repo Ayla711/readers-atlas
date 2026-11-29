@@ -1877,3 +1877,5 @@
 | Occidental College, Eagle Rock, Los Angeles | The Port of Authority | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Occidental_Thorne_Hall.jpg) |
 | Butte, Montana | terkel110 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Uptown_Butte_(9743766152).jpg) |
 | Sandpoint, Idaho | WaterArchives.org | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:-IDAHO-C-0049-_Lake_Pend_Oreille_-_Sandpoint_(50525460518).jpg) |
+| Wounded Knee Massacre site, South Dakota | SharonPapierdreams | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Wounded_Knee_National_Historic_Landmark_Oglala_Lakota_Co_SD_looking_northwest,_entrance_to_Catholic_Cemetery_with_Wounded_Knee_Monument_at_center.jpg) |
+| Tinker Creek at Hollins, Roanoke County, Virginia | Rmj12345 | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File:HollinsCampus.jpg) |
