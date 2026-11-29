@@ -1,0 +1,6 @@
+{
+ "us-franklin-court": {"lat": 39.949661, "lon": -75.14659, "st": "Wikidata Q15961550 (Franklin Court) P625; the en.wikipedia article gives no coordinate", "su": "https://www.wikidata.org/wiki/Q15961550"},
+ "us-reading-pa": {"lat": 40.34166667, "lon": -75.92638889, "st": "en.wikipedia \"Reading, Pennsylvania\" coordinates", "su": "https://en.wikipedia.org/wiki/Reading,_Pennsylvania"},
+ "us-norristown": {"lat": 40.12, "lon": -75.34166667, "st": "en.wikipedia \"Norristown, Pennsylvania\" coordinates", "su": "https://en.wikipedia.org/wiki/Norristown,_Pennsylvania"},
+ "us-little-round-top": {"lat": 39.792, "lon": -77.2363, "st": "en.wikipedia \"Little Round Top\" coordinates", "su": "https://en.wikipedia.org/wiki/Little_Round_Top"}
+}
