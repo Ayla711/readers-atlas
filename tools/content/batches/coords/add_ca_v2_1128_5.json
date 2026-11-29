@@ -1,0 +1,10 @@
+{
+ "ca-calgary": {"lat": 51.0475, "lon": -114.0625, "st": "en.wikipedia \"Calgary\" coordinates", "su": "https://en.wikipedia.org/wiki/Calgary"},
+ "ca-whaletown": {"lat": 50.1, "lon": -125.033, "st": "en.wikipedia \"Whaletown\" coordinates", "su": "https://en.wikipedia.org/wiki/Whaletown"},
+ "ca-kitamaat": {"lat": 53.98056, "lon": -128.64722, "st": "en.wikipedia \"Kitamaat Village\" coordinates", "su": "https://en.wikipedia.org/wiki/Kitamaat_Village"},
+ "ca-slocan": {"lat": 49.76278, "lon": -117.4625, "st": "en.wikipedia \"Slocan, British Columbia\" coordinates", "su": "https://en.wikipedia.org/wiki/Slocan,_British_Columbia"},
+ "ca-vancouver-chinatown": {"lat": 49.28, "lon": -123.09944, "st": "en.wikipedia \"Chinatown, Vancouver\" coordinates", "su": "https://en.wikipedia.org/wiki/Chinatown,_Vancouver"},
+ "ca-frank-slide": {"lat": 49.59111, "lon": -114.39528, "st": "en.wikipedia \"Frank Slide\" coordinates", "su": "https://en.wikipedia.org/wiki/Frank_Slide"},
+ "ca-neepawa": {"lat": 50.22889, "lon": -99.46556, "st": "en.wikipedia \"Neepawa\" coordinates", "su": "https://en.wikipedia.org/wiki/Neepawa"},
+ "ca-frog-lake": {"lat": 53.831186, "lon": -110.358696, "st": "en.wikipedia \"Frog Lake Massacre\" coordinates", "su": "https://en.wikipedia.org/wiki/Frog_Lake_Massacre"}
+}

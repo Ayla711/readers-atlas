@@ -1833,3 +1833,11 @@
 | Parliament Hill, Ottawa | DXR | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Centre_Block,_Ottawa,_Southeast_view_20170422_1.jpg) |
 | Sainte-Marie among the Hurons | Pjposullivan | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Sainte-Marie_among_the_Hurons_native_section.JPG) |
 | Essex County, Ontario | Andrea_44 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:The_sky_over_Essex_County_today_(3629337607).jpg) |
+| Calgary | Tony Hisgett | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Calgary_(222078725).jpg) |
+| Whaletown, Cortes Island | Stephen Hui | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Cortes_Island_sunrise.jpg) |
+| Kitamaat Village | Sam Beebe/Ecotrust | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Kitamaat_Village_-_panoramio.jpg) |
+| Slocan, British Columbia | LBM1948 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Slocan_Lake_1996_02.jpg) |
+| Chinatown, Vancouver | Shane Smith | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:View_up_West_Pender_Street,_including_the_Entrance_to_Chinatown_and_the_Sun_Tower._-_panoramio.jpg) |
+| Frank Slide, Crowsnest Pass | Marek Ślusarczyk (Tupungato) | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) | [Commons](https://commons.wikimedia.org/wiki/File:Frank_Slide,_Canada.jpg) |
+| Neepawa, Manitoba | JTbuer at English Wikipedia | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File:Hamilton_Street_%26_Museum,_Neepawa,_Manitoba.jpg) |
+| Frog Lake Massacre site | Grapher78 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Frog_Lake_National_Historic_Site.JPG) |
