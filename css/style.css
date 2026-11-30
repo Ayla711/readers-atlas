@@ -179,6 +179,16 @@ button { cursor: pointer; }
   paint-order: stroke; stroke: var(--map-halo); stroke-width: 3px; stroke-linejoin: round;
   pointer-events: none; text-anchor: middle;
 }
+/* country level (js/app.js, levels of detail): each open country's name with its counts under it; the outline fades
+   into the regions around the region level */
+.country-label {
+  font-family: var(--font-display); font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+  fill: var(--map-label);
+  paint-order: stroke; stroke: var(--map-halo); stroke-width: 3px; stroke-linejoin: round;
+  pointer-events: none; text-anchor: middle;
+}
+.country-label .cl-counts { font-size: 0.86em; font-weight: 500; font-style: italic; letter-spacing: 0.04em; text-transform: none; fill-opacity: 0.85; }
+body.lang-zh .country-label .cl-counts { font-style: normal; }
 .marker { cursor: pointer; }
 .marker .m-hit { fill: transparent; }
 .marker .m-shape { vector-effect: non-scaling-stroke; stroke-width: 1.6; }

@@ -148,10 +148,11 @@
   const root = el("g", { id: "viewport" });
   const gWorld = el("g", { class: "world" });
   const gUK = el("g", { class: "uk country-regions" }); // the regions of every mounted country (class "uk" kept for the stylesheet)
+  const gCountryLabels = el("g", { class: "country-labels", "aria-hidden": "true" }); // country level: a name and its counts on each open country
   const gUnitLabels = el("g", { class: "unit-labels", "aria-hidden": "true" });
   const gLabels = el("g", { class: "labels" });
   const gMarkers = el("g", { class: "markers" });
-  root.append(gWorld, gUK, gUnitLabels, gLabels, gMarkers);
+  root.append(gWorld, gUK, gCountryLabels, gUnitLabels, gLabels, gMarkers);
   // the vintage street basemap underneath (js/basemap.js); purely visual
   const basemap = window.RA_BASEMAP || null;
   if (basemap) basemap.init(document.getElementById("basemap"), false);
@@ -253,7 +254,7 @@
   // is resized, the panel opens or closes, or the title or language changes, so they are measured then and not
   // on every zoom step (each measurement made the browser restyle the whole map first).
   let chromeCache = null;
-  const dropChrome = () => { chromeCache = null; };
+  const dropChrome = () => { chromeCache = null; coverCache = null; };
   window.addEventListener("resize", dropChrome);
   function chromeBoxes() {
     if (!chromeCache) chromeCache = measureChrome();
@@ -342,6 +343,181 @@
   // China's land border as China sees it (tools/cn_admin1.py), shown once the street basemap replaces our outlines,
   // in place of the basemap's own national borders there (js/basemap.js OWN_AREAS)
   for (const o of window.RA_WORLD_OWN || []) el("path", { class: "land-border", d: o.land_border.map((l) => ringPath(l, false)).join("") }, gWorld);
+  // ---------- levels of detail ----------
+  // The map has three levels, by the map's own zoom (z = log2 of the world's width in 512 px tiles), the same for every
+  // country, so that neighbours never show different depths side by side:
+  //   1 country level, z < REGIONS_FROM: every country is one shape (its world outline) with its name and its counts;
+  //   2 region level, from REGIONS_FROM: first-level regions, their names, the places;
+  //   3 detail, from 6.6: counties and the street basemap (applyView, is-detail).
+  // A country changes level in one step (setLod), so the map never rests half-way between two.
+  // The one exception is a country that fills the window before REGIONS_FROM (Russia, Canada, the United States,
+  // China, Brazil, Australia…): once the reader has opened it, it shows its regions from a little before the zoom at
+  // which it fits the window. A country's regions are only drawn (drawCountry) the first time they are needed.
+  const REGIONS_FROM = 4.5, PREDRAW = 1.2, LOD_SLACK = 0.1;
+  const drawn = new Set(); // country codes whose regions are in the document
+  const washColours = new Map(); // wash variable -> its colour, read from the stylesheet once
+  const countryGroups = new Map(); // country code -> the <g> holding its regions
+  const lod = new Map(); // country code -> 0: one shape (its outline), 1: its regions
+  // The change is a plain swap. (A fade was tried, 11-30: any animation inside the map repaints the whole map on every
+  // frame, which made the moment forty countries change level the slowest of the zoom.)
+  function setLod(cfg, o) {
+    if (lod.get(cfg.code) === o) return;
+    lod.set(cfg.code, o);
+    const g = countryGroups.get(cfg.code), outline = worldNodes.get(cfg.iso);
+    if (g) g.style.display = o ? "" : "none";
+    if (outline) outline.style.display = o && g ? "none" : "";
+  }
+  function inView(b, margin) {
+    const [w, hgt] = size(), [x0, y0] = project(b[0], b[3]), [x1, y1] = project(b[2], b[1]), M = margin || 40;
+    return view.x + view.k * x1 > -M && view.x + view.k * x0 < w + M && view.y + view.k * y1 > -M && view.y + view.k * y0 < hgt + M;
+  }
+  function ensureDrawn(code) {
+    const m = mounted.get(code);
+    if (m && !drawn.has(code)) drawCountry(m.cfg, m.geo);
+  }
+  // Regions that should be on screen but are not drawn yet come in a country a frame, nearest the middle first, so a
+  // zoom into Europe never stops to draw forty countries at once; countries about to be needed are drawn while the
+  // browser is idle.
+  let drawQueue = [], drawRaf = null, predrawJob = null;
+  function byCentre(list) {
+    const [w, hgt] = size(), cx = (w / 2 - view.x) / view.k, cy = (hgt / 2 - view.y) / view.k;
+    const d = (c) => { const [x0, y0] = project(c.bounds[0], c.bounds[3]), [x1, y1] = project(c.bounds[2], c.bounds[1]); return Math.hypot((x0 + x1) / 2 - cx, (y0 + y1) / 2 - cy); };
+    return list.sort((a, b) => d(a) - d(b));
+  }
+  function queueDraws(list) {
+    drawQueue = byCentre(list);
+    if (!drawRaf && drawQueue.length) drawRaf = requestAnimationFrame(drawStep);
+  }
+  let lastFull = 0;
+  function drawStep() {
+    drawRaf = null;
+    const t0 = performance.now(), z = Math.log2((view.k * W) / 512), entered = state.world ? null : cur().code;
+    let n = 0;
+    while (drawQueue.length && (n === 0 || performance.now() - t0 < 8)) {
+      const cfg = drawQueue.shift();
+      if (drawn.has(cfg.code) || !mounted.has(cfg.code)) continue;
+      ensureDrawn(cfg.code); prepareNames(cfg.code); n++;
+      setLod(cfg, wantLod(cfg, z, entered)); // the regions show at once; their markers and names follow with the next full update
+    }
+    cullRegions();
+    // markers and names are placed for the whole view (applyView): once the last country is in, and a few times a
+    // second on the way, not after every country
+    if (!drawQueue.length || t0 - lastFull > 250) { lastFull = t0; applyView(); }
+    else drawRaf = requestAnimationFrame(drawStep);
+  }
+  const relZoom = (cfg, z) => z + Math.log2((cfg.bounds[2] - cfg.bounds[0]) / UK_WIDTH); // country-relative zoom: 4 = about as wide as the UK at 240 px
+  // a country already at a level stays there within LOD_SLACK of the threshold, so resting on it does not flicker
+  function wantLod(cfg, z, entered) {
+    const slack = lod.get(cfg.code) === 1 ? LOD_SLACK : 0;
+    if (z >= REGIONS_FROM - slack) return 1;
+    if (cfg.code !== entered) return 0;
+    const fit = Math.log2((boundsView(...cfg.bounds, 30).k * W) / 512); // the zoom goCountry lands on
+    return z >= Math.min(REGIONS_FROM, fit - 0.3) - slack ? 1 : 0;
+  }
+  // the raster that places a country's region names (buildRegionMask) takes a moment: made with the drawing, a
+  // country at a time, not for forty countries in the frame their names first show
+  function prepareNames(code) { const m = mounted.get(code); if (m && !masks.has(code)) masks.set(code, buildRegionMask(m.geo)); }
+  function predraw() {
+    predrawJob = null;
+    const z = Math.log2((view.k * W) / 512);
+    if (z < REGIONS_FROM - PREDRAW || drawQueue.length) return;
+    const next = byCentre([...mounted.values()].map((m) => m.cfg).filter((c) => !drawn.has(c.code) && inView(c.bounds, 200)))[0];
+    if (!next) return;
+    ensureDrawn(next.code);
+    prepareNames(next.code);
+    setLod(next, 0);
+    predrawJob = idle(predraw);
+  }
+
+  // ---------- country level: name and counts ----------
+  // One label per open country, at the roomiest spot of its largest landmass: the name, and under it how many books
+  // and places it holds (cfg.stats, counted by tools/build_index.js). Shown while the country is one shape.
+  const countryLabels = new Map(); // country code -> { node, name, counts, x, y, cfg }
+  function labelPoint(rings) {
+    // the largest ring by true area (longitude shrunk by the latitude), then the grid point inside it farthest from its edge
+    let best = null, bestA = 0;
+    for (const ring of rings) {
+      let a = 0, lat = 0;
+      for (const p of ring) lat += p[1];
+      const c = Math.cos((lat / ring.length) * Math.PI / 180);
+      for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) a += ring[j][0] * c * ring[i][1] - ring[i][0] * c * ring[j][1];
+      if (Math.abs(a) > bestA) { bestA = Math.abs(a); best = ring; }
+    }
+    if (!best) return null;
+    const pts = best.map(([lo, la]) => project(lo, la));
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    for (const [x, y] of pts) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+    const inside = (x, y) => { let on = false; for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) { const [xi, yi] = pts[i], [xj, yj] = pts[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) on = !on; } return on; };
+    const step = Math.max(1, Math.floor(pts.length / 240)); // enough of the outline to judge the distance to it
+    let spot = [(x0 + x1) / 2, (y0 + y1) / 2], far = -1;
+    const N = 16;
+    for (let iy = 1; iy < N; iy++) for (let ix = 1; ix < N; ix++) {
+      const x = x0 + ((x1 - x0) * ix) / N, y = y0 + ((y1 - y0) * iy) / N;
+      if (!inside(x, y)) continue;
+      let d = Infinity;
+      for (let i = 0; i < pts.length; i += step) { const dx = (pts[i][0] - x) * 0.6, dy = pts[i][1] - y; const q = dx * dx + dy * dy; if (q < d) d = q; } // a name is wider than tall: room sideways counts for less
+      if (d > far) { far = d; spot = [x, y]; }
+    }
+    return spot;
+  }
+  for (const c of OPEN) {
+    const w = WORLD.find((x) => x.id === c.iso);
+    const pt = w && labelPoint(w.g);
+    if (!pt) continue;
+    const node = el("text", { class: "country-label", x: pt[0], y: pt[1] }, gCountryLabels);
+    node.style.display = "none";
+    const name = el("tspan", { class: "cl-name", x: pt[0] }, node), counts = el("tspan", { class: "cl-counts", x: pt[0], dy: "1.35em" }, node);
+    countryLabels.set(c.code, { node, name, counts, x: pt[0], y: pt[1], cfg: c });
+  }
+  function nameCountryLabels() {
+    for (const L of countryLabels.values()) {
+      L.name.textContent = countryLabel(L.cfg);
+      L.counts.textContent = L.cfg.stats ? T().countryCounts(L.cfg.stats.books, L.cfg.stats.places) : "";
+    }
+  }
+  // the cover title sits over the middle of the world page: labels keep clear of it (measured like the map furniture)
+  let coverCache = null;
+  function coverBoxes() {
+    if (!coverOn) return [];
+    if (!coverCache) {
+      const svgR = svg.getBoundingClientRect();
+      const textBox = (e) => { const r = document.createRange(); r.selectNodeContents(e); return r.getBoundingClientRect(); }; // the words, not the full-width block
+      coverCache = [...document.querySelectorAll(".cover-name, .cover-tagline, .cover-hint")].map(textBox).filter((r) => r.width && r.height)
+        .map((r) => [r.left - svgR.left - 10, r.top - svgR.top - 6, r.right - svgR.left + 10, r.bottom - svgR.top + 6]);
+    }
+    return coverCache;
+  }
+  const textWidth = (s, latin, cjk) => { let w = 0; for (const ch of s) w += ch.charCodeAt(0) > 0x2e80 ? cjk : latin; return w; };
+  function placeCountryLabels() {
+    const [w, hgt] = size(), right = w - panelOffset(), k = view.k;
+    const todo = [];
+    for (const L of countryLabels.values()) {
+      const o = lod.get(L.cfg.code) || 0;
+      if (o >= 1) { L.node.style.display = "none"; continue; }
+      const [x0, y0] = project(L.cfg.bounds[0], L.cfg.bounds[3]), [x1, y1] = project(L.cfg.bounds[2], L.cfg.bounds[1]);
+      todo.push({ L, o, bw: (x1 - x0) * k, bh: (y1 - y0) * k });
+    }
+    const placed = chromeBoxes().concat(coverBoxes());
+    const hitAny = (b) => placed.some((p) => b[0] < p[2] && b[2] > p[0] && b[1] < p[3] && b[3] > p[1]);
+    todo.sort((a, b) => b.bw * b.bh - a.bw * a.bh); // the countries largest on screen first
+    for (const { L, o, bw, bh } of todo) {
+      const sx = view.x + k * L.x, sy = view.y + k * L.y;
+      const nw = textWidth(L.name.textContent, 9.8, 14), cw = textWidth(L.counts.textContent, 5.6, 11);
+      let ok = bw >= nw * 1.15 && bh >= 22 && sx > 0 && sx < right && sy > 0 && sy < hgt; // a country narrower than its own name stays unnamed until the map is closer
+      const two = ok && !!L.counts.textContent && bw >= cw * 1.15 && bh >= 44;
+      const width = Math.max(nw, two ? cw : 0);
+      let box = [sx - width / 2 - 4, sy - 13, sx + width / 2 + 4, sy + (two ? 20 : 5)];
+      let lines = two;
+      if (ok && hitAny(box) && two) { box = [sx - nw / 2 - 4, sy - 13, sx + nw / 2 + 4, sy + 5]; lines = false; } // no room for the counts: the name alone
+      if (!ok || hitAny(box)) { L.node.style.display = "none"; continue; }
+      L.counts.style.display = lines ? "" : "none";
+      placed.push(box);
+      L.node.style.display = "";
+      L.node.style.fontSize = 12 / k + "px";
+      L.node.style.strokeWidth = 3 / k + "px";
+    }
+  }
+
   const regionNodes = new Map();
   let washTimer = null;
   // The inland-only borders (shown instead of the full outlines once the street map supplies the coast) take a
@@ -370,22 +546,37 @@
   const regionBoxes = new Map(); // region id -> [x0, y0, x1, y1] in world units
   const regionLabels = new Map();
   const allUnits = []; // every mounted country's units, for the basemap washes
-  function drawCountry(cfg, geo) {
+  // what the rest of the app needs to know about a country's regions as soon as its data is there (mountCountry);
+  // drawing them waits until they are needed (drawCountry)
+  function registerCountry(cfg, geo) {
     // region ids are shared across countries (routes, masks, data), so they must be unique: China's carry "CN-" (Hainan vs Hawaii)
     for (const r of geo.regions) if (regionCountry.has(r.id) && regionCountry.get(r.id) !== cfg.code) console.error(`region id ${r.id} of ${cfg.code} is already used by ${regionCountry.get(r.id)}`);
     geo.regions.forEach((r, i) => { WASH.set(r.id, (cfg.wash || {})[r.id] || WASH_CYCLE[i % WASH_CYCLE.length]); regionCountry.set(r.id, cfg.code); });
     for (const id of cfg.small_regions || []) SMALL.add(id);
+  }
+  function drawCountry(cfg, geo) {
+    if (drawn.has(cfg.code)) return;
+    drawn.add(cfg.code);
+    const washOf = (v) => washColours.get(v) || (washColours.set(v, cssVar(v)), washColours.get(v));
+    const gC = el("g", { class: "country-regions-of", "data-code": cfg.code });
+    gC.style.display = "none"; // setLod brings it in
+    countryGroups.set(cfg.code, gC);
+    lod.delete(cfg.code);
     const innerNodes = new Map();
+    const unitsOf = new Map();
+    for (const u of geo.units) push(unitsOf, u.r, u);
     for (const r of geo.regions) {
-      const g = el("g", { class: "region", "data-id": r.id }, gUK);
-      const wash = cssVar(WASH.get(r.id));
+      const g = el("g", { class: "region", "data-id": r.id }, gC);
+      const wash = washOf(WASH.get(r.id));
       regionNodes.set(r.id, g);
-      let lo0 = Infinity, la0 = Infinity, lo1 = -Infinity, la1 = -Infinity;
-      for (const u of geo.units.filter((x) => x.r === r.id)) {
-        el("path", { class: "unit", d: u.g.map((ring) => ringPath(ring, true)).join(""), fill: wash, stroke: wash }, g);
+      let lo0 = Infinity, la0 = Infinity, lo1 = -Infinity, la1 = -Infinity, d = "";
+      // one path for all the region's units (counties): they share a fill, and the outline between them is the same line either way
+      for (const u of unitsOf.get(r.id) || []) {
+        d += u.g.map((ring) => ringPath(ring, true)).join("");
         addUnitLabel(u);
         for (const ring of u.g) for (const [lo, la] of ring) { if (lo < lo0) lo0 = lo; if (lo > lo1) lo1 = lo; if (la < la0) la0 = la; if (la > la1) la1 = la; }
       }
+      if (d) el("path", { class: "unit", d, fill: wash, stroke: wash }, g);
       if (lo0 <= lo1) { const [x0, y0] = project(lo0, la1), [x1, y1] = project(lo1, la0); regionBoxes.set(r.id, [x0, y0, x1, y1]); } // for cullRegions()
       const outline = r.outline.map((l) => ringPath(l, false)).join("");
       el("path", { class: "region-band", d: outline, stroke: darken(wash, 0.78) }, g);
@@ -395,10 +586,13 @@
       innerNodes.set(r.id, [el("path", { class: "region-band inner", stroke: darken(wash, 0.78) }, g), el("path", { class: "unit-edges" }, g), el("path", { class: "region-line inner" }, g)]);
       const [x, y] = project(...r.centroid); // provisional; layoutRegionLabels() finds the real spot
       const label = el("text", { class: "region-label", x, y }, gLabels);
-      if (SMALL.has(r.id)) label.style.display = "none";
+      label.style.display = "none"; // until layoutRegionLabels has found its spot
+      if (farNameCountries.get(cfg.code)) label.classList.add("is-far");
       regionLabels.set(r.id, label);
     }
-    allUnits.push(...geo.units);
+    gUK.append(gC);
+    if (state.region && regionNodes.has(state.region)) regionNodes.get(state.region).classList.add("is-active");
+    for (const u of geo.units) allUnits.push(u);
     pendingInner.push({ cfg, geo, nodes: innerNodes });
     scheduleInnerPaths();
     // region washes for the basemap (drawn under its water so the coast is OpenStreetMap's); once for a run of
@@ -414,8 +608,6 @@
         })),
       }), 200);
     }
-    const outline = worldNodes.get(cfg.iso);
-    if (outline) outline.style.display = "none"; // the regions stand in for the country's outline from now on
   }
 
   // ---------- region names: automatic placement (UK scale) ----------
@@ -637,7 +829,7 @@
       return masks.get(code) || null;
     };
     const area = (r) => { const m = maskOf(r); return m ? m.area.get(r.id) || 0 : 0; };
-    const named = [...regions.values()].filter((r) => !SMALL.has(r.id) && !farNameCountries.get(regionCountry.get(r.id)));
+    const named = [...regions.values()].filter((r) => regionLabels.has(r.id) && !SMALL.has(r.id) && !farNameCountries.get(regionCountry.get(r.id)));
     for (const r of named) if (regionCulled.get(r.id)) regionLabels.get(r.id).style.display = "none"; // off screen: no name, no work
     const order = named.filter((r) => !regionCulled.get(r.id)).sort((a, b) => area(a) - area(b)); // smallest first
     for (const r of order) {
@@ -939,6 +1131,7 @@
     updateLegendFlags();
     if (basemap) basemap.setLanguage(zh());
     regionLayoutDone = false; // names changed length: place them again
+    nameCountryLabels();
     for (const [id, g] of markerNodes) {
       const name = placeName(places.get(id));
       g.querySelector(".marker-label").textContent = name;
@@ -986,7 +1179,7 @@
   function applyView() {
     root.setAttribute("transform", `translate(${view.x},${view.y}) scale(${view.k})`);
     // zooming in, the painted regions turn into a thin wash so the streets underneath show through
-    const z = Math.log2((view.k * W) / 512), zc = zCountry(z);
+    const z = Math.log2((view.k * W) / 512);
     // with street tiles: the SVG washes hand over to the basemap's (which follow the real coast)
     const tiles = !!(basemap && basemap.hasTiles());
     const landO = !tiles || z <= 5.8 ? 1 : Math.max(0, 1 - (z - 5.8) / 1.4);
@@ -995,23 +1188,23 @@
     svg.classList.toggle("is-tiles", tiles && z >= 6.6);
     if (tiles && z >= 6.6 && pendingInner.length) fillInnerPaths(true); // needed now
     if (basemap) { const [bw, bh] = size(); basemap.sync(view, bw, bh); }
-    cullRegions();
-    for (const t of regionLabels.values()) {
-      t.style.fontSize = (11.5 * (Number(t.dataset.scale) || 1)) / view.k + "px"; // small uppercase serif, as on a vintage map
-      t.style.strokeWidth = 3 / view.k + "px"; // the halo must not grow with the map
-    }
-    // region names give way to place names once zoomed into a region
-    const zoomedIn = state.region != null || view.k > 60;
-    gLabels.style.display = zoomedIn || zc < 4 ? "none" : ""; // no region names at world scale
-    // Markers come on country by country, each once its own country is large enough to hold them (a small country
-    // seen from a wide one's view would be a pile of markers); on the world page the countries are the way in.
-    let allFar = true;
+    // which level each country is at (see "levels of detail"): its regions come in around REGIONS_FROM, or at once
+    // for the country the reader has opened
+    const entered = state.world ? null : cur().code;
+    const missing = [];
+    let allFar = true, anyNames = false;
     for (const { cfg } of mounted.values()) {
-      // a book or author view shows only its own places, so they all show, even when the book spans several
-      // countries and the view is a continent (South America)
-      const far = state.world || (!state.book && !state.author && z + Math.log2((cfg.bounds[2] - cfg.bounds[0]) / UK_WIDTH) < MARKERS_FROM);
+      const rel = relZoom(cfg, z), want = wantLod(cfg, z, entered);
+      if (want > 0 && !drawn.has(cfg.code) && inView(cfg.bounds)) { if (cfg.code === entered) ensureDrawn(cfg.code); else missing.push(cfg); }
+      const o = drawn.has(cfg.code) ? want : 0;
+      setLod(cfg, o);
+      // Markers and region names come on once the regions are in, each country as soon as it is large enough to hold
+      // them (a small country seen from a wide one's view would be a pile of markers). A book or author view shows
+      // only its own places, so they all show, even when the book spans several countries and the view is a continent.
+      const far = !state.book && !state.author && (o === 0 || rel < MARKERS_FROM);
       if (!far) allFar = false;
-      const farNames = z + Math.log2((cfg.bounds[2] - cfg.bounds[0]) / UK_WIDTH) < 4; // region names likewise, a little earlier
+      const farNames = o === 0 || rel < 4; // region names likewise, a little earlier
+      if (!farNames) anyNames = true;
       if (farNameCountries.get(cfg.code) !== farNames) {
         farNameCountries.set(cfg.code, farNames);
         for (const [id, t] of regionLabels) if (regionCountry.get(id) === cfg.code) t.classList.toggle("is-far", farNames);
@@ -1020,8 +1213,19 @@
       farCountries.set(cfg.code, far);
       for (const [id, g] of markerNodes) if (places.get(id).country === cfg.code) g.classList.toggle("is-far", far);
     }
+    if (missing.length) queueDraws(missing);
+    else if (z >= REGIONS_FROM - PREDRAW && !predrawJob) predrawJob = idle(predraw);
+    cullRegions();
+    for (const t of regionLabels.values()) {
+      t.style.fontSize = (11.5 * (Number(t.dataset.scale) || 1)) / view.k + "px"; // small uppercase serif, as on a vintage map
+      t.style.strokeWidth = 3 / view.k + "px"; // the halo must not grow with the map
+    }
+    // region names give way to place names once zoomed into a region
+    const zoomedIn = state.region != null || view.k > 60;
+    gLabels.style.display = zoomedIn || !anyNames ? "none" : ""; // no region names at country level
     gMarkers.style.display = allFar && !searchHitIds ? "none" : "";
     svg.classList.toggle("is-worldscale", allFar); // search hits stay on (CSS hides the rest)
+    placeCountryLabels();
     spreadMarkers(zoomedIn);
     placeLabels(zoomedIn);
     placeUnitLabels(z);
@@ -1192,13 +1396,13 @@
     view.y = cy - (cy - view.y) * r;
     view.k = k;
     if (coverOn) setCover(false);
-    // zoomed in by hand on the world page: once the country at the middle of the view is large enough, it is the
-    // country being looked at (its own width decides, not the last country visited)
+    // zoomed in by hand on the world page: once the map reaches the region level, the country at the middle of the
+    // view is the country being looked at
     const [vw, vh] = size(), [clon, clat] = unproject((vw / 2 - view.x) / k, (vh / 2 - view.y) / k);
     // the country whose box holds the middle of the view, or failing that the nearest one within half a view
     const reach = (vw / k / W) * 180, off = (c) => Math.max(c.bounds[0] - clon, clon - c.bounds[2], c.bounds[1] - clat, clat - c.bounds[3], 0);
     const under = state.world && [...mounted.values()].map((m) => m.cfg).filter((c) => off(c) <= reach).sort((a, b) => off(a) - off(b))[0];
-    if (under && Math.log2((k * W) / 512) + Math.log2((under.bounds[2] - under.bounds[0]) / UK_WIDTH) >= 4.6) {
+    if (under && Math.log2((k * W) / 512) >= REGIONS_FROM) {
       state.world = false;
       state.country = under.code;
       renderCrumbs();
@@ -1280,6 +1484,7 @@
     if (region) { remember(); return openRegion(region.dataset.id, true); }
     if (target.classList.contains("country")) {
       const other = OPEN_BY_ISO.get(target.dataset.iso);
+      if (other && mounted.has(other.code)) return goCountry(other.code, true);
       if (other) { // an open country not yet on the map: load it, then go there
         showTip(T().countryOpening(countryName(target)), lastPointer);
         ensureCountry(other.code).then(() => { hideTip(); goCountry(other.code, true); }, () => showTip(T().countryFailed(countryName(target)), lastPointer));
@@ -1344,6 +1549,7 @@
   }
   function setCover(on) {
     coverOn = on;
+    coverCache = null;
     document.body.classList.toggle("is-cover", on);
   }
   function showMapTab() {
@@ -1383,6 +1589,7 @@
     else if (state.place && places.get(state.place)) state.country = places.get(state.place).country || state.country;
     else if (state.book || state.author) { const ps = state.book ? bookPlaces(state.book) : authorPlaces(state.author); if (ps[0]) state.country = ps[0].country || state.country; }
     showAllPlaces = false; // every new book or author starts with only its own places on the map
+    if (state.region) ensureDrawn(regionCountry.get(state.region));
     for (const [id, g] of regionNodes) g.classList.toggle("is-active", id === state.region);
     if (basemap) basemap.setHighlight(null, state.region);
     for (const [id, g] of markerNodes) g.classList.toggle("is-active", id === state.place);
@@ -2620,8 +2827,9 @@
   // ---------- search (matches both languages whichever is showing) ----------
   const input = document.getElementById("search-input");
   const results = document.getElementById("search-results");
-  let index = [];
+  let index = [], indexStale = true; // stale after a country arrives: rebuilt at the next search, not once per country
   function buildSearchIndex() {
+    indexStale = false;
     index = [
       ...[...authors.values()].map((a) => ({ kind: T().kindAuthor, id: a.id, author: true, label: authorName(a), hay: [a.name, a.name_zh, a.orig].join(" ").toLowerCase() })),
       ...[...books.values()].map((b) => ({ kind: T().kindBook, id: b.id, label: bookLabel(b), hay: [b.title, b.title_zh, b.title_orig, b.author, b.author_zh, b.author_orig, ...(b.aliases || [])].join(" ").toLowerCase() })),
@@ -2632,6 +2840,7 @@
   function runSearch() {
     const q = input.value.trim().toLowerCase();
     if (!q) return hideResults();
+    if (indexStale) buildSearchIndex();
     hits = index.filter((x) => x.hay.includes(q)).slice(0, 12);
     cursor = hits.length ? 0 : -1;
     drawHits(q);
@@ -2742,12 +2951,12 @@
     if (mounted.has(cfg.code)) return;
     indexCountry(geo, data);
     assignRegions(data.places, geo);
-    drawCountry(cfg, geo);
+    registerCountry(cfg, geo);
     addMarkers(data.places);
     farCountries.delete(cfg.code); farNameCountries.delete(cfg.code); // the next applyView decides for the new markers and names
     mounted.set(cfg.code, { cfg, geo, data });
     syncFlags();
-    buildSearchIndex();
+    indexStale = true;
     regionLayoutDone = false;
     if (started) { if (quiet) refreshSoon(); else refreshAfterMount(); }
   }

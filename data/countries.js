@@ -59,7 +59,11 @@ window.RA_COUNTRIES = [
    "ar",
    "it",
    "us"
-  ]
+  ],
+  "stats": {
+   "books": 209,
+   "places": 293
+  }
  },
  {
   "code": "us",
@@ -95,7 +99,11 @@ window.RA_COUNTRIES = [
    "fr",
    "nl",
    "lt"
-  ]
+  ],
+  "stats": {
+   "books": 200,
+   "places": 212
+  }
  },
  {
   "code": "ca",
@@ -127,7 +135,11 @@ window.RA_COUNTRIES = [
   "open": true,
   "needs": [
    "us"
-  ]
+  ],
+  "stats": {
+   "books": 68,
+   "places": 59
+  }
  },
  {
   "code": "cn",
@@ -157,7 +169,11 @@ window.RA_COUNTRIES = [
    "data/cn/places.js",
    "data/cn/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 82,
+   "places": 78
+  }
  },
  {
   "code": "fr",
@@ -187,7 +203,11 @@ window.RA_COUNTRIES = [
   "open": true,
   "needs": [
    "uk"
-  ]
+  ],
+  "stats": {
+   "books": 84,
+   "places": 102
+  }
  },
  {
   "code": "de",
@@ -223,7 +243,11 @@ window.RA_COUNTRIES = [
    "uk",
    "pl",
    "pt"
-  ]
+  ],
+  "stats": {
+   "books": 103,
+   "places": 100
+  }
  },
  {
   "code": "it",
@@ -257,7 +281,11 @@ window.RA_COUNTRIES = [
   "needs": [
    "uk",
    "pt"
-  ]
+  ],
+  "stats": {
+   "books": 85,
+   "places": 84
+  }
  },
  {
   "code": "es",
@@ -291,7 +319,11 @@ window.RA_COUNTRIES = [
   "open": true,
   "needs": [
    "fr"
-  ]
+  ],
+  "stats": {
+   "books": 71,
+   "places": 63
+  }
  },
  {
   "code": "ru",
@@ -326,7 +358,11 @@ window.RA_COUNTRIES = [
   "open": true,
   "needs": [
    "fi"
-  ]
+  ],
+  "stats": {
+   "books": 108,
+   "places": 127
+  }
  },
  {
   "code": "jp",
@@ -357,7 +393,11 @@ window.RA_COUNTRIES = [
    "data/jp/places.js",
    "data/jp/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 75,
+   "places": 80
+  }
  },
  {
   "code": "ie",
@@ -391,7 +431,11 @@ window.RA_COUNTRIES = [
   "open": true,
   "needs": [
    "uk"
-  ]
+  ],
+  "stats": {
+   "books": 59,
+   "places": 55
+  }
  },
  {
   "code": "gr",
@@ -420,7 +464,11 @@ window.RA_COUNTRIES = [
    "data/gr/places.js",
    "data/gr/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 59,
+   "places": 48
+  }
  },
  {
   "code": "ar",
@@ -449,7 +497,11 @@ window.RA_COUNTRIES = [
    "data/ar/places.js",
    "data/ar/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 24,
+   "places": 24
+  }
  },
  {
   "code": "br",
@@ -478,7 +530,11 @@ window.RA_COUNTRIES = [
    "data/br/places.js",
    "data/br/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 33,
+   "places": 29
+  }
  },
  {
   "code": "cl",
@@ -505,7 +561,11 @@ window.RA_COUNTRIES = [
    "data/cl/places.js",
    "data/cl/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 15,
+   "places": 13
+  }
  },
  {
   "code": "co",
@@ -535,7 +595,11 @@ window.RA_COUNTRIES = [
    "data/co/places.js",
    "data/co/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 13,
+   "places": 10
+  }
  },
  {
   "code": "pe",
@@ -565,7 +629,11 @@ window.RA_COUNTRIES = [
    "data/pe/places.js",
    "data/pe/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 15,
+   "places": 15
+  }
  },
  {
   "code": "uy",
@@ -594,7 +662,11 @@ window.RA_COUNTRIES = [
    "data/uy/places.js",
    "data/uy/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 8,
+   "places": 7
+  }
  },
  {
   "code": "ec",
@@ -621,7 +693,11 @@ window.RA_COUNTRIES = [
    "data/ec/places.js",
    "data/ec/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 4,
+   "places": 5
+  }
  },
  {
   "code": "ve",
@@ -650,7 +726,11 @@ window.RA_COUNTRIES = [
    "data/ve/places.js",
    "data/ve/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 2,
+   "places": 2
+  }
  },
  {
   "code": "bo",
@@ -677,7 +757,11 @@ window.RA_COUNTRIES = [
    "data/bo/places.js",
    "data/bo/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 5,
+   "places": 5
+  }
  },
  {
   "code": "py",
@@ -706,7 +790,11 @@ window.RA_COUNTRIES = [
    "data/py/places.js",
    "data/py/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 2,
+   "places": 2
+  }
  },
  {
   "code": "gy",
@@ -733,7 +821,11 @@ window.RA_COUNTRIES = [
    "data/gy/places.js",
    "data/gy/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 1,
+   "places": 1
+  }
  },
  {
   "code": "sr",
@@ -762,7 +854,11 @@ window.RA_COUNTRIES = [
    "data/sr/places.js",
    "data/sr/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 2,
+   "places": 1
+  }
  },
  {
   "code": "pt",
@@ -792,7 +888,11 @@ window.RA_COUNTRIES = [
   "open": true,
   "needs": [
    "ar"
-  ]
+  ],
+  "stats": {
+   "books": 50,
+   "places": 62
+  }
  },
  {
   "code": "at",
@@ -826,7 +926,11 @@ window.RA_COUNTRIES = [
    "fr",
    "de",
    "it"
-  ]
+  ],
+  "stats": {
+   "books": 56,
+   "places": 63
+  }
  },
  {
   "code": "cz",
@@ -859,7 +963,11 @@ window.RA_COUNTRIES = [
   "needs": [
    "fr",
    "at"
-  ]
+  ],
+  "stats": {
+   "books": 55,
+   "places": 63
+  }
  },
  {
   "code": "pl",
@@ -891,7 +999,11 @@ window.RA_COUNTRIES = [
    "de",
    "cz",
    "lt"
-  ]
+  ],
+  "stats": {
+   "books": 63,
+   "places": 71
+  }
  },
  {
   "code": "ch",
@@ -933,7 +1045,11 @@ window.RA_COUNTRIES = [
    "ru",
    "ie",
    "ar"
-  ]
+  ],
+  "stats": {
+   "books": 40,
+   "places": 37
+  }
  },
  {
   "code": "dk",
@@ -963,7 +1079,11 @@ window.RA_COUNTRIES = [
   "open": true,
   "needs": [
    "uk"
-  ]
+  ],
+  "stats": {
+   "books": 26,
+   "places": 23
+  }
  },
  {
   "code": "no",
@@ -995,7 +1115,11 @@ window.RA_COUNTRIES = [
   "open": true,
   "needs": [
    "dk"
-  ]
+  ],
+  "stats": {
+   "books": 21,
+   "places": 19
+  }
  },
  {
   "code": "se",
@@ -1022,7 +1146,11 @@ window.RA_COUNTRIES = [
    "data/se/places.js",
    "data/se/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 19,
+   "places": 19
+  }
  },
  {
   "code": "nl",
@@ -1053,7 +1181,11 @@ window.RA_COUNTRIES = [
   "needs": [
    "us",
    "ch"
-  ]
+  ],
+  "stats": {
+   "books": 18,
+   "places": 16
+  }
  },
  {
   "code": "be",
@@ -1087,7 +1219,11 @@ window.RA_COUNTRIES = [
    "uk",
    "fr",
    "cz"
-  ]
+  ],
+  "stats": {
+   "books": 17,
+   "places": 16
+  }
  },
  {
   "code": "hu",
@@ -1116,7 +1252,11 @@ window.RA_COUNTRIES = [
    "data/hu/places.js",
    "data/hu/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 13,
+   "places": 12
+  }
  },
  {
   "code": "is",
@@ -1149,7 +1289,11 @@ window.RA_COUNTRIES = [
   "open": true,
   "needs": [
    "no"
-  ]
+  ],
+  "stats": {
+   "books": 8,
+   "places": 8
+  }
  },
  {
   "code": "fi",
@@ -1176,7 +1320,11 @@ window.RA_COUNTRIES = [
    "data/fi/places.js",
    "data/fi/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 13,
+   "places": 13
+  }
  },
  {
   "code": "tr",
@@ -1206,7 +1354,11 @@ window.RA_COUNTRIES = [
   "open": true,
   "needs": [
    "si"
-  ]
+  ],
+  "stats": {
+   "books": 19,
+   "places": 19
+  }
  },
  {
   "code": "ua",
@@ -1239,7 +1391,11 @@ window.RA_COUNTRIES = [
   "open": true,
   "needs": [
    "ru"
-  ]
+  ],
+  "stats": {
+   "books": 17,
+   "places": 17
+  }
  },
  {
   "code": "ro",
@@ -1271,7 +1427,11 @@ window.RA_COUNTRIES = [
   "open": true,
   "needs": [
    "uk"
-  ]
+  ],
+  "stats": {
+   "books": 9,
+   "places": 9
+  }
  },
  {
   "code": "eg",
@@ -1308,7 +1468,11 @@ window.RA_COUNTRIES = [
    "it",
    "gr",
    "ma"
-  ]
+  ],
+  "stats": {
+   "books": 30,
+   "places": 20
+  }
  },
  {
   "code": "za",
@@ -1340,7 +1504,11 @@ window.RA_COUNTRIES = [
   "open": true,
   "needs": [
    "pt"
-  ]
+  ],
+  "stats": {
+   "books": 14,
+   "places": 15
+  }
  },
  {
   "code": "ng",
@@ -1374,7 +1542,11 @@ window.RA_COUNTRIES = [
    "data/ng/places.js",
    "data/ng/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 12,
+   "places": 9
+  }
  },
  {
   "code": "dz",
@@ -1407,7 +1579,11 @@ window.RA_COUNTRIES = [
    "data/dz/places.js",
    "data/dz/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 8,
+   "places": 7
+  }
  },
  {
   "code": "ke",
@@ -1440,7 +1616,11 @@ window.RA_COUNTRIES = [
   "needs": [
    "pt",
    "dk"
-  ]
+  ],
+  "stats": {
+   "books": 7,
+   "places": 7
+  }
  },
  {
   "code": "ma",
@@ -1474,7 +1654,11 @@ window.RA_COUNTRIES = [
   "open": true,
   "needs": [
    "it"
-  ]
+  ],
+  "stats": {
+   "books": 7,
+   "places": 5
+  }
  },
  {
   "code": "au",
@@ -1503,7 +1687,11 @@ window.RA_COUNTRIES = [
    "data/au/places.js",
    "data/au/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 34,
+   "places": 34
+  }
  },
  {
   "code": "nz",
@@ -1532,7 +1720,11 @@ window.RA_COUNTRIES = [
    "data/nz/places.js",
    "data/nz/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 19,
+   "places": 18
+  }
  },
  {
   "code": "bg",
@@ -1561,7 +1753,11 @@ window.RA_COUNTRIES = [
    "data/bg/places.js",
    "data/bg/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 6,
+   "places": 6
+  }
  },
  {
   "code": "ba",
@@ -1593,7 +1789,11 @@ window.RA_COUNTRIES = [
    "data/ba/places.js",
    "data/ba/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 3,
+   "places": 3
+  }
  },
  {
   "code": "rs",
@@ -1620,7 +1820,11 @@ window.RA_COUNTRIES = [
    "data/rs/places.js",
    "data/rs/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 5,
+   "places": 4
+  }
  },
  {
   "code": "hr",
@@ -1653,7 +1857,11 @@ window.RA_COUNTRIES = [
   "open": true,
   "needs": [
    "tr"
-  ]
+  ],
+  "stats": {
+   "books": 8,
+   "places": 6
+  }
  },
  {
   "code": "al",
@@ -1680,7 +1888,11 @@ window.RA_COUNTRIES = [
    "data/al/places.js",
    "data/al/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 1,
+   "places": 1
+  }
  },
  {
   "code": "ee",
@@ -1707,7 +1919,11 @@ window.RA_COUNTRIES = [
    "data/ee/places.js",
    "data/ee/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 10,
+   "places": 9
+  }
  },
  {
   "code": "lv",
@@ -1742,7 +1958,11 @@ window.RA_COUNTRIES = [
    "data/lv/places.js",
    "data/lv/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 7,
+   "places": 7
+  }
  },
  {
   "code": "lt",
@@ -1769,7 +1989,11 @@ window.RA_COUNTRIES = [
    "data/lt/places.js",
    "data/lt/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 8,
+   "places": 8
+  }
  },
  {
   "code": "by",
@@ -1798,7 +2022,11 @@ window.RA_COUNTRIES = [
    "data/by/places.js",
    "data/by/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 8,
+   "places": 8
+  }
  },
  {
   "code": "md",
@@ -1828,7 +2056,11 @@ window.RA_COUNTRIES = [
    "data/md/places.js",
    "data/md/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 5,
+   "places": 5
+  }
  },
  {
   "code": "sk",
@@ -1858,7 +2090,11 @@ window.RA_COUNTRIES = [
   "open": true,
   "needs": [
    "at"
-  ]
+  ],
+  "stats": {
+   "books": 3,
+   "places": 3
+  }
  },
  {
   "code": "si",
@@ -1888,7 +2124,11 @@ window.RA_COUNTRIES = [
   "open": true,
   "needs": [
    "it"
-  ]
+  ],
+  "stats": {
+   "books": 5,
+   "places": 5
+  }
  },
  {
   "code": "me",
@@ -1915,7 +2155,11 @@ window.RA_COUNTRIES = [
    "data/me/places.js",
    "data/me/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 1,
+   "places": 1
+  }
  },
  {
   "code": "mk",
@@ -1942,7 +2186,11 @@ window.RA_COUNTRIES = [
    "data/mk/places.js",
    "data/mk/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 1,
+   "places": 1
+  }
  },
  {
   "code": "cy",
@@ -1972,7 +2220,11 @@ window.RA_COUNTRIES = [
   "open": true,
   "needs": [
    "it"
-  ]
+  ],
+  "stats": {
+   "books": 3,
+   "places": 3
+  }
  },
  {
   "code": "mt",
@@ -1999,7 +2251,11 @@ window.RA_COUNTRIES = [
    "data/mt/places.js",
    "data/mt/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 2,
+   "places": 2
+  }
  },
  {
   "code": "lu",
@@ -2026,7 +2282,11 @@ window.RA_COUNTRIES = [
    "data/lu/places.js",
    "data/lu/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 2,
+   "places": 2
+  }
  },
  {
   "code": "va",
@@ -2053,7 +2313,11 @@ window.RA_COUNTRIES = [
    "data/va/places.js",
    "data/va/lines.js"
   ],
-  "open": true
+  "open": true,
+  "stats": {
+   "books": 1,
+   "places": 1
+  }
  }
 ];
 // Totals over every open country, for the world page.

@@ -9323,12 +9323,12 @@
           {
             "field": "iso_3166_2",
             "map": {
-              "VA": "VA"
+              "VA": "VAT"
             }
           }
         ],
         "names": {
-          "VA": [
+          "VAT": [
             "Vatican City",
             "梵蒂冈城国"
           ]

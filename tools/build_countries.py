@@ -24,6 +24,9 @@ for c in pub:
     c.pop("needs", None)
     if c["code"] in idx["needs"]:
         c["needs"] = idx["needs"][c["code"]]
+    c.pop("stats", None)
+    if c["code"] in idx["stats"]:
+        c["stats"] = idx["stats"][c["code"]]  # for the country's label on the map (js/app.js, country level)
 write(stats)
 print("countries", [c["code"] for c in pub], "world", stats)
-print("index", idx)
+print("index", {k: v for k, v in idx.items() if k != "stats"})
