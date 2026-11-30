@@ -1752,6 +1752,17 @@
     rerender();
     restoreScroll(x.scroll);
   }
+  // a country's own page has the world above it: its link is always there, whatever the way in (it does what the
+  // breadcrumb's "World" does), where the other pages show the way back to the page before
+  function upLink() {
+    if (state.world || state.tab !== "map" || state.region || state.place || state.book || state.author) return null;
+    const b = document.createElement("button"), name = T().worldTitle;
+    b.className = "back-link";
+    b.dataset.up = "world";
+    b.innerHTML = `<span aria-hidden="true">‹</span> ${esc(name)}`;
+    b.setAttribute("aria-label", T().backTo(name));
+    return b;
+  }
   function backLink() {
     prune();
     const top = trail[trail.length - 1];
@@ -1890,7 +1901,7 @@
     reader.replaceChildren(fragment);
     if (window.RA_SHELF) RA_SHELF.fit(reader);
     if (window.RA_BOOKOPEN) RA_BOOKOPEN.hideSpine(reader);
-    const back = backLink();
+    const back = upLink() || backLink();
     if (back) reader.prepend(back);
     reader.scrollTop = keepScroll ? top : 0;
   }
@@ -2099,6 +2110,7 @@
     if (!t) return;
     if (t.dataset.shelfPage) { shelfPage += Number(t.dataset.shelfPage); return refresh(); }
     if (t.dataset.back) return goBack();
+    if (t.dataset.up) { forget(); goWorld(true); return setPanel(true); } // back among the countries: the list stays open
     if (t.dataset.tab || t.dataset.region || t.dataset.place || t.dataset.book || t.dataset.author) remember();
     if (t.dataset.country) return openCountry(t.dataset.country, t);
     if (t.dataset.tab) return setTab(t.dataset.tab);
