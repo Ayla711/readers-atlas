@@ -1894,6 +1894,10 @@
     if (back) reader.prepend(back);
     reader.scrollTop = keepScroll ? top : 0;
   }
+  // the books of a set of places: the ones a place names, and the ones with a line at one of them
+  function uniqueBookCount(ps) {
+    return new Set(ps.flatMap((p) => [...(p.book_ids || []), ...(linesByPlace.get(p.id) || []).map((l) => l.book_id)]).filter((id) => books.has(id))).size;
+  }
   function uniqueLineCount(ps) {
     return new Set(ps.flatMap((p) => (linesByPlace.get(p.id) || []).map((l) => l.id))).size;
   }
@@ -1931,13 +1935,13 @@
         ${state.world ? introCountries(t) : introRegions(t)}
       </div>`));
   }
-  // The list under the intro follows the map. On the world page: the open countries, the ones with most places
-  // first (then most excerpts), counted when the site is built (data/countries.js "stats"), so the list is whole
+  // The list under the intro follows the map. On the world page: the open countries, the ones with most books
+  // first (then most places, then most excerpts), counted when the site is built (data/countries.js "stats"), so the list is whole
   // before any country has loaded. Inside a country: that country's regions, in the map's own order.
   function introCountries(t) {
-    const list = OPEN.filter((c) => c.stats).sort((a, b) => b.stats.places - a.stats.places || b.stats.lines - a.stats.lines || countryLabel(a).localeCompare(countryLabel(b)));
+    const list = OPEN.filter((c) => c.stats).sort((a, b) => b.stats.books - a.stats.books || b.stats.places - a.stats.places || b.stats.lines - a.stats.lines || countryLabel(a).localeCompare(countryLabel(b)));
     return `<h3>${t.introCountries}</h3>
-        <ul class="story-list">${list.map((c) => `<li><button class="story-link" data-country="${c.code}"><span class="sl-title">${esc(countryLabel(c))}</span><span class="sl-meta">${t.placesAndExcerpts(c.stats.places, c.stats.lines || 0)}</span></button></li>`).join("")}</ul>`;
+        <ul class="story-list">${list.map((c) => `<li><button class="story-link" data-country="${c.code}"><span class="sl-title">${esc(countryLabel(c))}</span><span class="sl-meta">${t.booksPlacesExcerpts(c.stats.books, c.stats.places, c.stats.lines || 0)}</span></button></li>`).join("")}</ul>`;
   }
   function introRegions(t) {
     const m = mounted.get(cur().code);
@@ -1945,7 +1949,7 @@
     return `<h3>${t.introRegions(countryShort(m.cfg), zh() ? m.cfg.region_term.zh : m.cfg.region_term.en, m.geo.regions.length)}</h3>
         <ul class="story-list">${m.geo.regions.map((r) => {
           const ps = [...places.values()].filter((p) => p.region === r.id);
-          return `<li><button class="story-link" data-region="${r.id}"><span class="sl-kicker">${esc(regionKicker(r))}</span><span class="sl-title">${esc(regionName(r))}</span><span class="sl-meta">${t.placesAndExcerpts(ps.length, uniqueLineCount(ps))}</span></button></li>`;
+          return `<li><button class="story-link" data-region="${r.id}"><span class="sl-kicker">${esc(regionKicker(r))}</span><span class="sl-title">${esc(regionName(r))}</span><span class="sl-meta">${t.booksPlacesExcerpts(uniqueBookCount(ps), ps.length, uniqueLineCount(ps))}</span></button></li>`;
         }).join("")}</ul>`;
   }
   // a country picked from the list: as a click on its outline, loading it first if it is not on the map yet
