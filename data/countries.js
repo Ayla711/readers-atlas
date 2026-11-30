@@ -62,8 +62,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 209,
-   "places": 293
-  }
+   "places": 293,
+   "lines": 257
+  },
+  "tint": "--wash-sage"
  },
  {
   "code": "us",
@@ -102,8 +104,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 200,
-   "places": 212
-  }
+   "places": 212,
+   "lines": 176
+  },
+  "tint": "--wash-sage"
  },
  {
   "code": "ca",
@@ -138,8 +142,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 68,
-   "places": 59
-  }
+   "places": 59,
+   "lines": 67
+  },
+  "tint": "--wash-peach"
  },
  {
   "code": "cn",
@@ -172,8 +178,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 82,
-   "places": 78
-  }
+   "places": 78,
+   "lines": 76
+  },
+  "tint": "--wash-rose"
  },
  {
   "code": "fr",
@@ -206,8 +214,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 84,
-   "places": 102
-  }
+   "places": 102,
+   "lines": 80
+  },
+  "tint": "--wash-peach"
  },
  {
   "code": "de",
@@ -246,8 +256,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 103,
-   "places": 100
-  }
+   "places": 100,
+   "lines": 63
+  },
+  "tint": "--wash-sage"
  },
  {
   "code": "it",
@@ -284,8 +296,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 85,
-   "places": 84
-  }
+   "places": 84,
+   "lines": 60
+  },
+  "tint": "--wash-rose"
  },
  {
   "code": "es",
@@ -322,8 +336,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 71,
-   "places": 63
-  }
+   "places": 63,
+   "lines": 74
+  },
+  "tint": "--wash-sage"
  },
  {
   "code": "ru",
@@ -361,8 +377,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 108,
-   "places": 127
-  }
+   "places": 127,
+   "lines": 110
+  },
+  "tint": "--wash-ochre"
  },
  {
   "code": "jp",
@@ -396,8 +414,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 75,
-   "places": 80
-  }
+   "places": 80,
+   "lines": 79
+  },
+  "tint": "--wash-sage"
  },
  {
   "code": "ie",
@@ -434,8 +454,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 59,
-   "places": 55
-  }
+   "places": 55,
+   "lines": 60
+  },
+  "tint": "--wash-ochre"
  },
  {
   "code": "gr",
@@ -467,8 +489,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 59,
-   "places": 48
-  }
+   "places": 48,
+   "lines": 59
+  },
+  "tint": "--wash-aqua"
  },
  {
   "code": "ar",
@@ -500,8 +524,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 24,
-   "places": 24
-  }
+   "places": 24,
+   "lines": 26
+  },
+  "tint": "--wash-sage"
  },
  {
   "code": "br",
@@ -533,8 +559,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 33,
-   "places": 29
-  }
+   "places": 29,
+   "lines": 30
+  },
+  "tint": "--wash-rose"
  },
  {
   "code": "cl",
@@ -564,8 +592,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 15,
-   "places": 13
-  }
+   "places": 13,
+   "lines": 15
+  },
+  "tint": "--wash-peach"
  },
  {
   "code": "co",
@@ -598,8 +628,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 13,
-   "places": 10
-  }
+   "places": 10,
+   "lines": 12
+  },
+  "tint": "--wash-peach"
  },
  {
   "code": "pe",
@@ -632,8 +664,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 15,
-   "places": 15
-  }
+   "places": 15,
+   "lines": 14
+  },
+  "tint": "--wash-ochre"
  },
  {
   "code": "uy",
@@ -665,8 +699,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 8,
-   "places": 7
-  }
+   "places": 7,
+   "lines": 6
+  },
+  "tint": "--wash-peach"
  },
  {
   "code": "ec",
@@ -696,8 +732,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 4,
-   "places": 5
-  }
+   "places": 5,
+   "lines": 5
+  },
+  "tint": "--wash-rose"
  },
  {
   "code": "ve",
@@ -729,8 +767,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 2,
-   "places": 2
-  }
+   "places": 2,
+   "lines": 2
+  },
+  "tint": "--wash-aqua"
  },
  {
   "code": "bo",
@@ -760,8 +800,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 5,
-   "places": 5
-  }
+   "places": 5,
+   "lines": 5
+  },
+  "tint": "--wash-aqua"
  },
  {
   "code": "py",
@@ -793,8 +835,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 2,
-   "places": 2
-  }
+   "places": 2,
+   "lines": 3
+  },
+  "tint": "--wash-ochre"
  },
  {
   "code": "gy",
@@ -824,8 +868,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 1,
-   "places": 1
-  }
+   "places": 1,
+   "lines": 1
+  },
+  "tint": "--wash-ochre"
  },
  {
   "code": "sr",
@@ -857,8 +903,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 2,
-   "places": 1
-  }
+   "places": 1,
+   "lines": 3
+  },
+  "tint": "--wash-sage"
  },
  {
   "code": "pt",
@@ -891,8 +939,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 50,
-   "places": 62
-  }
+   "places": 62,
+   "lines": 58
+  },
+  "tint": "--wash-aqua"
  },
  {
   "code": "at",
@@ -929,8 +979,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 56,
-   "places": 63
-  }
+   "places": 63,
+   "lines": 49
+  },
+  "tint": "--wash-aqua"
  },
  {
   "code": "cz",
@@ -966,8 +1018,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 55,
-   "places": 63
-  }
+   "places": 63,
+   "lines": 45
+  },
+  "tint": "--wash-ochre"
  },
  {
   "code": "pl",
@@ -1002,8 +1056,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 63,
-   "places": 71
-  }
+   "places": 71,
+   "lines": 60
+  },
+  "tint": "--wash-rose"
  },
  {
   "code": "ch",
@@ -1048,8 +1104,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 40,
-   "places": 37
-  }
+   "places": 37,
+   "lines": 20
+  },
+  "tint": "--wash-ochre"
  },
  {
   "code": "dk",
@@ -1082,8 +1140,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 26,
-   "places": 23
-  }
+   "places": 23,
+   "lines": 17
+  },
+  "tint": "--wash-rose"
  },
  {
   "code": "no",
@@ -1118,8 +1178,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 21,
-   "places": 19
-  }
+   "places": 19,
+   "lines": 11
+  },
+  "tint": "--wash-aqua"
  },
  {
   "code": "se",
@@ -1149,8 +1211,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 19,
-   "places": 19
-  }
+   "places": 19,
+   "lines": 15
+  },
+  "tint": "--wash-peach"
  },
  {
   "code": "nl",
@@ -1184,8 +1248,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 18,
-   "places": 16
-  }
+   "places": 16,
+   "lines": 14
+  },
+  "tint": "--wash-ochre"
  },
  {
   "code": "be",
@@ -1222,8 +1288,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 17,
-   "places": 16
-  }
+   "places": 16,
+   "lines": 15
+  },
+  "tint": "--wash-aqua"
  },
  {
   "code": "hu",
@@ -1255,8 +1323,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 13,
-   "places": 12
-  }
+   "places": 12,
+   "lines": 10
+  },
+  "tint": "--wash-ochre"
  },
  {
   "code": "is",
@@ -1292,8 +1362,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 8,
-   "places": 8
-  }
+   "places": 8,
+   "lines": 4
+  },
+  "tint": "--wash-rose"
  },
  {
   "code": "fi",
@@ -1323,8 +1395,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 13,
-   "places": 13
-  }
+   "places": 13,
+   "lines": 8
+  },
+  "tint": "--wash-rose"
  },
  {
   "code": "tr",
@@ -1357,8 +1431,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 19,
-   "places": 19
-  }
+   "places": 19,
+   "lines": 18
+  },
+  "tint": "--wash-rose"
  },
  {
   "code": "ua",
@@ -1394,8 +1470,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 17,
-   "places": 17
-  }
+   "places": 17,
+   "lines": 16
+  },
+  "tint": "--wash-sage"
  },
  {
   "code": "ro",
@@ -1430,8 +1508,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 9,
-   "places": 9
-  }
+   "places": 9,
+   "lines": 8
+  },
+  "tint": "--wash-rose"
  },
  {
   "code": "eg",
@@ -1471,8 +1551,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 30,
-   "places": 20
-  }
+   "places": 20,
+   "lines": 30
+  },
+  "tint": "--wash-peach"
  },
  {
   "code": "za",
@@ -1507,8 +1589,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 14,
-   "places": 15
-  }
+   "places": 15,
+   "lines": 14
+  },
+  "tint": "--wash-rose"
  },
  {
   "code": "ng",
@@ -1545,8 +1629,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 12,
-   "places": 9
-  }
+   "places": 9,
+   "lines": 12
+  },
+  "tint": "--wash-ochre"
  },
  {
   "code": "dz",
@@ -1582,8 +1668,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 8,
-   "places": 7
-  }
+   "places": 7,
+   "lines": 8
+  },
+  "tint": "--wash-aqua"
  },
  {
   "code": "ke",
@@ -1619,8 +1707,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 7,
-   "places": 7
-  }
+   "places": 7,
+   "lines": 7
+  },
+  "tint": "--wash-sage"
  },
  {
   "code": "ma",
@@ -1657,8 +1747,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 7,
-   "places": 5
-  }
+   "places": 5,
+   "lines": 7
+  },
+  "tint": "--wash-peach"
  },
  {
   "code": "au",
@@ -1690,8 +1782,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 34,
-   "places": 34
-  }
+   "places": 34,
+   "lines": 28
+  },
+  "tint": "--wash-rose"
  },
  {
   "code": "nz",
@@ -1723,8 +1817,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 19,
-   "places": 18
-  }
+   "places": 18,
+   "lines": 19
+  },
+  "tint": "--wash-aqua"
  },
  {
   "code": "bg",
@@ -1756,8 +1852,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 6,
-   "places": 6
-  }
+   "places": 6,
+   "lines": 6
+  },
+  "tint": "--wash-peach"
  },
  {
   "code": "ba",
@@ -1792,8 +1890,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 3,
-   "places": 3
-  }
+   "places": 3,
+   "lines": 3
+  },
+  "tint": "--wash-rose"
  },
  {
   "code": "rs",
@@ -1823,8 +1923,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 5,
-   "places": 4
-  }
+   "places": 4,
+   "lines": 5
+  },
+  "tint": "--wash-aqua"
  },
  {
   "code": "hr",
@@ -1860,8 +1962,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 8,
-   "places": 6
-  }
+   "places": 6,
+   "lines": 8
+  },
+  "tint": "--wash-peach"
  },
  {
   "code": "al",
@@ -1891,8 +1995,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 1,
-   "places": 1
-  }
+   "places": 1,
+   "lines": 1
+  },
+  "tint": "--wash-ochre"
  },
  {
   "code": "ee",
@@ -1922,8 +2028,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 10,
-   "places": 9
-  }
+   "places": 9,
+   "lines": 9
+  },
+  "tint": "--wash-aqua"
  },
  {
   "code": "lv",
@@ -1961,8 +2069,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 7,
-   "places": 7
-  }
+   "places": 7,
+   "lines": 5
+  },
+  "tint": "--wash-sage"
  },
  {
   "code": "lt",
@@ -1992,8 +2102,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 8,
-   "places": 8
-  }
+   "places": 8,
+   "lines": 6
+  },
+  "tint": "--wash-peach"
  },
  {
   "code": "by",
@@ -2025,8 +2137,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 8,
-   "places": 8
-  }
+   "places": 8,
+   "lines": 7
+  },
+  "tint": "--wash-aqua"
  },
  {
   "code": "md",
@@ -2059,8 +2173,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 5,
-   "places": 5
-  }
+   "places": 5,
+   "lines": 5
+  },
+  "tint": "--wash-ochre"
  },
  {
   "code": "sk",
@@ -2093,8 +2209,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 3,
-   "places": 3
-  }
+   "places": 3,
+   "lines": 3
+  },
+  "tint": "--wash-peach"
  },
  {
   "code": "si",
@@ -2127,8 +2245,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 5,
-   "places": 5
-  }
+   "places": 5,
+   "lines": 5
+  },
+  "tint": "--wash-sage"
  },
  {
   "code": "me",
@@ -2158,8 +2278,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 1,
-   "places": 1
-  }
+   "places": 1,
+   "lines": 1
+  },
+  "tint": "--wash-sage"
  },
  {
   "code": "mk",
@@ -2189,8 +2311,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 1,
-   "places": 1
-  }
+   "places": 1,
+   "lines": 1
+  },
+  "tint": "--wash-sage"
  },
  {
   "code": "cy",
@@ -2223,8 +2347,10 @@ window.RA_COUNTRIES = [
   ],
   "stats": {
    "books": 3,
-   "places": 3
-  }
+   "places": 3,
+   "lines": 3
+  },
+  "tint": "--wash-ochre"
  },
  {
   "code": "mt",
@@ -2254,8 +2380,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 2,
-   "places": 2
-  }
+   "places": 2,
+   "lines": 2
+  },
+  "tint": "--wash-aqua"
  },
  {
   "code": "lu",
@@ -2285,8 +2413,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 2,
-   "places": 2
-  }
+   "places": 2,
+   "lines": 2
+  },
+  "tint": "--wash-rose"
  },
  {
   "code": "va",
@@ -2316,8 +2446,10 @@ window.RA_COUNTRIES = [
   "open": true,
   "stats": {
    "books": 1,
-   "places": 1
-  }
+   "places": 1,
+   "lines": 1
+  },
+  "tint": "--wash-peach"
  }
 ];
 // Totals over every open country, for the world page.

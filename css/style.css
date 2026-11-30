@@ -142,7 +142,7 @@ button { cursor: pointer; }
 /* map layers */
 .country { fill: var(--world-land); fill-opacity: var(--land-o, 1); stroke-opacity: var(--land-o, 1); stroke: var(--world-edge); stroke-width: 0.7; vector-effect: non-scaling-stroke; }
 .country:hover { fill: var(--world-land-hover); }
-.country.is-open { fill: var(--wash-ochre); cursor: pointer; } /* a country with its own data set: a way in */
+.country.is-open { fill: var(--country-wash, var(--wash-ochre)); cursor: pointer; } /* a country with its own data set: a way in; --country-wash: its own wash, so that neighbours differ (js/app.js) */
 .unit { fill-opacity: var(--land-o, 1); stroke-opacity: var(--land-o, 1); stroke-width: 0.8; vector-effect: non-scaling-stroke; cursor: pointer; }
 /* zoomed in: counties and London boroughs appear as dashed lines (visual only) */
 #map.is-detail .unit { stroke: var(--map-border-region); stroke-opacity: 1; stroke-width: 0.8; stroke-dasharray: 4 3; }
@@ -577,7 +577,6 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 .stat-row div { font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); }
 .stat-row strong { display: block; font-family: var(--font-display); font-weight: 600; font-size: 34px; letter-spacing: -0.01em; color: var(--postage); line-height: 1.1; text-transform: none; }
 .trip-list { list-style: none; padding: 0; margin: 0; }
-.story-country { margin: 18px 0 6px; font-family: var(--font-display); font-size: 15px; font-weight: 600; color: var(--ink); }
 .data-tools { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--paper-line); }
 .file-btn { position: relative; display: inline-flex; align-items: center; cursor: pointer; font-family: var(--font-ui); line-height: 1; box-sizing: border-box; }
 .file-btn input { position: absolute; inset: 0; opacity: 0; width: 100%; cursor: pointer; }

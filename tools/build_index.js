@@ -3,7 +3,8 @@
 // to load every country in turn. Called by build_countries.py; --check only compares (tools/validate.js).
 //   window.RA_INDEX = { place: { "<codes>": "<ids>" }, book: {…}, author: {…}, region: {…} }
 // and prints, for build_countries.py, which other countries each country needs loaded first ("needs"), and each
-// country's counts for its label on the map ("stats": its places, and the books with a place or a line there).
+// country's counts for its label on the map and its row in the intro's list ("stats": its places, the books with a
+// place or a line there, and the lines with a place there).
 // <codes>: the countries to load, space-separated, the one holding the record first; <ids>: space-separated.
 const fs = require("fs"), vm = require("vm"), path = require("path");
 const app = process.argv[2], check = process.argv.includes("--check");
@@ -13,6 +14,7 @@ vm.runInContext(fs.readFileSync(path.join(app, "data/countries.js"), "utf8"), ct
 const open = ctx.window.RA_COUNTRIES.filter((c) => c.open);
 const add = (map, id, code, first) => { if (!map.has(id)) map.set(id, []); const a = map.get(id); if (!a.includes(code)) first ? a.unshift(code) : a.push(code); };
 const place = new Map(), region = new Map(), bookHome = new Map(), bookUse = new Map(), bookAuthor = new Map();
+const lines = []; // every line the app shows
 const own = new Map(); // country -> ids of the books its own files hold
 for (const c of open) {
   const w = { window: { RA_DATA: {}, RA_GEO: null } }; vm.createContext(w);
@@ -20,7 +22,7 @@ for (const c of open) {
   const d = w.window.RA_DATA, geo = w.window.RA_GEO;
   for (const r of (geo && geo.regions) || []) add(region, r.id, c.code);
   for (const p of d.places || []) { add(place, p.id, c.code); for (const b of p.book_ids || []) add(bookUse, b, c.code); }
-  for (const l of d.lines || []) if (l.status !== "rejected") add(bookUse, l.book_id, c.code);
+  for (const l of d.lines || []) if (l.status !== "rejected") { add(bookUse, l.book_id, c.code); lines.push(l); }
   for (const b of d.books || []) { if (!bookHome.has(b.id)) bookHome.set(b.id, c.code); bookAuthor.set(b.id, slug(b.author)); }
   own.set(c.code, new Set((d.books || []).map((b) => b.id)));
 }
@@ -44,9 +46,13 @@ for (const [id, codes] of bookUse) for (const code of codes) {
   needs[code].includes(bookHome.get(id)) || needs[code].push(bookHome.get(id));
 }
 for (const k of Object.keys(needs)) if (!needs[k].length) delete needs[k];
-// what a country's label on the map says: its places, and the books that have a place or a line in it
+// what a country's label on the map says: its places, and the books that have a place or a line in it; and for
+// its row in the intro's list, the lines that have a place in it (counted as the app counts a region's)
 const stats = {};
-for (const c of open) stats[c.code] = { books: 0, places: 0 };
+for (const c of open) stats[c.code] = { books: 0, places: 0, lines: 0 };
+const lineIn = new Map(); // country -> ids of the lines with a place there
+for (const l of lines) for (const p of l.place_ids || []) for (const code of place.get(p) || []) add(lineIn, code, l.id);
+for (const [code, ids] of lineIn) stats[code].lines = ids.length;
 for (const codes of place.values()) for (const code of codes) stats[code].places++;
 for (const [id, codes] of bookUse) if (bookHome.has(id)) for (const code of codes) stats[code].books++;
 const pack = (map) => { const out = {}; for (const [id, codes] of map) { const k = codes.join(" "); out[k] = out[k] ? out[k] + " " + id : id; } return out; };

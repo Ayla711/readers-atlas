@@ -335,7 +335,11 @@
     p.dataset.name = c.name;
     p.dataset.nameZh = c.name_zh || c.name;
     p.dataset.iso = c.id;
-    if (OPEN_BY_ISO.has(c.id)) p.classList.add("is-open");
+    if (OPEN_BY_ISO.has(c.id)) {
+      p.classList.add("is-open");
+      const tint = OPEN_BY_ISO.get(c.id).tint; // its wash at country level: neighbours differ (tools/build_countries.py)
+      if (tint) p.style.setProperty("--country-wash", `var(${tint})`);
+    }
     worldNodes.set(c.id, p);
   }
   // the South China Sea dashed line (China view, decision A-22), one path per dash
@@ -1406,6 +1410,7 @@
       state.world = false;
       state.country = under.code;
       renderCrumbs();
+      renderIntroIfShown(); // the list under the intro: from the countries to the regions of this country
       if (!routing) history.replaceState(null, "", "#/" + cur().code);
     }
     applyView();
@@ -1923,13 +1928,31 @@
           <p class="eyebrow">${t.gettingStarted}</p>
           ${t.introSteps.map((s, i) => `<p class="hint${i === t.introSteps.length - 1 ? " dim" : ""}">${esc(s)}</p>`).join("")}
         </div>
-        <h3>${t.introRegions(mounted.size > 1 ? 0 : regions.size)}</h3>
-        ${mountedList().sort((a, b) => (b.cfg.code === cur().code) - (a.cfg.code === cur().code)).map(({ cfg, geo }) => `${mounted.size > 1 ? `<h4 class="story-country">${esc(countryLabel(cfg))}</h4>` : ""}
-        <ul class="story-list">${geo.regions.map((r) => {
+        ${state.world ? introCountries(t) : introRegions(t)}
+      </div>`));
+  }
+  // The list under the intro follows the map. On the world page: the open countries, the ones with most places
+  // first (then most excerpts), counted when the site is built (data/countries.js "stats"), so the list is whole
+  // before any country has loaded. Inside a country: that country's regions, in the map's own order.
+  function introCountries(t) {
+    const list = OPEN.filter((c) => c.stats).sort((a, b) => b.stats.places - a.stats.places || b.stats.lines - a.stats.lines || countryLabel(a).localeCompare(countryLabel(b)));
+    return `<h3>${t.introCountries}</h3>
+        <ul class="story-list">${list.map((c) => `<li><button class="story-link" data-country="${c.code}"><span class="sl-title">${esc(countryLabel(c))}</span><span class="sl-meta">${t.placesAndExcerpts(c.stats.places, c.stats.lines || 0)}</span></button></li>`).join("")}</ul>`;
+  }
+  function introRegions(t) {
+    const m = mounted.get(cur().code);
+    if (!m) return "";
+    return `<h3>${t.introRegions(countryShort(m.cfg), zh() ? m.cfg.region_term.zh : m.cfg.region_term.en, m.geo.regions.length)}</h3>
+        <ul class="story-list">${m.geo.regions.map((r) => {
           const ps = [...places.values()].filter((p) => p.region === r.id);
           return `<li><button class="story-link" data-region="${r.id}"><span class="sl-kicker">${esc(regionKicker(r))}</span><span class="sl-title">${esc(regionName(r))}</span><span class="sl-meta">${t.placesAndExcerpts(ps.length, uniqueLineCount(ps))}</span></button></li>`;
-        }).join("")}</ul>`).join("")}
-      </div>`));
+        }).join("")}</ul>`;
+  }
+  // a country picked from the list: as a click on its outline, loading it first if it is not on the map yet
+  function openCountry(code, button) {
+    if (mounted.has(code)) return goCountry(code, true);
+    button.disabled = true;
+    ensureCountry(code).then(() => goCountry(code, true), () => { button.disabled = false; });
   }
 
   function openRegion(rid, animate) {
@@ -2073,6 +2096,7 @@
     if (t.dataset.shelfPage) { shelfPage += Number(t.dataset.shelfPage); return refresh(); }
     if (t.dataset.back) return goBack();
     if (t.dataset.tab || t.dataset.region || t.dataset.place || t.dataset.book || t.dataset.author) remember();
+    if (t.dataset.country) return openCountry(t.dataset.country, t);
     if (t.dataset.tab) return setTab(t.dataset.tab);
     if (t.dataset.region) return openRegion(t.dataset.region, true);
     if (t.dataset.place) return openPlace(t.dataset.place, true);
@@ -2936,7 +2960,7 @@
   let refreshTimer = null, refreshSince = 0;
   function refreshAfterMount() {
     clearTimeout(refreshTimer); refreshTimer = null; refreshSince = 0;
-    updateMarkers(); applyView(); if (state.world || state.tab !== "map") renderIntroIfShown();
+    updateMarkers(); applyView(); // the intro needs no redrawing: its list of countries is counted at build time
     if (state.tab === "travel") renderTravel(true); // its places and counts now include this country
     else if (state.tab === "map" && state.book) { renderBook(state.book, true); refitIfMore(); } // a shared book list: this country may hold more of its places
     else if (state.tab === "map" && state.author) { renderAuthor(state.author, true); refitIfMore(); }

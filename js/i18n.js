@@ -4,6 +4,8 @@
 // English country names: "the UK", "the United States", but "China", "France"
 const RA_THE = (s) => (/^(UK|US|United |Netherlands|Czech Republic|Philippines)/.test(s) ? "the " + s : s);
 const RA_CAP = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+// "state or territory" -> "states and territories" (a country's word for its regions, tools/countries.json region_term)
+const RA_PLURAL = (s) => s.split(" or ").map((w) => (/[^aeiou]y$/.test(w) ? w.slice(0, -1) + "ies" : w + "s")).join(" and ");
 window.RA_I18N = {
   en: {
     htmlLang: "en",
@@ -56,7 +58,8 @@ window.RA_I18N = {
       "Click a marker to read the lines written about it. Works not first written in modern English can be switched to the original text.",
       "Add places to your wishlist, plan visits, plant a flag where you've been and keep a travel diary; mark the books you've read. Sign in and it is all kept with your account.",
     ],
-    introRegions: (n) => (n === 12 ? "The twelve regions" : "Regions, states and provinces"),
+    introCountries: "Countries",
+    introRegions: (c, term, n) => `${RA_CAP(n === 1 ? term : RA_PLURAL(term))} of ${RA_THE(c)}`,
     gettingStarted: "Getting started",
     cardTravelEyebrow: "Your journeys",
     cardTravelSub: (v, n) => `${v} place${v === 1 ? "" : "s"} visited · ${n} visit${n === 1 ? "" : "s"} planned`,
@@ -281,7 +284,8 @@ window.RA_I18N = {
       "点一个标记，读写到它的句子；外语原作可以切换看原文。",
       "把想去的地方加入心愿单、安排行程，去过的地方会插上小旗子，还能写旅行日记；读过的书也可以标记。登录后，这些都保存在你的账号里。",
     ],
-    introRegions: (n) => (n === 12 ? "十二个大区" : "各国的大区、州和省"),
+    introCountries: "各个国家",
+    introRegions: (c, term) => `${c}的${term}`,
     gettingStarted: "使用方法",
     cardTravelEyebrow: "你的旅程",
     cardTravelSub: (v, n) => `去过 ${v} 个地点 · 已安排 ${n} 个行程`,
