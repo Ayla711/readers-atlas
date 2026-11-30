@@ -354,10 +354,15 @@
   //   2 region level, from REGIONS_FROM: first-level regions, their names, the places;
   //   3 detail, from 6.6: counties and the street basemap (applyView, is-detail).
   // A country changes level in one step (setLod), so the map never rests half-way between two.
-  // The one exception is a country that fills the window before REGIONS_FROM (Russia, Canada, the United States,
-  // China, Brazil, Australia…): once the reader has opened it, it shows its regions from a little before the zoom at
-  // which it fits the window. A country's regions are only drawn (drawCountry) the first time they are needed.
-  const REGIONS_FROM = 4.5, PREDRAW = 1.2, LOD_SLACK = 0.1;
+  // That is the world page. Once the reader has opened a country (wantLod):
+  //   - that country shows its regions from REGIONS_FROM, or, if it fills the window before that (Russia, Canada, the
+  //     United States, China, Brazil, Australia…), from a little before the zoom at which it fits the window;
+  //   - the countries around it stay whole, each with its name and counts, so that opening Germany shows Germany's
+  //     regions and not Poland's as well; they show theirs once the reader has zoomed in NEIGHBOURS_AFTER levels past
+  //     the zoom at which the open country fits the window (looking at a part of it, or at a border), and never
+  //     before REGIONS_FROM.
+  // A country's regions are only drawn (drawCountry) the first time they are needed.
+  const REGIONS_FROM = 4.5, PREDRAW = 1.2, LOD_SLACK = 0.1, NEIGHBOURS_AFTER = 1;
   const drawn = new Set(); // country codes whose regions are in the document
   const washColours = new Map(); // wash variable -> its colour, read from the stylesheet once
   const countryGroups = new Map(); // country code -> the <g> holding its regions
@@ -370,6 +375,28 @@
     const g = countryGroups.get(cfg.code), outline = worldNodes.get(cfg.iso);
     if (g) g.style.display = o ? "" : "none";
     if (outline) outline.style.display = o && g ? "none" : "";
+    scheduleWashes();
+  }
+  // Region washes for the basemap (drawn under its water so the coast is OpenStreetMap's): only of the countries
+  // showing their regions, so a country kept whole is not tinted region by region once the street map takes over.
+  // Once for a run of countries changing together, and only when the set of countries has changed.
+  let washTimer = null, washSig = null;
+  function scheduleWashes() {
+    if (!basemap) return;
+    clearTimeout(washTimer);
+    washTimer = setTimeout(() => {
+      const sig = [...lod].filter(([, o]) => o === 1).map(([code]) => code).sort().join(" ");
+      if (sig === washSig) return;
+      washSig = sig;
+      basemap.setRegions({
+        type: "FeatureCollection",
+        features: allUnits.filter((u) => lod.get(regionCountry.get(u.r)) === 1).map((u) => ({
+          type: "Feature",
+          properties: { r: u.r, wash: cssVar(WASH.get(u.r)) },
+          geometry: { type: "MultiPolygon", coordinates: u.g.map((ring) => [ring.concat([ring[0]])]) },
+        })),
+      });
+    }, 200);
   }
   function inView(b, margin) {
     const [w, hgt] = size(), [x0, y0] = project(b[0], b[3]), [x1, y1] = project(b[2], b[1]), M = margin || 40;
@@ -413,10 +440,11 @@
   // a country already at a level stays there within LOD_SLACK of the threshold, so resting on it does not flicker
   function wantLod(cfg, z, entered) {
     const slack = lod.get(cfg.code) === 1 ? LOD_SLACK : 0;
-    if (z >= REGIONS_FROM - slack) return 1;
-    if (cfg.code !== entered) return 0;
-    const fit = Math.log2((boundsView(...cfg.bounds, 30).k * W) / 512); // the zoom goCountry lands on
-    return z >= Math.min(REGIONS_FROM, fit - 0.3) - slack ? 1 : 0;
+    const open = entered && COUNTRIES.find((c) => c.code === entered);
+    if (!open) return z >= REGIONS_FROM - slack ? 1 : 0; // the world page: by the map's zoom alone
+    const fit = Math.log2((boundsView(...open.bounds, 30).k * W) / 512); // the zoom goCountry lands on
+    if (cfg.code === entered) return z >= Math.min(REGIONS_FROM, fit - 0.3) - slack ? 1 : 0;
+    return z >= Math.max(REGIONS_FROM, fit + NEIGHBOURS_AFTER) - slack ? 1 : 0;
   }
   // the raster that places a country's region names (buildRegionMask) takes a moment: made with the drawing, a
   // country at a time, not for forty countries in the frame their names first show
@@ -523,7 +551,6 @@
   }
 
   const regionNodes = new Map();
-  let washTimer = null;
   // The inland-only borders (shown instead of the full outlines once the street map supplies the coast) take a
   // few hundred milliseconds per country to work out. With every country open that froze the first seconds of the
   // page, so they are done one country at a time while the browser is idle, or at once when the street map comes on.
@@ -599,19 +626,7 @@
     for (const u of geo.units) allUnits.push(u);
     pendingInner.push({ cfg, geo, nodes: innerNodes });
     scheduleInnerPaths();
-    // region washes for the basemap (drawn under its water so the coast is OpenStreetMap's); once for a run of
-    // countries arriving together, not the whole list again after each one
-    if (basemap) {
-      clearTimeout(washTimer);
-      washTimer = setTimeout(() => basemap.setRegions({
-        type: "FeatureCollection",
-        features: allUnits.map((u) => ({
-          type: "Feature",
-          properties: { r: u.r, wash: cssVar(WASH.get(u.r)) },
-          geometry: { type: "MultiPolygon", coordinates: u.g.map((ring) => [ring.concat([ring[0]])]) },
-        })),
-      }), 200);
-    }
+    // its washes reach the basemap when the country shows its regions (setLod, scheduleWashes)
   }
 
   // ---------- region names: automatic placement (UK scale) ----------
@@ -1192,8 +1207,8 @@
     svg.classList.toggle("is-tiles", tiles && z >= 6.6);
     if (tiles && z >= 6.6 && pendingInner.length) fillInnerPaths(true); // needed now
     if (basemap) { const [bw, bh] = size(); basemap.sync(view, bw, bh); }
-    // which level each country is at (see "levels of detail"): its regions come in around REGIONS_FROM, or at once
-    // for the country the reader has opened
+    // which level each country is at (see "levels of detail"): on the world page by the zoom alone; with a country
+    // open, that country first and the ones around it a level further in
     const entered = state.world ? null : cur().code;
     const missing = [];
     let allFar = true, anyNames = false;
