@@ -77,7 +77,7 @@
   --font-display: "Fraunces", "Noto Serif SC", "Songti SC", Georgia, serif;
   --font-ui: "Inter", "PingFang SC", "Hiragino Sans GB", system-ui, -apple-system, sans-serif;
   --font-mono: "IBM Plex Mono", Menlo, monospace;
-  --font-hand: "Caveat", "Bradley Hand", cursive;
+  --font-hand: "Caveat", "Bradley Hand", "Kaiti SC", "STKaiti", "KaiTi", cursive;
   /* layout */
   --sidebar-width: 340px;
   --control-size: 34px;
@@ -690,22 +690,29 @@ body.intro-running .attribution { opacity: 0; }
 
 /* ---------- travel journal (docs/travel-journal-spec.md) ---------- */
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.j-section { margin-top: 8px; }
+/* a diary entry is a note taped to the page (design system: DiaryNote): kraft tape, a slight tilt, the reader's words in handwriting */
+.j-section { margin-top: 18px; }
 .j-section .j-new { margin-top: 10px; }
-.j-card { background: var(--paper-raised); border: 1px solid var(--paper-line); border-radius: var(--radius-card); padding: 12px 14px; margin: 0 0 10px; box-shadow: var(--shadow-card); }
+.j-card { position: relative; background: var(--paper-raised); border: 1px solid var(--paper-line); border-radius: var(--radius-sm); padding: 20px 16px 16px; margin: 0 0 22px; box-shadow: var(--shadow-card); rotate: -1deg; }
+.j-card:nth-of-type(even) { rotate: 0.8deg; }
+.j-card::before { content: ""; position: absolute; top: -9px; left: 50%; width: 84px; height: 18px; margin-left: -42px; background: var(--kraft); opacity: 0.7; rotate: -3deg; pointer-events: none; }
 .j-card.is-open { border-color: var(--border-core); }
 .j-head { display: grid; grid-template-columns: 1fr; gap: 4px; width: 100%; text-align: left; border: 0; background: none; padding: 0; color: var(--ink); cursor: pointer; }
 .j-head:has(.j-cover) { grid-template-columns: 64px 1fr; column-gap: 12px; }
 .j-head:has(.j-cover) > :not(.j-cover) { grid-column: 2; }
-.j-cover { grid-row: 1 / span 2; width: 64px; height: 64px; object-fit: cover; border-radius: var(--radius-sm); background: var(--paper-line); }
+.j-cover { grid-row: 1 / span 2; width: 64px; height: 64px; object-fit: cover; border: 1px solid var(--paper-line); background: var(--paper-line); }
 .j-date { font: 500 10.5px/1.4 var(--font-mono); color: var(--ink-soft); }
-.j-text { font-size: 13px; line-height: 1.55; color: var(--ink-body); white-space: pre-line; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.j-text { margin-top: 4px; font: 500 20px/24px var(--font-hand); color: var(--ink); white-space: pre-line; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .j-card.is-open .j-text { -webkit-line-clamp: unset; display: block; }
-.j-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 10px; }
-.j-thumb { padding: 0; border: 0; background: var(--paper-line); border-radius: var(--radius-sm); aspect-ratio: 1; overflow: hidden; cursor: zoom-in; }
+.j-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; }
+.j-thumb { position: relative; padding: 0; border: 1px solid var(--paper-line); background: var(--paper-line); aspect-ratio: 1; overflow: hidden; cursor: zoom-in; }
+/* photo corners */
+.j-thumb::before, .j-thumb::after { content: ""; position: absolute; z-index: 1; width: 12px; height: 12px; background: var(--kraft); pointer-events: none; }
+.j-thumb::before { top: 0; left: 0; clip-path: polygon(0 0, 100% 0, 0 100%); }
+.j-thumb::after { bottom: 0; right: 0; clip-path: polygon(100% 0, 100% 100%, 0 100%); }
 .j-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.j-books { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; margin-top: 8px; font-size: 11.5px; color: var(--ink-soft); }
-.j-book { border: 0; background: none; padding: 0; color: var(--stamp-blue); font-size: 12px; text-align: left; }
+.j-books { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; margin-top: 12px; font-size: 12px; color: var(--ink-soft); }
+.j-book { border: 0; background: none; padding: 0; color: var(--stamp-blue); font: 600 13px/1.5 var(--font-display); text-align: left; }
 .j-book:hover { text-decoration: underline; }
 .j-tools { display: flex; gap: 16px; margin-top: 10px; font-size: 12px; }
 .link-btn.danger, .j-draft-tools .danger { color: var(--postage); }
