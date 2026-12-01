@@ -218,5 +218,7 @@ window.RA_DATA.books = [
   // —— 12-01: novels, plays and poems found missing against the Spanish, Italian and German lists on thegreatestbooks.org (tools/content/batches/add_gaps_1201a.py) ——
   { id: "poeta-en-nueva-york", title: "Poet in New York", title_zh: "诗人在纽约", title_orig: "Poeta en Nueva York", author: "Federico García Lorca", author_zh: "费德里科·加西亚·洛尔迦", year: "1940", orig_lang: "es", public_domain: true, source_url: null, aliases: ["Poeta en Nueva York", "The King of Harlem", "El rey de Harlem"] },
   // —— 12-01: novels, plays and poems found missing against the Czech, Portuguese and Canadian lists on thegreatestbooks.org (tools/content/batches/add_gaps_1201c.py) ——
-  { id: "by-grand-central-station", title: "By Grand Central Station I Sat Down and Wept", title_zh: "我坐在大中央车站哭泣", author: "Elizabeth Smart", author_zh: "伊丽莎白·斯马特", author_orig: "Elizabeth Smart", year: "1945", orig_lang: "en", public_domain: false, source_url: null, aliases: ["George Barker"] }
+  { id: "by-grand-central-station", title: "By Grand Central Station I Sat Down and Wept", title_zh: "我坐在大中央车站哭泣", author: "Elizabeth Smart", author_zh: "伊丽莎白·斯马特", author_orig: "Elizabeth Smart", year: "1945", orig_lang: "en", public_domain: false, source_url: null, aliases: ["George Barker"] },
+  // —— 12-01: novels, plays and poems found missing against the Argentine and Brazilian lists on thegreatestbooks.org (tools/content/batches/add_gaps_1201e.py) ——
+  { id: "trust-diaz", title: "Trust", title_zh: "信任", author: "Hernan Diaz", author_zh: "埃尔南·迪亚斯", author_orig: "Hernan Diaz", year: "2022", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Andrew Bevel", "Benjamin Rask", "Bonds"] }
 ];
