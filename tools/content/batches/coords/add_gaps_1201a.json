@@ -1,0 +1,8 @@
+{
+ "es-medina-del-campo": {"lat": 41.3, "lon": -4.91666667, "st": "Medina del Campo (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Medina_del_Campo"},
+ "es-mezquita-cordoba": {"lat": 37.87916667, "lon": -4.77972222, "st": "Mosque–Cathedral of Córdoba (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Mosque%E2%80%93Cathedral_of_C%C3%B3rdoba"},
+ "it-aniene": {"lat": 41.923203, "lon": 12.567437, "st": "Ponte Mammolo (ponte), the bridge over the Aniene between Pietralata and Ponte Mammolo (Italian Wikipedia, article coordinates)", "su": "https://it.wikipedia.org/wiki/Ponte_Mammolo_(ponte)"},
+ "it-napoli": {"lat": 40.8358, "lon": 14.2486, "st": "Naples (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Naples"},
+ "de-polling": {"lat": 47.8117, "lon": 11.1317, "st": "Kloster Polling (German Wikipedia, article coordinates)", "su": "https://de.wikipedia.org/wiki/Kloster_Polling"},
+ "us-columbia": {"lat": 40.8075, "lon": -73.96194444, "st": "Columbia University (English Wikipedia, article coordinates; the chosen Commons photo of Low Library was taken at 40.80644 -73.96274)", "su": "https://en.wikipedia.org/wiki/Columbia_University"}
+}

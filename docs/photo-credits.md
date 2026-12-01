@@ -1924,3 +1924,9 @@
 | Market Square, Drohobych | Nataliya Shestakova | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ADrohobych_Market_Square_25_Dwelling_House_%28YDS_9464%29.jpg) |
 | Sierra Morena | Driebex | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AValle_de_Alcudia_y_Sierra_Morena-DSC00698.jpg) |
 | Plaza de Santa Ana and Teatro Español, Madrid | Daderot | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3ATeatro_Espa%C3%B1ol_at_night%2C_Plaza_de_Santa_Ana%2C_Madrid.JPG) |
+| Plaza Mayor, Medina del Campo | Zarateman | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3AMedina_del_Campo_-_Plaza_Mayor_de_la_Hispanidad_07.jpg) |
+| Mosque–Cathedral of Córdoba | Alonso de Mendoza | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMezquita_de_C%C3%B3rdoba%2C_exterior_del_muro_de_la_quibla..jpg) |
+| The Aniene at Ponte Mammolo, Rome | Blackcat | [CC BY-SA 3.0 it](https://creativecommons.org/licenses/by-sa/3.0/it/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3AColli_Aniene_1980_-_1.jpg) |
+| Naples | Giuseppe Guida | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ANapoli_vista_dall%27alto._0009.jpg) |
+| Polling Abbey, Upper Bavaria | Rufus46 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKloster_Polling-4.jpg) |
+| Columbia University, Morningside Heights | Magpieturtle | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALow_Memorial_Library_at_Columbia_University_12-17-2025.jpg) |

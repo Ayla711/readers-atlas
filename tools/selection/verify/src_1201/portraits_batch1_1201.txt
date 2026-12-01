@@ -40,4 +40,6 @@ ie Ulysses (1) | gr The Odyssey (1) | at The Man Without Qualities (1) | cz The 
 # Not added: The Painted Bird, The Captive Mind, Pharaoh, Collected Stories, Poems New and Collected, Unkempt Thoughts,
 # Gimpel the Fool (no real place of their own could be confirmed, or essays / collections).
 # Spain: Life Is a Dream (6) added by tools/content/batches/add_es_1201.py (Plaza de Santa Ana, Madrid).
-# The other lists' gaps are still to be filled (the reader, 12-01: add such books as they are found).
+# The reader, 12-01 night: fill the gaps, for now novels, plays and poems only.
+# Spain, Italy, Germany: tools/content/batches/add_gaps_1201a.py (11 books). Still to do: Canada, Ireland, Greece,
+# Austria, Czechia, Portugal.

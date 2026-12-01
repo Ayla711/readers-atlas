@@ -214,5 +214,7 @@ window.RA_DATA.books = [
   // —— 11-30: books found missing against thegreatestbooks.org (tools/content/batches/add_gaps_1130.py) ——
   { id: "absalom-absalom", title: "Absalom, Absalom!", title_zh: "押沙龙，押沙龙！", author: "William Faulkner", author_zh: "威廉·福克纳", year: "1936", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Thomas Sutpen", "Sutpen's Hundred", "Quentin Compson", "萨德本"] },
   { id: "portrait-of-a-lady", title: "The Portrait of a Lady", title_zh: "一位女士的画像", author: "Henry James", author_zh: "亨利·詹姆斯", author_orig: "Henry James", year: "1881", orig_lang: "en", public_domain: true, source_url: null, aliases: ["Isabel Archer", "Gilbert Osmond", "伊莎贝尔·阿切尔"] },
-  { id: "pale-fire", title: "Pale Fire", title_zh: "微暗的火", author: "Vladimir Nabokov", author_zh: "弗拉基米尔·纳博科夫", author_orig: "Vladimir Nabokov", year: "1962", orig_lang: "en", public_domain: false, source_url: null, aliases: ["John Shade", "Charles Kinbote", "Zembla", "New Wye", "金波特"] }
+  { id: "pale-fire", title: "Pale Fire", title_zh: "微暗的火", author: "Vladimir Nabokov", author_zh: "弗拉基米尔·纳博科夫", author_orig: "Vladimir Nabokov", year: "1962", orig_lang: "en", public_domain: false, source_url: null, aliases: ["John Shade", "Charles Kinbote", "Zembla", "New Wye", "金波特"] },
+  // —— 12-01: novels, plays and poems found missing against the Spanish, Italian and German lists on thegreatestbooks.org (tools/content/batches/add_gaps_1201a.py) ——
+  { id: "poeta-en-nueva-york", title: "Poet in New York", title_zh: "诗人在纽约", title_orig: "Poeta en Nueva York", author: "Federico García Lorca", author_zh: "费德里科·加西亚·洛尔迦", year: "1940", orig_lang: "es", public_domain: true, source_url: null, aliases: ["Poeta en Nueva York", "The King of Harlem", "El rey de Harlem"] }
 ];
