@@ -1322,21 +1322,6 @@
     "coord_checked": "孟庙 (Chinese Wikipedia, article coordinates) — https://zh.wikipedia.org/wiki/孟庙, 2026-11-30"
   },
   {
-    "id": "cn-jinzhou",
-    "name": "Jinzhou",
-    "name_zh": "锦州",
-    "lat": 41.0957,
-    "lon": 121.1264,
-    "place_type": "original",
-    "note": "《鸿》的故事从这座东北城市讲起。张戎的外祖母少女时被送给一个军阀将军做妾，后来同年长的夏大夫在锦州安了家，张戎的母亲就在这里长大；1948 年，锦州是辽沈战役的主战场之一",
-    "note_en": "The Manchurian city where Wild Swans begins. Jung Chang's grandmother, given as a girl to a warlord general as his concubine, later made a home here with the old doctor Xia, and here her mother grew up; the city was one of the main battlefields of the civil war in the north-east in 1948",
-    "book_ids": [
-      "wild-swans"
-    ],
-    "fact_source": "https://en.wikipedia.org/wiki/Wild_Swans ; https://zh.wikipedia.org/wiki/锦州市",
-    "coord_checked": "锦州市 (Chinese Wikipedia, article coordinates) — https://zh.wikipedia.org/wiki/锦州市, 2026-11-30"
-  },
-  {
     "id": "cn-yaan",
     "name": "Ya'an, Sichuan",
     "name_zh": "四川 · 雅安",

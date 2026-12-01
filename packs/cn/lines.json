@@ -1823,26 +1823,6 @@
     "fact_source": "https://en.wikipedia.org/wiki/Battle_of_Red_Cliffs ; https://zh.wikipedia.org/wiki/三国演义"
   },
   {
-    "id": "cn-ws-s1",
-    "kind": "scene",
-    "book_id": "wild-swans",
-    "place_ids": [
-      "cn-jinzhou"
-    ],
-    "location": "The first chapters",
-    "location_zh": "开头几章",
-    "text_en": "Chang's grandmother, her feet bound at two, is given at fifteen to a warlord general as a concubine. When he dies she flees with her baby daughter, and finds a second life as the wife of Dr Xia, an elderly Manchu physician, with whom she makes a home in Jinzhou.",
-    "text_zh": "张戎的外祖母两岁缠足，十五岁被送给一个军阀将军做妾。将军死后，她带着襁褓中的女儿逃了出来，嫁给年长的满族医生夏大夫，在锦州安下家，开始了第二段人生。",
-    "highlight_en": [
-      "Jinzhou"
-    ],
-    "highlight_zh": [
-      "锦州"
-    ],
-    "status": "draft",
-    "fact_source": "https://en.wikipedia.org/wiki/Wild_Swans"
-  },
-  {
     "id": "cn-jpm-s1",
     "kind": "scene",
     "book_id": "plum-in-the-golden-vase",

@@ -269,12 +269,13 @@ jp  Some Prefer Nettles: Osaka (note). Norwegian Wood: the Murakami Library at W
 cn  Dream of the Red Chamber: the Jiangning silk office museum, Nanjing, and the Grand View Garden, Beijing (new).
     Tao Te Ching: Louguantai (new). Analects and Book of Songs (id shijing): the Temple of Confucius, Qufu (new).
     Romance of the Three Kingdoms: the Red Cliff at Chibi (new) and the Wuhou Shrine (list). The Art of War: the
-    Yinqueshan museum, Linyi (new). Wild Swans: Jinzhou (new). I Ching:
+    Yinqueshan museum, Linyi (new). I Ching:
     Youli (new). The Plum in the Golden Vase: Linqing (new). Cat Country: the Lao She Memorial Hall (list). Red
     Sorghum: the Mo Yan museum, Gaomi (list). Mencius: the Temple of Mencius, Zoucheng (new). Balzac and the Little
     Chinese Seamstress: Ya'an (new). Soul Mountain: Shennongjia (new)
     Quotations from Chairman Mao (10): added with a place at Shaoshan, then taken out the same evening at the
     reader's word (del_1130_cn.py); not to be added again.
+    Wild Swans (9): likewise added with a place at Jinzhou and taken out the same evening (del_1130_cn2.py).
     Not added: Waiting (22). Its Muji City and Goose Village are invented and no real place could be confirmed.
     The Water Margin (13), A Hero Born (18, the first part of The Legend of the Condor Heroes) and The True Story
     of Ah Q (11, in Call to Arms) were on the map already.

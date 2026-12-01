@@ -1244,22 +1244,6 @@
     ]
   },
   {
-    "id": "wild-swans",
-    "title": "Wild Swans",
-    "title_zh": "鸿：三代中国女人的故事",
-    "author": "Jung Chang",
-    "author_zh": "张戎",
-    "author_orig": "Jung Chang",
-    "year": "1991",
-    "orig_lang": "en",
-    "public_domain": false,
-    "source_url": null,
-    "aliases": [
-      "Three Daughters of China",
-      "张戎"
-    ]
-  },
-  {
     "id": "i-ching",
     "title": "I Ching (Book of Changes)",
     "title_zh": "易经",
