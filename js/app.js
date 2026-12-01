@@ -1940,9 +1940,21 @@
   // A country's literary portrait (data/portraits.js): its four writers and its signature book, each a link that opens
   // the writer's or the book's own page, and what its literature is known for, on a sheet of parchment in the country's own wash (over its emblem, when it has one). A country
   // without an entry has none.
+  // a country's emblem is kept in its own file (data/emblems/<code>.js, tools/split_emblems.py) and fetched the first
+  // time its page is shown; once it arrives it is painted into the portrait if that is still on the page
+  const emblemLoads = new Map();
+  function loadEmblem(code, v) {
+    if ((window.RA_EMBLEMS || {})[code] || emblemLoads.has(code)) return;
+    const s = document.createElement("script");
+    s.src = `data/emblems/${code}.js?v=${encodeURIComponent(v)}`; s.async = true;
+    s.onload = () => document.querySelectorAll(`svg.portrait-emblem[data-emblem="${code}"]`).forEach((g) => { g.innerHTML = (window.RA_EMBLEMS || {})[code] || ""; });
+    s.onerror = () => emblemLoads.delete(code);
+    emblemLoads.set(code, s); document.head.appendChild(s);
+  }
   function introPortrait(t) {
     const c = cur(), p = (window.RA_PORTRAITS || {})[c.code];
     if (!p || !mounted.has(c.code)) return "";
+    if (p.emblem) loadEmblem(c.code, p.emblem);
     // each name keeps its dot after it, so a line never starts with a dot
     const ws = (p.writers || []).map((name) => authors.get(slug(name))).filter(Boolean);
     const writers = ws.map((a, i) => `<span class="portrait-w"><button class="portrait-link" data-author="${a.id}">${esc(authorName(a))}</button>${i < ws.length - 1 ? `<span class="portrait-sep" aria-hidden="true">&nbsp;·</span>` : ""}</span>`).join(" ");
@@ -1951,7 +1963,7 @@
     const m = mounted.get(c.code);
     const all = new Set([...m.data.lines.map((l) => l.book_id), ...m.data.places.flatMap((x) => x.book_ids || [])].map((id) => books.get(id)).filter(Boolean).map((x) => slug(x.author))).size;
     return `<section class="portrait"${c.tint ? ` style="--portrait-wash: var(${c.tint})"` : ""}>
-          <div class="portrait-sheet">${p.emblem ? `<svg class="portrait-emblem" viewBox="0 0 200 230" aria-hidden="true">${p.emblem}</svg>` : ""}</div>
+          <div class="portrait-sheet">${p.emblem ? `<svg class="portrait-emblem" viewBox="0 0 200 230" aria-hidden="true" data-emblem="${c.code}">${(window.RA_EMBLEMS || {})[c.code] || ""}</svg>` : ""}</div>
           <p class="eyebrow">${flagImg(c.code)}${t.portraitTitle}</p>
           <dl>
             ${writers ? `<div><dt>${t.portraitWriters}<span class="portrait-count">${t.portraitWritersAll(all)}</span></dt><dd>${writers}</dd></div>` : ""}
