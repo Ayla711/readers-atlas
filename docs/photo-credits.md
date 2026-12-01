@@ -1923,3 +1923,4 @@
 | Domine Quo Vadis church (Santa Maria in Palmis), Appian Way, Rome | Johnlcmf3 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ARoma_-_Chiesa_di_Santa_Maria_in_Palmis_-_2023-12-08_23-02-07_003.jpg) |
 | Market Square, Drohobych | Nataliya Shestakova | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ADrohobych_Market_Square_25_Dwelling_House_%28YDS_9464%29.jpg) |
 | Sierra Morena | Driebex | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AValle_de_Alcudia_y_Sierra_Morena-DSC00698.jpg) |
+| Plaza de Santa Ana and Teatro Español, Madrid | Daderot | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3ATeatro_Espa%C3%B1ol_at_night%2C_Plaza_de_Santa_Ana%2C_Madrid.JPG) |

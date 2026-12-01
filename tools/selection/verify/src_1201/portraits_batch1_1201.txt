@@ -39,4 +39,5 @@ ie Ulysses (1) | gr The Odyssey (1) | at The Man Without Qualities (1) | cz The 
 # The Street of Crocodiles (Ukraine, Drohobych), The Manuscript Found in Saragossa (Spain, Sierra Morena).
 # Not added: The Painted Bird, The Captive Mind, Pharaoh, Collected Stories, Poems New and Collected, Unkempt Thoughts,
 # Gimpel the Fool (no real place of their own could be confirmed, or essays / collections).
-# The other nine lists were not yet checked against their maps.
+# Spain: Life Is a Dream (6) added by tools/content/batches/add_es_1201.py (Plaza de Santa Ana, Madrid).
+# The other lists' gaps are still to be filled (the reader, 12-01: add such books as they are found).
