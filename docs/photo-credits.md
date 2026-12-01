@@ -1939,3 +1939,5 @@
 | Dolní Věstonice, below the Pálava hills | Palickap | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ADoln%C3%AD_V%C4%9Bstonice_z_D%C4%9Bv%C3%ADna.jpg) |
 | Hospital Miguel Bombarda, Lisbon | Lijealso | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHospital_Miguel_Bombarda.jpg) |
 | Figueira da Foz | Pepe Martin (Mário José Martins) from Figueira da Foz / Vigo / Ovar, Portugal - Galicia | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AFigueira_da_Foz_159_%2815540941438%29.jpg) |
+| Strandebarm, Hardanger | Bjørn Christian Tørrissen | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AStrandebarm-Church-2020.jpg) |
+| Växjö Cathedral, Småland | AleWi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AV%C3%A4xj%C3%B6_Domkyrka%2C_20220806.jpg) |
