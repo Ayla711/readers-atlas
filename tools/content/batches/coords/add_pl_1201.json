@@ -1,0 +1,10 @@
+{
+ "pl-salwator-cemetery": {"lat": 50.052222, "lon": 19.904167, "st": "Cmentarz Salwatorski (Polish Wikipedia, article coordinates; the chosen Commons photo's camera location, 50.05278 19.90417, agrees)", "su": "https://pl.wikipedia.org/wiki/Cmentarz_Salwatorski"},
+ "pl-holy-cross-warsaw": {"lat": 52.23861111, "lon": 21.01666667, "st": "Holy Cross Church, Warsaw (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Holy_Cross_Church,_Warsaw"},
+ "pl-rakowicki": {"lat": 50.075, "lon": 19.952, "st": "Rakowicki Cemetery (English Wikipedia, article coordinates; the chosen Commons photo's camera location, 50.07556 19.95389, agrees)", "su": "https://en.wikipedia.org/wiki/Rakowicki_Cemetery"},
+ "pl-ostrowiec": {"lat": 50.943889, "lon": 21.39, "st": "Ostrowiec Świętokrzyski (Polish Wikipedia, article coordinates)", "su": "https://pl.wikipedia.org/wiki/Ostrowiec_%C5%9Awi%C4%99tokrzyski"},
+ "pl-szucha": {"lat": 52.217389, "lon": 21.023472, "st": "Mauzoleum Walki i Męczeństwa w Warszawie (Polish Wikipedia, article coordinates)", "su": "https://pl.wikipedia.org/wiki/Mauzoleum_Walki_i_M%C4%99cze%C5%84stwa_w_Warszawie"},
+ "it-quo-vadis": {"lat": 41.8665, "lon": 12.50372222, "st": "Santa Maria in Palmis (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Santa_Maria_in_Palmis"},
+ "ua-drohobych": {"lat": 49.35, "lon": 23.5, "st": "Drohobych (English Wikipedia, article coordinates; the chosen Commons photo of the market square was taken at 49.35064 23.50606)", "su": "https://en.wikipedia.org/wiki/Drohobych"},
+ "es-sierra-morena": {"lat": 38.36666667, "lon": -3.83333333, "st": "Sierra Morena (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Sierra_Morena"}
+}

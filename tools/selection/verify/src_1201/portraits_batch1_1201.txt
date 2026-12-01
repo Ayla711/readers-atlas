@@ -1,0 +1,42 @@
+# Literary portraits, batch 1 (de it es ca pl ie gr at cz pt), read 2026-12-01 in a browser on the live
+# thegreatestbooks.org ("759 diverse book lists"), for data/portraits.js (docs/selection-rubric.md section 13).
+#
+# Author list: https://thegreatestbooks.org/authors/view/condensed (ranks 1-1000) and /page/2 (1001-2000).
+# Ranks of the writers chosen (and of the near alternatives the reader was shown):
+de  Goethe 33 | Fontane 204 | Thomas Mann 11 | Günter Grass 109
+it  Dante 59 | Manzoni 572 | Pirandello 241 | Calvino 63
+es  Cervantes 67 | Pérez Galdós 318 | García Lorca 141 | Javier Marías 367
+ca  L. M. Montgomery 177 | Alice Munro 243 | Margaret Atwood 137 | Michael Ondaatje 516
+pl  Kochanowski - | Mickiewicz - | Gombrowicz 223 | Lem 325   (Miłosz 407, Sienkiewicz 447, Tokarczuk 565, Szymborska 806)
+ie  Swift 74 | Wilde 71 | Joyce 9 | Beckett 28
+gr  Homer 25 | Sophocles 26 | Cavafy - | Kazantzakis 124
+at  Stifter 635 | Zweig 140 | Musil 142 | Bernhard 231
+cz  Comenius - | Němcová - | Kafka 7 | Kundera 127   (Hrabal 369; Hašek -)
+pt  Camões - | Eça de Queirós 316 | Pessoa 171 | Saramago 314
+# "-" = not in the first 2000 (the list leaves out many classics; such a writer stands by the place of their best
+# book on the national list or in the canon).
+#
+# National lists, first 25: https://thegreatestbooks.org/the-greatest-books/written-by/<nationality>/authors
+german      1 The Magic Mountain, 2 The Tin Drum, 3 All Quiet on the Western Front, 4 Buddenbrooks, 5 Faust, 6 Doctor Faustus, 7 Siddhartha, 8 Steppenwolf, 9 Berlin Alexanderplatz, 10 Death in Venice, 11 Thus Spake Zarathustra, 12 Austerlitz, 13 The Sorrows of Young Werther, 14 Household Tales, 15 Communist Manifesto, 16 Effi Briest, 17 The Glass Bead Game, 18 Das Kapital, 19 Relativity, 20 The Notebooks of Malte Laurids Brigge, 21 The Origins of Totalitarianism, 22 Critique of Pure Reason, 23 The Duino Elegies, 24 Joseph and His Brothers, 25 Being and Time
+italian     1 The Divine Comedy, 2 The Leopard, 3 The Name of the Rose, 4 If This Is a Man, 5 Decameron, 6 Confessions of Zeno, 7 The Prince, 8 Invisible Cities, 9 The Betrothed, 10 The Tartar Steppe, 11 History, 12 History of My Life, 13 If on a Winter's Night a Traveller, 14 The Garden of the Finzi-Continis, 15 The Moon and the Bonfires, 16 The Baron in the Trees, 17 Lives of the Artists, 18 Family Sayings, 19 Petrarch's Songbook, 20 Christ Stopped at Eboli, 21 Summa Theologica, 22 The Adventures of Pinocchio, 23 Boys Alive, 24 Complete Poems of Giacomo Leopardi, 25 The Skin
+spanish     1 Don Quixote, 2 A Heart So White, 3 La Regenta, 4 Celestina, 5 Gypsy Ballads, 6 Life Is a Dream, 7 Lazarillo de Tormes, 8 Platero, 9 The Hive, 10 Fortunata and Jacinta, 11 Poems by Machado, 12 The Swindler, 13 The Time of the Doves, 14 Amadis of Gaul, 15 The Revolt of the Masses, 16 Poet in New York, 17 The Solitudes, 18 Greguerias, 19 Poems of Federico García Lorca, 20 Nada, 21 The Interior Castle, 22 Rhymes and Legends, 23 The True History of the Conquest of New Spain, 24 Soldiers of Salamis, 25 Guzmán de Alfarache
+canadian    1 The Handmaid's Tale, 2 Anne of Green Gables, 3 The Shipping News, 4 The English Patient, 5 Neuromancer, 6 Life of Pi, 7 Beast in View, 8 Lives of Girls and Women, 9 The Blind Assassin, 10 Selected Stories of Alice Munro, 11 Station Eleven, 12 Understanding Media, 13 Runaway, 14 Fifth Business, 15 Cat's Eye, 16 The Stone Diaries, 17 The Beauty of the Husband, 18 Who Do You Think You Are?, 19 The Deptford Trilogy, 20 Obasan, 21 The Diviners, 22 Surfacing, 23 By Grand Central Station I Sat Down and Wept, 24 Hateship, Friendship, Courtship, Loveship, Marriage, 25 Fall on Your Knees
+polish      1 Solaris, 2 Ferdydurke, 3 Quo Vadis, 4 The Family Moskat, 5 The Street of Crocodiles, 6 The Captive Mind, 7 The Manuscript Found in Saragossa, 8 Ashes and Diamonds, 9 The Painted Bird, 10 This Way for the Gas, Ladies and Gentlemen, 11 Drive Your Plow Over the Bones of the Dead, 12 Flights, 13 The Magician of Lublin, 14 The Peasants, 15 Collected Stories, 16 On the Revolutions of the Heavenly Spheres, 17 Satan in Goray, 18 The Futurological Congress, 19 Pan Tadeusz, 20 The End and the Beginning, 21 Poems, New and Collected 1957-1997, 22 Pharaoh, 23 The Beautiful Mrs. Seidenman, 24 Unkempt Thoughts, 25 Gimpel the Fool
+irish       1 Ulysses, 2 A Portrait of the Artist as a Young Man, 3 The Picture of Dorian Gray, 4 Waiting for Godot, 5 Molloy, 6 Finnegans Wake, 7 Collected Poems of W. B. Yeats, 8 Malone Dies, 9 The Unnamable, 10 Dubliners, 11 At Swim-Two-Birds, 12 The Third Policeman, 13 Uncle Silas, 14 The Death of the Heart, 15 Murphy, 16 The Country Girls, 17 Normal People, 18 The Importance of Being Earnest, 19 Amongst Women, 20 Selected Stories, 21 The Tower, 22 Borstal Boy, 23 Some Experiences of an Irish R.M., 24 Carmilla, 25 The Lonely Passion of Judith Hearne
+greek       1 The Odyssey, 2 The Iliad, 3 Oedipus the King, 4 Antigone, 5 Zorba the Greek, 6 The Republic, 7 Oresteia, 8 Medea, 9 Parallel Lives, 10 Oedipus at Colonus, 11 The Complete Works of Plato, 12 The Nicomachean Ethics, 13 Aesop's Fables, 14 The Persians, 15 The Histories of Herodotus, 16 The History of the Peloponnesian War, 17 Lysistrata, 18 The Clouds, 19 The Bacchae, 20 Anabasis, 21 Electra, 22 Poems of C. P. Cavafy, 23 Works and Days, 24 Ajax, 25 Philoctetes
+austrian    1 The Man Without Qualities, 2 The Interpretation of Dreams, 3 The Radetzky March, 4 Death of Virgil, 5 The Confusions of Young Törless, 6 Tractatus Logico-Philosophicus, 7 Philosophical Investigations, 8 Man's Search for Meaning, 9 Capitalism, Socialism, and Democracy, 10 The Sleepwalkers, 11 The Piano Teacher, 12 The Royal Game, 13 Civilization and Its Discontents, 14 Woodcutters, 15 Golem, 16 Malina, 17 Indian Summer, 18 The Road to Serfdom, 19 Seven Years in Tibet, 20 The Demons, 21 The World of Yesterday, 22 A General Introduction to Psycho-Analysis, 23 I and Thou, 24 Concrete, 25 The Constitution of Liberty
+czech       1 The Trial, 2 The Metamorphosis, 3 The Castle, 4 The Unbearable Lightness of Being, 5 The Good Soldier Švejk, 6 Franz Kafka, 7 Amerika, 8 I Served the King of England, 9 War with the Newts, 10 The Book of Laughter and Forgetting, 11 Too Loud a Solitude, 12 The Diaries, 13 The Joke, 14 The Engineer of Human Souls, 15 Closely Watched Trains, 16 Life with a Star, 17 City, Sister, Silver, 18 The Raging Reporter, 19 A Imortalidade, 20 Living in Truth, 21 The Memorandum, 22 Before the Law, 23 Cutting It Short, 24 The Essential Kafka, 25 Lovci Mamutů
+portuguese  1 The Book of Disquiet, 2 The Lusiad, 3 The Crime of Father Amaro, 4 The Maias, 5 Blindness, 6 The Year of the Death of Ricardo Reis, 7 The Land at the End of the World, 8 Baltasar and Blimunda, 9 The History of the Siege of Lisbon, 10 The Return of the Caravels, 11 The Inquisitors' Manual, 12 The Stone Raft, 13 The City and the Mountains, 14 Fado Alexandrino, 15 Signs of Fire, 16 Poems of Fernando Pessoa, 17 The Feeling of What Happens, 18 Tratado das Paixões da Alma, 19 All the Names, 20 Poetry, 21 The Keeper of Sheep, 22 Cain, 23 Journey to Portugal, 24 Poems of Sophia de Mello Breyner, 25 Raised from the Ground
+#
+# Signature books (the reader approved the batch 12-01; Germany changed to Faust by her):
+de Faust (5) | it The Divine Comedy (1) | es Don Quixote (1) | ca Anne of Green Gables (2) | pl Pan Tadeusz (19, the national epic)
+ie Ulysses (1) | gr The Odyssey (1) | at The Man Without Qualities (1) | cz The Trial (1) | pt The Book of Disquiet (1)
+# Bokklubben World Library has Faust, The Divine Comedy, Don Quixote, Ulysses, the Odyssey, The Man Without
+# Qualities, The Trial and The Book of Disquiet; not Anne of Green Gables or Pan Tadeusz.
+#
+# Poland's list against the map (the reader, 12-01: fill the gaps now): added by tools/content/batches/add_pl_1201.py:
+# Solaris, Quo Vadis, Ashes and Diamonds, Flights, The End and the Beginning, The Beautiful Mrs. Seidenman (Poland),
+# The Street of Crocodiles (Ukraine, Drohobych), The Manuscript Found in Saragossa (Spain, Sierra Morena).
+# Not added: The Painted Bird, The Captive Mind, Pharaoh, Collected Stories, Poems New and Collected, Unkempt Thoughts,
+# Gimpel the Fool (no real place of their own could be confirmed, or essays / collections).
+# The other nine lists were not yet checked against their maps.
