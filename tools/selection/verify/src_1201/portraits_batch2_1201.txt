@@ -1,7 +1,8 @@
 # Literary portraits, batch 2 (ch au br eg dk ar no se tr nz), read 2026-12-01 in a browser on the live
 # thegreatestbooks.org ("759 diverse book lists"), for data/portraits.js (docs/selection-rubric.md section 13).
 # The ten countries are the ten without a portrait that have the most books on the map. The reader approved the
-# proposal on 12-01 ("ok") with the proposed choice at each close call.
+# proposal on 12-01 ("ok") with the proposed choice at each close call; Switzerland's book changed by her the same
+# afternoon to Heidi (7 on the Swiss list) from I'm Not Stiller (1).
 #
 # Author list (https://thegreatestbooks.org/authors/view/condensed and /page/2); "-" = not in the first 2000.
 ch  Rousseau 85 | Keller 509 | Walser 343 | Frisch 228   (Hesse 41, counted German; Dürrenmatt 301; Cohen 488; Cendrars 540; Ramuz 546; Gotthelf 865)
@@ -32,5 +33,5 @@ new-zealand   1 The Bone People, 2 The Garden Party and Other Stories, 3 Plumb, 
 # Hunger, Ibsen's A Doll's House, Lindgren's Pippi Longstocking, Mahfouz's Children of Gebelawi.
 #
 # The lists against the map (the reader: fill the gaps; for now novels, plays and poems only):
-# Norway, Sweden, Denmark: tools/content/batches/add_gaps_1201d.py (16 books). Still to do: Switzerland, Australia,
-# Brazil, Egypt, Argentina, Turkey, New Zealand.
+# Norway, Sweden, Denmark: tools/content/batches/add_gaps_1201d.py (16 books); Argentina, Brazil: add_gaps_1201e.py
+# (15). Still to do: Switzerland, Australia, Egypt, Turkey, New Zealand.
