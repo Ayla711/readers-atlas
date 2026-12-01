@@ -34,4 +34,4 @@ new-zealand   1 The Bone People, 2 The Garden Party and Other Stories, 3 Plumb, 
 #
 # The lists against the map (the reader: fill the gaps; for now novels, plays and poems only):
 # Norway, Sweden, Denmark: tools/content/batches/add_gaps_1201d.py (16 books); Argentina, Brazil: add_gaps_1201e.py
-# (15). Still to do: Switzerland, Australia, Egypt, Turkey, New Zealand.
+# (15); Switzerland, Australia, Egypt, Turkey, New Zealand: add_gaps_1201f.py (20 books, 3 new places).

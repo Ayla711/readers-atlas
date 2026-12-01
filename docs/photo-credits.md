@@ -1943,3 +1943,6 @@
 | Växjö Cathedral, Småland | AleWi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AV%C3%A4xj%C3%B6_Domkyrka%2C_20220806.jpg) |
 | Sacro Bosco (Park of the Monsters), Bomarzo | Livioandronico2013 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMonster_in_Parco_dei_Mostri_%28Bomarzo%29.jpg) |
 | Casa do Sol, Campinas | Natália C. Terêncio | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACasa_do_Sol_-_Instituto_Hilda_Hilst_1.jpg) |
+| Derborence, Valais | Christian David | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALac_de_Derborence_-_ao%C3%BBt_2022_%281%29.jpg) |
+| K'gari (Fraser Island) | Korkut Tas | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AFraser_Island_West_beach_-_panoramio.jpg) |
+| Hakkâri | Arcmem | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHakk%C3%A2ri_Cilo_and_Sat_Mountains_jully_2023.jpg) |

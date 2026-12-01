@@ -1,0 +1,20 @@
+{
+ "ch-derborence": {
+  "lat": 46.27972222,
+  "lon": 7.21472222,
+  "st": "Derborence (English Wikipedia, article coordinates)",
+  "su": "https://en.wikipedia.org/wiki/Derborence"
+ },
+ "au-kgari": {
+  "lat": -25.24,
+  "lon": 153.15,
+  "st": "K'gari (English Wikipedia, article coordinates; the island's point)",
+  "su": "https://en.wikipedia.org/wiki/K%27gari"
+ },
+ "tr-hakkari": {
+  "lat": 37.577,
+  "lon": 43.739,
+  "st": "Hakkâri, the city (English Wikipedia, article coordinates; the Turkish article gives 37.5833, 43.7333)",
+  "su": "https://en.wikipedia.org/wiki/Hakk%C3%A2ri_(city)"
+ }
+}
