@@ -1,0 +1,38 @@
+{
+ "it-gubbio": {
+  "lat": 43.353007,
+  "lon": 12.579288,
+  "st": "Gubbio (Italian Wikipedia, article coordinates)",
+  "su": "https://it.wikipedia.org/wiki/Gubbio"
+ },
+ "pe-santiago-de-chuco": {
+  "lat": -8.15021667,
+  "lon": -78.17831944,
+  "st": "Santiago de Chuco (English and Spanish Wikipedia, Wikidata Q3344084, article coordinates; the museum's own point is not given)",
+  "su": "https://www.wikidata.org/wiki/Q3344084"
+ },
+ "pe-iquitos": {
+  "lat": -3.75,
+  "lon": -73.25,
+  "st": "Iquitos (English Wikipedia, article coordinates)",
+  "su": "https://en.wikipedia.org/wiki/Iquitos"
+ },
+ "pe-ayacucho": {
+  "lat": -13.16305556,
+  "lon": -74.22444444,
+  "st": "Ayacucho (English Wikipedia, article coordinates; the chosen photo of the Plaza de Armas was taken at -13.16083 -74.22647)",
+  "su": "https://en.wikipedia.org/wiki/Ayacucho"
+ },
+ "cl-lonquen": {
+  "lat": -33.71138889,
+  "lon": -70.85472222,
+  "st": "Lonquén (English Wikipedia, article coordinates; the chosen photo was taken at -33.71174 -70.85512)",
+  "su": "https://en.wikipedia.org/wiki/Lonqu%C3%A9n"
+ },
+ "es-blanes": {
+  "lat": 41.674,
+  "lon": 2.79211111,
+  "st": "Blanes (Catalan Wikipedia, article coordinates; the chosen photo of Sa Palomera was taken at 41.67068 2.79113)",
+  "su": "https://ca.wikipedia.org/wiki/Blanes"
+ }
+}

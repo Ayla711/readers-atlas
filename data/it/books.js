@@ -92,5 +92,7 @@ window.RA_DATA.books = [
   // —— 12-01: novels, plays and poems found missing against the Irish, Greek and Austrian lists on thegreatestbooks.org (tools/content/batches/add_gaps_1201b.py) ——
   { id: "death-of-virgil", title: "The Death of Virgil", title_zh: "维吉尔之死", title_orig: "Der Tod des Vergil", author: "Hermann Broch", author_zh: "赫尔曼·布洛赫", author_orig: "Hermann Broch", year: "1945", orig_lang: "de", public_domain: false, source_url: null, aliases: ["Der Tod des Vergil"] },
   // —— 12-01: novels, plays and poems found missing against the Argentine and Brazilian lists on thegreatestbooks.org (tools/content/batches/add_gaps_1201e.py) ——
-  { id: "bomarzo", title: "Bomarzo", title_zh: "博马尔佐", title_orig: "Bomarzo", author: "Manuel Mujica Láinez", author_zh: "曼努埃尔·穆希卡·拉伊内斯", author_orig: "Manuel Mujica Láinez", year: "1962", orig_lang: "es", public_domain: false, source_url: null, aliases: ["Pier Francesco Orsini", "Vicino Orsini"] }
+  { id: "bomarzo", title: "Bomarzo", title_zh: "博马尔佐", title_orig: "Bomarzo", author: "Manuel Mujica Láinez", author_zh: "曼努埃尔·穆希卡·拉伊内斯", author_orig: "Manuel Mujica Láinez", year: "1962", orig_lang: "es", public_domain: false, source_url: null, aliases: ["Pier Francesco Orsini", "Vicino Orsini"] },
+  // —— 12-01: novels, plays and poems found missing against the Hungarian, Peruvian, Chilean and Colombian lists on thegreatestbooks.org (tools/content/batches/add_gaps_1201g.py) ——
+  { id: "journey-by-moonlight", title: "Journey by Moonlight", title_zh: "月光下的旅人", title_orig: "Utas és holdvilág", author: "Antal Szerb", author_zh: "瑟尔伯·安陶尔", author_orig: "Szerb Antal", year: "1937", orig_lang: "hu", public_domain: true, source_url: null, aliases: ["Utas és holdvilág", "Mihály", "Ervin"] }
 ];

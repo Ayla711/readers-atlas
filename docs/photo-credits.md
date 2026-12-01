@@ -1946,3 +1946,9 @@
 | Derborence, Valais | Christian David | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALac_de_Derborence_-_ao%C3%BBt_2022_%281%29.jpg) |
 | K'gari (Fraser Island) | Korkut Tas | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AFraser_Island_West_beach_-_panoramio.jpg) |
 | Hakkâri | Arcmem | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHakk%C3%A2ri_Cilo_and_Sat_Mountains_jully_2023.jpg) |
+| Gubbio | Superchilum | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APalazzo_dei_Consoli_%28Gubbio%29_03.jpg) |
+| Iquitos | Suedehead | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AIquitos_city_Malecon.jpg) |
+| Ayacucho (Huamanga) | Johnattan Rupire | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APlaza_de_armas_de_Huamanga_1.jpg) |
+| Santiago de Chuco | Pipch 28 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Santiago_de_Chuco.jpg) |
+| Lonquén | JDTP94 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3ALonqu%C3%A9n%2CTalagante%2CTalagante%2CMetropolitan_Region%2CChile.jpg) |
+| Blanes | Albert Torelló | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASa_Palomera_a_Blanes.jpg) |
