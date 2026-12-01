@@ -1,0 +1,108 @@
+# thegreatestbooks.org, "The Greatest Authors of All Time", read 2026-11-30 in a browser (the live site, "759 diverse
+# book lists"), for the writers of the country portraits (data/portraits.js; docs/selection-rubric.md section 13).
+# https://thegreatestbooks.org/authors/view/condensed (ranks 1-1000) and /page/2 (ranks 1001-2000; the page numbers
+# its rows from 1 again, the rank below is the overall one). Only the writers that matter here were kept.
+# The site's score: the sum of the writer's ranked books, with a bonus for more great books and a small one for age.
+#
+# The ranking leaves out some writers whose books are ranked high on the book lists: Murasaki Shikibu (The Tale of
+# Genji is "the 127th Greatest Book of All Time", https://thegreatestbooks.org/authors/4961), Sei Shonagon, Wu
+# Cheng'en, Cao Xueqin, Luo Guanzhong, Shi Nai'an, Laozi, Confucius, Sun Tzu; none of them is in the first 2000.
+# Anonymous works are under "China" (599) or "Unknown"; they have no writer and do not count.
+
+rank | writer | score
+1 | Fyodor Dostoevsky | 17875
+2 | Charles Dickens | 16363
+3 | William Faulkner | 15898
+4 | William Shakespeare | 15167
+5 | Virginia Woolf | 14434
+6 | Leo Tolstoy | 13920
+8 | Ernest Hemingway | 12673
+10 | Jane Austen | 11575
+12 | Vladimir Nabokov | 11261
+13 | George Orwell | 11213
+14 | F. Scott Fitzgerald | 10480
+15 | Albert Camus | 9062
+17 | Henry James | 8649
+18 | Gustave Flaubert | 8356
+19 | John Steinbeck | 8262
+20 | Mark Twain | 8235
+21 | Herman Melville | 8164
+22 | George Eliot | 7447
+23 | Marcel Proust | 7334
+24 | J. R. R. Tolkien | 6917
+32 | Thomas Hardy | 5792
+34 | Edith Wharton | 5119
+35 | Honoré de Balzac | 5117
+36 | Anton Chekhov | 5039
+37 | Victor Hugo | 5006
+39 | Alexandre Dumas | 4909
+42 | J. D. Salinger | 4833
+44 | Nathaniel Hawthorne | 4566
+51 | Edgar Allan Poe | 4078
+52 | Daniel Defoe | 4046
+56 | Toni Morrison | 3786
+57 | Nikolai Gogol | 3748
+66 | Mikhail Bulgakov | 3244
+69 | Walt Whitman | 3218
+74 | Jonathan Swift | 3026
+75 | Jean Paul Sartre | 3017
+78 | Voltaire | 2957
+79 | Émile Zola | 2939
+81 | Stendhal | 2853
+84 | Ivan Turgenev | 2817
+85 | Jean-Jacques Rousseau | 2813
+100 | Aleksandr Solzhenitsyn | 2563
+110 | Henry David Thoreau | 2365
+114 | John Milton | 2238
+125 | Alexander Pushkin | 2056
+151 | Molière | 1668
+163 | Yasunari Kawabata | 1559
+213 | Yukio Mishima | 1166
+237 | Haruki Murakami | 1026
+277 | Andrey Platonov | 866
+278 | Lu Xun | 866
+308 | Mikhail Lermontov | 725
+317 | Michel de Montaigne | 702
+348 | Isaac Babel | 628
+350 | Geoffrey Chaucer | 615
+360 | Lao She | 597
+422 | Boris Pasternak | 478
+442 | Benjamin Franklin | 462
+506 | Kobo Abé | 367
+511 | Junichiro Tanizaki | 359
+553 | Kenzaburō Ōe | 318
+690 | Shūsaku Endō | 215
+779 | Ryunosuke Akutagawa | 169
+846 | Natsume Sōseki | 143
+931 | Yan Mo (Mo Yan) | 118
+1249 | Eileen Chang | 58
+1321 | Cixin Liu | 50
+1412 | Jin Yong | 42
+1500 | Osamu Dazai | 36
+1513 | Matsuo Bashō | 35
+1808 | Xingjian Gao | 20
+
+## What the rule of 11-30 (second version) gives
+Eras (each country's own breaks; a writer's era is the year of their best-ranked book on the country's list):
+uk  before 1800 | 1800-1914 | since 1914
+us  before 1865 | 1865-1914 | since 1914
+fr  before 1800 | 1800-1914 | since 1914   (In Search of Lost Time counts from 1913, its first volume)
+ru  before 1840 | 1840-1917 | since 1917
+jp  before 1868 | 1868-1945 | since 1945
+cn  before 1912 | 1912-1949 | since 1949
+uk  Shakespeare 4 | Dickens 2 (Austen 10) | Woolf 5 (Orwell 13); fourth: Austen 10 (then Orwell 13)
+us  Melville 21 (Hawthorne 44, Poe 51, Franklin 442) | Henry James 17 (Twain 20) | Faulkner 3; fourth: Hemingway 8
+    (then Nabokov 12, Fitzgerald 14)
+fr  Voltaire 78 (Rousseau 85, Molière 151) | Flaubert 18 (Proust 23, Balzac 35, Hugo 37) | Camus 15; fourth: Proust 23
+ru  Pushkin 125 (Lermontov 308) | Dostoevsky 1 (Tolstoy 6, Chekhov 36, Gogol 57) | Bulgakov 66 (Solzhenitsyn 100;
+    Nabokov counts as American); fourth: Tolstoy 6
+jp  Murasaki (not ranked; The Tale of Genji 1st on the Japanese list, ahead of The Pillow Book 7th) | Tanizaki 511
+    (Akutagawa 779, Soseki 846) | Kawabata 163 (Thousand Cranes 1949; Mishima 213, Murakami 237); fourth: Mishima 213
+jp  (Sei Shonagon, not ranked, would go ahead only of ranked writers whose best book is below The Pillow Book, 7th;
+    Mishima's Confessions of a Mask is 5th)
+cn  Wu Cheng'en (not ranked; Journey to the West 1st on the Chinese list) | Lu Xun 278 (Lao She 360, Eileen Chang
+    1249) | Mo Yan 931 (Liu Cixin 1321, Jin Yong 1412); fourth: Cao Xueqin (not ranked; Dream of the Red Chamber 2nd,
+    ahead of Lao She's Rickshaw Boy 6th)
+Signature book: the best-ranked book of the four writers
+uk Pride and Prejudice (15 all-time) | us Moby-Dick (6) | fr In Search of Lost Time (2), on the map as Swann's Way |
+ru Anna Karenina (10) | jp The Tale of Genji | cn Journey to the West

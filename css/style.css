@@ -507,6 +507,7 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 .portrait-link { border: 0; background: none; padding: 0; cursor: pointer; font: 500 14.5px/1.55 var(--font-ui); color: var(--stamp-blue); text-align: left; text-underline-offset: 3px; }
 .portrait-link:hover, .portrait-link:focus-visible { text-decoration: underline; }
 .portrait-book { font-family: var(--font-display); font-weight: 600; font-size: 18.5px; line-height: 1.3; }
+.portrait-w { white-space: nowrap; }
 .portrait-sep { margin: 0 1px; color: var(--sepia); opacity: 0.5; }
 .feature-card.is-blue { border-color: var(--feature-cool-line); border-left-color: var(--stamp-blue); background: linear-gradient(135deg, var(--feature-cool), var(--paper-raised)); }
 .feature-card.is-blue:hover { box-shadow: 0 4px 14px rgba(44, 95, 138, 0.12); }

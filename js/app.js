@@ -1943,8 +1943,9 @@
   function introPortrait(t) {
     const c = cur(), p = (window.RA_PORTRAITS || {})[c.code];
     if (!p || !mounted.has(c.code)) return "";
-    const writers = (p.writers || []).map((name) => authors.get(slug(name))).filter(Boolean)
-      .map((a) => `<button class="portrait-link" data-author="${a.id}">${esc(authorName(a))}</button>`).join(`<span class="portrait-sep" aria-hidden="true"> · </span>`);
+    // each name keeps its dot after it, so a line never starts with a dot
+    const ws = (p.writers || []).map((name) => authors.get(slug(name))).filter(Boolean);
+    const writers = ws.map((a, i) => `<span class="portrait-w"><button class="portrait-link" data-author="${a.id}">${esc(authorName(a))}</button>${i < ws.length - 1 ? `<span class="portrait-sep" aria-hidden="true">&nbsp;·</span>` : ""}</span>`).join(" ");
     const b = books.get(p.book);
     // every writer with a book on this country's map, counted as the count line counts its books
     const m = mounted.get(c.code);
@@ -1954,7 +1955,7 @@
           <p class="eyebrow">${flagImg(c.code)}${t.portraitTitle}</p>
           <dl>
             ${writers ? `<div><dt>${t.portraitWriters}<span class="portrait-count">${t.portraitWritersAll(all)}</span></dt><dd>${writers}</dd></div>` : ""}
-            ${b ? `<div><dt>${t.portraitBook}</dt><dd><button class="portrait-link portrait-book" data-book="${b.id}">${esc(bookTitle(b))}</button></dd></div>` : ""}
+            ${b ? `<div><dt>${t.portraitBook}</dt><dd><button class="portrait-link portrait-book" data-book="${b.id}">${esc(p.title ? (zh() ? p.title.zh : p.title.en) : bookTitle(b))}</button></dd></div>` : ""}
             <div><dt>${t.portraitStyle}</dt><dd>${esc(zh() ? p.style.zh : p.style.en)}</dd></div>
           </dl>
         </section>`;
