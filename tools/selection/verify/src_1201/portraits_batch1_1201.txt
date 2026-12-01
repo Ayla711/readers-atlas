@@ -41,5 +41,6 @@ ie Ulysses (1) | gr The Odyssey (1) | at The Man Without Qualities (1) | cz The 
 # Gimpel the Fool (no real place of their own could be confirmed, or essays / collections).
 # Spain: Life Is a Dream (6) added by tools/content/batches/add_es_1201.py (Plaza de Santa Ana, Madrid).
 # The reader, 12-01 night: fill the gaps, for now novels, plays and poems only.
-# Spain, Italy, Germany: tools/content/batches/add_gaps_1201a.py (11 books). Still to do: Canada, Ireland, Greece,
-# Austria, Czechia, Portugal.
+# Spain, Italy, Germany: tools/content/batches/add_gaps_1201a.py (11 books); Ireland, Greece, Austria:
+# add_gaps_1201b.py (18); Czechia, Portugal, Canada: add_gaps_1201c.py (18). Each script's header lists what was left
+# out and why.

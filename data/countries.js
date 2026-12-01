@@ -61,7 +61,7 @@ window.RA_COUNTRIES = [
    "us"
   ],
   "stats": {
-   "books": 211,
+   "books": 212,
    "places": 295,
    "lines": 257
   },
@@ -104,7 +104,7 @@ window.RA_COUNTRIES = [
    "lt"
   ],
   "stats": {
-   "books": 207,
+   "books": 208,
    "places": 213,
    "lines": 179
   },
@@ -142,7 +142,7 @@ window.RA_COUNTRIES = [
    "us"
   ],
   "stats": {
-   "books": 68,
+   "books": 70,
    "places": 59,
    "lines": 67
   },
@@ -300,8 +300,8 @@ window.RA_COUNTRIES = [
    "pl"
   ],
   "stats": {
-   "books": 89,
-   "places": 87,
+   "books": 90,
+   "places": 88,
    "lines": 60
   },
   "tint": "--wash-rose"
@@ -458,8 +458,8 @@ window.RA_COUNTRIES = [
    "uk"
   ],
   "stats": {
-   "books": 59,
-   "places": 55,
+   "books": 68,
+   "places": 57,
    "lines": 60
   },
   "tint": "--wash-ochre"
@@ -493,8 +493,8 @@ window.RA_COUNTRIES = [
   ],
   "open": true,
   "stats": {
-   "books": 59,
-   "places": 48,
+   "books": 63,
+   "places": 51,
    "lines": 59
   },
   "tint": "--wash-aqua"
@@ -943,8 +943,8 @@ window.RA_COUNTRIES = [
    "ar"
   ],
   "stats": {
-   "books": 50,
-   "places": 62,
+   "books": 62,
+   "places": 64,
    "lines": 58
   },
   "tint": "--wash-aqua"
@@ -983,7 +983,7 @@ window.RA_COUNTRIES = [
    "it"
   ],
   "stats": {
-   "books": 56,
+   "books": 58,
    "places": 63,
    "lines": 49
   },
@@ -1022,8 +1022,8 @@ window.RA_COUNTRIES = [
    "at"
   ],
   "stats": {
-   "books": 55,
-   "places": 63,
+   "books": 58,
+   "places": 64,
    "lines": 45
   },
   "tint": "--wash-ochre"
@@ -1435,7 +1435,7 @@ window.RA_COUNTRIES = [
    "si"
   ],
   "stats": {
-   "books": 19,
+   "books": 20,
    "places": 19,
    "lines": 18
   },
@@ -2458,4 +2458,4 @@ window.RA_COUNTRIES = [
  }
 ];
 // Totals over every open country, for the world page.
-window.RA_WORLD_STATS = {"countries": 66, "books": 1960, "lines": 1851, "places": 2114};
+window.RA_WORLD_STATS = {"countries": 66, "books": 1996, "lines": 1851, "places": 2123};

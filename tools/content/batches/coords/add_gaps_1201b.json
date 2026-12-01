@@ -1,0 +1,8 @@
+{
+ "ie-mount-jerome": {"lat": 53.32472222, "lon": -6.28416667, "st": "Mount Jerome Cemetery and Crematorium (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Mount_Jerome_Cemetery_and_Crematorium"},
+ "ie-farahy": {"lat": 52.24335, "lon": -8.45597, "st": "St Colman's Church, Farahy (Wikimedia Commons, object location of the Geograph photo used for this place; Wikipedia has no article)", "su": "https://commons.wikimedia.org/wiki/File:St_Colman%27s_Church,_Farahy_-_geograph.org.uk_-_1392163.jpg"},
+ "gr-salamis": {"lat": 37.93333333, "lon": 23.5, "st": "Salamis Island (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Salamis_Island"},
+ "gr-lemnos": {"lat": 39.91666667, "lon": 25.25, "st": "Lemnos (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Lemnos"},
+ "gr-ascra": {"lat": 38.327032, "lon": 23.074249, "st": "Ascra (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Ascra"},
+ "it-brindisi": {"lat": 40.63333333, "lon": 17.93333333, "st": "Brindisi (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Brindisi"}
+}

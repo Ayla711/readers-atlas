@@ -1,0 +1,5 @@
+{
+ "cz-dolni-vestonice": {"lat": 48.88722222, "lon": 16.64388889, "st": "Dolní Věstonice (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Doln%C3%AD_V%C4%9Bstonice"},
+ "pt-miguel-bombarda": {"lat": 38.72465, "lon": -9.141773, "st": "Convento de Rilhafoles, the Hospital Miguel Bombarda (Wikidata Q9871495, coordinate location; Wikipedia gives none)", "su": "https://www.wikidata.org/wiki/Q9871495"},
+ "pt-figueira-da-foz": {"lat": 40.15, "lon": -8.85, "st": "Figueira da Foz (English Wikipedia, article coordinates; the chosen Commons photo was taken at 40.14841 -8.86875)", "su": "https://en.wikipedia.org/wiki/Figueira_da_Foz"}
+}
