@@ -1,0 +1,32 @@
+{
+ "nl-oegstgeest": {
+  "lat": 52.18333333,
+  "lon": 4.46666667,
+  "st": "Oegstgeest (English Wikipedia, article coordinates)",
+  "su": "https://en.wikipedia.org/wiki/Oegstgeest"
+ },
+ "nl-nijmegen": {
+  "lat": 51.8475,
+  "lon": 5.8625,
+  "st": "Nijmegen (English Wikipedia, article coordinates; the city's point, the Grote Markt lies in the old centre)",
+  "su": "https://en.wikipedia.org/wiki/Nijmegen"
+ },
+ "be-liege": {
+  "lat": 50.63972222,
+  "lon": 5.57055556,
+  "st": "Liège (English Wikipedia, article coordinates)",
+  "su": "https://en.wikipedia.org/wiki/Li%C3%A8ge"
+ },
+ "ua-moldavanka": {
+  "lat": 46.478611,
+  "lon": 30.7125,
+  "st": "Moldavanka (English Wikipedia, article coordinates)",
+  "su": "https://en.wikipedia.org/wiki/Moldavanka"
+ },
+ "ua-samar": {
+  "lat": 48.63333333,
+  "lon": 35.21666667,
+  "st": "Samar, Ukraine (English Wikipedia, article coordinates; the city's point)",
+  "su": "https://en.wikipedia.org/wiki/Samar,_Ukraine"
+ }
+}

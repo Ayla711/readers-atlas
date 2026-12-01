@@ -39,5 +39,5 @@ nigerian      1 Things Fall Apart [60], 2 Americanah [436], 3 Arrow of God [709]
 # of Michael K, and ua.md Celan's Poems (Celan, German-language, born in Chernivtsi, is not Ukrainian by ua.md).
 #
 # The lists against the map (the reader: fill the gaps; for now novels, plays and poems only): Hungary, Peru, Chile,
-# Colombia: tools/content/batches/add_gaps_1201g.py (20 books, 6 new places). Still to do: Finland, South Africa,
-# Nigeria, the Netherlands, Belgium, Ukraine.
+# Colombia: tools/content/batches/add_gaps_1201g.py (20 books, 6 new places); Finland, South Africa, Nigeria:
+# add_gaps_1201h.py (13 books, 2 new places); the Netherlands, Belgium, Ukraine: add_gaps_1201i.py (21 books, 5 new places).

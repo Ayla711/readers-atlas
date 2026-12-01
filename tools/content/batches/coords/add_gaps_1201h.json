@@ -1,0 +1,14 @@
+{
+ "za-worcester": {
+  "lat": -33.645,
+  "lon": 19.44361111,
+  "st": "Worcester, South Africa (English Wikipedia, article coordinates)",
+  "su": "https://en.wikipedia.org/wiki/Worcester,_South_Africa"
+ },
+ "za-gqeberha": {
+  "lat": -33.95805556,
+  "lon": 25.6,
+  "st": "Gqeberha (English Wikipedia, article coordinates)",
+  "su": "https://en.wikipedia.org/wiki/Gqeberha"
+ }
+}
