@@ -2200,5 +2200,45 @@
       "kind": "gutenberg",
       "id": 7178
     }
+  },
+  {
+    "id": "fr-nausea-s1",
+    "kind": "scene",
+    "book_id": "fr-nausea",
+    "place_ids": [
+      "fr-le-havre"
+    ],
+    "location": "The whole diary",
+    "location_zh": "整部日记",
+    "text_en": "Antoine Roquentin, a solitary historian, keeps his diary in Bouville, a port Sartre drew from Le Havre, where he taught in the 1930s. One thing after another begins to sicken him: a pebble on the shore, a glass of beer, and at last, in the public garden, the root of a chestnut tree, before which he sees that things simply exist, for no reason.",
+    "text_zh": "独来独往的历史学者安托万·罗冈丹在港口城市布维尔写日记，这座城的原型就是萨特三十年代教过书的勒阿弗尔。一样又一样东西开始让他恶心：海滩上的一块卵石，一杯啤酒，最后是公园里一截栗树的树根；在它面前，他明白了万物只是存在着，没有任何理由。",
+    "highlight_en": [
+      "Bouville"
+    ],
+    "highlight_zh": [
+      "布维尔"
+    ],
+    "status": "draft",
+    "fact_source": "https://en.wikipedia.org/wiki/Nausea_(novel)"
+  },
+  {
+    "id": "fr-counterfeiters-s1",
+    "kind": "scene",
+    "book_id": "fr-counterfeiters",
+    "place_ids": [
+      "fr-luxembourg-gardens"
+    ],
+    "location": "Part 1, chapter 1",
+    "location_zh": "第一部第一章",
+    "text_en": "Bernard Profitendieu, who has just found out that he is not his father's son and means to leave home, goes to find his friend Olivier in the Luxembourg Gardens, where their set of lycée boys meets on Wednesday afternoons to talk about books. Gide took the false coins of his title from a real case of 1906, when counterfeit gold pieces were passed in this garden.",
+    "text_zh": "贝尔纳·普罗菲当第厄刚发现自己不是父亲的亲生儿子，决定离家出走；他到卢森堡公园去找好友奥利维埃，他们那群中学生每周三下午都在这里聚会谈书。书名里的伪币出自 1906 年的一桩真事：有人在这座公园里使用假金币。",
+    "highlight_en": [
+      "Luxembourg Gardens"
+    ],
+    "highlight_zh": [
+      "卢森堡公园"
+    ],
+    "status": "draft",
+    "fact_source": "https://fr.wikipedia.org/wiki/Les_Faux-monnayeurs"
   }
 ]

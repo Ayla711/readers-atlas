@@ -27,7 +27,8 @@
     "coord_checked": "Lao She Memorial Hall (Wikimedia Commons) — https://commons.wikimedia.org/wiki/Category:Lao_She_Memorial_Hall",
     "book_ids": [
       "teahouse",
-      "rickshaw-boy"
+      "rickshaw-boy",
+      "cat-country"
     ],
     "fact_source": "https://en.wikipedia.org/wiki/Lao_She"
   },
@@ -588,7 +589,8 @@
     "note_en": "Living in Chengdu as a refugee, Du Fu visited the shrine of Zhuge Liang and wrote 'The Prime Minister of Shu': 'Where shall I find the Prime Minister's shrine? Beyond the walls of the Brocade City, among the dense cypresses', ending with the general who 'died before his campaign was won, and ever since heroes have wept into their sleeves'. Combined with Liu Bei's tomb, the Wuhou Shrine is the most famous site of the Three Kingdoms, still shaded by old cypresses and lined with red walls",
     "coord_checked": "Temple of Marquis Wu, Chengdu (Wikimedia Commons) — https://commons.wikimedia.org/wiki/Category:Temple_of_Marquis_Wu,_Chengdu",
     "book_ids": [
-      "prime-minister-of-shu"
+      "prime-minister-of-shu",
+      "romance-of-the-three-kingdoms"
     ],
     "fact_source": "https://en.wikipedia.org/wiki/Wuhou_Shrine"
   },
@@ -1013,7 +1015,8 @@
     "coord_checked": "File:20211107 高密莫言文化馆.jpg (Wikimedia Commons, photo location) — https://commons.wikimedia.org/wiki/File:20211107_高密莫言文化馆.jpg",
     "book_ids": [
       "life-and-death",
-      "frog"
+      "frog",
+      "red-sorghum"
     ],
     "fact_source": "https://en.wikipedia.org/wiki/Mo_Yan"
   },
@@ -1181,5 +1184,201 @@
       "king-of-chess"
     ],
     "fact_source": "https://www.thepaper.cn/newsDetail_forward_22192246"
+  },
+  {
+    "id": "cn-jiangning-weaving",
+    "name": "Jiangning Imperial Silk Manufacturing Museum, Nanjing",
+    "name_zh": "南京 · 江宁织造博物馆",
+    "lat": 32.0426,
+    "lon": 118.7943,
+    "place_type": "pilgrimage",
+    "note": "博物馆建在清代江宁织造署西花园的遗址上。曹雪芹家三代人执掌江宁织造，直到被抄家；一般认为《红楼梦》里的贾府就是照这里写的。2013 年开馆，以江宁织造和《红楼梦》为主题",
+    "book_ids": [
+      "dream-of-the-red-chamber"
+    ],
+    "note_en": "The museum stands on the site of the west garden of the Jiangning Imperial Silk Office, which Cao Xueqin's family headed for three generations until its ruin, and which is taken as the model for the great household of Dream of the Red Chamber. It opened in 2013 and is given to the silk office and to the novel",
+    "fact_source": "https://zh.wikipedia.org/wiki/南京江宁织造博物馆",
+    "coord_checked": "南京江宁织造博物馆 (Chinese Wikipedia, article coordinates) — https://zh.wikipedia.org/wiki/南京江宁织造博物馆, 2026-11-30"
+  },
+  {
+    "id": "cn-daguanyuan",
+    "name": "Grand View Garden, Beijing",
+    "name_zh": "北京 · 大观园",
+    "lat": 39.8696428,
+    "lon": 116.3541601,
+    "place_type": "pilgrimage",
+    "note": "1984 年为拍摄电视剧《红楼梦》开始修建的园林，照小说里的大观园一处一处仿建：宝玉的怡红院、黛玉的潇湘馆等等。拍完之后作为公园保留了下来",
+    "book_ids": [
+      "dream-of-the-red-chamber"
+    ],
+    "note_en": "A garden laid out from 1984 as the set of the television Dream of the Red Chamber, following the Grand View Garden of the novel court by court: Baoyu's Yihong Court, Daiyu's Xiaoxiang Lodge and the rest. It has been kept as a park",
+    "fact_source": "https://zh.wikipedia.org/wiki/北京大观园",
+    "coord_checked": "北京大观园 (Chinese Wikipedia, article coordinates) — https://zh.wikipedia.org/wiki/北京大观园, 2026-11-30"
+  },
+  {
+    "id": "cn-louguantai",
+    "name": "Louguantai, Zhouzhi",
+    "name_zh": "周至 · 楼观台",
+    "lat": 34.05833333,
+    "lon": 108.32722222,
+    "place_type": "pilgrimage",
+    "note": "终南山北麓的道观，在西安以西。相传老子西行途中在这里为关令尹喜讲授《道德经》，所以又叫“说经台”；道教把它看作最早的圣地之一",
+    "book_ids": [
+      "tao-te-ching"
+    ],
+    "note_en": "A Taoist temple on a spur of the Zhongnan Mountains, west of Xi'an. Tradition has it that Laozi, travelling west, set out the Tao Te Ching here for Yin Xi, the keeper of the pass, which is why it is also called the Terrace of the Teaching of the Scripture; Taoists count it among their oldest holy places",
+    "fact_source": "https://zh.wikipedia.org/wiki/楼观台 ; https://en.wikipedia.org/wiki/Louguantai",
+    "coord_checked": "Louguantai (English Wikipedia, article coordinates; a geotagged Commons photo of the temple agrees) — https://en.wikipedia.org/wiki/Louguantai, 2026-11-30"
+  },
+  {
+    "id": "cn-qufu-kong-temple",
+    "name": "Temple of Confucius, Qufu",
+    "name_zh": "曲阜 · 孔庙",
+    "lat": 35.59589,
+    "lon": 116.98443,
+    "place_type": "pilgrimage",
+    "note": "孔子故里的大庙。庙里的杏坛，相传是孔子讲学的地方，弟子们记下他的言行，就是《论语》；诗礼堂纪念的是他对儿子孔鲤说的话：“不学诗，无以言。”",
+    "book_ids": [
+      "analects",
+      "shijing"
+    ],
+    "note_en": "The great temple in Confucius's home town. Its Apricot Platform marks the spot where he is said to have taught the disciples whose record of his sayings became the Analects, and its Hall of Poetry and Rites recalls his telling his son that a man who has not studied the Songs has nothing to say",
+    "fact_source": "https://zh.wikipedia.org/wiki/曲阜孔庙 ; https://zh.wikisource.org/wiki/論語/季氏第十六",
+    "coord_checked": "曲阜孔庙 (Chinese Wikipedia, article coordinates) — https://zh.wikipedia.org/wiki/曲阜孔庙, 2026-11-30"
+  },
+  {
+    "id": "cn-chibi",
+    "name": "Red Cliff, Chibi",
+    "name_zh": "赤壁 · 赤壁古战场",
+    "lat": 29.86972222,
+    "lon": 113.62027778,
+    "place_type": "original",
+    "note": "长江南岸的石壁，在今赤壁市西北。建安十三年冬，孙权、刘备的联军在这里火烧曹操的战船。《三国演义》把这一战写成全书最精彩的段落：草船借箭、铁索连舟、诸葛亮借东风",
+    "note_en": "The cliff on the south bank of the Yangtze, north-west of today's Chibi city, off which the allied fleets of Sun Quan and Liu Bei burned Cao Cao's ships in the winter of 208. Romance of the Three Kingdoms makes the battle its great set piece: the arrows borrowed with straw boats, the ships chained together, Zhuge Liang calling up the east wind",
+    "book_ids": [
+      "romance-of-the-three-kingdoms"
+    ],
+    "fact_source": "https://en.wikipedia.org/wiki/Battle_of_Red_Cliffs ; https://zh.wikipedia.org/wiki/赤壁之战",
+    "coord_checked": "Battle of Red Cliffs (English Wikipedia, article coordinates) — https://en.wikipedia.org/wiki/Battle_of_Red_Cliffs, 2026-11-30"
+  },
+  {
+    "id": "cn-yinqueshan",
+    "name": "Yinqueshan Han Tombs Bamboo Slips Museum, Linyi",
+    "name_zh": "临沂 · 银雀山汉墓竹简博物馆",
+    "lat": 35.05587,
+    "lon": 118.34107,
+    "place_type": "pilgrimage",
+    "note": "1972 年，这座小山上的两座汉墓出土了近五千枚竹简，其中有《孙子兵法》十三篇和失传已久的《孙膑兵法》，是现存最早的《孙子兵法》抄本。博物馆就建在墓葬所在地",
+    "book_ids": [
+      "art-of-war"
+    ],
+    "note_en": "In 1972 two Han tombs on this hill gave up nearly five thousand bamboo slips, among them the thirteen chapters of Sun Tzu's Art of War and the long-lost Art of War of Sun Bin. They are the oldest copies of the book that survive, and the museum stands at the tombs",
+    "fact_source": "https://zh.wikipedia.org/wiki/银雀山汉墓 ; https://en.wikipedia.org/wiki/Yinqueshan_Han_Slips",
+    "coord_checked": "File:Yinqueshan Han tomb museum.jpg (Wikimedia Commons, camera location) — https://commons.wikimedia.org/wiki/File:Yinqueshan_Han_tomb_museum.jpg, 2026-11-30"
+  },
+  {
+    "id": "cn-youli",
+    "name": "Youli City, Tangyin",
+    "name_zh": "汤阴 · 羑里城",
+    "lat": 35.955325,
+    "lon": 114.34934,
+    "place_type": "pilgrimage",
+    "note": "汤阴城北的土台遗址，相传是商纣王囚禁姬昌（后来的周文王）的地方。传说文王被囚期间在这里推演出六十四卦，成为《周易》",
+    "book_ids": [
+      "i-ching"
+    ],
+    "note_en": "The earth platform north of Tangyin held to be the prison where the last king of Shang kept Ji Chang, later King Wen of Zhou. In his captivity, tradition says, he worked out the sixty-four hexagrams of the Book of Changes",
+    "fact_source": "https://zh.wikipedia.org/wiki/羑里城遗址 ; https://en.wikipedia.org/wiki/Youli",
+    "coord_checked": "羑里城遗址 (Chinese Wikipedia, article coordinates) — https://zh.wikipedia.org/wiki/羑里城遗址, 2026-11-30"
+  },
+  {
+    "id": "cn-linqing",
+    "name": "Linqing, on the Grand Canal",
+    "name_zh": "临清 · 运河码头",
+    "lat": 36.84944444,
+    "lon": 115.70611111,
+    "place_type": "original",
+    "note": "京杭大运河与卫河交汇处的明代商埠，运河上的大钞关之一就设在这里。《金瓶梅》的故事发生在鲁西的清河县，临清码头是它通向外面世界的门户；小说后半部，败落的陈经济就流落到临清码头的晏公庙",
+    "note_en": "A Ming boom town where the Grand Canal meets the Wei River, the seat of one of the canal's great customs houses. The Plum in the Golden Vase is set in Qinghe, a county town of western Shandong, and the Linqing wharves are its gate to the world: late in the book the ruined Chen Jingji ends up at the Yangong temple by the Linqing docks",
+    "book_ids": [
+      "plum-in-the-golden-vase"
+    ],
+    "fact_source": "https://en.wikipedia.org/wiki/Linqing ; https://zh.wikipedia.org/wiki/晏公 ; https://zh.wikipedia.org/wiki/临清运河钞关",
+    "coord_checked": "Linqing (English Wikipedia, article coordinates of the city) — https://en.wikipedia.org/wiki/Linqing, 2026-11-30"
+  },
+  {
+    "id": "cn-mengmiao",
+    "name": "Temple of Mencius, Zoucheng",
+    "name_zh": "邹城 · 孟庙",
+    "lat": 35.39053889,
+    "lon": 116.96831111,
+    "place_type": "pilgrimage",
+    "note": "孟子故里邹城祭祀“亚圣”的庙宇，在曲阜南面不远，同孟府、孟林合称“三孟”。《孟子》一书记录了他在孔子身后一百多年里同各国君主和论敌的辩论",
+    "book_ids": [
+      "mencius"
+    ],
+    "note_en": "The temple to Mencius, the 'Second Sage', in his home town of Zoucheng, a short way south of Qufu; with the family mansion and the family cemetery it makes up the 'Three Mengs'. The book that carries his name records his arguments with kings and rivals a century and more after Confucius",
+    "fact_source": "https://zh.wikipedia.org/wiki/孟庙",
+    "coord_checked": "孟庙 (Chinese Wikipedia, article coordinates) — https://zh.wikipedia.org/wiki/孟庙, 2026-11-30"
+  },
+  {
+    "id": "cn-jinzhou",
+    "name": "Jinzhou",
+    "name_zh": "锦州",
+    "lat": 41.0957,
+    "lon": 121.1264,
+    "place_type": "original",
+    "note": "《鸿》的故事从这座东北城市讲起。张戎的外祖母少女时被送给一个军阀将军做妾，后来同年长的夏大夫在锦州安了家，张戎的母亲就在这里长大；1948 年，锦州是辽沈战役的主战场之一",
+    "note_en": "The Manchurian city where Wild Swans begins. Jung Chang's grandmother, given as a girl to a warlord general as his concubine, later made a home here with the old doctor Xia, and here her mother grew up; the city was one of the main battlefields of the civil war in the north-east in 1948",
+    "book_ids": [
+      "wild-swans"
+    ],
+    "fact_source": "https://en.wikipedia.org/wiki/Wild_Swans ; https://zh.wikipedia.org/wiki/锦州市",
+    "coord_checked": "锦州市 (Chinese Wikipedia, article coordinates) — https://zh.wikipedia.org/wiki/锦州市, 2026-11-30"
+  },
+  {
+    "id": "cn-shaoshan",
+    "name": "Mao Zedong's Former Residence, Shaoshan",
+    "name_zh": "韶山 · 毛泽东同志故居",
+    "lat": 27.91161111,
+    "lon": 112.48961111,
+    "place_type": "pilgrimage",
+    "note": "韶山冲上屋场的农舍，1893 年毛泽东在这里出生。《毛主席语录》1964 年初版，国外称为“小红书”，文化大革命期间在中国和世界各地广泛流传",
+    "book_ids": [
+      "quotations-from-chairman-mao"
+    ],
+    "note_en": "The farmhouse at Shaoshanchong where Mao Zedong was born in 1893. The Quotations from Chairman Mao, first issued in 1964 and known abroad as the Little Red Book, spread across China and round the world during the Cultural Revolution",
+    "fact_source": "https://zh.wikipedia.org/wiki/韶山冲毛泽东同志故居 ; https://zh.wikipedia.org/wiki/毛主席语录",
+    "coord_checked": "韶山冲毛泽东同志故居 (Chinese Wikipedia, article coordinates) — https://zh.wikipedia.org/wiki/韶山冲毛泽东同志故居, 2026-11-30"
+  },
+  {
+    "id": "cn-yaan",
+    "name": "Ya'an, Sichuan",
+    "name_zh": "四川 · 雅安",
+    "lat": 29.9805,
+    "lon": 103.0128,
+    "place_type": "prototype",
+    "prototype_of": "四川盆地西缘的山区，1971 至 1974 年戴思杰被下放到这里接受“再教育”。小说里，这里成了一座叫“天凤山”的大山：两个城里少年在山上挖煤、种稻，还弄到了一只藏着外国小说译本的箱子",
+    "prototype_of_en": "The mountain country on the western edge of the Sichuan basin where Dai Sijie was sent for re-education from 1971 to 1974. His novel turns it into a mountain called Phoenix of the Sky, where two city boys are put to work in the coal mine and the rice fields, and get hold of a hidden suitcase of translated novels",
+    "book_ids": [
+      "balzac-seamstress"
+    ],
+    "fact_source": "https://zh.wikipedia.org/wiki/戴思杰 ; https://en.wikipedia.org/wiki/Balzac_and_the_Little_Chinese_Seamstress",
+    "coord_checked": "雅安市 (Chinese Wikipedia, article coordinates) — https://zh.wikipedia.org/wiki/雅安市, 2026-11-30"
+  },
+  {
+    "id": "cn-shennongjia",
+    "name": "Shennongjia",
+    "name_zh": "神农架",
+    "lat": 31.7447,
+    "lon": 110.6759,
+    "place_type": "original",
+    "note": "鄂西的林区高地，八十年代起设为自然保护区，也是“野人”传说流传的地方。《灵山》里的“我”沿长江漫游，神农架是其中一站；这次远行源于高行健被误诊为肺癌。在这里，他记下了森林中正在消失的动物",
+    "note_en": "The forested highlands of western Hubei, a nature reserve since the 1980s and the home of China's tales of the Wild Man. It is one of the stops of the 'I' of Soul Mountain, the long journey down the Yangtze that Gao Xingjian made after a wrong diagnosis of lung cancer; here he sets down the animals that are disappearing from the forest",
+    "book_ids": [
+      "soul-mountain"
+    ],
+    "fact_source": "https://en.wikipedia.org/wiki/Gao_Xingjian ; https://doi.org/10.1007/s11059-009-0010-8 ; https://zh.wikipedia.org/wiki/神农架林区",
+    "coord_checked": "Shennongjia (English Wikipedia, article coordinates) — https://en.wikipedia.org/wiki/Shennongjia, 2026-11-30"
   }
 ]

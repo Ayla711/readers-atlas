@@ -1935,30 +1935,59 @@
     const g = cfg && cfg.groups && cfg.groups[r.id];
     return g ? (T().nations[g] || g) : "";
   }
+  // a country's flag as a small picture after its name (images/flags: country-flag-icons, MIT)
+  function flagImg(code) { return `<img class="flag" src="images/flags/${code}.svg" alt="" width="21" height="14" loading="lazy" decoding="async">`; }
+  // A country's literary portrait (data/portraits.js): its four writers and its signature book, each a link that opens
+  // the writer's or the book's own page, and what its literature is known for, on a sheet of parchment in the country's own wash (over its emblem, when it has one). A country
+  // without an entry has none.
+  function introPortrait(t) {
+    const c = cur(), p = (window.RA_PORTRAITS || {})[c.code];
+    if (!p || !mounted.has(c.code)) return "";
+    const writers = (p.writers || []).map((name) => authors.get(slug(name))).filter(Boolean)
+      .map((a) => `<button class="portrait-link" data-author="${a.id}">${esc(authorName(a))}</button>`).join(`<span class="portrait-sep" aria-hidden="true"> · </span>`);
+    const b = books.get(p.book);
+    // every writer with a book on this country's map, counted as the count line counts its books
+    const m = mounted.get(c.code);
+    const all = new Set([...m.data.lines.map((l) => l.book_id), ...m.data.places.flatMap((x) => x.book_ids || [])].map((id) => books.get(id)).filter(Boolean).map((x) => slug(x.author))).size;
+    return `<section class="portrait"${c.tint ? ` style="--portrait-wash: var(${c.tint})"` : ""}>
+          <div class="portrait-sheet">${p.emblem ? `<svg class="portrait-emblem" viewBox="0 0 200 230" aria-hidden="true">${p.emblem}</svg>` : ""}</div>
+          <p class="eyebrow">${flagImg(c.code)}${t.portraitTitle}</p>
+          <dl>
+            ${writers ? `<div><dt>${t.portraitWriters}<span class="portrait-count">${t.portraitWritersAll(all)}</span></dt><dd>${writers}</dd></div>` : ""}
+            ${b ? `<div><dt>${t.portraitBook}</dt><dd><button class="portrait-link portrait-book" data-book="${b.id}">${esc(bookTitle(b))}</button></dd></div>` : ""}
+            <div><dt>${t.portraitStyle}</dt><dd>${esc(zh() ? p.style.zh : p.style.en)}</dd></div>
+          </dl>
+        </section>`;
+  }
   function renderIntro() {
-    const t = T();
+    const t = T(), world = state.world;
     const shelf = Object.values(me.shelf);
+    const read = shelf.filter((v) => v === "read").length, want = shelf.filter((v) => v === "want").length;
+    // the world page: the count line, then the two cards; a country's page: the cards (compact) first, so that the
+    // count line sits on top of the country's portrait
+    const sub = `<p class="sub">${(() => { const w = window.RA_WORLD_STATS; if (state.world && w) return t.introWorld(w.countries, w.books, w.lines, w.places); const m = mounted.get(cur().code); return m ? t.introSub(countryShort(), new Set([...m.data.lines.map((l) => l.book_id), ...m.data.places.flatMap((p) => p.book_ids || [])]).size, m.data.lines.length, m.data.places.length) : ""; })()}</p>`;
+    const cards = `<div class="play-cards${world ? "" : " is-compact"}">
+          <button class="feature-card" data-tab="travel">
+            ${world ? `<span class="fc-eyebrow">${t.cardTravelEyebrow}</span>` : ""}
+            <span class="fc-title">${t.tabTravel}</span>
+            <span class="fc-sub">${world ? t.cardTravelSub(me.visited.size, me.itinerary.length) : t.cardTravelShort(me.visited.size, me.itinerary.length)}</span>
+          </button>
+          <button class="feature-card is-blue" data-tab="reading">
+            ${world ? `<span class="fc-eyebrow">${t.cardBooksEyebrow}</span>` : ""}
+            <span class="fc-title">${t.tabReading}</span>
+            <span class="fc-sub">${world ? t.cardBooksSub(read, want, me.faves.size) : t.cardBooksShort(read, want)}</span>
+          </button>
+        </div>`;
     show(h(`
       <div class="intro">
         <h2>${t.introTitle}</h2>
-        <p class="sub">${(() => { const w = window.RA_WORLD_STATS; if (state.world && w) return t.introWorld(w.countries, w.books, w.lines, w.places); const m = mounted.get(cur().code); return m ? t.introSub(countryShort(), new Set([...m.data.lines.map((l) => l.book_id), ...m.data.places.flatMap((p) => p.book_ids || [])]).size, m.data.lines.length, m.data.places.length) : ""; })()}</p>
-        <div class="play-cards">
-          <button class="feature-card" data-tab="travel">
-            <span class="fc-eyebrow">${t.cardTravelEyebrow}</span>
-            <span class="fc-title">${t.tabTravel}</span>
-            <span class="fc-sub">${t.cardTravelSub(me.visited.size, me.itinerary.length)}</span>
-          </button>
-          <button class="feature-card is-blue" data-tab="reading">
-            <span class="fc-eyebrow">${t.cardBooksEyebrow}</span>
-            <span class="fc-title">${t.tabReading}</span>
-            <span class="fc-sub">${t.cardBooksSub(shelf.filter((v) => v === "read").length, shelf.filter((v) => v === "want").length, me.faves.size)}</span>
-          </button>
-        </div>
-        <div class="card">
+        ${world ? sub : cards}
+        ${world ? cards : sub + introPortrait(t)}
+        ${world ? `<div class="card">
           <p class="eyebrow">${t.gettingStarted}</p>
           ${t.introSteps.map((s, i) => `<p class="hint${i === t.introSteps.length - 1 ? " dim" : ""}">${esc(s)}</p>`).join("")}
-        </div>
-        ${state.world ? introCountries(t) : introRegions(t)}
+        </div>` : ""}
+        ${world ? introCountries(t) : introRegions(t)}
       </div>`));
   }
   // The list under the intro follows the map. On the world page: the open countries, the ones with most books
@@ -1967,7 +1996,7 @@
   function introCountries(t) {
     const list = OPEN.filter((c) => c.stats).sort((a, b) => b.stats.books - a.stats.books || b.stats.places - a.stats.places || b.stats.lines - a.stats.lines || countryLabel(a).localeCompare(countryLabel(b)));
     return `<h3>${t.introCountries}</h3>
-        <ul class="story-list">${list.map((c) => `<li><button class="story-link" data-country="${c.code}"><span class="sl-title">${esc(countryLabel(c))}</span><span class="sl-meta">${t.booksPlacesExcerpts(c.stats.books, c.stats.places, c.stats.lines || 0)}</span></button></li>`).join("")}</ul>`;
+        <ul class="story-list">${list.map((c) => `<li><button class="story-link" data-country="${c.code}"><span class="sl-title">${esc(countryLabel(c))}${flagImg(c.code)}</span><span class="sl-meta">${t.booksPlacesExcerpts(c.stats.books, c.stats.places, c.stats.lines || 0)}</span></button></li>`).join("")}</ul>`;
   }
   function introRegions(t) {
     const m = mounted.get(cur().code);

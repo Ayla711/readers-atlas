@@ -1,0 +1,279 @@
+# thegreatestbooks.org, read 2026-11-30 in a browser (the live site), for the country portraits
+# (data/portraits.js; docs/selection-rubric.md section 13). Only titles, authors and positions were kept.
+# Every page read said the ranking "brings together 759 'best of' book lists".
+#
+# This file replaces a first reading made the same day with a plain fetch (WebFetch). That fetch returned an old
+# copy of the site (its page said 282 lists) with a different order (One Hundred Years of Solitude 1, The Great
+# Gatsby 2, Nineteen Eighty Four 4, In Search of Lost Time 6, Lolita 7 ...). The portraits first written from it
+# were wrong and were redone from the readings below. The live order agrees with what the project recorded on
+# 11-28 for the US (tools/selection/us.json: Gatsby 3, Catcher 5, Moby-Dick 6, The Sound and the Fury 9, Lolita 11,
+# To Kill a Mockingbird 16).
+#
+# The lists by nationality are the all-time list filtered by the site's own nationality tags, in the same order.
+# The tags leave people out (The Lord of the Rings, 17 all-time, is not on the British list), so where the all-time
+# list was read it is the one that counts.
+
+## All-time list, https://thegreatestbooks.org/ and /page/2 (ranks 1-50)
+1 Ulysses | James Joyce
+2 In Search of Lost Time | Marcel Proust
+3 The Great Gatsby | F. Scott Fitzgerald
+4 One Hundred Years of Solitude | Gabriel García Márquez
+5 The Catcher in the Rye | J. D. Salinger
+6 Moby-Dick | Herman Melville
+7 Nineteen Eighty Four | George Orwell
+8 Don Quixote | Miguel de Cervantes
+9 The Sound and the Fury | William Faulkner
+10 Anna Karenina | Leo Tolstoy
+11 Lolita | Vladimir Nabokov
+12 War and Peace | Leo Tolstoy
+13 Crime and Punishment | Fyodor Dostoevsky
+14 Wuthering Heights | Emily Brontë
+15 Pride and Prejudice | Jane Austen
+16 To Kill a Mockingbird | Harper Lee
+17 The Lord Of The Rings | J. R. R. Tolkien
+18 The Brothers Karamazov | Fyodor Dostoevsky
+19 Madame Bovary | Gustave Flaubert
+20 The Trial | Franz Kafka
+21 The Bible | Unknown
+22 Adventures of Huckleberry Finn | Mark Twain
+23 The Stranger | Albert Camus
+24 Middlemarch | George Eliot
+25 To the Lighthouse | Virginia Woolf
+26 The Odyssey | Homer
+27 The Grapes of Wrath | John Steinbeck
+28 The Divine Comedy | Dante Alighieri
+29 The Magic Mountain | Thomas Mann
+30 Jane Eyre | Charlotte Brontë
+31 Heart of Darkness | Joseph Conrad
+32 Mrs. Dalloway | Virginia Woolf
+33 Invisible Man | Ralph Ellison
+34 The Master and Margarita | Mikhail Bulgakov
+35 Catch-22 | Joseph Heller
+36 Alice's Adventures in Wonderland | Lewis Carroll
+37 The Iliad | Homer
+38 Great Expectations | Charles Dickens
+39 Frankenstein | Mary Shelley
+40 Les Misérables | Victor Hugo
+41 On the Road | Jack Kerouac
+42 Absalom, Absalom! | William Faulkner
+43 The Red and the Black | Stendhal
+44 The Little Prince | Antoine de Saint-Exupéry
+45 Beloved | Toni Morrison
+46 Fictions | Jorge Luis Borges
+47 One Thousand and One Nights | Unknown
+48 David Copperfield | Charles Dickens
+49 Journey to the End of The Night | Louis-Ferdinand Céline
+50 Brave New World | Aldous Huxley
+
+## British, https://thegreatestbooks.org/the-greatest-books/written-by/british/authors (first 25)
+1 Nineteen Eighty Four | George Orwell
+2 Wuthering Heights | Emily Brontë
+3 Pride and Prejudice | Jane Austen
+4 Middlemarch | George Eliot
+5 To the Lighthouse | Virginia Woolf
+6 Jane Eyre | Charlotte Brontë
+7 Heart of Darkness | Joseph Conrad
+8 Mrs. Dalloway | Virginia Woolf
+9 Alice's Adventures in Wonderland | Lewis Carroll
+10 Great Expectations | Charles Dickens
+11 Frankenstein | Mary Shelley
+12 David Copperfield | Charles Dickens
+13 Brave New World | Aldous Huxley
+14 Lord of the Flies | William Golding
+15 Animal Farm | George Orwell
+16 The Life And Opinions Of Tristram Shandy | Laurence Sterne
+17 Rebecca | Daphne du Maurier
+18 Dracula | Bram Stoker
+19 Under the Volcano | Malcolm Lowry
+20 The Golden Notebook | Doris May Lessing
+21 Gulliver's Travels | Jonathan Swift
+22 Robinson Crusoe | Daniel Defoe
+23 Hamlet | William Shakespeare
+24 Emma | Jane Austen
+25 A Passage to India | E. M. Forster
+
+## American, https://thegreatestbooks.org/the-greatest-books/written-by/american/authors (first 25)
+1 The Great Gatsby | F. Scott Fitzgerald
+2 The Catcher in the Rye | J. D. Salinger
+3 Moby-Dick | Herman Melville
+4 The Sound and the Fury | William Faulkner
+5 Lolita | Vladimir Nabokov
+6 To Kill a Mockingbird | Harper Lee
+7 Adventures of Huckleberry Finn | Mark Twain
+8 The Grapes of Wrath | John Steinbeck
+9 Invisible Man | Ralph Ellison
+10 Catch-22 | Joseph Heller
+11 On the Road | Jack Kerouac
+12 Absalom, Absalom! | William Faulkner
+13 Beloved | Toni Morrison
+14 The Old Man and the Sea | Ernest Hemingway
+15 The Sun Also Rises | Ernest Hemingway
+16 Their Eyes Were Watching God | Zora Neale Hurston
+17 The Portrait of a Lady | Henry James
+18 Gone With the Wind | Margaret Mitchell
+19 The Scarlet Letter | Nathaniel Hawthorne
+20 Pale Fire | Vladimir Nabokov
+21 A Farewell to Arms | Ernest Hemingway
+22 Slaughterhouse-Five | Kurt Vonnegut
+23 Leaves of Grass | Walt Whitman
+24 As I Lay Dying | William Faulkner
+25 Little Women | Louisa May Alcott
+
+## French, https://thegreatestbooks.org/the-greatest-books/written-by/french/authors (first 25)
+1 In Search of Lost Time | Marcel Proust
+2 Madame Bovary | Gustave Flaubert
+3 The Stranger | Albert Camus
+4 Les Misérables | Victor Hugo
+5 The Red and the Black | Stendhal
+6 The Little Prince | Antoine de Saint-Exupéry
+7 Journey to the End of The Night | Louis-Ferdinand Céline
+8 The Plague | Albert Camus
+9 Candide | Voltaire
+10 Essays | Michel de Montaigne
+11 The Count of Monte Cristo | Alexandre Dumas
+12 A Sentimental Education | Gustave Flaubert
+13 Gargantua and Pantagruel | Francois Rabelais
+14 Memoirs of Hadrian | Marguerite Yourcenar
+15 The Charterhouse of Parma | Stendhal
+16 The Three Musketeers | Alexandre Dumas
+17 The Second Sex | Simone de Beauvoir
+18 Man's Fate | Andre Malraux
+19 Bonjour Tristesse | Francoise Sagan
+20 The Flowers of Evil | Charles Baudelaire
+21 Dangerous Liaison | Pierre Choderlos de Laclos
+22 The Counterfeiters | André Gide
+23 Father Goriot | Honoré de Balzac
+24 Democracy in America | Alexis de Tocqueville
+25 Nausea | Jean Paul Sartre
+
+## Russian, https://thegreatestbooks.org/the-greatest-books/written-by/russian/authors (first 25)
+1 Anna Karenina | Leo Tolstoy
+2 War and Peace | Leo Tolstoy
+3 Crime and Punishment | Fyodor Dostoevsky
+4 The Brothers Karamazov | Fyodor Dostoevsky
+5 The Master and Margarita | Mikhail Bulgakov
+6 The Idiot | Fyodor Dostoevsky
+7 Demons | Fyodor Dostoevsky
+8 Dead Souls | Nikolai Gogol
+9 Doctor Zhivago | Boris Pasternak
+10 The Stories of Anton Chekhov | Anton Chekhov
+11 One Day in the Life of Ivan Denisovich | Aleksandr Solzhenitsyn
+12 Fathers and Sons | Ivan Turgenev
+13 Oblomov | Ivan Goncharov
+14 The Gulag Archipelago | Aleksandr Solzhenitsyn
+15 Life and Fate | Vasily Grossman
+16 A Hero of Our Time | Mikhail Lermontov
+17 We | Yevgeny Zamyatin
+18 Notes from the Underground | Fyodor Dostoevsky
+19 The Death of Ivan Ilyich | Leo Tolstoy
+20 Eugene Onegin | Alexander Pushkin
+21 Kolyma Stories | Varlam Shalamov
+22 Red Cavalry | Isaac Babel
+23 The Lady with the Dog | Anton Chekhov
+24 And Quiet Flows The Don | Mikhail Sholokhov
+25 Pnin | Vladimir Nabokov
+
+## Japanese, https://thegreatestbooks.org/the-greatest-books/written-by/japanese/authors (first 25)
+1 The Tale of Genji | Murasaki Shikibu
+2 The Wind-Up Bird Chronicle | Haruki Murakami
+3 Thousand Cranes | Yasunari Kawabata
+4 Silence | Shūsaku Endō
+5 Confessions of a Mask | Yukio Mishima
+6 The Woman in the Dunes | Kobo Abé
+7 The Pillow Book | Sei Shōnagon
+8 Some Prefer Nettles | Junichiro Tanizaki
+9 The Temple of the Golden Pavilion | Yukio Mishima
+10 Snow Country | Yasunari Kawabata
+11 Norwegian Wood | Haruki Murakami
+12 Kafka On The Shore | Haruki Murakami
+13 Rashomon and Seventeen Other Stories | Ryunosuke Akutagawa
+14 The Makioka Sisters | Junichiro Tanizaki
+15 The Sea of Fertility | Yukio Mishima
+16 Kokoro | Natsume Sōseki
+17 Beauty and Sadness | Yasunari Kawabata
+18 No Longer Human | Osamu Dazai
+19 1Q84 | Haruki Murakami
+20 The Sound of the Mountain | Yasunari Kawabata
+21 The Tale of the Bamboo Cutter | Unknown
+22 A Personal Matter | Kenzaburō Ōe
+23 The Twilight Years | Sawako Ariyoshi
+24 Forbidden Colors | Yukio Mishima
+25 Out | Natsuo Kirino
+
+## Chinese, https://thegreatestbooks.org/the-greatest-books/written-by/chinese/authors (first 25)
+1 Journey to the West | Wu Cheng'en
+2 Dream of the Red Chamber | Cao Xueqin
+3 Tao Te Ching | Lao Tsu
+4 Analects | Confucius
+5 Romance of the Three Kingdoms | Guanzhong Luo
+6 Rickshaw Boy | Lao She
+7 The Art of War | Sun Tzu
+8 Call to Arms | Lu Xun
+9 Wild Swans | Jung Chang
+10 Quotations from Chairman Mao | Mao
+11 The True Story Of Ah Q | Lu Xun
+12 I Ching | China
+13 The Water Margin | Shi Naian
+14 The Plum in the Golden Vase | Unknown
+15 Love In A Fallen City | Eileen Chang
+16 Fortress Besieged | Qian Zhongshu
+17 Cat Country | Lao She
+18 A Hero Born | Jin Yong
+19 Red Sorghum | Yan Mo
+20 Mencius | Mencius
+21 The Book of Songs | China
+22 Waiting | Ha Jin
+23 The Three-Body Problem | Cixin Liu
+24 Balzac and the Little Chinese Seamstress | Dai Sijie
+25 Soul Mountain | Xingjian Gao
+
+## What follows for the portraits (books on each country's map, by its own writers)
+uk  Nineteen Eighty-Four 7, Wuthering Heights 14, Pride and Prejudice 15, The Lord of the Rings 17
+    -> book nineteen-eighty-four; George Orwell, Emily Brontë, Jane Austen, J. R. R. Tolkien
+us  The Great Gatsby 3, The Catcher in the Rye 5, Moby-Dick 6, The Sound and the Fury 9 (then Lolita 11)
+    -> book great-gatsby; F. Scott Fitzgerald, J. D. Salinger, Herman Melville, William Faulkner
+fr  In Search of Lost Time 2 (Swann's Way on the map), Madame Bovary 19, The Stranger 23, Les Misérables 40
+    (then The Red and the Black 43). The Stranger is set in Algiers and its record is in data/dz; it came onto
+    France's map on 11-30 with the grave of Camus at Lourmarin (add_fr_1130.py). Before that the four were
+    Proust, Flaubert, Hugo, Stendhal.
+    -> book fr-swanns-way; Marcel Proust, Gustave Flaubert, Albert Camus, Victor Hugo
+ru  Anna Karenina 10, Crime and Punishment 13, The Master and Margarita 34, Dead Souls (Russian list 8th)
+    -> book anna-karenina; Leo Tolstoy, Fyodor Dostoevsky, Mikhail Bulgakov, Nikolai Gogol
+jp  Japanese list: The Tale of Genji 1st, The Wind-Up Bird Chronicle 2nd, Thousand Cranes 3rd, Silence 4th
+    (then Confessions of a Mask 5th, The Woman in the Dunes 6th). Thousand Cranes and Confessions of a Mask were
+    added to Japan's map on 11-30 (add_jp6.py). Before that the four were Murasaki, Murakami, Endo, Abe.
+    -> book tale-of-genji; Murasaki Shikibu, Haruki Murakami, Yasunari Kawabata, Shusaku Endo
+cn  Chinese list: Journey to the West 1st, Dream of the Red Chamber 2nd, Tao Te Ching 3rd, Analects 4th
+    (then Romance of the Three Kingdoms 5th, Rickshaw Boy 6th). The 2nd to 5th were added on 11-30; before that
+    the four were Wu Cheng'en, Lao She, Lu Xun, Shi Nai'an.
+    -> book journey-to-the-west; Wu Cheng'en, Cao Xueqin, Laozi, Confucius
+
+## Books in the first 25 of each national list that were not on that country's map, and what was done (11-30)
+## The reader's rule: a book found missing is added at once. tools/content/batches/add_gaps_1130.py; (new) = new place
+## with a photo, (note) = scene note at a place the map had, (list) = added to the books of a writer's place.
+uk  Under the Volcano: Lowry's grave at Ripe (new). The Golden Notebook: Langham Street, where it was written (new)
+us  Absalom, Absalom!: Oxford, Mississippi (note). The Portrait of a Lady: Albany (note). Pale Fire: Goldwin Smith
+    Hall, Cornell (list). Catch-22: Denver, for Lowry Field (note). The Sun Also Rises, A Farewell to Arms: the
+    Hemingway House, Key West (list)
+fr  The Second Sex: Montparnasse Cemetery (list). Man's Fate: the Panthéon (new). Bonjour Tristesse: Cajarc (new).
+    The Counterfeiters: Luxembourg Gardens (note). Democracy in America: Tocqueville, Manche (new). Nausea: Le Havre
+    (note) and Montparnasse Cemetery (list). Memoirs of Hadrian: the Yourcenar museum at Saint-Jans-Cappel (new).
+    The Charterhouse of Parma: the Stendhal Museum, Grenoble (list)
+    Dangerous Liaisons (21) was on the map already (fr-dangerous-liaisons); the first check missed it.
+ru  Demons: the Timiryazev (Petrovskaya) Academy (new). One Day in the Life of Ivan Denisovich and Red Cavalry: the
+    Donskoy Monastery and Cemetery (new). The Death of Ivan Ilyich: Yasnaya Polyana (list). Pnin: the Nabokov House (list)
+    Notes from Underground (18) was on the map already; the first check missed it.
+jp  Some Prefer Nettles: Osaka (note). Norwegian Wood: the Murakami Library at Waseda (list). Beauty and Sadness:
+    Chion-in (new). The Sound of the Mountain: Amanawa Shinmei Shrine (new). The Twilight Years: the Ariyoshi museum,
+    Wakayama (new). Forbidden Colors: the Mishima museum (list). Out: Kabukicho (new)
+cn  Dream of the Red Chamber: the Jiangning silk office museum, Nanjing, and the Grand View Garden, Beijing (new).
+    Tao Te Ching: Louguantai (new). Analects and Book of Songs (id shijing): the Temple of Confucius, Qufu (new).
+    Romance of the Three Kingdoms: the Red Cliff at Chibi (new) and the Wuhou Shrine (list). The Art of War: the
+    Yinqueshan museum, Linyi (new). Wild Swans: Jinzhou (new). Quotations from Chairman Mao: Shaoshan (new). I Ching:
+    Youli (new). The Plum in the Golden Vase: Linqing (new). Cat Country: the Lao She Memorial Hall (list). Red
+    Sorghum: the Mo Yan museum, Gaomi (list). Mencius: the Temple of Mencius, Zoucheng (new). Balzac and the Little
+    Chinese Seamstress: Ya'an (new). Soul Mountain: Shennongjia (new)
+    Not added: Waiting (22). Its Muji City and Goose Village are invented and no real place could be confirmed.
+    The Water Margin (13), A Hero Born (18, the first part of The Legend of the Condor Heroes) and The True Story
+    of Ah Q (11, in Call to Arms) were on the map already.
+After this China's four are Wu Cheng'en, Cao Xueqin, Laozi, Confucius; the other five countries keep theirs.

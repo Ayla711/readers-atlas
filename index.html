@@ -8,9 +8,74 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="js/vendor/maplibre-gl.css">
-  <link rel="stylesheet" href="css/style.css?v=50">
+  <link rel="stylesheet" href="css/style.css?v=59">
 </head>
 <body class="is-loading panel-closed">
+  <!-- a sheet of parchment (css: .portrait-sheet). Its outline is the box drawn in 7px, pushed out of true by a slow
+       noise and frayed a little by a fine one, with a soft edge; what is on the sheet (its colour, the drawing) shows
+       through that outline unmoved. Then the paper itself: a darker, worn band fading in from the edge, faint cloudy
+       stains, and a fine grain -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="parchment" x="-2%" y="-2%" width="104%" height="104%" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="erode" radius="7" result="inset"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.018" numOctaves="2" seed="11" result="warp"/>
+      <feDisplacementMap in="inset" in2="warp" scale="11" xChannelSelector="R" yChannelSelector="G" result="warped"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.11" numOctaves="2" seed="4" result="fray"/>
+      <feDisplacementMap in="warped" in2="fray" scale="2.6" xChannelSelector="G" yChannelSelector="R" result="frayed"/>
+      <feGaussianBlur in="frayed" stdDeviation="0.55" result="outline"/>
+      <feComposite in="SourceGraphic" in2="outline" operator="in" result="sheet"/>
+      <feFlood style="flood-color: var(--map-label)" result="brown"/>
+      <feGaussianBlur in="outline" stdDeviation="4" result="inner"/>
+      <feComposite in="outline" in2="inner" operator="out" result="band"/>
+      <feComposite in="brown" in2="band" operator="in" result="band-brown"/>
+      <feComponentTransfer in="band-brown" result="worn"><feFuncA type="linear" slope="0.17"/></feComponentTransfer>
+      <feTurbulence type="fractalNoise" baseFrequency="0.018 0.026" numOctaves="3" seed="23" result="clouds"/>
+      <feColorMatrix in="clouds" type="matrix" values="0 0 0 0 0.39  0 0 0 0 0.27  0 0 0 0 0.25  0 0 0.2 0 -0.085" result="stain-all"/>
+      <feComposite in="stain-all" in2="outline" operator="in" result="stains"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" result="speckle"/>
+      <feColorMatrix in="speckle" type="matrix" values="0 0 0 0 0.39  0 0 0 0 0.27  0 0 0 0 0.25  0.2 0 0 0 -0.06" result="grain-all"/>
+      <feComposite in="grain-all" in2="outline" operator="in" result="grain"/>
+      <feMerge><feMergeNode in="sheet"/><feMergeNode in="worn"/><feMergeNode in="stains"/><feMergeNode in="grain"/></feMerge>
+    </filter>
+    <!-- sepia wash for the landmark behind a portrait (css: .portrait-emblem), in three hands, the light coming from
+         the right. #ink-lit: what the light reaches; flat and dry, edges bowed and a little ragged, nothing runs.
+         #ink-shade: what is in shade, painted wet into wet; inside its outline the darker touches (windows, deep
+         shadow) melt into the wash and the wash itself is uneven, while the outline stays where it was put.
+         #ink-wash: what is far off or let go; edges wander, the wash breaks up, thins away and bleeds -->
+    <filter id="ink-lit" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="5" result="wander"/>
+      <feDisplacementMap in="SourceGraphic" in2="wander" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="bowed"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.3" numOctaves="1" seed="2" result="tooth"/>
+      <feDisplacementMap in="bowed" in2="tooth" scale="0.8" xChannelSelector="G" yChannelSelector="R" result="ragged"/>
+      <feGaussianBlur in="ragged" stdDeviation="0.25"/>
+    </filter>
+    <filter id="ink-shade" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="5" result="wander"/>
+      <feDisplacementMap in="SourceGraphic" in2="wander" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="bowed"/>
+      <feColorMatrix in="bowed" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 30 -3" result="solid"/>
+      <feGaussianBlur in="solid" stdDeviation="0.35" result="outline"/>
+      <feGaussianBlur in="bowed" stdDeviation="0.85" result="melted"/>
+      <feComposite in="melted" in2="outline" operator="in" result="wet"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.02 0.032" numOctaves="3" seed="9" result="thin"/>
+      <feColorMatrix in="thin" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.0 0 0 0 -0.2" result="mask"/>
+      <feComposite in="wet" in2="mask" operator="in"/>
+    </filter>
+    <filter id="ink-wash" x="-16%" y="-12%" width="132%" height="124%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="5" result="wander"/>
+      <feDisplacementMap in="SourceGraphic" in2="wander" scale="4.6" xChannelSelector="R" yChannelSelector="G" result="wet"/>
+      <feGaussianBlur in="wet" stdDeviation="0.6" result="soft"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.016 0.03" numOctaves="3" seed="14" result="thin"/>
+      <feColorMatrix in="thin" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  3.0 0 0 0 -0.78" result="mask"/>
+      <feComposite in="soft" in2="mask" operator="in" result="wash"/>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="halo"/>
+      <feDisplacementMap in="halo" in2="wander" scale="14" xChannelSelector="G" yChannelSelector="R" result="run"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.011 0.018" numOctaves="2" seed="47" result="where"/>
+      <feColorMatrix in="where" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  4 0 0 0 -1.4" result="where-mask"/>
+      <feComposite in="run" in2="where-mask" operator="in" result="bleed"/>
+      <feComponentTransfer in="bleed" result="bloom"><feFuncA type="linear" slope="0.9"/></feComponentTransfer>
+      <feMerge><feMergeNode in="bloom"/><feMergeNode in="wash"/></feMerge>
+    </filter>
+  </svg>
     <a class="skip-link" href="#panel" data-i18n="skipToPanel">Skip to the panel</a>
 
   <main class="layout">
@@ -142,13 +207,14 @@
 
   <script src="data/world-geo.js?v=4"></script>
   <script src="data/countries.js?v=57"></script>
+  <script src="data/portraits.js?v=13"></script>
   <script src="data/intro-geo.js?v=2"></script>
   <script src="js/vendor/maplibre-gl.js"></script>
   <script src="js/basemap.js?v=13"></script>
-  <script src="js/i18n.js?v=70"></script>
+  <script src="js/i18n.js?v=72"></script>
   <script src="js/intro.js?v=11"></script>
   <!-- data.js loads each country's data files (data/<code>/…) on demand; data-v is their cache-busting version -->
-  <script src="js/data.js?v=2" data-v="82"></script>
+  <script src="js/data.js?v=2" data-v="84"></script>
   <script src="js/store.js?v=3"></script>
   <script src="js/journal-store.js?v=3"></script>
   <!-- account: the Supabase client (vendored, v2.119.2) the reader's portrait and the sign-in dialog; all optional, the app runs without them -->
@@ -158,6 +224,6 @@
   <script src="js/shelf.js?v=12"></script>
   <script src="js/sounds.js?v=2"></script>
   <script src="js/bookopen.js?v=3"></script>
-  <script src="js/app.js?v=76"></script>
+  <script src="js/app.js?v=80"></script>
 </body>
 </html>

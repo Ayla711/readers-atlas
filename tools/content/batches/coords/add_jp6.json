@@ -1,0 +1,20 @@
+{
+ "jp-engakuji": {
+  "lat": 35.33770278,
+  "lon": 139.54749722,
+  "st": "円覚寺 (Japanese Wikipedia, article coordinates)",
+  "su": "https://ja.wikipedia.org/wiki/%E5%86%86%E8%A6%9A%E5%AF%BA"
+ },
+ "jp-karuizawa": {
+  "lat": 36.34842,
+  "lon": 138.59703,
+  "st": "軽井沢町 (Japanese Wikipedia, article coordinates)",
+  "su": "https://ja.wikipedia.org/wiki/%E8%BB%BD%E4%BA%95%E6%B2%A2%E7%94%BA"
+ },
+ "jp-mishima-museum": {
+  "lat": 35.40436111,
+  "lon": 138.87013889,
+  "st": "三島由紀夫文学館 (Japanese Wikipedia, article coordinates)",
+  "su": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E7%94%B1%E7%B4%80%E5%A4%AB%E6%96%87%E5%AD%A6%E9%A4%A8"
+ }
+}

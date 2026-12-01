@@ -18,6 +18,7 @@
   --postage-tint: #ecd0ca;
   --stamp-blue: #2c5f8a;
   --kraft: #c8a97e;
+  --ink-wash: #7d5335; /* sepia ink, thinned: the drawings behind a country's portrait */
   --highlight: #e9c995;
   /* veils and washes */
   --scrim: rgba(43, 52, 60, 0.35);
@@ -477,6 +478,36 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
   transition: box-shadow 0.12s, transform 0.08s;
 }
 .feature-card:hover { box-shadow: 0 4px 14px rgba(192, 57, 43, 0.12); transform: translateY(-1px); }
+/* on a country's page the two sit side by side, title and counts only: the page is the country's */
+.play-cards.is-compact { grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 12px; }
+.play-cards.is-compact .feature-card { padding: 5px 10px 6px; border-left-width: 2px; border-radius: var(--radius-md); }
+.play-cards.is-compact .fc-title { font-size: 13px; line-height: 1.25; }
+.play-cards.is-compact .fc-sub { margin-top: 0; font-size: 10.5px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* a country's flag after its name: small, squared off like a stamp, toned down a little to sit on the paper */
+.flag { display: inline-block; width: 21px; height: 14px; margin-left: 8px; vertical-align: -1px; border-radius: 2px; box-shadow: 0 0 0 1px var(--frame-line); filter: saturate(0.85); }
+/* a country's literary portrait (js/app.js introPortrait): writers, signature book and what its literature is
+   known for, written on a sheet of parchment: one flat tint of the country's own wash (--portrait-wash, its
+   colour on the map) with an uneven edge, cut by the #parchment filter (index.html), not a rounded box */
+.portrait { position: relative; margin: 4px -2px 22px; padding: 17px 20px 18px; }
+/* the sheet: 7px larger all round than the paper that shows, because the #parchment filter cuts the uneven edge
+   inwards; the drawing behind the text belongs to the sheet, so the paper's edge crops it */
+.portrait-sheet { position: absolute; inset: -7px; overflow: hidden; border-radius: 6px; background: var(--paper-raised); background: color-mix(in srgb, var(--portrait-wash, var(--wash-ochre)) 46%, var(--paper-raised)); filter: url(#parchment) drop-shadow(0 1px 2px rgba(74, 48, 43, 0.16)); pointer-events: none; }
+/* a landmark in sepia wash, pale, in the lower right corner of the sheet and running off it a little; its shapes
+   carry their own filters (flat and dry in the light, wet into wet in the shade) */
+.portrait-emblem { position: absolute; right: -6px; bottom: -4px; width: 196px; height: 225px; overflow: visible; fill: currentColor; stroke: none; color: var(--ink-wash); opacity: var(--emblem-o, 0.42); }
+.reader .portrait .eyebrow { position: relative; display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+.portrait .flag { margin-left: 0; }
+.portrait dl { position: relative; display: grid; gap: 13px; margin: 0; }
+/* three levels, far apart: the labels small, pale and brown; the names and the title in the atlas's link blue
+   (with the red of the heading and the paper, the card's three colours), the title large in the display face; the
+   last line plain. The names and the title open the writer's or the book's page */
+.portrait dt { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: 10px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sepia); opacity: 0.68; }
+.portrait-count { font-weight: 500; letter-spacing: 0.08em; }
+.portrait dd { margin: 3px 0 0; font-size: 13px; line-height: 1.5; color: var(--ink-body); }
+.portrait-link { border: 0; background: none; padding: 0; cursor: pointer; font: 500 14.5px/1.55 var(--font-ui); color: var(--stamp-blue); text-align: left; text-underline-offset: 3px; }
+.portrait-link:hover, .portrait-link:focus-visible { text-decoration: underline; }
+.portrait-book { font-family: var(--font-display); font-weight: 600; font-size: 18.5px; line-height: 1.3; }
+.portrait-sep { margin: 0 1px; color: var(--sepia); opacity: 0.5; }
 .feature-card.is-blue { border-color: var(--feature-cool-line); border-left-color: var(--stamp-blue); background: linear-gradient(135deg, var(--feature-cool), var(--paper-raised)); }
 .feature-card.is-blue:hover { box-shadow: 0 4px 14px rgba(44, 95, 138, 0.12); }
 .fc-eyebrow, .sl-kicker { display: block; margin-bottom: 2px; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--postage-deep); }

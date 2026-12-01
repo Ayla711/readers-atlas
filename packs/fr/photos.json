@@ -559,5 +559,35 @@
     "alt_en": "Le Select on Boulevard du Montparnasse",
     "alt_zh": "蒙帕纳斯大道上的塞莱克特咖啡馆",
     "crop": null
+  },
+  "fr-lourmarin-cemetery": {
+    "commons_file": "File:Camus Grab bei Lourmarin in Südfrankreich.jpg",
+    "alt_en": "The gravestone of Albert Camus in Lourmarin cemetery",
+    "alt_zh": "卢尔马兰墓园里加缪的墓石",
+    "crop": null
+  },
+  "fr-pantheon": {
+    "commons_file": "File:Façade Panthéon Paris 1.jpg",
+    "alt_en": "The Panthéon in Paris",
+    "alt_zh": "巴黎先贤祠",
+    "crop": null
+  },
+  "fr-tocqueville": {
+    "commons_file": "File:Église Saint-Laurent de Tocqueville (4).JPG",
+    "alt_en": "The church of Saint-Laurent at Tocqueville",
+    "alt_zh": "托克维尔村的圣洛朗教堂",
+    "crop": null
+  },
+  "fr-cajarc": {
+    "commons_file": "File:Cajarc house church.jpg",
+    "alt_en": "Old houses and the church tower in Cajarc",
+    "alt_zh": "卡雅克的老屋与教堂钟楼",
+    "crop": null
+  },
+  "fr-mont-noir": {
+    "commons_file": "File:Saint-Jans-Cappel Eté2016 le Musée Marguerite Yourcenar.jpg",
+    "alt_en": "The Marguerite Yourcenar Museum at Saint-Jans-Cappel",
+    "alt_zh": "圣让卡佩勒的尤瑟纳尔博物馆",
+    "crop": null
   }
 }
