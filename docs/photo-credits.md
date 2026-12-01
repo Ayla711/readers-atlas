@@ -1902,7 +1902,6 @@
 | Linqing, on the Grand Canal | Tomtom08 at en.wikipedia | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGcnanyunhe.JPG) |
 | Temple of Mencius, Zoucheng | Dirrival | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A%E5%AD%9F%E5%BA%99%E7%89%8C%E6%A5%BC.JPG) |
 | Jinzhou | EditQ | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A%E9%94%A6%E5%B7%9E%E5%8F%A4%E5%A1%94%E5%8E%86%E5%8F%B2%E6%96%87%E5%8C%96%E5%85%AC%E5%9B%AD.jpg) |
-| Mao Zedong's Former Residence, Shaoshan | huangdan2060 | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3AThe_former_residence_of_Mao_Zedong_11.jpg) |
 | Ya'an, Sichuan | jason_she | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ADelicate_valley_-_panoramio.jpg) |
 | Shennongjia | 白色瑰宝 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A%E7%A5%9E%E5%86%9C%E6%9E%B64797.jpg) |
 | Chion-in, Kyoto | machu. from Chion-in, Kyoto | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AChion-in_dai-shoro_by_machu._in_Kyoto.jpg) |

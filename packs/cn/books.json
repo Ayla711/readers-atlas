@@ -1260,24 +1260,6 @@
     ]
   },
   {
-    "id": "quotations-from-chairman-mao",
-    "title": "Quotations from Chairman Mao Tse-tung",
-    "title_zh": "毛主席语录",
-    "title_orig": "毛主席语录",
-    "author": "Mao Zedong",
-    "author_zh": "毛泽东",
-    "author_orig": "毛泽东",
-    "year": "1964",
-    "orig_lang": "zh",
-    "public_domain": false,
-    "source_url": null,
-    "aliases": [
-      "Little Red Book",
-      "小红书",
-      "红宝书"
-    ]
-  },
-  {
     "id": "i-ching",
     "title": "I Ching (Book of Changes)",
     "title_zh": "易经",

@@ -1337,21 +1337,6 @@
     "coord_checked": "锦州市 (Chinese Wikipedia, article coordinates) — https://zh.wikipedia.org/wiki/锦州市, 2026-11-30"
   },
   {
-    "id": "cn-shaoshan",
-    "name": "Mao Zedong's Former Residence, Shaoshan",
-    "name_zh": "韶山 · 毛泽东同志故居",
-    "lat": 27.91161111,
-    "lon": 112.48961111,
-    "place_type": "pilgrimage",
-    "note": "韶山冲上屋场的农舍，1893 年毛泽东在这里出生。《毛主席语录》1964 年初版，国外称为“小红书”，文化大革命期间在中国和世界各地广泛流传",
-    "book_ids": [
-      "quotations-from-chairman-mao"
-    ],
-    "note_en": "The farmhouse at Shaoshanchong where Mao Zedong was born in 1893. The Quotations from Chairman Mao, first issued in 1964 and known abroad as the Little Red Book, spread across China and round the world during the Cultural Revolution",
-    "fact_source": "https://zh.wikipedia.org/wiki/韶山冲毛泽东同志故居 ; https://zh.wikipedia.org/wiki/毛主席语录",
-    "coord_checked": "韶山冲毛泽东同志故居 (Chinese Wikipedia, article coordinates) — https://zh.wikipedia.org/wiki/韶山冲毛泽东同志故居, 2026-11-30"
-  },
-  {
     "id": "cn-yaan",
     "name": "Ya'an, Sichuan",
     "name_zh": "四川 · 雅安",
