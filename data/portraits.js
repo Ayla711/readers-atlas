@@ -19,7 +19,10 @@
 //            batch 3 (2026-12-01 evening): ua St Sophia's Cathedral and its bell tower in Kyiv, nl canal houses in
 //            Amsterdam, be the Belfry of Bruges, pe Machu Picchu and Huayna Picchu, cl the Torres del Paine, za Table
 //            Mountain, hu the Parliament in Budapest, fi Helsinki Cathedral, co the Torre del Reloj in Cartagena, ng Zuma
-//            Rock (batches 1 and 2 redrawn 2026-12-01 late, larger and in fuller detail, to the standard of uk; the
+//            Rock; batch 4 (2026-12-01 night): ee Tallinn Town Hall, ro the Romanian Athenaeum, uy the Palacio Salvo,
+//            lt Gediminas Tower, is Hallgrímskirkja, hr Minčeta Tower on the walls of Dubrovnik, dz the Casbah of
+//            Algiers, by Mir Castle, ma the Koutoubia, lv St Peter's in Riga
+//            (batches 1 and 2 redrawn 2026-12-01 late, larger and in fuller detail, to the standard of uk; the
 //            Matterhorn, the Opera House, Christ the Redeemer and all of batch 3 redrawn again that evening, the reader having
 //            found them flat: buildings modelled as blocks in perspective again, shaded sides and far things back on the
 //            wet and wash layers; some take their light from the left)
@@ -32,6 +35,7 @@
 // Batch 1 (2026-12-01): de it es ca pl ie gr at cz pt, by the same rule (tools/selection/verify/src_1201/portraits_batch1_1201.txt).
 // Batch 2 (2026-12-01): ch au br eg dk ar no se tr nz (src_1201/portraits_batch2_1201.txt).
 // Batch 3 (2026-12-01): ua nl be pe cl za hu fi co ng (src_1201/portraits_batch3_1201.txt).
+// Batch 4 (2026-12-01): ee ro uy lt is hr dz by ma lv (src_1201/portraits_batch4_1201.txt).
 // THIRD VERSION, 2026-11-30 night (docs/selection-rubric.md section 13 has the rule in full): the writers are one
 // to an era over four eras, by the site's author list, with the reader's decisions where she made one; the book is
 // chosen apart from the writers, by comparing five lists (tools/selection/verify/src_1130/signature_books_1130.txt).
@@ -312,5 +316,75 @@ window.RA_PORTRAITS = {
     writers: ["Chinua Achebe", "Wole Soyinka", "Buchi Emecheta", "Chimamanda Ngozi Adichie"],
     book: "things-fall-apart",
     style: { en: "the African novel in English · Yoruba drama · the Biafran war novel", zh: "英语非洲小说 · 约鲁巴戏剧 · 比夫拉战争小说" },
+  },
+  ee: {
+    emblem: "d8cb486ba6",
+    // ranks: batch 4 (12-01, approved by the reader; Estonia's book her choice): author list read 12-01 in a browser (759 lists): Kreutzwald (Kalevipoeg), Tammsaare and Kivirähk are not on the author list; Jaan Kross 1651. Book: Truth and Justice, chosen by the reader (12-01) as Estonia's national novel; it is not on the site's Estonian list, where The Czar's Madman is 1
+    writers: ["Friedrich Reinhold Kreutzwald", "A. H. Tammsaare", "Jaan Kross", "Andrus Kivirähk"],
+    book: "tode-ja-oigus",
+    style: { en: "the national epic · the farm novel · the historical novel · the folk-tale satire", zh: "民族史诗 · 农庄小说 · 历史小说 · 民间故事讽刺" },
+  },
+  ro: {
+    emblem: "1474169f31",
+    // ranks: batch 4 (12-01, approved by the reader; Estonia's book her choice): author list read 12-01 in a browser (759 lists): Eminescu is not on the author list; Sadoveanu 439 (Rebreanu 697, same era), Preda 755, Cărtărescu 710. Book: Ion, 10 on the Romanian list (Barefoot, 1, is not on the map)
+    writers: ["Mihai Eminescu", "Mihail Sadoveanu", "Marin Preda", "Mircea Cărtărescu"],
+    book: "rebreanu-ion",
+    style: { en: "Romantic poetry · the novel of the village · dreamlike Bucharest", zh: "浪漫主义诗歌 · 乡村小说 · 梦幻的布加勒斯特" },
+  },
+  uy: {
+    emblem: "77a30686af",
+    // ranks: batch 4 (12-01, approved by the reader; Estonia's book her choice): author list read 12-01 in a browser (759 lists): Quiroga and Levrero are not on the author list; Onetti 1286, Galeano 1514 (Benedetti, same era, not on it). Book: The Shipyard, 1 on the Uruguayan list
+    writers: ["Horacio Quiroga", "Juan Carlos Onetti", "Eduardo Galeano", "Mario Levrero"],
+    book: "el-astillero",
+    style: { en: "the jungle tale · the novel of Santa María · the memory of a continent", zh: "丛林故事 · 圣玛丽亚小说 · 一个大陆的记忆" },
+  },
+  lt: {
+    emblem: "b1b3bb2f9e",
+    // ranks: batch 4 (12-01, approved by the reader; Estonia's book her choice): author list read 12-01 in a browser (759 lists): no Lithuanian writer is on the author list; by standing: Mykolaitis-Putinas (In the Shadow of the Altars), Sruoga, Gavelis, Sabaliauskaitė. Book: Forest of the Gods, 7 on the Lithuanian list (the higher ones are not on the map)
+    writers: ["Vincas Mykolaitis-Putinas", "Balys Sruoga", "Ričardas Gavelis", "Kristina Sabaliauskaitė"],
+    book: "dievu-miskas",
+    style: { en: "the novel of conscience · the camp memoir as grotesque · Vilnius in the family chronicle", zh: "良心小说 · 怪诞的集中营回忆 · 家族编年史里的维尔纽斯" },
+  },
+  is: {
+    emblem: "4f5e4f06a4",
+    // ranks: batch 4 (12-01, approved by the reader; Estonia's book her choice): author list read 12-01 in a browser (759 lists): Snorri, Gunnarsson and Arnaldur Indriðason are not on the author list; Laxness 230. Book: Independent People, 1 on the Icelandic list
+    writers: ["Snorri Sturluson", "Gunnar Gunnarsson", "Halldór Laxness", "Arnaldur Indriðason"],
+    book: "independent-people",
+    style: { en: "the sagas · the novel of the farm · Nordic noir", zh: "萨迦 · 农庄小说 · 北欧黑色小说" },
+  },
+  hr: {
+    emblem: "de34fde3b4",
+    // ranks: batch 4 (12-01, approved by the reader; Estonia's book her choice): author list read 12-01 in a browser (759 lists): Ujević and Marinković are not on the author list; Krleža 1266, Ugrešić 1141. Book: On the Edge of Reason, 1 on the Croatian list
+    writers: ["Tin Ujević", "Miroslav Krleža", "Ranko Marinković", "Dubravka Ugrešić"],
+    book: "na-rubu-pameti",
+    style: { en: "modern verse · the Zagreb novel · the literature of exile", zh: "现代诗 · 萨格勒布小说 · 流亡文学" },
+  },
+  dz: {
+    emblem: "e483fc961a",
+    // ranks: batch 4 (12-01, approved by the reader; Estonia's book her choice): author list read 12-01 in a browser (759 lists): Augustine 368 (counted here, by the atlas's Algerian list, as a writer of ancient Numidia; Camus counts as French), Dib not on the author list, Kateb Yacine 1710, Djebar 1356. Book: La Grande Maison, 1 on the Algerian list
+    writers: ["Augustine of Hippo", "Mohammed Dib", "Kateb Yacine", "Assia Djebar"],
+    book: "la-grande-maison",
+    style: { en: "the first autobiography · the Algerian novel in French · women's voices", zh: "第一部自传 · 法语阿尔及利亚小说 · 女性的声音" },
+  },
+  by: {
+    emblem: "5506c2aa9f",
+    // ranks: batch 4 (12-01, approved by the reader; Estonia's book her choice): author list read 12-01 in a browser (759 lists): no Belarusian writer of fiction or verse is on the author list (Alexievich, 1 and 2 on the Belarusian list, writes non-fiction, which is not on the map); by standing: Bahuševič, Kolas, Karatkievič, Bykaŭ. Book: The New Land, Kolas's long poem, on the map though not on the site's list
+    writers: ["Francišak Bahuševič", "Jakub Kolas", "Uladzimir Karatkievič", "Vasil Bykaŭ"],
+    book: "novaja-ziamlia",
+    style: { en: "the poet of the village · the historical romance · the war novella", zh: "乡村诗人 · 历史传奇 · 战争中篇" },
+  },
+  ma: {
+    emblem: "d7dd83563d",
+    // ranks: batch 4 (12-01, approved by the reader; Estonia's book her choice): author list read 12-01 in a browser (759 lists): Sefrioui, Chraïbi and Choukri are not on the author list; Ben Jelloun 1761. Book: The Sacred Night, 1 on the Moroccan list (Prix Goncourt 1987)
+    writers: ["Ahmed Sefrioui", "Driss Chraïbi", "Mohamed Choukri", "Tahar Ben Jelloun"],
+    book: "sacred-night",
+    style: { en: "the childhood of Fez · the revolt against the father · Tangier from below", zh: "非斯的童年 · 对父亲的反叛 · 底层的丹吉尔" },
+  },
+  lv: {
+    emblem: "ebfa33e775",
+    // ranks: batch 4 (12-01, approved by the reader; Estonia's book her choice): author list read 12-01 in a browser (759 lists): no Latvian writer is on the author list; by standing: Skalbe, Grīns, Ziedonis, Belševica. Book: Epiphanies, by the same writer as Every Day Burns, 1 on the Latvian list (which holds three books, and has that one not on the map)
+    writers: ["Kārlis Skalbe", "Aleksandrs Grīns", "Imants Ziedonis", "Vizma Belševica"],
+    book: "epifanijas",
+    style: { en: "the fairy tale · the historical novel · the prose poem · the childhood in Riga", zh: "童话 · 历史小说 · 散文诗 · 里加的童年" },
   },
 };
