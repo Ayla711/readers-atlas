@@ -1,0 +1,12 @@
+{
+ "in-breach-candy": {"lat": 18.967, "lon": 72.805, "st": "Breach Candy (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Breach_Candy"},
+ "in-aymanam": {"lat": 9.62466, "lon": 76.485107, "st": "Aymanam (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Aymanam"},
+ "in-gurgaon": {"lat": 28.456, "lon": 77.029, "st": "Gurgaon (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Gurgaon"},
+ "in-jyotisar": {"lat": 29.96138889, "lon": 76.77111111, "st": "Jyotisar (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Jyotisar"},
+ "in-kalimpong": {"lat": 27.06, "lon": 88.47, "st": "Kalimpong (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Kalimpong"},
+ "in-mysore-maharajas-college": {"lat": 12.305339, "lon": 76.640823, "st": "Maharaja's College, Mysore (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Maharaja%27s_College,_Mysore"},
+ "in-kolkata": {"lat": 22.5675, "lon": 88.37, "st": "Kolkata (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Kolkata"},
+ "in-jorasanko": {"lat": 22.585, "lon": 88.3592, "st": "Jorasanko Thakur Bari (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Jorasanko_Thakur_Bari"},
+ "in-lamhi": {"lat": 25.378275, "lon": 82.99406389, "st": "Lamhi (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Lamhi"},
+ "in-barabar-caves": {"lat": 25.005, "lon": 85.063, "st": "Barabar Caves (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Barabar_Caves"}
+}

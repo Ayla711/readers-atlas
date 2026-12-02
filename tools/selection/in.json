@@ -1,0 +1,509 @@
+{
+ "cc": "in",
+ "name": "印度",
+ "date": "2026-12-02",
+ "rule": "v2",
+ "sources": {
+  "A1": "《印度斯坦时报》Brunch 周刊「不容错过的最伟大印度小说」（2014-06-20/22，两篇）：8 位评委（Amitava Kumar、Chiki Sarkar、David Davidar、Harish Trivedi、Jeet Thayil、Jerry Pinto、Ravi Singh、Sunil Sethi）各提名 10 本，合成 54 本，英文原作或英译本，按作者字母排，不分名次，所以整份按 3 分、不加前 10 分。按 Wayback 存档读（12-02；verify/src_1202/in_lists.txt）",
+  "B": "没有逐本对照课程；印度各邦课程不同，没有找到全国统一的必读书目",
+  "C": "布克奖（《午夜之子》1981、《微物之神》1997、《失落》2006、《白老虎》2008）；萨希提亚学院奖英语文学奖（《向导》1960、《阴影线》1989）、印地语文学奖（《宫廷曲》1970）；国际布克奖（《沙之墓》2022）",
+  "N": "诺贝尔奖：泰戈尔（1913），加在他得分最高的一本《吉檀迦利》上（获奖正是凭它的英文本）",
+  "D": "thegreatestbooks.org：印度作家名单（/written-by/indian/authors，12-02，前 100 本）；前 500 → 2，前 2000 → 1。外国作家写印度的书：福斯特、吉卜林按英国作家名单查（前 200 本），马特尔、罗伯茨没有查",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-02）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。印度第一次评（12-01 用户定：先做文学大国，每国 5–10 本）。只有一份 A 名单（HT Brunch 54 本，不分名次），按规则够格的有十几本，得分靠前的几乎全是英语小说；12-02 用户定：取有确切地点、得分最高的 7 本（《午夜之子》《微物之神》《白老虎》《向导》《摩诃婆罗多》《失落》《阴影线》），再加泰戈尔《吉檀迦利》（孟加拉文）、普列姆昌德《戈丹》（印地文）两本（两本按规则也够格，只是分数在 7 本之后），以及已在应用里的《印度之行》。《午夜之子》也已在应用里（英国），这次给它加孟买的地点。地图按全图统一的中国视角（决定 A-22）：藏南和中印边界西段、中段几块不画进印度",
+ "rows": [
+  {
+   "title": "Midnight's Children",
+   "author": "Salman Rushdie",
+   "kind": "本国（英语，生于孟买）",
+   "points": {
+    "A1": 3,
+    "C": 2,
+    "D": 2,
+    "E": 2
+   },
+   "score": 9,
+   "cats": [
+    "A1",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "HT · 布克奖 1981 · D 58 · Goodreads 137,599；已在应用里（英国，没有地点），这次加孟买布里奇坎迪"
+  },
+  {
+   "title": "The God of Small Things",
+   "author": "Arundhati Roy",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3,
+    "C": 2,
+    "D": 2,
+    "E": 2
+   },
+   "score": 9,
+   "cats": [
+    "A1",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "HT · 布克奖 1997 · D 349 · Goodreads 346,811；喀拉拉邦阿伊马纳姆"
+  },
+  {
+   "title": "The White Tiger",
+   "author": "Aravind Adiga",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3,
+    "C": 2,
+    "E": 2
+   },
+   "score": 7,
+   "cats": [
+    "A1",
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "HT · 布克奖 2008 · D 2938 · Goodreads 207,952；古尔冈"
+  },
+  {
+   "title": "The Guide",
+   "author": "R. K. Narayan",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3,
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 7,
+   "cats": [
+    "A1",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "HT · 萨希提亚学院奖 1960 · D 1265 · Goodreads 11,155；马尔古迪是虚构的，挂纳拉扬在迈索尔的母校"
+  },
+  {
+   "title": "The Mahabharata (महाभारतम्)",
+   "author": "Vyasa",
+   "kind": "本国（梵文史诗）",
+   "points": {
+    "A1": 3,
+    "D": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "HT（拉贾戈帕拉查里复述本）· D 312 · Goodreads 12,490；库鲁克谢特拉觉提萨尔"
+  },
+  {
+   "title": "A Fine Balance",
+   "author": "Rohinton Mistry",
+   "kind": "本国（英语，作者后移居加拿大）",
+   "points": {
+    "A1": 3,
+    "D": 1,
+    "E": 2
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：书里的主要地点是虚构的或没有名字，没有找到能挂的真实地点（12-02）",
+   "first_draft": "这一轮不算：书里的主要地点是虚构的或没有名字，没有找到能挂的真实地点（12-02）",
+   "note": "HT · D 530 · Goodreads 166,915；书里的城市没有名字"
+  },
+  {
+   "title": "The Inheritance of Loss",
+   "author": "Kiran Desai",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3,
+    "C": 2,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "HT · 布克奖 2006 · D 2923 · Goodreads 58,410；噶伦堡"
+  },
+  {
+   "title": "A Suitable Boy",
+   "author": "Vikram Seth",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3,
+    "D": 1,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：书里的主要地点是虚构的或没有名字，没有找到能挂的真实地点（12-02）",
+   "first_draft": "这一轮不算：书里的主要地点是虚构的或没有名字，没有找到能挂的真实地点（12-02）",
+   "note": "HT · D 711 · Goodreads 51,184；主要的城市布拉姆普尔是虚构的"
+  },
+  {
+   "title": "The Shadow Lines",
+   "author": "Amitav Ghosh",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3,
+    "C": 2
+   },
+   "score": 5,
+   "cats": [
+    "A1",
+    "C"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "HT · 萨希提亚学院奖 1989 · D 3337 · Goodreads 9,320；加尔各答"
+  },
+  {
+   "title": "Raag Darbari (राग दरबारी)",
+   "author": "Shrilal Shukla",
+   "kind": "本国（印地文）",
+   "points": {
+    "A1": 3,
+    "C": 2
+   },
+   "score": 5,
+   "cats": [
+    "A1",
+    "C"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：书里的主要地点是虚构的或没有名字，没有找到能挂的真实地点（12-02）",
+   "first_draft": "这一轮不算：书里的主要地点是虚构的或没有名字，没有找到能挂的真实地点（12-02）",
+   "note": "HT · 萨希提亚学院奖 1970 · Goodreads 3,114；希瓦帕尔冈吉是虚构的"
+  },
+  {
+   "title": "Nectar in a Sieve",
+   "author": "Kamala Markandaya",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3,
+    "D": 1,
+    "E": 1
+   },
+   "score": 5,
+   "cats": [
+    "A1",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：书里的主要地点是虚构的或没有名字，没有找到能挂的真实地点（12-02）",
+   "first_draft": "这一轮不算：书里的主要地点是虚构的或没有名字，没有找到能挂的真实地点（12-02）",
+   "note": "HT · D 1339 · Goodreads 11,090；南印度的村子没有名字"
+  },
+  {
+   "title": "The Hungry Tide",
+   "author": "Amitav Ghosh",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "A1",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：12-02 定印度取有确切地点、得分最高的 7 本，另破例加泰戈尔《吉檀迦利》、普列姆昌德《戈丹》各一本（每国 5–10 本）",
+   "first_draft": "用户定不收：12-02 定印度取有确切地点、得分最高的 7 本，另破例加泰戈尔《吉檀迦利》、普列姆昌德《戈丹》各一本（每国 5–10 本）",
+   "note": "HT · D 7518 · Goodreads 20,817；同一作者取得分更高的《阴影线》"
+  },
+  {
+   "title": "Train to Pakistan",
+   "author": "Khushwant Singh",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "A1",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：12-02 定印度取有确切地点、得分最高的 7 本，另破例加泰戈尔《吉檀迦利》、普列姆昌德《戈丹》各一本（每国 5–10 本）",
+   "first_draft": "用户定不收：12-02 定印度取有确切地点、得分最高的 7 本，另破例加泰戈尔《吉檀迦利》、普列姆昌德《戈丹》各一本（每国 5–10 本）",
+   "note": "HT · D 13488 · Goodreads 33,706；马诺马杰拉是虚构的"
+  },
+  {
+   "title": "Godaan (गोदान)",
+   "author": "Premchand",
+   "kind": "本国（印地文）",
+   "points": {
+    "A1": 3,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "A1",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "HT · Goodreads 10,478；破例在 7 本之外收（12-02 用户定），挂作者故乡拉姆希"
+  },
+  {
+   "title": "Gitanjali (গীতাঞ্জলি)",
+   "author": "Rabindranath Tagore",
+   "kind": "本国（孟加拉文）",
+   "points": {
+    "D": 1,
+    "N": 1,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "D 1321 · 诺贝尔奖 1913 · Goodreads 12,387；破例在 7 本之外收（12-02 用户定），挂乔拉桑科泰戈尔故居"
+  },
+  {
+   "title": "The Home and the World",
+   "author": "Rabindranath Tagore",
+   "kind": "本国（孟加拉文）",
+   "points": {
+    "D": 1
+   },
+   "score": 1,
+   "cats": [
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 1051 · Goodreads 6,335；同一作者取《吉檀迦利》"
+  },
+  {
+   "title": "The Ramayana",
+   "author": "Valmiki",
+   "kind": "本国（梵文史诗）",
+   "points": {
+    "D": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：12-02 定印度取有确切地点、得分最高的 7 本，另破例加泰戈尔《吉檀迦利》、普列姆昌德《戈丹》各一本（每国 5–10 本）",
+   "first_draft": "用户定不收：12-02 定印度取有确切地点、得分最高的 7 本，另破例加泰戈尔《吉檀迦利》、普列姆昌德《戈丹》各一本（每国 5–10 本）",
+   "note": "D 409 · Goodreads 12,931（纳拉扬缩写本）"
+  },
+  {
+   "title": "Untouchable",
+   "author": "Mulk Raj Anand",
+   "kind": "本国（英语）",
+   "points": {
+    "D": 1
+   },
+   "score": 1,
+   "cats": [
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 1185 · Goodreads 7,102；HT 收的是他的《苦力》（只有 A 一项）"
+  },
+  {
+   "title": "The Recognition of Sakuntala",
+   "author": "Kālidāsa",
+   "kind": "本国（梵文剧本）",
+   "points": {
+    "D": 1
+   },
+   "score": 1,
+   "cats": [
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 1833 · Goodreads 查不到"
+  },
+  {
+   "title": "Pather Panchali",
+   "author": "Bibhutibhushan Bandyopadhyay",
+   "kind": "本国（孟加拉文）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 7103 · Goodreads 7,748"
+  },
+  {
+   "title": "Samskara",
+   "author": "U. R. Ananthamurthy",
+   "kind": "本国（卡纳达文）",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "HT · D 7103 · Goodreads 2,556"
+  },
+  {
+   "title": "Tomb of Sand",
+   "author": "Geetanjali Shree",
+   "kind": "本国（印地文）",
+   "points": {
+    "C": 2
+   },
+   "score": 2,
+   "cats": [
+    "C"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "国际布克奖 2022 · D 6556 · Goodreads 4,298"
+  },
+  {
+   "title": "A Passage to India",
+   "author": "E. M. Forster",
+   "kind": "外国（英国作家写印度）",
+   "points": {
+    "D": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "D 79 · Goodreads 88,300；已在应用里（英国），这次加马拉巴山洞的原型巴拉巴尔石窟"
+  },
+  {
+   "title": "Life of Pi",
+   "author": "Yann Martel",
+   "kind": "外国（加拿大作家，本地治里）",
+   "points": {
+    "C": 2,
+    "E": 3
+   },
+   "score": 5,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：12-02 定印度取有确切地点、得分最高的 7 本，另破例加泰戈尔《吉檀迦利》、普列姆昌德《戈丹》各一本（每国 5–10 本）",
+   "first_draft": "用户定不收：12-02 定印度取有确切地点、得分最高的 7 本，另破例加泰戈尔《吉檀迦利》、普列姆昌德《戈丹》各一本（每国 5–10 本）",
+   "note": "布克奖 2002 · Goodreads 1,796,205；D 未查"
+  },
+  {
+   "title": "The Jungle Book",
+   "author": "Rudyard Kipling",
+   "kind": "外国（英国作家写印度）",
+   "points": {
+    "E": 2
+   },
+   "score": 2,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 136,491；英国作家名单前 200 本里没有"
+  },
+  {
+   "title": "Shantaram",
+   "author": "Gregory David Roberts",
+   "kind": "外国（澳大利亚作家写孟买）",
+   "points": {
+    "E": 2
+   },
+   "score": 2,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收；数据未核，先核",
+   "first_draft": "",
+   "note": "Goodreads 250,802；D 未查"
+  },
+  {
+   "title": "Kim",
+   "author": "Rudyard Kipling",
+   "kind": "外国（英国作家写印度）",
+   "points": {
+    "D": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：12-02 定印度取有确切地点、得分最高的 7 本，另破例加泰戈尔《吉檀迦利》、普列姆昌德《戈丹》各一本（每国 5–10 本）",
+   "first_draft": "用户定不收：12-02 定印度取有确切地点、得分最高的 7 本，另破例加泰戈尔《吉檀迦利》、普列姆昌德《戈丹》各一本（每国 5–10 本）",
+   "note": "D 257 · Goodreads 41,134"
+  }
+ ]
+}

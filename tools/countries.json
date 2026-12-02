@@ -10512,6 +10512,236 @@
         "VN-70"
       ],
       "wash": {}
+    },
+    {
+      "code": "in",
+      "iso": "IND",
+      "name": "India",
+      "name_zh": "印度",
+      "short": "India",
+      "short_zh": "印度",
+      "region_term": {
+        "en": "state",
+        "zh": "邦"
+      },
+      "bounds": [
+        67.74,
+        6.35,
+        97.53,
+        36.05
+      ],
+      "step": 0.02,
+      "admin1": "tools/in_admin1.py output (China view; see that script)",
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "IN-LA": "IN-LA",
+              "IN-AR": "IN-AR",
+              "IN-SK": "IN-SK",
+              "IN-WB": "IN-WB",
+              "IN-AS": "IN-AS",
+              "IN-UT": "IN-UT",
+              "IN-NL": "IN-NL",
+              "IN-MN": "IN-MN",
+              "IN-MZ": "IN-MZ",
+              "IN-TR": "IN-TR",
+              "IN-ML": "IN-ML",
+              "IN-PB": "IN-PB",
+              "IN-RJ": "IN-RJ",
+              "IN-GJ": "IN-GJ",
+              "IN-HP": "IN-HP",
+              "IN-JK": "IN-JK",
+              "IN-BR": "IN-BR",
+              "IN-UP": "IN-UP",
+              "IN-AP": "IN-AP",
+              "IN-OR": "IN-OR",
+              "IN-DH": "IN-DH",
+              "IN-MH": "IN-MH",
+              "IN-GA": "IN-GA",
+              "IN-KA": "IN-KA",
+              "IN-KL": "IN-KL",
+              "IN-PY": "IN-PY",
+              "IN-TN": "IN-TN",
+              "IN-LD": "IN-LD",
+              "IN-AN": "IN-AN",
+              "IN-JH": "IN-JH",
+              "IN-DL": "IN-DL",
+              "IN-CH": "IN-CH",
+              "IN-MP": "IN-MP",
+              "IN-CT": "IN-CT",
+              "IN-HR": "IN-HR",
+              "IN-TG": "IN-TG"
+            }
+          }
+        ],
+        "names": {
+          "IN-LA": [
+            "Ladakh",
+            "拉达克"
+          ],
+          "IN-AR": [
+            "Arunachal Pradesh",
+            "阿鲁纳恰尔邦"
+          ],
+          "IN-SK": [
+            "Sikkim",
+            "锡金邦"
+          ],
+          "IN-WB": [
+            "West Bengal",
+            "西孟加拉邦"
+          ],
+          "IN-AS": [
+            "Assam",
+            "阿萨姆邦"
+          ],
+          "IN-UT": [
+            "Uttarakhand",
+            "北阿坎德邦"
+          ],
+          "IN-NL": [
+            "Nagaland",
+            "那加兰邦"
+          ],
+          "IN-MN": [
+            "Manipur",
+            "曼尼普尔邦"
+          ],
+          "IN-MZ": [
+            "Mizoram",
+            "米佐拉姆邦"
+          ],
+          "IN-TR": [
+            "Tripura",
+            "特里普拉邦"
+          ],
+          "IN-ML": [
+            "Meghalaya",
+            "梅加拉亚邦"
+          ],
+          "IN-PB": [
+            "Punjab",
+            "旁遮普邦"
+          ],
+          "IN-RJ": [
+            "Rajasthan",
+            "拉贾斯坦邦"
+          ],
+          "IN-GJ": [
+            "Gujarat",
+            "古吉拉特邦"
+          ],
+          "IN-HP": [
+            "Himachal Pradesh",
+            "喜马偕尔邦"
+          ],
+          "IN-JK": [
+            "Jammu and Kashmir",
+            "查谟和克什米尔"
+          ],
+          "IN-BR": [
+            "Bihar",
+            "比哈尔邦"
+          ],
+          "IN-UP": [
+            "Uttar Pradesh",
+            "北方邦"
+          ],
+          "IN-AP": [
+            "Andhra Pradesh",
+            "安得拉邦"
+          ],
+          "IN-OR": [
+            "Odisha",
+            "奥迪沙邦"
+          ],
+          "IN-DH": [
+            "Dadra and Nagar Haveli and Daman and Diu",
+            "达德拉-纳加尔哈维利和达曼-第乌"
+          ],
+          "IN-MH": [
+            "Maharashtra",
+            "马哈拉施特拉邦"
+          ],
+          "IN-GA": [
+            "Goa",
+            "果阿邦"
+          ],
+          "IN-KA": [
+            "Karnataka",
+            "卡纳塔克邦"
+          ],
+          "IN-KL": [
+            "Kerala",
+            "喀拉拉邦"
+          ],
+          "IN-PY": [
+            "Puducherry",
+            "本地治里"
+          ],
+          "IN-TN": [
+            "Tamil Nadu",
+            "泰米尔纳德邦"
+          ],
+          "IN-LD": [
+            "Lakshadweep",
+            "拉克沙群岛"
+          ],
+          "IN-AN": [
+            "Andaman and Nicobar",
+            "安达曼-尼科巴群岛"
+          ],
+          "IN-JH": [
+            "Jharkhand",
+            "贾坎德邦"
+          ],
+          "IN-DL": [
+            "Delhi",
+            "德里"
+          ],
+          "IN-CH": [
+            "Chandigarh",
+            "昌迪加尔"
+          ],
+          "IN-MP": [
+            "Madhya Pradesh",
+            "中央邦"
+          ],
+          "IN-CT": [
+            "Chhattisgarh",
+            "恰蒂斯加尔邦"
+          ],
+          "IN-HR": [
+            "Haryana",
+            "哈里亚纳邦"
+          ],
+          "IN-TG": [
+            "Telangana",
+            "特伦甘纳邦"
+          ]
+        }
+      },
+      "data": [
+        "data/in/geo.js",
+        "data/in/books.js",
+        "data/in/places.js",
+        "data/in/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "IN-DL",
+        "IN-CH",
+        "IN-PY",
+        "IN-LD",
+        "IN-DH",
+        "IN-GA",
+        "IN-SK",
+        "IN-TR"
+      ],
+      "wash": {}
     }
   ]
 }

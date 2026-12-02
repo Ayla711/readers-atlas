@@ -53,12 +53,15 @@ tools/build_geo.py  重新生成 data/<国家>/geo.js 和 data/world-geo.js 的�
 tools/build_intro_geo.py  重新生成 data/intro-geo.js 的脚本
 tools/pov_admin0.py 中国视角的世界轮廓：Natural Earth 只有 1:10m 有中国视角版，这个脚本把 1:50m / 1:110m 里形状不同的国家换掉（需要 shapely）
 tools/cn_admin1.py  中国视角的省级单元和陆地边界，供 build_geo.py 用（需要 shapely）
+tools/in_admin1.py  印度各邦裁到中国视角的印度轮廓里（藏南、中印边界西段和中段归中国），供 build_geo.py 用（需要 shapely）
   重新生成全部地图（Natural Earth 文件放在 ne/ 下）：
     python3 -I tools/pov_admin0.py ne/ne_50m_admin_0_countries.geojson ne/ne_10m_admin_0_countries.geojson ne/ne_10m_admin_0_countries_chn.geojson /tmp/a0_50.geojson --simplify 0.02 --lines ne/ne_10m_admin_0_boundary_lines_maritime_indicator_chn.geojson
     python3 -I tools/pov_admin0.py ne/ne_110m_admin_0_countries.geojson ne/ne_10m_admin_0_countries.geojson ne/ne_10m_admin_0_countries_chn.geojson /tmp/a0_110.geojson --simplify 0.1 --min-area 0.3
     python3 -I tools/cn_admin1.py ne/ne_10m_admin_1_states_provinces.geojson ne/ne_10m_admin_0_countries_chn.geojson /tmp/cn_a1.geojson
     python3 -I tools/build_geo.py /tmp/cn_a1.geojson /tmp/a0_50.geojson world data/world-geo.js
     python3 -I tools/build_geo.py /tmp/cn_a1.geojson /tmp/a0_50.geojson cn data/cn/geo.js
+    python3 -I tools/in_admin1.py ne/ne_10m_admin_1_states_provinces.geojson ne/ne_10m_admin_0_countries_chn.geojson /tmp/in_a1.geojson
+    python3 -I tools/build_geo.py /tmp/in_a1.geojson /tmp/a0_50.geojson in data/in/geo.js
     python3 -I tools/build_intro_geo.py /tmp/a0_110.geojson data/intro-geo.js
 tools/import_pack.py  导入内容包（docs/content-pack-spec.md），机器核对后写 data/<国家>/
 tools/export_pack.py  反方向：把 data/<国家>/ 导出成内容包（packs/<国家>/）

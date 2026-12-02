@@ -1,0 +1,52 @@
+India, selection sources (read 2026-12-02; see tools/selection/in.md)
+
+A1  Hindustan Times Brunch, "Greatest Indian Novels you cannot afford to miss", by Saudamini Jain, 20 June 2014 (HT
+    Brunch of 22 June). Eight jurors (Amitava Kumar, Chiki Sarkar, David Davidar, Harish Trivedi, Jeet Thayil, Jerry
+    Pinto, Ravi Singh, Sunil Sethi) nominated 10 books each; master list of 54 novels written in English or translated
+    into it, listed alphabetically by author (not ranked). Read from the Wayback Machine:
+    Part I  https://web.archive.org/web/20141220212410/http://www.hindustantimes.com/brunch/brunch-stories/greatest-indian-novels-ever-part-i/article1-1231662.aspx
+    Part II https://web.archive.org/web/20141222005641/http://www.hindustantimes.com/brunch/brunch-stories/greatest-indian-novels-ever-part-ii/article1-1232020.aspx
+      1 Cutting for Stone (Verghese) · 2 Twilight in Delhi (Ahmed Ali) · 3 An Obedient Father (Akhil Sharma) ·
+      4 The Immortals (Amit Chaudhuri) · 5 The Hungry Tide · 6 The Shadow Lines (Amitav Ghosh) ·
+      7 Fire on the Mountain · 8 In Custody · 9 Baumgartner's Bombay (Anita Desai) · 10 The White Tiger (Adiga) ·
+      11 The God of Small Things (Roy) · 12 The Fig Tree (Aubrey Menen) · 13 Kadambari (Banabhatta) ·
+      14 Anandamath (Bankim Chandra Chatterji) · 15 Trying to Grow (Firdaus Kanga) · 16 All About H. Hatterr (Desani) ·
+      17 The Trotter-Nama (Sealy) · 18 Em and the Big Hoom (Jerry Pinto) · 19 Nectar in a Sieve (Markandaya) ·
+      20 Train to Pakistan · 21 Delhi (Khushwant Singh) · 22 The Inheritance of Loss (Kiran Desai) ·
+      23 Cuckold · 24 Ravan & Eddie (Kiran Nagarkar) · 25 The Death of Vishnu (Manil Suri) ·
+      26 Difficult Daughters (Manju Kapur) · 27 Umrao Jan Ada (Ruswa) · 28 Coolie (Mulk Raj Anand) ·
+      29 Godan · 30 Playground/Rangbhoomi (Premchand) · 31 Paro (Namita Gokhale) · 32 Indulekha (Chandu Menon) ·
+      33 The Legends of Khasak (O. V. Vijayan) · 34 River of Fire (Qurratulain Hyder) ·
+      35 The Feuding Families of Village Gangauli / Aadha Gaon (Rahi Masoom Raza) · 36 Kanthapura ·
+      37 The Serpent and the Rope (Raja Rao) · 38 The English Teacher · 39 The Financial Expert · 40 The Guide (Narayan) ·
+      41 A Fine Balance (Mistry) · 42 The Room on the Roof (Ruskin Bond) · 43 Midnight's Children (Rushdie) ·
+      44 The Great Indian Novel (Tharoor) · 45 Raag Darbari (Shrilal Shukla) · 46 English, August ·
+      47 Weight Loss (Upamanyu Chatterjee) · 48 Samskara (Ananthamurthy) · 49 Sacred Games (Vikram Chandra) ·
+      50 The Golden Gate · 51 A Suitable Boy (Vikram Seth) · 52 The Enigma of Arrival (Naipaul) ·
+      53 The Mahabharata (Vyasa, retold by C. Rajagopalachari) · 54 This Is Not That Dawn (Yashpal)
+
+B   Not checked book by book: curricula differ from state to state and no national required list was found.
+
+C   Booker Prize: Midnight's Children 1981, The God of Small Things 1997, The Inheritance of Loss 2006, The White
+    Tiger 2008; Life of Pi 2002 (Canadian author). Sahitya Akademi Award: The Guide 1960 (first award for English),
+    The Shadow Lines 1989 (English), Raag Darbari 1970 (Hindi). International Booker: Tomb of Sand 2022.
+    Nobel Prize in Literature 1913: Rabindranath Tagore, for the English Gitanjali (Song Offerings).
+    (English Wikipedia articles of each book, 12-02.)
+
+D   thegreatestbooks.org, Indian authors, first 100 (https://thegreatestbooks.org/the-greatest-books/written-by/indian/authors, 12-02):
+      1 Midnight's Children 58 · 2 Mahabharata 312 · 3 The God of Small Things 349 · 4 Ramayana 409 ·
+      5 A Fine Balance 530 · 6 A Suitable Boy 711 · 7 Upanishads 1047 · 8 Home and the World 1051 ·
+      9 Untouchable 1185 · 10 The Guide 1265 · 11 Gitanjali 1321 · 12 Nectar in a Sieve 1339 ·
+      13 The Story of My Experiments with Truth 1541 · 14 The Recognition of Sakuntala 1833 · 15 Kama Sutra 1933 ·
+      16 All about H. Hatterr 1954 · 17 Family Life 2260 · 18 Clear Light of Day 2504 · ... · 22 The Inheritance of
+      Loss 2923 · 23 The White Tiger 2938 · 26 The Shadow Lines 3337 · 40 Tomb of Sand 6556 · 41 Samskara 7103 ·
+      42 Pather Panchali 7103 · 43 The Hungry Tide 7518 · 84 Train to Pakistan 13488
+    Godaan and Raag Darbari are not in the first 100.
+
+E   Goodreads ratings (autocomplete, largest entry with a matching author, 12-02):
+      The God of Small Things 346,811 · The White Tiger 207,952 · A Fine Balance 166,915 · Midnight's Children 137,599 ·
+      The Inheritance of Loss 58,410 · A Suitable Boy 51,184 · Train to Pakistan 33,706 · The Hungry Tide 20,817 ·
+      The Ramayana (Narayan's shortened version) 12,931 · Mahabharata 12,490 · Gitanjali 12,387 · The Guide 11,155 ·
+      Nectar in a Sieve 11,090 · Godaan 10,478 · The Shadow Lines 9,320 · Pather Panchali 7,748 · Untouchable 7,102 ·
+      The Home and the World 6,335 · Tomb of Sand 4,298 · Raag Darbari (Hindi) 3,114 · Samskara 2,556 · Tamas 2,263 ·
+      Life of Pi 1,796,205 · Shantaram 250,802 · The Jungle Book 136,491 · Kim 41,134

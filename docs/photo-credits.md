@@ -2008,3 +2008,13 @@
 | Sa Đéc | Jean-Pierre Dalbéra | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALa_maison_de_Huynh_Thuy_Le_%28Sa_Dec%2C_Vietnam%29_%286662996139%29.jpg) |
 | Hotel Continental, Saigon | bizmac | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHotel_Continental_Saigon_-_16009943087.jpg) |
 | Saigon (Ho Chi Minh City) | Steffen Schmitz | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHo_Chi_Minh_City%2C_Central_Post_Office%2C_2020-01_CN-01.jpg) |
+| Breach Candy, Mumbai | urbzoo | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABuilding_in_Breach_Candy_%284011201184%29.jpg) |
+| Aymanam, Kerala | നിരക്ഷരൻ | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3AMeenachil_aaru_-_kottayam.jpg) |
+| Gurgaon (Gurugram) | Tarun4u | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACyber_City_View.jpg) |
+| Jyotisar, Kurukshetra | आशीष भटनागर | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGeeta_upadesh_sthali_3%2C_Jyotisar%2C_Kurukshetra_2.jpg) |
+| Kalimpong | Anuj Kumar Pradhan | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKalimpong_town_and_nathula.jpg) |
+| Maharaja's College, Mysuru: R. K. Narayan's college | Christopher J. Fynn | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMaharaja%27s_College%2C_Mysore.jpg) |
+| Kolkata (Calcutta) | rajaraman sundaram | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACantilever_howrah_bridge%5E_kolkatta_-_panoramio.jpg) |
+| Jorasanko Thakur Bari: Rabindranath Tagore's birthplace | Anik Sarker | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AJorasanko_Thakur_Bari_-9.jpg) |
+| Lamhi: Premchand's birthplace | KumarWPE | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3APremchand%27s_house_in_Lahmi.jpg) |
+| Barabar Caves (the Marabar Caves) | Thomas Fraser Peppé | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ASudama_and_Lomas_Rishi_Caves_at_Barabar%2C_Bihar%2C_1870.jpg) |
