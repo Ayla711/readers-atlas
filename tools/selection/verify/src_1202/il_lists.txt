@@ -1,0 +1,26 @@
+Israel, selection sources (read 2026-12-02; see tools/selection/il.md)
+
+A1  Makor Rishon weekend magazine Motzash, reader poll of the 50 best Hebrew books of all time, for Hebrew Book Week
+    2013. Reported by https://stuartschnee.com/the-top-50-hebrew-books-of-all-time-in-honor-of-book-week-from-makor-rishon/
+    (10 June 2013), which names only the top five:
+      1. Our Holocaust (Amir Gutfreund)
+      2. A Tale of Love and Darkness (Amos Oz)
+      3. Adjusting Sights (Haim Sabato)
+      4. Uri (Esther Streit-Wurzel)
+      5. Valley of Strength / Gei Oni (Shulamit Lapid)
+
+A2  Jewish Review of Books, "Books to Celebrate Israel at 70" (2018): 70 Israeli and American scholars, novelists,
+    critics, policymakers and public intellectuals named their favorite books about Israel; the book with the most votes
+    overall was A Tale of Love and Darkness (https://jewishreviewofbooks.com/articles/3094/books-to-celebrate-israel-at-70/).
+
+C   A Horse Walks into a Bar: Man Booker International Prize 2017.
+N   Nobel Prize in Literature 1966: S. Y. Agnon.
+
+D   thegreatestbooks.org overall rank (written-by/israeli): Only Yesterday 821 · A Tale of Love and Darkness 858 ·
+    In the Heart of the Seas 1000 · Past Continuous 1556 · To the End of the Land 2279 · A Simple Story 3138 ·
+    A Horse Walks into a Bar 4595 · My Michael 4624
+
+E   Goodreads ratings count (book/auto_complete, largest edition matching the author):
+      Exodus 102,246 · A Horse Walks into a Bar 16,338 · A Tale of Love and Darkness 13,361 · Someone to Run With 12,054 ·
+      Judas 9,774 · To the End of the Land 8,592 · My Michael 4,312 · Our Holocaust 618 · A Simple Story 473 ·
+      Only Yesterday 369 · Past Continuous 279 · Adjusting Sights 241 · Valley of Strength 231 · In the Heart of the Seas 176

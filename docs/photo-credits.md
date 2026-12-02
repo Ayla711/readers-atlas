@@ -1995,3 +1995,8 @@
 | Shiraz | Mostafameraji | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AEram_Garden_Shiraz_%D8%A8%D8%A7%D8%BA_%D8%A7%D8%B1%D9%85_%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2_02.jpg) |
 | Rey (Rayy) | David Stanley | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATughrul_Tower_%288753491871%29.jpg) |
 | Alamut Castle | Ninara | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A2008iran._Iran%2C_Alamut_Castle_%282573255326%29.jpg) |
+| Kerem Avraham, Jerusalem | Tamar Hayardeni | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKerem_Avraham_14.jpg) |
+| Jaffa | Noam.armonn | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AOLD_JAFFA_PORT.jpg) |
+| Kiryat Haim, Haifa | Danny Gershoni | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKiryat_Hachashmal_neighborhood_-_Kiryat_Haim_3.jpg) |
+| Rosh Pinna (Gei Oni) | Almog | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3ARoshpina.jpg) |
+| Netanya | Avishai Teicher | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) | [Commons](https://commons.wikimedia.org/wiki/File%3APikiWiki_Israel_15840_Netanya_Sea_Promenade.JPG) |
