@@ -1982,3 +1982,9 @@
 | Birthplace of José Martí, Havana | Adam Jones | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AFacade_of_House_of_Jose_Marti_-_Habana_Vieja_-_Havana_-_Cuba.JPG) |
 | Cojímar (Ernest Hemingway) | Christian Pirkl | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACojimar%2C_CubaDSC01229.jpg) |
 | Loma del Ángel, Old Havana | Gorupdebesanez | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASanto_Angel_Custodio.jpg) |
+| Seoul | Basile Morin | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABukchon-ro_11-gil_street_with_hanok_houses_at_blue_hour_in_Bukchon_Hanok_Village_Seoul.jpg) |
+| Samnangjin, Miryang | 미르피아 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASamnagjin_station_front.jpg) |
+| Suncheon (Mujin) | Jjw | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A20181231_Suncheon_Bay_003.jpg) |
+| Pyeongsa-ri, Hadong (Land) | Gcd822 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A%EC%B5%9C%EC%B0%B8%ED%8C%90%EB%8C%81_%EC%95%9E_%EC%A0%84%EA%B2%BD.jpg) |
+| Gunsan | Kimhs5400 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGunsanhistorym.jpg) |
+| Kim Yu-jeong Literary Village, Chuncheon | Youngjin | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3AQ49954_Gimyujeong_A01.jpg) |

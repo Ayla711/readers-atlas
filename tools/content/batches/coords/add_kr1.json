@@ -1,0 +1,8 @@
+{
+ "kr-seoul": {"lat": 37.56, "lon": 126.99, "st": "Seoul (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Seoul"},
+ "kr-samnangjin": {"lat": 35.395, "lon": 128.838333, "st": "Samnangjin (Wikidata Q892586, P625)", "su": "https://www.wikidata.org/wiki/Q892586"},
+ "kr-suncheon": {"lat": 34.950556, "lon": 127.4875, "st": "Suncheon (Wikidata Q42112, P625)", "su": "https://www.wikidata.org/wiki/Q42112"},
+ "kr-pyeongsa-ri": {"lat": 35.155376, "lon": 127.688316, "st": "File:최참판댁 앞 전경.jpg (Wikimedia Commons, camera location at the Choi Champan house)", "su": "https://commons.wikimedia.org/wiki/File:%EC%B5%9C%EC%B0%B8%ED%8C%90%EB%8C%81_%EC%95%9E_%EC%A0%84%EA%B2%BD.jpg"},
+ "kr-kim-yujeong": {"lat": 37.8190342, "lon": 127.7189975, "st": "김유정문학촌 (Korean Wikipedia, article coordinates)", "su": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%9C%A0%EC%A0%95%EB%AC%B8%ED%95%99%EC%B4%8C"},
+ "kr-gunsan": {"lat": 35.978611, "lon": 126.711389, "st": "Gunsan (Wikidata Q42074, P625)", "su": "https://www.wikidata.org/wiki/Q42074"}
+}

@@ -9673,6 +9673,140 @@
         "CU-03"
       ],
       "wash": {}
+    },
+    {
+      "code": "kr",
+      "iso": "KOR",
+      "name": "South Korea",
+      "name_zh": "韩国",
+      "short": "Korea",
+      "short_zh": "韩国",
+      "region_term": {
+        "en": "province",
+        "zh": "道·市"
+      },
+      "bounds": [
+        124.21,
+        32.8,
+        131.32,
+        39.02
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "KR-42": "KR-42",
+              "KR-41": "KR-41",
+              "KR-44": "KR-44",
+              "KR-28": "KR-28",
+              "KR-45": "KR-45",
+              "KR-46": "KR-46",
+              "KR-48": "KR-48",
+              "KR-26": "KR-26",
+              "KR-31": "KR-31",
+              "KR-47": "KR-47",
+              "KR-49": "KR-49",
+              "KR-11": "KR-11",
+              "KR-30": "KR-30",
+              "KR-50": "KR-50",
+              "KR-43": "KR-43",
+              "KR-29": "KR-29",
+              "KR-27": "KR-27"
+            }
+          }
+        ],
+        "names": {
+          "KR-42": [
+            "Gangwon",
+            "江原特别自治道"
+          ],
+          "KR-41": [
+            "Gyeonggi",
+            "京畿道"
+          ],
+          "KR-44": [
+            "South Chungcheong",
+            "忠清南道"
+          ],
+          "KR-28": [
+            "Incheon",
+            "仁川广域市"
+          ],
+          "KR-45": [
+            "North Jeolla",
+            "全北特别自治道"
+          ],
+          "KR-46": [
+            "South Jeolla",
+            "全罗南道"
+          ],
+          "KR-48": [
+            "South Gyeongsang",
+            "庆尚南道"
+          ],
+          "KR-26": [
+            "Busan",
+            "釜山广域市"
+          ],
+          "KR-31": [
+            "Ulsan",
+            "蔚山广域市"
+          ],
+          "KR-47": [
+            "North Gyeongsang",
+            "庆尚北道"
+          ],
+          "KR-49": [
+            "Jeju",
+            "济州特别自治道"
+          ],
+          "KR-11": [
+            "Seoul",
+            "首尔特别市"
+          ],
+          "KR-30": [
+            "Daejeon",
+            "大田广域市"
+          ],
+          "KR-50": [
+            "Sejong",
+            "世宗特别自治市"
+          ],
+          "KR-43": [
+            "North Chungcheong",
+            "忠清北道"
+          ],
+          "KR-29": [
+            "Gwangju",
+            "光州广域市"
+          ],
+          "KR-27": [
+            "Daegu",
+            "大邱广域市"
+          ]
+        }
+      },
+      "data": [
+        "data/kr/geo.js",
+        "data/kr/books.js",
+        "data/kr/places.js",
+        "data/kr/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "KR-11",
+        "KR-28",
+        "KR-26",
+        "KR-27",
+        "KR-29",
+        "KR-30",
+        "KR-31",
+        "KR-50"
+      ],
+      "wash": {}
     }
   ]
 }

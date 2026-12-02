@@ -1,0 +1,33 @@
+South Korea, selection sources (read 2026-12-02; see tools/selection/kr.md)
+
+A1  Quarterly Munhagin (Sigongsa) and the Korean Society of Creative Writing, 2002: "Ten events and hundred novels of
+    20th-century Korean literary history"; 109 respondents (professors of Korean literature and creative writing,
+    critics, editors of literary magazines).
+    Kyunghyang Shinmun, 12 Nov 2002 (https://www.khan.co.kr/article/200211121829451), gives the top 5 with votes:
+      1. 난장이가 쏘아올린 작은 공 (Cho Se-hui) 76
+      2. 광장 (Choi In-hun) 68
+      3. 무진기행 (Kim Seung-ok) 58
+      4. 날개 (Yi Sang) 53
+      5. 삼대 (Yom Sang-seop) 50
+    Ranks 6-10 with votes, from a copy of the list (orbi.kr/00074110784):
+      6. 무녀도 (Kim Dong-ni) 49
+      7. 무정 (Yi Kwang-su) 46
+      8. 감자 (Kim Dong-in) 38 = 당신들의 천국 (Yi Chong-jun) 38
+     10. 엄마의 말뚝 (Park Wan-suh) 37
+
+A2  Munhak Sasang, April 2004: "100 masterpieces of Korean fiction", 145 writers surveyed; 119 (82%) named 광장 and
+    날개 as the greatest. Order of the rest as copied in a reading-group post (m.cafe.daum.net/reading21c/4Xuz/28):
+      광장 (Choi In-hun), 날개 (Yi Sang), 삼대 (Yom Sang-seop), 토지 (Pak Kyong-ni), 동백꽃 (Kim Yu-jeong),
+      탁류 (Chae Man-sik), 을화 (Kim Dong-ni), 무정 (Yi Kwang-su), 태백산맥 (Jo Jung-rae), 장길산 (Hwang Sok-yong)
+
+C   The Vegetarian: Man Booker International Prize, 16 May 2016.
+N   Nobel Prize in Literature 2024: Han Kang.
+
+D   thegreatestbooks.org overall rank (written-by/korean list):
+      The Vegetarian 784 · We Do Not Part 3416 · Human Acts 3540 · Land 4110 · Kim Jiyoung, Born 1982 6340
+
+E   Goodreads ratings count (book/auto_complete, largest edition matching the author):
+      The Vegetarian 479,472 · Kim Jiyoung, Born 1982 204,470 · Almond 203,666 · Human Acts 95,275 ·
+      Please Look After Mom 51,120 · We Do Not Part 43,602 · Wings 851 · The Dwarf 469 · The Square 196 ·
+      The Heartless 173 · Land 107 · Your Paradise 64 · Record of a Journey to Mujin 37 · The Taebaek Mountains 37 ·
+      The Shaman Sorceress 16
