@@ -1,0 +1,7 @@
+{
+ "ro-ghimes": {"lat": 46.5553, "lon": 26.1122, "st": "Ghimeș-Palanca Pass (English Wikipedia, article coordinates; the monument to Emil Rebreanu stands near it)", "su": "https://en.wikipedia.org/wiki/Ghime%C8%99-Palanca_Pass"},
+ "ro-medeleni": {"lat": 47.2875, "lon": 27.67806, "st": "Medeleni, Iași (Romanian Wikipedia, article coordinates)", "su": "https://ro.wikipedia.org/wiki/Medeleni,_Ia%C8%99i"},
+ "ro-curtea-veche": {"lat": 44.43014722, "lon": 26.10096389, "st": "Curtea Veche (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Curtea_Veche"},
+ "ee-parnu": {"lat": 58.38333333, "lon": 24.5, "st": "Pärnu (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/P%C3%A4rnu"},
+ "es-deia": {"lat": 39.75, "lon": 2.65, "st": "Deià (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Dei%C3%A0"}
+}
