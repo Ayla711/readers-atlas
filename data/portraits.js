@@ -21,7 +21,10 @@
 //            Mountain, hu the Parliament in Budapest, fi Helsinki Cathedral, co the Torre del Reloj in Cartagena, ng Zuma
 //            Rock; batch 4 (2026-12-01 night): ee Tallinn Town Hall, ro the Romanian Athenaeum, uy the Palacio Salvo,
 //            lt Gediminas Tower, is Hallgrímskirkja, hr Minčeta Tower on the walls of Dubrovnik, dz the Casbah of
-//            Algiers, by Mir Castle, ma the Koutoubia, lv St Peter's in Riga
+//            Algiers, by Mir Castle, ma the Koutoubia, lv St Peter's in Riga; batch 5 (2026-12-01 night): ke Mount Kenya
+//            with an acacia, bg Rila Monastery, ba the Mehmed Paša Sokolović Bridge at Višegrad, md Soroca Fortress,
+//            si Lake Bled, rs the clock tower of Petrovaradin, bo a reed boat on Lake Titicaca, sk Spiš Castle,
+//            cy St Nicholas in Famagusta, lu the cliffs of Luxembourg's old town
 //            (batches 1 and 2 redrawn 2026-12-01 late, larger and in fuller detail, to the standard of uk; the
 //            Matterhorn, the Opera House, Christ the Redeemer and all of batch 3 redrawn again that evening, the reader having
 //            found them flat: buildings modelled as blocks in perspective again, shaded sides and far things back on the
@@ -36,6 +39,7 @@
 // Batch 2 (2026-12-01): ch au br eg dk ar no se tr nz (src_1201/portraits_batch2_1201.txt).
 // Batch 3 (2026-12-01): ua nl be pe cl za hu fi co ng (src_1201/portraits_batch3_1201.txt).
 // Batch 4 (2026-12-01): ee ro uy lt is hr dz by ma lv (src_1201/portraits_batch4_1201.txt).
+// Batch 5 (2026-12-01): ke bg ba md si rs bo sk cy lu, on the maps as they are (src_1201/portraits_batch5_1201.txt).
 // THIRD VERSION, 2026-11-30 night (docs/selection-rubric.md section 13 has the rule in full): the writers are one
 // to an era over four eras, by the site's author list, with the reader's decisions where she made one; the book is
 // chosen apart from the writers, by comparing five lists (tools/selection/verify/src_1130/signature_books_1130.txt).
@@ -386,5 +390,77 @@ window.RA_PORTRAITS = {
     writers: ["Kārlis Skalbe", "Aleksandrs Grīns", "Imants Ziedonis", "Vizma Belševica"],
     book: "epifanijas",
     style: { en: "the fairy tale · the historical novel · the prose poem · the childhood in Riga", zh: "童话 · 历史小说 · 散文诗 · 里加的童年" },
+  },
+  ke: {
+    emblem: "6495f7f20a",
+    // ranks: batch 5 (12-01, approved by the reader with the proposed choices; the maps as they are, fewer than four writers where the map has not four): author list read 12-01 in a browser (759 lists): Ngũgĩ 414; Macgoye and Ogola are not on the author list (Blixen, Markham and Obama, also on the map, are not Kenyan). Book: A Grain of Wheat, 2 on the Kenyan list (1, Wizard of the Crow, is not on the map)
+    writers: ["Ngũgĩ wa Thiong'o", "Marjorie Oludhe Macgoye", "Margaret A. Ogola"],
+    book: "grain-of-wheat",
+    style: { en: "the novel of the Emergency and independence · women's lives across the century", zh: "紧急状态与独立的小说 · 一个世纪里的女性" },
+  },
+  bg: {
+    emblem: "799f2377f2",
+    // ranks: batch 5 (12-01, approved by the reader with the proposed choices; the maps as they are, fewer than four writers where the map has not four): author list read 12-01 in a browser (759 lists): Dimov 1574, Gospodinov 1841; Vazov and Konstantinov are not on the author list (Canetti 205 wrote in German and counts as German). Book: Under the Yoke, 3 on the Bulgarian list (1 and 2 are Canetti's)
+    writers: ["Ivan Vazov", "Aleko Konstantinov", "Dimitar Dimov", "Georgi Gospodinov"],
+    book: "under-the-yoke",
+    style: { en: "the uprising against the Ottomans · the satire of Bay Ganyo · the tobacco novel · the clinic of the past", zh: "反抗奥斯曼的起义 · 巴伊·加尼奥的讽刺 · 烟草小说 · 往昔诊所" },
+  },
+  ba: {
+    emblem: "3d7a276e83",
+    // ranks: batch 5 (12-01, approved by the reader with the proposed choices; the maps as they are, fewer than four writers where the map has not four): author list read 12-01 in a browser (759 lists): Andrić 714; Selimović and Jergović are not on the author list (the Bosnian table counts all three as native). Book: The Bridge on the Drina, 1 on the Bosnian list
+    writers: ["Ivo Andrić", "Meša Selimović", "Miljenko Jergović"],
+    book: "bridge-on-the-drina",
+    style: { en: "the chronicle of a bridge · the dervish's confession · the Sarajevo family saga", zh: "一座桥的编年史 · 德尔维什的自白 · 萨拉热窝家族史" },
+  },
+  md: {
+    emblem: "7b01959c75",
+    // ranks: batch 5 (12-01, approved by the reader with the proposed choices; the maps as they are, fewer than four writers where the map has not four): author list read 12-01 in a browser (759 lists): no Moldovan writer is on the author list, and the Moldovan list has no book on the map; by the table (Unimedia poll): Vasilache 1, Beșleagă 2, Druță 3 (Goma 4 left out), Busuioc for the years after 1991. Book: The Burden of Our Kindness, the highest score in the Moldovan table
+    writers: ["Vasile Vasilache", "Vladimir Beșleagă", "Ion Druță", "Aureliu Busuioc"],
+    book: "povara-bunatatii-noastre",
+    style: { en: "the village novel · Bessarabia in the twentieth century", zh: "乡村小说 · 二十世纪的比萨拉比亚" },
+  },
+  si: {
+    emblem: "81836a1699",
+    // ranks: batch 5 (12-01, approved by the reader with the proposed choices; the maps as they are, fewer than four writers where the map has not four): author list read 12-01 in a browser (759 lists): no Slovene writer is on the author list, and the Slovenian list has no book on the map (Alamut 1, A Day in Spring 2). Book: The Tenth Brother, the first novel in Slovene, level in the Slovenian table with I Saw Her That Night
+    writers: ["Josip Jurčič", "Ivan Tavčar", "Drago Jančar"],
+    book: "deseti-brat",
+    style: { en: "the first Slovene novel · the chronicle of the Visoko farm · the war and its silences", zh: "第一部斯洛文尼亚语长篇 · 维索科农庄的编年史 · 战争与沉默" },
+  },
+  rs: {
+    emblem: "6ebcf6b440",
+    // ranks: batch 5 (12-01, approved by the reader with the proposed choices; the maps as they are, fewer than four writers where the map has not four): author list read 12-01 in a browser (759 lists): Tišma 1811; Pavić, the two Ćosićes and Petrović are not on the author list (Kiš 728 has no book on the map). Writers: Tišma for 1945–90, Petrović after 1990, Pavić 2 on the Serbian list, Dobrica Ćosić by the table. Book: Dictionary of the Khazars, 2 on the Serbian list (1 is Kiš)
+    writers: ["Dobrica Ćosić", "Aleksandar Tišma", "Milorad Pavić", "Goran Petrović"],
+    book: "dictionary-of-the-khazars",
+    style: { en: "the peasant epic · Novi Sad in the war · the novel as a lexicon", zh: "农民史诗 · 战争中的诺维萨德 · 辞典体小说" },
+  },
+  bo: {
+    emblem: "e1f1e8e811",
+    // ranks: batch 5 (12-01, approved by the reader with the proposed choices; the maps as they are, fewer than four writers where the map has not four): author list read 12-01 in a browser (759 lists): no Bolivian writer is on the author list, and the Bolivian list's one book is not on the map. Book: Juan de la Rosa, first in the Bolivian table (level with Race of Bronze and La Chaskañawi)
+    writers: ["Nataniel Aguirre", "Alcides Arguedas", "Carlos Medinaceli"],
+    book: "juan-de-la-rosa",
+    title: { en: "Juan de la Rosa", zh: "胡安·德拉罗萨" },
+    style: { en: "the novel of independence · the indigenista novel of Lake Titicaca · the provincial novel", zh: "独立战争小说 · 的的喀喀湖畔的印第安主义小说 · 外省小说" },
+  },
+  sk: {
+    emblem: "ce15859932",
+    // ranks: batch 5 (12-01, approved by the reader with the proposed choices; the maps as they are, fewer than four writers where the map has not four): author list read 12-01 in a browser (759 lists): no Slovak writer on the map is on the author list, and the Slovak list has no book on the map. Book: Slovak Folk Tales, first in the Slovak table ('my favourite book' poll, 1)
+    writers: ["Pavol Dobšinský", "Ľubo Dobrovoda"],
+    book: "prostonarodne-slovenske-povesti",
+    style: { en: "the folk tale · a family seen by a small boy", zh: "民间故事 · 小男孩眼里的一家人" },
+  },
+  cy: {
+    emblem: "933ce1b3e5",
+    // ranks: batch 5 (12-01, approved by the reader with the proposed choices; the maps as they are, fewer than four writers where the map has not four): author list read 12-01 in a browser (759 lists): Charalambides is not on the author list; the site has no Cypriot list. Book: Famagusta Regina, the one Cypriot book on the map
+    writers: ["Kyriakos Charalambides"],
+    book: "ammochostos-vasilevousa",
+    title: { en: "Famagusta Regina", zh: "法马古斯塔女王" },
+    style: { en: "poetry of the lost city", zh: "失去的城市的诗" },
+  },
+  lu: {
+    emblem: "fdada7bbd6",
+    // ranks: batch 5 (12-01, approved by the reader with the proposed choices; the maps as they are, fewer than four writers where the map has not four): author list read 12-01 in a browser (759 lists): Hoscheit and Forgiarini are not on the author list; the site has no Luxembourgish list. Book: Perl oder Pica, first in the Luxembourg table (level with Amok)
+    writers: ["Jhemp Hoscheit", "Tullio Forgiarini"],
+    book: "perl-oder-pica",
+    style: { en: "the novel in Luxembourgish", zh: "卢森堡语小说" },
   },
 };

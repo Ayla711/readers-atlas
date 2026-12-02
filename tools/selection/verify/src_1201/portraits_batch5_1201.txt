@@ -1,0 +1,42 @@
+# Literary portraits, batch 5 (ke bg ba md si rs bo sk cy lu), read 2026-12-01 night in a browser (the built-in browser,
+# fetching the live pages) on thegreatestbooks.org (home page: "aggregating 759 lists"), for data/portraits.js
+# (docs/selection-rubric.md section 13). The reader chose (12-01) to make this batch on the maps as they are, with fewer
+# than four writers where a country has not four. The ten are the countries without a portrait that have the most
+# books on the map and at least one native writer among them (who counts as native: each country's selection table,
+# tools/selection/<code>.md, column "本国"). Ecuador is left out: none of its four books is by an Ecuadorian writer.
+# Left for later (one native writer each): mt, py, ve, al, me, mk; no native writer on the map: ec, gy, sr, va.
+# APPROVED by the reader 12-01 with the proposed choices.
+#
+# Author list (https://thegreatestbooks.org/authors/view/condensed and /page/2, ranks 1-2000); "-" = not in the first
+# 2000. Native writers with a book on the country's map:
+ke  Ngũgĩ wa Thiong'o 414 | Ogola - | Macgoye -      (Blixen, Markham, Obama, Camões: foreign)
+bg  Dimov 1574 | Gospodinov 1841 | Vazov - | Konstantinov - | Donchev - | Paskov -   (Canetti 205: foreign, German)
+ba  Andrić 714 | Selimović - | Jergović -   (the Bosnian table counts all three as native; Hemon 1589 not on the map)
+md  Druță - | Vasilache - | Beșleagă - | Goma - | Busuioc -
+si  Jurčič - | Tavčar - | Jančar -   (Hemingway, Coelho foreign)
+rs  Tišma 1811 | Pavić - | Dobrica Ćosić - | Bora Ćosić - | Goran Petrović -   (Kiš 728: not on the map)
+bo  Aguirre - | Arguedas - | Medinaceli -   (Galeano, Rusty Young foreign)
+sk  Dobšinský - | Dobrovoda -   (Leigh Fermor foreign)
+cy  Charalambides -   (Shafak, Shakespeare foreign)
+lu  Hoscheit - | Forgiarini -
+# Also read: Kadare 398 (al).
+#
+# National lists (https://thegreatestbooks.org/the-greatest-books/written-by/<nationality>/authors), first 25 or all
+# there are, with each book's place on the all-time list in brackets:
+kenyan      1 Wizard of the Crow — Ngũgĩ wa Thiong’o [1643], 2 A Grain Of Wheat — Ngũgĩ wa Thiong’o [2233], 3 Matigari — Ngũgĩ wa Thiong’o [2778], 4 Facing Mount Kenya — Jomo Kenyatta [2801], 5 The River Between — Ngũgĩ wa Thiong’o [3802], 6 Petals of blood — Ngũgĩ wa Thiong’o [4142], 7 Kiswahili, Past, Present And Future Horizons — Rocha Chimera [8645], 8 How To Write About Africa — Binyavanga Wainaina [9055], 9 Decolonising The Mind — Ngũgĩ wa Thiong’o [9078], 10 Sage Philosophy — Henry Odera Oruka [17336], 11 I Will Marry When I Want — Ngũgĩ wa Thiong’o [17336]
+bulgarian   1 Auto Da Fé — Elias Canetti [472], 2 Kafka's Other Trial — Elias Canetti [1801], 3 Under the Yoke — Ivan Vazov [1928], 4 Bai Ganyo — Aleko Konstantinov [2150], 5 Natural Novel — Georgi Gospodinov [2889], 6 A Ballad for Georg Henig — Viktor Paskov [3232], 7 Time Shelter — Georgi Gospodinov [4496], 8 The Voices of Marrakesh — Elias Canetti [5378], 9 Ян Бибиян — Elin Pelin [6019], 10 Патиланско царство — Ran Bosilek [6034], 11 Tobacco — Dimitar Dimov [6690], 12 The Iron Candlestick — Dimitar Talev [6715], 13 Osadeni Dushi — Dimitar Dimov [6777], 14 Time Of Parting — Anton Donchev [6919], 15 Extracts From Notes On The Bulgarian Uprisings — Zahari Stoyanov [6930], 16 Антихрист — Emilian Stanev [7581], 17 Дъщерята на Калояна — Fani Popova-Mutafova [7583], 18 Нощем с белите коне — Pavel Vezhinov [7592], 19 Ilinden — Dimitar Talev [7619], 20 Самуил — Dimitar Talev [7630], 21 The Bells Of Prespa — Dimitar Talev [7784], 22 Before I Was Born And After My Death — Ivailo Petrov [8132], 23 Avalanche — Blaga Dimitrova [8958], 24 Солунският чудотворец — Fani Popova-Mutafova [9063], 25 Wolf Hunt — Ivaylo Petrov [9277]
+bosnian     1 The Bridge on the Drina — Ivo Andrić [418], 2 Death and the Dervish — Meša Selimović [1218], 3 Bosnian Chronicle — Ivo Andrić [1972], 4 The Lazarus Project — Aleksandar Hemon [5493], 5 Quiet Flows The Una — Faruk Šehić [7567], 6 Nowhere Man — Aleksandar Hemon [8191], 7 The World And All That It Holds — Aleksandar Hemon [17336]
+moldovan    1 The Summer My Mother Had Green Eyes — Tatiana Țîbuleac [14417]
+slovenian   1 Alamut — Vladimir Bartol [2524], 2 A Day in Spring — Ciril Kosmač [3279], 3 The Harvest Of Chronos — Mojca Kumerdej [8360], 4 Panorama — Dušan Šarotar [8360], 5 The King Of The Rattling Spirits — Miha Mazzini [9564]
+serbian     1 A Tomb for Boris Davidovich — Danilo Kiš [931], 2 Dictionary of the Khazars — Milorad Pavic [2815], 3 The Use Of Man — Aleksandar Tišma [3421], 4 Garden, Ashes — Danilo Kiš [3802], 5 The Tiger's Wife — Téa Obreht [4599], 6 Hourglass — Danilo Kiš [4929], 7 A Wake For The Living — Radmila Lazić [5553], 8 Kapo — Aleksandar Tišma [6334], 9 An Analysis Of The Communist System — Milovan Djilas [6680], 10 Selected Poems — Vasko Popa [9105], 11 Autobiografija — Branislav Nušić [15912], 12 Kroz Carstvo Nauka — Milutin Milanković [17336], 13 Kroz Vasionu I Vekove — Milutin Milanković [17336], 14 Homage To The Lame Wolf — Vasko Popa [17336], 15 Landscape Painted With Tea — Milorad Pavic [17336]
+bolivian    1 América y otros poemas — Raúl Otero Reiche [5482]
+slovak      1 Night Circus And Other Stories — Ursula Kovalyk [8032], 2 Babička — Ivana Gibová [17336], 3 Dôvod Na Radosť — Soňa Uriková [17336], 4 Ľútostivosť — Stanislav Rakús [17336], 5 Jednorožce — Barbora Hrínová [17336], 6 Šeptuchy — Alena Sabuchová [17336], 7 Jedenie — Ivan Medeši [17336], 8 Scenár — Etela Farkašová [17336], 9 Som Paula — Ondrej Štefánik [17336], 10 Tantalópolis — Peter Macsovszky [17336], 11 Medzerový Plod — Veronika Šikulová [17336], 12 First And Last Love — Pavel Vilikovský [17336], 13 Kale Topanky — Víťo Staviarsky [17336], 14 In The Name Of The Father — Balla [17336], 15 Boat Number Five — Monika Kompaníková [17336], 16 Telegram — Stanislav Rakús [17336], 17 Ostrovy Nepamäti — Alta Vášová [17336], 18 Teta Anula — Milan Zelinka [17336], 19 The Healer — Marek Vadas [17336], 20 Čarovný Papagáj A Iné Gýče — Pavel Vilikovský [17336]
+cypriot     (empty page)
+luxembourgish(no such page: the address falls back to the all-time list)
+ecuadorian  1 Jawbone — Mónica Ojeda [14980]
+albanian    1 The General of the Dead Army — Ismail Kadare [1222], 2 Chronicle In Stone — Ismail Kadare [3220], 3 The Three-Arched Bridge — Ismail Kadare [4040], 4 The Palace Of Dreams — Ismail Kadare [4398], 5 Broken April — Ismail Kadare [4926], 6 Doruntine — Ismail Kadare [5495], 7 Spring Flowers, Spring Frost — Ismail Kadare [7801], 8 The Successor — Ismail Kadare [8381], 9 Negative Space — Luljeta Lleshanaku [8755], 10 A Dictator Calls — Ismail Kadare [10409], 11 Three Elegies For Kosovo — Ismail Kadare [17336], 12 The File On H. — Ismail Kadare [17336], 13 Agamemnon's Daughter — Ismail Kadare [17336]
+macedonian  1 Five Plays — Goran Stefanovski [4499], 2 A Spare Life — Lidija Dimkovksa [7708], 3 My Husband — Rumena Bužarovska [9218]
+maltese     (empty page)
+montenegrin 1 Mouth Full Of Earth — Branimir Scepanovic [5128], 2 Hansen’s Children — Ognjen Spahić [17335]
+paraguayan  1 Vigilia Del Almirante — Augusto Roa Bastos [8227], 2 I, The Supreme — Augusto Roa Bastos [17336]
+venezuelan  1 Doña Bárbara — Rómulo Gallegos [4332], 2 La Visita En El Tiempo — Arturo Uslar Pietri [7890], 3 Memorias De Mama Blanca — Teresa de la Parra [7993], 4 El Rastro — Jorge Gómez Jiménez [10273]
