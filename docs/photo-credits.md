@@ -1988,3 +1988,10 @@
 | Pyeongsa-ri, Hadong (Land) | Gcd822 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A%EC%B5%9C%EC%B0%B8%ED%8C%90%EB%8C%81_%EC%95%9E_%EC%A0%84%EA%B2%BD.jpg) |
 | Gunsan | Kimhs5400 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGunsanhistorym.jpg) |
 | Kim Yu-jeong Literary Village, Chuncheon | Youngjin | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3AQ49954_Gimyujeong_A01.jpg) |
+| Tomb of Ferdowsi, Tus | Arashk rp2 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATomb_of_Ferdowsi_Tus%2C_Iran.jpg) |
+| Tomb of Hafez (Hafezieh), Shiraz | Mshayati | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHafez_StarTrail_2.jpg) |
+| Tomb of Saadi, Shiraz | Sogand | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASaadi_Tomb_By_Sogand.jpg) |
+| Mausoleum of Omar Khayyam, Nishapur | Ninara | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMausoleum_of_Omar_Khayy%C3%A1m.jpg) |
+| Shiraz | Mostafameraji | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AEram_Garden_Shiraz_%D8%A8%D8%A7%D8%BA_%D8%A7%D8%B1%D9%85_%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2_02.jpg) |
+| Rey (Rayy) | David Stanley | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATughrul_Tower_%288753491871%29.jpg) |
+| Alamut Castle | Ninara | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A2008iran._Iran%2C_Alamut_Castle_%282573255326%29.jpg) |

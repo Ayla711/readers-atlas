@@ -1,0 +1,9 @@
+{
+ "ir-rey": {"lat": 35.5975, "lon": 51.43444444, "st": "Ray, Iran (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Ray,_Iran"},
+ "ir-ferdowsi-tomb": {"lat": 36.48613, "lon": 59.51749, "st": "Tomb of Ferdowsi (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Tomb_of_Ferdowsi"},
+ "ir-hafezieh": {"lat": 29.62540278, "lon": 52.55831944, "st": "Tomb of Hafez (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Tomb_of_Hafez"},
+ "ir-saadi-tomb": {"lat": 29.6225, "lon": 52.58305556, "st": "Tomb of Saadi (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Tomb_of_Saadi"},
+ "ir-khayyam-tomb": {"lat": 36.1659, "lon": 58.8223, "st": "Mausoleum of Omar Khayyám (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Mausoleum_of_Omar_Khayy%C3%A1m"},
+ "ir-shiraz": {"lat": 29.61, "lon": 52.5425, "st": "Shiraz (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Shiraz"},
+ "ir-alamut": {"lat": 36.44472222, "lon": 50.58611111, "st": "Alamut Castle (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Alamut_Castle"}
+}

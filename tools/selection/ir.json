@@ -1,0 +1,286 @@
+{
+ "cc": "ir",
+ "name": "伊朗",
+ "date": "2026-12-02",
+ "rule": "v2",
+ "sources": {
+  "A": "没有找到伊朗全国性的最佳作品评选（12-02 用波斯语和英语查过），A 空着",
+  "B": "只查到十二年级波斯语课本第一课「感恩」选自萨迪《蔷薇园》（faradars 学习网站，12-02）；没有逐册对照课本目录，其余书 B 空着",
+  "C": "没有逐本对照文学奖，表里没有一本书的去留取决于它",
+  "D": "thegreatestbooks.org：伊朗作家名单（/written-by/iranian）和波斯作家名单（/written-by/persian），12-02；前 500 → 2，前 2000 → 1",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-02）；古典作品译本很多，最大一条往往不到一万"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。伊朗第一次评（12-01 用户定：先做文学大国，每国 5–10 本）。没有 A 名单，本国书按规则只有《盲枭》够格；斯洛文尼亚表里够格的《阿拉穆特》（11-26 因没有伊朗地图未收）这次加上，挂阿拉穆特城堡。12-02 用户选择破例收经典：《列王纪》、哈菲兹诗集、《蔷薇园》、《鲁拜集》、《萨巫颂》，各挂诗人的陵墓或小说的城市。鲁米《玛斯纳维》已在土耳其（科尼亚），不在此评。萨迪《果园》、阿塔尔《鸟儿大会》等只有一项证据，用户没有选，不收。共 7 本。",
+ "rows": [
+  {
+   "title": "The Blind Owl (بوف کور)",
+   "author": "Sadegh Hedayat",
+   "kind": "本国",
+   "points": {
+    "D": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "D 580 · Goodreads 38,151"
+  },
+  {
+   "title": "Shahnameh (شاهنامه)",
+   "author": "Ferdowsi",
+   "kind": "本国",
+   "points": {
+    "D": 1
+   },
+   "score": 1,
+   "cats": [
+    "I"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户选「破例收经典」：伊朗没有找到 A 名单，本国书按规则只有《盲枭》够格）",
+   "first_draft": "破例收（12-02 用户选「破例收经典」：伊朗没有找到 A 名单，本国书按规则只有《盲枭》够格）",
+   "note": "D 1055 · Goodreads 5,689"
+  },
+  {
+   "title": "The Divan of Hafez (دیوان حافظ)",
+   "author": "Hafez",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户选「破例收经典」：伊朗没有找到 A 名单，本国书按规则只有《盲枭》够格）",
+   "first_draft": "破例收（12-02 用户选「破例收经典」：伊朗没有找到 A 名单，本国书按规则只有《盲枭》够格）",
+   "note": "不在 D 前 2000 · Goodreads 7,519"
+  },
+  {
+   "title": "Gulistan (گلستان)",
+   "author": "Saadi",
+   "kind": "本国",
+   "points": {
+    "B": 1
+   },
+   "score": 1,
+   "cats": [
+    "B"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户选「破例收经典」：伊朗没有找到 A 名单，本国书按规则只有《盲枭》够格）",
+   "first_draft": "破例收（12-02 用户选「破例收经典」：伊朗没有找到 A 名单，本国书按规则只有《盲枭》够格）",
+   "note": "十二年级波斯语课本第一课 · 不在 D · Goodreads 3,543"
+  },
+  {
+   "title": "Rubaiyat (رباعیات)",
+   "author": "Omar Khayyam",
+   "kind": "本国",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户选「破例收经典」：伊朗没有找到 A 名单，本国书按规则只有《盲枭》够格）",
+   "first_draft": "破例收（12-02 用户选「破例收经典」：伊朗没有找到 A 名单，本国书按规则只有《盲枭》够格）",
+   "note": "D 5010 · Goodreads 23,997"
+  },
+  {
+   "title": "Savushun (سووشون)",
+   "author": "Simin Daneshvar",
+   "kind": "本国",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户选「破例收经典」：伊朗没有找到 A 名单，本国书按规则只有《盲枭》够格）",
+   "first_draft": "破例收（12-02 用户选「破例收经典」：伊朗没有找到 A 名单，本国书按规则只有《盲枭》够格）",
+   "note": "D 3245 · Goodreads 10,409；第一部女性写的波斯语长篇"
+  },
+  {
+   "title": "Alamut",
+   "author": "Vladimir Bartol",
+   "kind": "外国（写伊朗）",
+   "points": {
+    "A1": 4,
+    "B": 1,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "B",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "斯洛文尼亚表（tools/selection/si.md）：2024 年图书馆员调查第 1 · 课纲 · Goodreads 14,484；11-26 因没有伊朗地图未收"
+  },
+  {
+   "title": "Bostan (بوستان)",
+   "author": "Saadi",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 2415 · Goodreads 2,115"
+  },
+  {
+   "title": "The Conference of the Birds (منطق‌الطیر)",
+   "author": "Attar",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 2117 · Goodreads 6,672"
+  },
+  {
+   "title": "Masnavi (مثنوی)",
+   "author": "Rumi",
+   "kind": "本国（写科尼亚）",
+   "points": {
+    "D": 1
+   },
+   "score": 1,
+   "cats": [
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算伊朗（已在土耳其）",
+   "first_draft": "不算伊朗（已在土耳其）",
+   "note": "D 1410"
+  },
+  {
+   "title": "Reading Lolita in Tehran",
+   "author": "Azar Nafisi",
+   "kind": "本国（英语回忆录）",
+   "points": {
+    "E": 2
+   },
+   "score": 2,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 3067 · Goodreads 145,117"
+  },
+  {
+   "title": "Persepolis",
+   "author": "Marjane Satrapi",
+   "kind": "本国（法语图像小说）",
+   "points": {
+    "E": 2
+   },
+   "score": 2,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 244,601"
+  },
+  {
+   "title": "The Little Black Fish (ماهی سیاه کوچولو)",
+   "author": "Samad Behrangi",
+   "kind": "本国",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 4793 · Goodreads 17,500"
+  },
+  {
+   "title": "Her Eyes (چشم‌هایش)",
+   "author": "Bozorg Alavi",
+   "kind": "本国",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 15,911"
+  },
+  {
+   "title": "Women Without Men (زنان بدون مردان)",
+   "author": "Shahrnush Parsipur",
+   "kind": "本国",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 14980 · Goodreads 14,543"
+  },
+  {
+   "title": "My Uncle Napoleon (دایی جان ناپلئون)",
+   "author": "Iraj Pezeshkzad",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 8,965"
+  },
+  {
+   "title": "Missing Soluch (جای خالی سلوچ)",
+   "author": "Mahmoud Dowlatabadi",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 6,971"
+  },
+  {
+   "title": "Kelidar (کلیدر)",
+   "author": "Mahmoud Dowlatabadi",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 4,039"
+  }
+ ]
+}

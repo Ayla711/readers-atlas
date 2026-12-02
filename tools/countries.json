@@ -9807,6 +9807,204 @@
         "KR-50"
       ],
       "wash": {}
+    },
+    {
+      "code": "ir",
+      "iso": "IRN",
+      "name": "Iran",
+      "name_zh": "伊朗",
+      "short": "Iran",
+      "short_zh": "伊朗",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        43.61,
+        24.66,
+        63.72,
+        40.17
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "adm1_code",
+            "map": {
+              "IRN-3237": "IR-02",
+              "IRN-3238": "IR-01",
+              "IRN-3230": "IR-03",
+              "IRN-3240": "IR-19",
+              "IRN-3241": "IR-16",
+              "IRN-3239": "IR-17",
+              "IRN-3221": "IR-05",
+              "IRN-3219": "IR-10",
+              "IRN-3246": "IR-31",
+              "IRN-3213": "IR-27",
+              "IRN-3245": "IR-30",
+              "IRN-3244": "IR-29",
+              "IRN-3247": "IR-13",
+              "IRN-3210": "IR-06",
+              "IRN-3228": "IR-23",
+              "IRN-3214": "IR-21",
+              "IRN-3215": "IR-12",
+              "IRN-3234": "IR-11",
+              "IRN-3235": "IR-28",
+              "IRN-3231": "IR-22",
+              "IRN-3211": "IR-04",
+              "IRN-3218": "IR-08",
+              "IRN-3209": "IR-18",
+              "IRN-3212": "IR-14",
+              "IRN-3248": "IR-15",
+              "IRN-3233": "IR-24",
+              "IRN-3220": "IR-20",
+              "IRN-3217": "IR-25",
+              "IRN-3232": "IR-26",
+              "IRN-3216": "IR-07",
+              "IRN-5490": "IR-ALB"
+            }
+          }
+        ],
+        "names": {
+          "IR-02": [
+            "West Azarbaijan",
+            "西阿塞拜疆省"
+          ],
+          "IR-01": [
+            "East Azarbaijan",
+            "东阿塞拜疆省"
+          ],
+          "IR-03": [
+            "Ardebil",
+            "阿尔达比勒省"
+          ],
+          "IR-19": [
+            "Gilan",
+            "吉兰省"
+          ],
+          "IR-16": [
+            "Kordestan",
+            "库尔德斯坦省"
+          ],
+          "IR-17": [
+            "Kermanshah",
+            "克尔曼沙阿省"
+          ],
+          "IR-05": [
+            "Ilam",
+            "伊拉姆省"
+          ],
+          "IR-10": [
+            "Khuzestan",
+            "胡齐斯坦省"
+          ],
+          "IR-31": [
+            "North Khorasan",
+            "北呼罗珊省"
+          ],
+          "IR-27": [
+            "Golestan",
+            "戈勒斯坦省"
+          ],
+          "IR-30": [
+            "Razavi Khorasan",
+            "礼萨呼罗珊省"
+          ],
+          "IR-29": [
+            "South Khorasan",
+            "南呼罗珊省"
+          ],
+          "IR-13": [
+            "Sistan and Baluchestan",
+            "锡斯坦－俾路支斯坦省"
+          ],
+          "IR-06": [
+            "Bushehr",
+            "布什尔省"
+          ],
+          "IR-23": [
+            "Hormozgan",
+            "霍尔木兹甘省"
+          ],
+          "IR-21": [
+            "Mazandaran",
+            "马赞德兰省"
+          ],
+          "IR-12": [
+            "Semnan",
+            "塞姆南省"
+          ],
+          "IR-11": [
+            "Zanjan",
+            "赞詹省"
+          ],
+          "IR-28": [
+            "Qazvin",
+            "加兹温省"
+          ],
+          "IR-22": [
+            "Markazi",
+            "中央省"
+          ],
+          "IR-04": [
+            "Esfahan",
+            "伊斯法罕省"
+          ],
+          "IR-08": [
+            "Chahar Mahall and Bakhtiari",
+            "恰哈马哈勒－巴赫蒂亚里省"
+          ],
+          "IR-18": [
+            "Kohgiluyeh and Buyer Ahmad",
+            "科吉卢耶－博韦艾哈迈德省"
+          ],
+          "IR-14": [
+            "Fars",
+            "法尔斯省"
+          ],
+          "IR-15": [
+            "Kerman",
+            "克尔曼省"
+          ],
+          "IR-24": [
+            "Hamadan",
+            "哈马丹省"
+          ],
+          "IR-20": [
+            "Lorestan",
+            "洛雷斯坦省"
+          ],
+          "IR-25": [
+            "Yazd",
+            "亚兹德省"
+          ],
+          "IR-26": [
+            "Qom",
+            "库姆省"
+          ],
+          "IR-07": [
+            "Tehran",
+            "德黑兰省"
+          ],
+          "IR-ALB": [
+            "Alborz",
+            "厄尔布尔士省"
+          ]
+        }
+      },
+      "data": [
+        "data/ir/geo.js",
+        "data/ir/books.js",
+        "data/ir/places.js",
+        "data/ir/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "IR-26",
+        "IR-ALB"
+      ],
+      "wash": {}
     }
   ]
 }

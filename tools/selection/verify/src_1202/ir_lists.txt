@@ -1,0 +1,16 @@
+Iran, selection sources (read 2026-12-02; see tools/selection/ir.md)
+
+A   No national survey of the best Persian books was found (searched in Persian and English).
+B   Grade 12 Persian textbook (فارسی دوازدهم), lesson 1 "شکر نعمت", is taken from Saadi's Gulistan
+    (https://blog.faradars.org/آرایه-ها-و-معنی-درس-یکم-فارسی-دوازدهم/). Other textbooks not checked.
+D   thegreatestbooks.org overall rank:
+      written-by/iranian: The Blind Owl 580 · Shahnameh 1055 · Reading Lolita in Tehran 3067 · Savushun 3245 ·
+        The Little Black Fish 4793 · Women Without Men 14980
+      written-by/persian: Masnavi 1410 · The Conference of the Birds 2117 · Bostan 2415 · Rubaiyat 5010
+E   Goodreads ratings count (book/auto_complete, largest edition matching the author):
+      Persepolis 244,601 · Reading Lolita in Tehran 145,117 · The Blind Owl 38,151 · Rubaiyat 23,997 ·
+      The Little Black Fish 17,500 · Her Eyes 15,911 · Women Without Men 14,543 · Alamut 14,484 · Savushun 10,409 ·
+      My Uncle Napoleon 8,965 · The Divan of Hafez 7,519 · Missing Soluch 6,971 · The Conference of the Birds 6,672 ·
+      Shahnameh 5,689 · Kelidar 4,039 · Gulistan 3,543 · Bostan 2,115
+Exceptions: on 2026-12-02 the reader chose "破例收经典" (take the classics as exceptions): Shahnameh, Divan of Hafez,
+Gulistan, Rubaiyat, Savushun.
