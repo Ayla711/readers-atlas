@@ -1,0 +1,6 @@
+{
+ "is-reykjavik": {"lat": 64.14583333, "lon": -21.9425, "st": "Reykjavík (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk"},
+ "is-budardalur": {"lat": 65.11666667, "lon": -21.76666667, "st": "Búðardalur (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/B%C3%BA%C3%B0ardalur"},
+ "hr-ogulin": {"lat": 45.26686, "lon": 15.22477, "st": "Ogulin (Wikidata Q397372, P625)", "su": "https://www.wikidata.org/wiki/Q397372"},
+ "hr-rijeka": {"lat": 45.33333333, "lon": 14.43333333, "st": "Rijeka (Wikidata Q1647, P625)", "su": "https://www.wikidata.org/wiki/Q1647"}
+}

@@ -1965,3 +1965,7 @@
 | Curtea Veche (the Old Princely Court), Bucharest | Britchi Mirela | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABucuresti%2C_Romania._Curtea_Veche._BISERICA_BUNA_VESTIRE._%28B-II-a-A-18781%29.jpg) |
 | Deià, Mallorca | Gryffindor | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ADeia_Mallorca_008-Deia_Mallorca_010.jpg) |
 | Pärnu | kallerna | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AR%C3%BC%C3%BCtli_P%C3%A4rnu_3.jpg) |
+| Reykjavík | Helgi Halldórsson | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AOld_Harbour_of_Reykjavik_%285897420133%29.jpg) |
+| Búðardalur and Laxárdalur | Eysteinn Guðni Guðnason | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABudardalur_2023_drone.jpg) |
+| Ogulin (Ivana Brlić-Mažuranić's birthplace) | Falk2 | [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3AJ32_022_Ogulin%2C_Frankopanski_ka%C5%A1tel.jpg) |
+| Rijeka (Daša Drndić) | Antonio199cro | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ARijeka-korzo-spring.jpg) |
