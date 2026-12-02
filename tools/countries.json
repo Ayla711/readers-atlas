@@ -10077,6 +10077,78 @@
         "IL-TA"
       ],
       "wash": {}
+    },
+    {
+      "code": "lb",
+      "iso": "LBN",
+      "name": "Lebanon",
+      "name_zh": "黎巴嫩",
+      "short": "Lebanon",
+      "short_zh": "黎巴嫩",
+      "region_term": {
+        "en": "governorate",
+        "zh": "省"
+      },
+      "bounds": [
+        34.7,
+        32.66,
+        37.0,
+        35.09
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "LB-NA": "LB-NA",
+              "LB-JA": "LB-JA",
+              "LB-BI": "LB-BI",
+              "LB-AS": "LB-AS",
+              "LB-JL": "LB-JL",
+              "LB-BA": "LB-BA"
+            }
+          }
+        ],
+        "names": {
+          "LB-NA": [
+            "Nabatieh",
+            "奈拜提耶省"
+          ],
+          "LB-JA": [
+            "South Lebanon",
+            "南部省"
+          ],
+          "LB-BI": [
+            "Beqaa",
+            "贝卡省"
+          ],
+          "LB-AS": [
+            "North Lebanon",
+            "北部省"
+          ],
+          "LB-JL": [
+            "Mount Lebanon",
+            "黎巴嫩山省"
+          ],
+          "LB-BA": [
+            "Beirut",
+            "贝鲁特省"
+          ]
+        }
+      },
+      "data": [
+        "data/lb/geo.js",
+        "data/lb/books.js",
+        "data/lb/places.js",
+        "data/lb/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "LB-BA"
+      ],
+      "wash": {}
     }
   ]
 }

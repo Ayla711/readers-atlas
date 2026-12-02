@@ -2000,3 +2000,6 @@
 | Kiryat Haim, Haifa | Danny Gershoni | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKiryat_Hachashmal_neighborhood_-_Kiryat_Haim_3.jpg) |
 | Rosh Pinna (Gei Oni) | Almog | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3ARoshpina.jpg) |
 | Netanya | Avishai Teicher | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) | [Commons](https://commons.wikimedia.org/wiki/File%3APikiWiki_Israel_15840_Netanya_Sea_Promenade.JPG) |
+| Gibran Museum, Bsharri | Xtcrider | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3AGibran_Museum.JPG) |
+| Shatila refugee camp, Beirut | Kamel Doraï | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3AV%C3%A9tust%C3%A9_des_infrastructures_du_camp_de_Shatila_%28M%C3%A9diHAL_675622%29.jpg) |
+| Beirut | Vyacheslav Argenberg | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APigeon_Rocks_of_Beirut%2C_Rock_of_Raouche%2C_Beirut%2C_Lebanon.jpg) |

@@ -1,0 +1,5 @@
+{
+ "lb-gibran-museum": {"lat": 34.24972222, "lon": 36.01888889, "st": "Gibran Museum (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Gibran_Museum"},
+ "lb-shatila": {"lat": 33.86277778, "lon": 35.49833333, "st": "Shatila refugee camp (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Shatila_refugee_camp"},
+ "lb-beirut": {"lat": 33.89805556, "lon": 35.50583333, "st": "Beirut (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Beirut"}
+}

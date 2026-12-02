@@ -1,0 +1,22 @@
+Lebanon, selection sources (read 2026-12-02; see tools/selection/lb.md)
+
+No Lebanese national list was found; as in the Egyptian table, the two pan-Arab lists count as A lists.
+
+A1  Arab Writers Union, 105 best Arabic novels of the 20th century (2001), as listed at https://arablit.org/top-105 .
+    Entries by Lebanese authors: 17 I Live (Leila Baalbaki) · 29 Death in Beirut (Tawfiq Yousef Awad) ·
+    42 Gate of the Sun (Elias Khoury) · 43 Latin Quarter (Suhail Idriss) · 52 The Story of Zahra (Hanan al-Shaykh) ·
+    67 The Shadow and the Echo (Yusuf Habashi al-Ashqar) · 93 Birds of September (Emily Nasrallah) ·
+    97 Birds of the Dawn (Lily Osseiran)
+
+A2  Banipal, 100 best Arabic novels (2018), as reported at https://arablit.org/2018/11/19/on-banipals-100-best-arabic-novels
+    Top ten: 1 Season of Migration to the North · 2 Cairo Trilogy · 3 For Bread Alone · 4 The Secret Life of Saeed the
+    Pessoptimist · 5 Children of the Alley · 6 Zayni Barakat · 7 Cities of Salt · 8 In Search of Walid Masoud ·
+    9 Rama and the Dragon · 10 Gate of the Sun (Elias Khoury)
+    Other Lebanese entries: 27 The Story of Zahra · 55 I Live · 63 The Stone of Laughter · 86 Disciples of Passion
+
+C   The Rock of Tanios: Prix Goncourt 1993.
+D   thegreatestbooks.org overall rank (written-by/lebanese): The Prophet 509 · An Unnecessary Woman 3474 ·
+    The Stone of Laughter 4437
+E   Goodreads ratings count (book/auto_complete): The Prophet 342,168 · The Broken Wings 29,971 ·
+    An Unnecessary Woman 14,931 · The Rock of Tanios 8,607 · Gate of the Sun 2,782 · The Story of Zahra 1,363 ·
+    Birds of September 567 · The Stone of Laughter 445
