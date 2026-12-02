@@ -1969,3 +1969,11 @@
 | Búðardalur and Laxárdalur | Eysteinn Guðni Guðnason | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABudardalur_2023_drone.jpg) |
 | Ogulin (Ivana Brlić-Mažuranić's birthplace) | Falk2 | [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3AJ32_022_Ogulin%2C_Frankopanski_ka%C5%A1tel.jpg) |
 | Rijeka (Daša Drndić) | Antonio199cro | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ARijeka-korzo-spring.jpg) |
+| Comala, Colima | MrXYZ9x | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AFuente_Jard%C3%ADn_Comala.jpg) |
+| San Gabriel, Jalisco (Juan Rulfo) | José González Peña | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASan_Gabriel_%2820220224%29.jpg) |
+| Mexico City (Octavio Paz) | لا روسا | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APalacio_de_Bellas_Artes_00_%282%29.JPG) |
+| Puebla | Gusvel | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AZocalo_de_Puebla.JPG) |
+| Piedras Negras, Coahuila | Manuel Velez | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3APiedras_Negras_Ferrocarril.jpg) |
+| Lagos de Moreno (Mariano Azuela) | Luis Alvaz | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AFachada_de_la_Parroquia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_en_Lagos_de_Moreno_01.jpg) |
+| Villahermosa, Tabasco | Alfonsobouchot | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3AVillahermosa_Panor%C3%A1mica_3.jpg) |
+| Cuernavaca (Quauhnahuac) | Heterotrofo | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACuernavaca_Palacio_de_Cort%C3%A9s.jpg) |

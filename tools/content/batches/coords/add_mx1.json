@@ -1,0 +1,10 @@
+{
+ "mx-comala": {"lat": 19.32083333, "lon": -103.76027778, "st": "Comala (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Comala"},
+ "mx-san-gabriel": {"lat": 19.74722222, "lon": -103.76666667, "st": "San Gabriel, Jalisco (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/San_Gabriel,_Jalisco"},
+ "mx-mexico-city": {"lat": 19.43333333, "lon": -99.13333333, "st": "Mexico City (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Mexico_City"},
+ "mx-puebla": {"lat": 19.03333333, "lon": -98.18333333, "st": "Puebla (city) (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Puebla_(city)"},
+ "mx-piedras-negras": {"lat": 28.7, "lon": -100.52305556, "st": "Piedras Negras, Coahuila (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Piedras_Negras,_Coahuila"},
+ "mx-lagos-de-moreno": {"lat": 21.35, "lon": -101.91666667, "st": "Lagos de Moreno (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Lagos_de_Moreno"},
+ "mx-villahermosa": {"lat": 17.98783750, "lon": -92.91941611, "st": "Villahermosa (Wikidata Q210886, P625)", "su": "https://www.wikidata.org/wiki/Q210886"},
+ "mx-cuernavaca": {"lat": 18.91861111, "lon": -99.23416667, "st": "Cuernavaca (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Cuernavaca"}
+}

@@ -9343,6 +9343,214 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "mx",
+      "iso": "MEX",
+      "name": "Mexico",
+      "name_zh": "墨西哥",
+      "short": "Mexico",
+      "short_zh": "墨西哥",
+      "region_term": {
+        "en": "state",
+        "zh": "州"
+      },
+      "bounds": [
+        -117.6,
+        14.3,
+        -86.4,
+        32.9
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "MX-SON": "MX-SON",
+              "MX-BCN": "MX-BCN",
+              "MX-CHH": "MX-CHH",
+              "MX-COA": "MX-COA",
+              "MX-TAM": "MX-TAM",
+              "MX-NLE": "MX-NLE",
+              "MX-ROO": "MX-ROO",
+              "MX-CAM": "MX-CAM",
+              "MX-TAB": "MX-TAB",
+              "MX-CHP": "MX-CHP",
+              "MX-COL": "MX-COL",
+              "MX-NAY": "MX-NAY",
+              "MX-BCS": "MX-BCS",
+              "MX-SIN": "MX-SIN",
+              "MX-YUC": "MX-YUC",
+              "MX-VER": "MX-VER",
+              "MX-JAL": "MX-JAL",
+              "MX-MIC": "MX-MIC",
+              "MX-GRO": "MX-GRO",
+              "MX-OAX": "MX-OAX",
+              "MX-X01~": "MX-COL",
+              "MX-MEX": "MX-MEX",
+              "MX-PUE": "MX-PUE",
+              "MX-MOR": "MX-MOR",
+              "MX-QUE": "MX-QUE",
+              "MX-HID": "MX-HID",
+              "MX-GUA": "MX-GUA",
+              "MX-SLP": "MX-SLP",
+              "MX-ZAC": "MX-ZAC",
+              "MX-AGU": "MX-AGU",
+              "MX-DUR": "MX-DUR",
+              "MX-TLA": "MX-TLA",
+              "MX-DIF": "MX-DIF"
+            }
+          }
+        ],
+        "names": {
+          "MX-SON": [
+            "Sonora",
+            "索诺拉州"
+          ],
+          "MX-BCN": [
+            "Baja California",
+            "下加利福尼亚州"
+          ],
+          "MX-CHH": [
+            "Chihuahua",
+            "奇瓦瓦州"
+          ],
+          "MX-COA": [
+            "Coahuila",
+            "科阿韦拉州"
+          ],
+          "MX-TAM": [
+            "Tamaulipas",
+            "塔毛利帕斯州"
+          ],
+          "MX-NLE": [
+            "Nuevo León",
+            "新莱昂州"
+          ],
+          "MX-ROO": [
+            "Quintana Roo",
+            "金塔纳罗奥州"
+          ],
+          "MX-CAM": [
+            "Campeche",
+            "坎佩切州"
+          ],
+          "MX-TAB": [
+            "Tabasco",
+            "塔巴斯科州"
+          ],
+          "MX-CHP": [
+            "Chiapas",
+            "恰帕斯州"
+          ],
+          "MX-COL": [
+            "Colima",
+            "科利马州"
+          ],
+          "MX-NAY": [
+            "Nayarit",
+            "纳亚里特州"
+          ],
+          "MX-BCS": [
+            "Baja California Sur",
+            "南下加利福尼亚州"
+          ],
+          "MX-SIN": [
+            "Sinaloa",
+            "锡那罗亚州"
+          ],
+          "MX-YUC": [
+            "Yucatán",
+            "尤卡坦州"
+          ],
+          "MX-VER": [
+            "Veracruz",
+            "韦拉克鲁斯州"
+          ],
+          "MX-JAL": [
+            "Jalisco",
+            "哈利斯科州"
+          ],
+          "MX-MIC": [
+            "Michoacán",
+            "米却肯州"
+          ],
+          "MX-GRO": [
+            "Guerrero",
+            "格雷罗州"
+          ],
+          "MX-OAX": [
+            "Oaxaca",
+            "瓦哈卡州"
+          ],
+          "MX-MEX": [
+            "State of Mexico",
+            "墨西哥州"
+          ],
+          "MX-PUE": [
+            "Puebla",
+            "普埃布拉州"
+          ],
+          "MX-MOR": [
+            "Morelos",
+            "莫雷洛斯州"
+          ],
+          "MX-QUE": [
+            "Querétaro",
+            "克雷塔罗州"
+          ],
+          "MX-HID": [
+            "Hidalgo",
+            "伊达尔戈州"
+          ],
+          "MX-GUA": [
+            "Guanajuato",
+            "瓜纳华托州"
+          ],
+          "MX-SLP": [
+            "San Luis Potosí",
+            "圣路易斯波托西州"
+          ],
+          "MX-ZAC": [
+            "Zacatecas",
+            "萨卡特卡斯州"
+          ],
+          "MX-AGU": [
+            "Aguascalientes",
+            "阿瓜斯卡连特斯州"
+          ],
+          "MX-DUR": [
+            "Durango",
+            "杜兰戈州"
+          ],
+          "MX-TLA": [
+            "Tlaxcala",
+            "特拉斯卡拉州"
+          ],
+          "MX-DIF": [
+            "Mexico City",
+            "墨西哥城"
+          ]
+        }
+      },
+      "data": [
+        "data/mx/geo.js",
+        "data/mx/books.js",
+        "data/mx/places.js",
+        "data/mx/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "MX-DIF",
+        "MX-TLA",
+        "MX-MOR",
+        "MX-AGU",
+        "MX-COL",
+        "MX-QUE"
+      ],
+      "wash": {}
     }
   ]
 }

@@ -1,0 +1,21 @@
+Mexico, selection sources (read 2026-12-02 in the browser; see tools/selection/mx.md)
+
+A1  El Norte (Monterrey), 12 Oct 2002, "Los Clásicos Mexicanos del Siglo 20".
+    Panel of 8 judges, ranked; one book per author; #1 chosen unanimously.
+    Reprint on vlex.com.mx (https://vlex.com.mx/vid/clasicos-mexicanos-siglo-20-78414750) is behind a paywall;
+    only the top 3 are visible:
+      1. Pedro Páramo (Juan Rulfo)
+      2. Muerte sin fin (José Gorostiza)
+      3. Piedra de sol (Octavio Paz)
+
+N   Nobel Prize in Literature 1990: Octavio Paz.
+
+D   thegreatestbooks.org overall rank (written-by/mexican list; British list pages for Lowry and Greene):
+      Under the Volcano 62 · Pedro Páramo 144 · The Power and the Glory 176 · The Labyrinth of Solitude 732 ·
+      The Burning Plain 947 · The Death of Artemio Cruz 1244 · Like Water for Chocolate 1340 · The Underdogs 1631 ·
+      Cartucho 1764 · Hurricane Season 2651
+
+E   Goodreads ratings count (book/auto_complete, largest edition matching the author):
+      Like Water for Chocolate 408k · Pedro Páramo 115k · Hurricane Season 59k · Aura 46k ·
+      The Power and the Glory 46k · Las batallas en el desierto 33k · The Burning Plain 28.5k ·
+      Under the Volcano 27.8k · The Labyrinth of Solitude 15k · The Death of Artemio Cruz 12.4k · The Underdogs 11.6k
