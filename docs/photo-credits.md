@@ -1977,3 +1977,8 @@
 | Lagos de Moreno (Mariano Azuela) | Luis Alvaz | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AFachada_de_la_Parroquia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_en_Lagos_de_Moreno_01.jpg) |
 | Villahermosa, Tabasco | Alfonsobouchot | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3AVillahermosa_Panor%C3%A1mica_3.jpg) |
 | Cuernavaca (Quauhnahuac) | Heterotrofo | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACuernavaca_Palacio_de_Cort%C3%A9s.jpg) |
+| Havana | Herbert wie | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASkyline_Malecon_Havanna.jpg) |
+| Tropicana, Marianao | Carol M. Highsmith | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3ATropicana%2C_a_glamorous_nightclub_in_Havana%2C_Cuba_LCCN2010638787.jpg) |
+| Birthplace of José Martí, Havana | Adam Jones | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AFacade_of_House_of_Jose_Marti_-_Habana_Vieja_-_Havana_-_Cuba.JPG) |
+| Cojímar (Ernest Hemingway) | Christian Pirkl | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACojimar%2C_CubaDSC01229.jpg) |
+| Loma del Ángel, Old Havana | Gorupdebesanez | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASanto_Angel_Custodio.jpg) |

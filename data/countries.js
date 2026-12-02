@@ -146,7 +146,7 @@ window.RA_COUNTRIES = [
    "places": 59,
    "lines": 67
   },
-  "tint": "--wash-peach"
+  "tint": "--wash-sage"
  },
  {
   "code": "cn",
@@ -947,7 +947,7 @@ window.RA_COUNTRIES = [
    "places": 64,
    "lines": 58
   },
-  "tint": "--wash-aqua"
+  "tint": "--wash-peach"
  },
  {
   "code": "at",
@@ -1370,7 +1370,7 @@ window.RA_COUNTRIES = [
    "places": 10,
    "lines": 4
   },
-  "tint": "--wash-sage"
+  "tint": "--wash-ochre"
  },
  {
   "code": "fi",
@@ -1559,7 +1559,7 @@ window.RA_COUNTRIES = [
    "places": 20,
    "lines": 30
   },
-  "tint": "--wash-rose"
+  "tint": "--wash-sage"
  },
  {
   "code": "za",
@@ -1597,7 +1597,7 @@ window.RA_COUNTRIES = [
    "places": 17,
    "lines": 14
   },
-  "tint": "--wash-sage"
+  "tint": "--wash-ochre"
  },
  {
   "code": "ng",
@@ -1637,7 +1637,7 @@ window.RA_COUNTRIES = [
    "places": 9,
    "lines": 12
   },
-  "tint": "--wash-aqua"
+  "tint": "--wash-peach"
  },
  {
   "code": "dz",
@@ -1715,7 +1715,7 @@ window.RA_COUNTRIES = [
    "places": 7,
    "lines": 7
   },
-  "tint": "--wash-ochre"
+  "tint": "--wash-aqua"
  },
  {
   "code": "ma",
@@ -1790,7 +1790,7 @@ window.RA_COUNTRIES = [
    "places": 35,
    "lines": 28
   },
-  "tint": "--wash-peach"
+  "tint": "--wash-rose"
  },
  {
   "code": "nz",
@@ -1825,7 +1825,7 @@ window.RA_COUNTRIES = [
    "places": 18,
    "lines": 19
   },
-  "tint": "--wash-peach"
+  "tint": "--wash-rose"
  },
  {
   "code": "bg",
@@ -2355,7 +2355,7 @@ window.RA_COUNTRIES = [
    "places": 3,
    "lines": 3
   },
-  "tint": "--wash-ochre"
+  "tint": "--wash-aqua"
  },
  {
   "code": "mt",
@@ -2388,7 +2388,7 @@ window.RA_COUNTRIES = [
    "places": 2,
    "lines": 2
   },
-  "tint": "--wash-aqua"
+  "tint": "--wash-peach"
  },
  {
   "code": "lu",
@@ -2454,7 +2454,7 @@ window.RA_COUNTRIES = [
    "places": 1,
    "lines": 1
   },
-  "tint": "--wash-rose"
+  "tint": "--wash-sage"
  },
  {
   "code": "mx",
@@ -2497,8 +2497,46 @@ window.RA_COUNTRIES = [
    "places": 8,
    "lines": 10
   },
-  "tint": "--wash-sage"
+  "tint": "--wash-aqua"
+ },
+ {
+  "code": "cu",
+  "iso": "CUB",
+  "name": "Cuba",
+  "name_zh": "古巴",
+  "short": "Cuba",
+  "short_zh": "古巴",
+  "region_term": {
+   "en": "province",
+   "zh": "省"
+  },
+  "bounds": [
+   -85.35,
+   19.43,
+   -73.73,
+   23.67
+  ],
+  "small_regions": [
+   "CU-03"
+  ],
+  "wash": {},
+  "data": [
+   "data/cu/geo.js",
+   "data/cu/books.js",
+   "data/cu/places.js",
+   "data/cu/lines.js"
+  ],
+  "open": true,
+  "needs": [
+   "us"
+  ],
+  "stats": {
+   "books": 8,
+   "places": 5,
+   "lines": 8
+  },
+  "tint": "--wash-ochre"
  }
 ];
 // Totals over every open country, for the world page.
-window.RA_WORLD_STATS = {"countries": 67, "books": 2139, "lines": 1861, "places": 2161};
+window.RA_WORLD_STATS = {"countries": 68, "books": 2146, "lines": 1869, "places": 2166};

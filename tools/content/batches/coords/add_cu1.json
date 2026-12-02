@@ -1,0 +1,7 @@
+{
+ "cu-havana": {"lat": 23.13666667, "lon": -82.35888889, "st": "Havana (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Havana"},
+ "cu-loma-del-angel": {"lat": 23.14174863, "lon": -82.35576996, "st": "Iglesia del Santo Ángel Custodio (Spanish Wikipedia, article coordinates)", "su": "https://es.wikipedia.org/wiki/Iglesia_del_Santo_%C3%81ngel_Custodio"},
+ "cu-tropicana": {"lat": 23.09416667, "lon": -82.41888889, "st": "Tropicana Club (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Tropicana_Club"},
+ "cu-marti-birthplace": {"lat": 23.12972222, "lon": -82.35361111, "st": "Museo Casa Natal de José Martí (Wikidata Q138410363, P625)", "su": "https://www.wikidata.org/wiki/Q138410363"},
+ "cu-cojimar": {"lat": 23.16305556, "lon": -82.29388889, "st": "Cojímar (Wikidata Q1107295, P625; the English Wikipedia coordinates point west of Havana and are not used)", "su": "https://www.wikidata.org/wiki/Q1107295"}
+}

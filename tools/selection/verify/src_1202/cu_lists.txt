@@ -1,0 +1,43 @@
+Cuba, selection sources (read 2026-12-02; see tools/selection/cu.md)
+
+A1  Postdata.club survey, June 2017: "¿Qué 10 libros de la literatura cubana lo/la han influido durante su vida?"
+    102 answers from people in Cuban letters (35 women, 71 men) plus the 4 members of the Postdata team.
+    Reported by CiberCuba, 16 July 2017:
+    https://www.cibercuba.com/noticias/2017-07-16-u80279-e80279-diez-libros-cubanos-influyentes-cuantos-te-has-leido
+      1. El siglo de las luces (Alejo Carpentier)
+      2. La Edad de Oro (José Martí)
+      3. Paradiso (José Lezama Lima)
+      4. Cecilia Valdés o La loma del Ángel (Cirilo Villaverde)
+      5. El reino de este mundo (Alejo Carpentier)
+      6. Versos sencillos (José Martí)
+      7. Tres tristes tigres (Guillermo Cabrera Infante)
+      8. Los pasos perdidos (Alejo Carpentier)
+      9. Cuentos completos (Onelio Jorge Cardoso)
+     10. La novela de mi vida (Leonardo Padura)
+
+A2  Lunes de Revolución no. 126, 9 Oct 1961 (Guillermo Cabrera Infante, Pablo Armando Fernández, Raúl Martínez;
+    30 intellectuals). Same article:
+      1. Obras completas (José Martí)
+      2. Cecilia Valdés o La Loma del Ángel (Cirilo Villaverde)
+      3. El son entero (Nicolás Guillén)
+      4. Cuentos fríos (Virgilio Piñera)
+      5. Los pasos perdidos (Alejo Carpentier)
+      6. La sangre hambrienta (Enrique Labrador Ruiz)
+      7. Enemigo rumor (José Lezama Lima)
+      8. Hombres sin mujer (Carlos Montenegro)
+      9. En la calzada de Jesús del Monte (Eliseo Diego)
+     10. Así en la paz como en la guerra (Guillermo Cabrera Infante)
+
+D   thegreatestbooks.org overall rank (written-by/cuban list, page 1; Hemingway from the American list; Greene's
+    British list read to page 58, past rank 2053 at page 20, without Our Man in Havana):
+      The Old Man and the Sea 52 · The Kingdom of This World 701 · Three Trapped Tigers 772 · The Lost Steps 810 ·
+      Explosion in a Cathedral 1550 · Paradiso 1791 · Sóngoro cosongo 3226 · Before Night Falls 3238 ·
+      The Man Who Loved Dogs 4191 · Biography of a Runaway Slave 4499 · Dreaming in Cuban 4847
+
+E   Goodreads ratings count (book/auto_complete, largest edition matching the author):
+      The Old Man and the Sea 1,393,795 · Our Man in Havana 44,128 · The Man Who Loved Dogs 13,829 ·
+      Dreaming in Cuban 12,765 · The Kingdom of This World 9,020 · Before Night Falls 7,822 · Dirty Havana Trilogy 5,238 ·
+      The Lost Steps 3,963 · Explosion in a Cathedral 3,729 · Three Trapped Tigers 2,323 · Paradiso 1,034 ·
+      Simple Verses 764 · La Edad de Oro 761 · La novela de mi vida 746 · Cecilia Valdés 426 · Cuentos fríos 151 ·
+      Así en la paz como en la guerra 68 · Hombres sin mujer 60 · El son entero 43 · Enemigo rumor 20 ·
+      En la calzada de Jesús del Monte 20 · Cuentos completos (Onelio Jorge Cardoso) 5

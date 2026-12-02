@@ -1,0 +1,397 @@
+{
+ "cc": "cu",
+ "name": "古巴",
+ "date": "2026-12-02",
+ "rule": "v2",
+ "sources": {
+  "A1": "Postdata.club 2017 年 6 月调查「哪 10 本古巴文学作品影响了你的一生」：102 位古巴作家、学者和文学界人士答卷，加编辑部 4 人，按提名排前 10（CiberCuba 2017-07-16 转载，12-02 读；verify/src_1202/cu_lists.txt）",
+  "A2": "《革命星期一》（Lunes de Revolución）第 126 期，1961-10-09：卡夫雷拉·因方特等人主持，30 位知识分子答卷，前 10（同上转载）",
+  "B": "古巴全国课本书目 12-02 没有去读，B 空着；表里没有一本书的去留取决于它",
+  "C": "没有逐本对照本国文学奖；塞万提斯奖（卡彭铁尔 1977、卡夫雷拉·因方特 1997）是作家奖，不加在某一本书上；表里没有一本书的去留取决于它",
+  "D": "thegreatestbooks.org：古巴作家名单（/written-by/cuban，12-02）；海明威按美国作家名单，格林按英国作家名单逐页查到第 58 页（第 20 页末已是总榜第 2053 名）；前 500 → 2，前 2000 → 1",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-02）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格；不设名额。古巴第一次评（12-01 用户定：先做文学大国，每国 5–10 本）。两份 A 名单前 10 合起来 17 本够格；按每国 5–10 本，只取 2017 年 Postdata 前 10：其中卡彭铁尔《人间王国》写海地、《消逝的脚步》写委内瑞拉，不算古巴，留到那两国；奥内利奥·豪尔赫·卡多索《短篇全集》挂在他的出生地卡拉巴萨尔-德萨瓜，维基共享资源没有这个镇的照片，先不收，有照片再加。外国书海明威《老人与海》已在应用里（美国，基韦斯特的海明威故居），只加科希马尔一处，不另建书；格林《哈瓦那特派员》只有 Goodreads 一项，不收。实际收 8 本（7 本新书加《老人与海》）。",
+ "rows": [
+  {
+   "title": "Explosion in a Cathedral (El siglo de las luces)",
+   "author": "Alejo Carpentier",
+   "kind": "本国",
+   "points": {
+    "A1": 4,
+    "D": 1
+   },
+   "score": 5,
+   "cats": [
+    "A1",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "Postdata 第 1 · D 1550 · Goodreads 3,729；故事从哈瓦那开始"
+  },
+  {
+   "title": "The Golden Age (La Edad de Oro)",
+   "author": "José Martí",
+   "kind": "本国",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "Postdata 第 2 · Goodreads 761；儿童月刊，挂马蒂故居"
+  },
+  {
+   "title": "Paradiso",
+   "author": "José Lezama Lima",
+   "kind": "本国",
+   "points": {
+    "A1": 4,
+    "D": 1
+   },
+   "score": 5,
+   "cats": [
+    "A1",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "Postdata 第 3 · D 1791 · Goodreads 1,034"
+  },
+  {
+   "title": "Cecilia Valdés, or Angel Hill (Cecilia Valdés o la Loma del Ángel)",
+   "author": "Cirilo Villaverde",
+   "kind": "本国",
+   "points": {
+    "A1": 4,
+    "A2": 4
+   },
+   "score": 8,
+   "cats": [
+    "A1",
+    "A2"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "Postdata 第 4 ·《革命星期一》第 2 · Goodreads 426"
+  },
+  {
+   "title": "The Kingdom of This World (El reino de este mundo)",
+   "author": "Alejo Carpentier",
+   "kind": "本国（写海地）",
+   "points": {
+    "A1": 4,
+    "D": 1
+   },
+   "score": 5,
+   "cats": [
+    "A1",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算古巴（写海地，留到海地）",
+   "first_draft": "不算古巴（写海地，留到海地）",
+   "note": "Postdata 第 5 · D 701 · Goodreads 9,020"
+  },
+  {
+   "title": "Simple Verses (Versos sencillos)",
+   "author": "José Martí",
+   "kind": "本国",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "Postdata 第 6 · Goodreads 764；挂马蒂故居"
+  },
+  {
+   "title": "Three Trapped Tigers (Tres tristes tigres)",
+   "author": "Guillermo Cabrera Infante",
+   "kind": "本国",
+   "points": {
+    "A1": 4,
+    "D": 1
+   },
+   "score": 5,
+   "cats": [
+    "A1",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "Postdata 第 7 · D 772 · Goodreads 2,323"
+  },
+  {
+   "title": "The Lost Steps (Los pasos perdidos)",
+   "author": "Alejo Carpentier",
+   "kind": "本国（写委内瑞拉）",
+   "points": {
+    "A1": 4,
+    "A2": 4,
+    "D": 1
+   },
+   "score": 9,
+   "cats": [
+    "A1",
+    "A2",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算古巴（写南美丛林，留到委内瑞拉复核）",
+   "first_draft": "不算古巴（写南美丛林，留到委内瑞拉复核）",
+   "note": "Postdata 第 8 ·《革命星期一》第 5 · D 810 · Goodreads 3,963"
+  },
+  {
+   "title": "Complete Stories (Cuentos completos)",
+   "author": "Onelio Jorge Cardoso",
+   "kind": "本国",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：出生地卡拉巴萨尔-德萨瓜在维基共享资源没有照片（12-02），有照片再加",
+   "first_draft": "这一轮不算：出生地卡拉巴萨尔-德萨瓜在维基共享资源没有照片（12-02），有照片再加",
+   "note": "Postdata 第 9 · Goodreads 5"
+  },
+  {
+   "title": "The Novel of My Life (La novela de mi vida)",
+   "author": "Leonardo Padura",
+   "kind": "本国",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "Postdata 第 10 · Goodreads 746"
+  },
+  {
+   "title": "Complete Works (Obras completas)",
+   "author": "José Martí",
+   "kind": "本国",
+   "points": {
+    "A2": 4
+   },
+   "score": 4,
+   "cats": [
+    "A2"
+   ],
+   "in_app": null,
+   "decision": "不算：全集，不是一本书",
+   "first_draft": "不算：全集，不是一本书",
+   "note": "《革命星期一》第 1"
+  },
+  {
+   "title": "El son entero",
+   "author": "Nicolás Guillén",
+   "kind": "本国",
+   "points": {
+    "A2": 4
+   },
+   "score": 4,
+   "cats": [
+    "A2"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：12-01 定每国 5–10 本；只取 2017 年 Postdata 调查前 10（更新、答卷人多），1961 年《革命星期一》名单里只靠这一份名单够格的书不收",
+   "first_draft": "用户定不收：12-01 定每国 5–10 本；只取 2017 年 Postdata 调查前 10（更新、答卷人多），1961 年《革命星期一》名单里只靠这一份名单够格的书不收",
+   "note": "《革命星期一》第 3 · Goodreads 43"
+  },
+  {
+   "title": "Cold Tales (Cuentos fríos)",
+   "author": "Virgilio Piñera",
+   "kind": "本国",
+   "points": {
+    "A2": 4
+   },
+   "score": 4,
+   "cats": [
+    "A2"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：12-01 定每国 5–10 本；只取 2017 年 Postdata 调查前 10（更新、答卷人多），1961 年《革命星期一》名单里只靠这一份名单够格的书不收",
+   "first_draft": "用户定不收：12-01 定每国 5–10 本；只取 2017 年 Postdata 调查前 10（更新、答卷人多），1961 年《革命星期一》名单里只靠这一份名单够格的书不收",
+   "note": "《革命星期一》第 4 · Goodreads 151"
+  },
+  {
+   "title": "La sangre hambrienta",
+   "author": "Enrique Labrador Ruiz",
+   "kind": "本国",
+   "points": {
+    "A2": 4
+   },
+   "score": 4,
+   "cats": [
+    "A2"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：12-01 定每国 5–10 本；只取 2017 年 Postdata 调查前 10（更新、答卷人多），1961 年《革命星期一》名单里只靠这一份名单够格的书不收",
+   "first_draft": "用户定不收：12-01 定每国 5–10 本；只取 2017 年 Postdata 调查前 10（更新、答卷人多），1961 年《革命星期一》名单里只靠这一份名单够格的书不收",
+   "note": "《革命星期一》第 6"
+  },
+  {
+   "title": "Enemigo rumor",
+   "author": "José Lezama Lima",
+   "kind": "本国",
+   "points": {
+    "A2": 4
+   },
+   "score": 4,
+   "cats": [
+    "A2"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：12-01 定每国 5–10 本；只取 2017 年 Postdata 调查前 10（更新、答卷人多），1961 年《革命星期一》名单里只靠这一份名单够格的书不收",
+   "first_draft": "用户定不收：12-01 定每国 5–10 本；只取 2017 年 Postdata 调查前 10（更新、答卷人多），1961 年《革命星期一》名单里只靠这一份名单够格的书不收",
+   "note": "《革命星期一》第 7 · Goodreads 20"
+  },
+  {
+   "title": "Men without Women (Hombres sin mujer)",
+   "author": "Carlos Montenegro",
+   "kind": "本国",
+   "points": {
+    "A2": 4
+   },
+   "score": 4,
+   "cats": [
+    "A2"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：12-01 定每国 5–10 本；只取 2017 年 Postdata 调查前 10（更新、答卷人多），1961 年《革命星期一》名单里只靠这一份名单够格的书不收",
+   "first_draft": "用户定不收：12-01 定每国 5–10 本；只取 2017 年 Postdata 调查前 10（更新、答卷人多），1961 年《革命星期一》名单里只靠这一份名单够格的书不收",
+   "note": "《革命星期一》第 8 · Goodreads 60"
+  },
+  {
+   "title": "En la calzada de Jesús del Monte",
+   "author": "Eliseo Diego",
+   "kind": "本国",
+   "points": {
+    "A2": 4
+   },
+   "score": 4,
+   "cats": [
+    "A2"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：12-01 定每国 5–10 本；只取 2017 年 Postdata 调查前 10（更新、答卷人多），1961 年《革命星期一》名单里只靠这一份名单够格的书不收",
+   "first_draft": "用户定不收：12-01 定每国 5–10 本；只取 2017 年 Postdata 调查前 10（更新、答卷人多），1961 年《革命星期一》名单里只靠这一份名单够格的书不收",
+   "note": "《革命星期一》第 9 · Goodreads 20"
+  },
+  {
+   "title": "Así en la paz como en la guerra",
+   "author": "Guillermo Cabrera Infante",
+   "kind": "本国",
+   "points": {
+    "A2": 4
+   },
+   "score": 4,
+   "cats": [
+    "A2"
+   ],
+   "in_app": null,
+   "decision": "用户定不收：12-01 定每国 5–10 本；只取 2017 年 Postdata 调查前 10（更新、答卷人多），1961 年《革命星期一》名单里只靠这一份名单够格的书不收",
+   "first_draft": "用户定不收：12-01 定每国 5–10 本；只取 2017 年 Postdata 调查前 10（更新、答卷人多），1961 年《革命星期一》名单里只靠这一份名单够格的书不收",
+   "note": "《革命星期一》第 10 · Goodreads 68"
+  },
+  {
+   "title": "The Old Man and the Sea",
+   "author": "Ernest Hemingway",
+   "kind": "外国（写古巴）",
+   "points": {
+    "D": 2,
+    "E": 3
+   },
+   "score": 5,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "D 52 · Goodreads 1,393,795；已在应用里（美国），只加科希马尔"
+  },
+  {
+   "title": "Our Man in Havana",
+   "author": "Graham Greene",
+   "kind": "外国（写古巴）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 44,128；不在 D 前 2000"
+  },
+  {
+   "title": "Dreaming in Cuban",
+   "author": "Cristina García",
+   "kind": "外国（美国作家写古巴）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 12,765；D 4847"
+  },
+  {
+   "title": "The Man Who Loved Dogs (El hombre que amaba a los perros)",
+   "author": "Leonardo Padura",
+   "kind": "本国",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 13,829；D 4191"
+  },
+  {
+   "title": "Before Night Falls (Antes que anochezca)",
+   "author": "Reinaldo Arenas",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 7,822；D 3238"
+  }
+ ]
+}

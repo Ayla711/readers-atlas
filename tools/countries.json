@@ -9551,6 +9551,128 @@
         "MX-QUE"
       ],
       "wash": {}
+    },
+    {
+      "code": "cu",
+      "iso": "CUB",
+      "name": "Cuba",
+      "name_zh": "古巴",
+      "short": "Cuba",
+      "short_zh": "古巴",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        -85.35,
+        19.43,
+        -73.73,
+        23.67
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "CU-14": "CU-14",
+              "CU-09": "CU-09",
+              "CU-08": "CU-08",
+              "CU-11": "CU-11",
+              "CU-99": "CU-99",
+              "CU-07": "CU-07",
+              "CU-05": "CU-05",
+              "CU-04": "CU-04",
+              "CU-10": "CU-10",
+              "CU-16": "CU-16",
+              "CU-03": "CU-03",
+              "CU-15": "CU-15",
+              "CU-01": "CU-01",
+              "CU-06": "CU-06",
+              "CU-12": "CU-12",
+              "CU-13": "CU-13"
+            }
+          }
+        ],
+        "names": {
+          "CU-14": [
+            "Guantánamo",
+            "关塔那摩省"
+          ],
+          "CU-09": [
+            "Camagüey",
+            "卡马圭省"
+          ],
+          "CU-08": [
+            "Ciego de Ávila",
+            "谢戈德阿维拉省"
+          ],
+          "CU-11": [
+            "Holguín",
+            "奥尔金省"
+          ],
+          "CU-99": [
+            "Isla de la Juventud",
+            "青年岛"
+          ],
+          "CU-07": [
+            "Sancti Spíritus",
+            "圣斯皮里图斯省"
+          ],
+          "CU-05": [
+            "Villa Clara",
+            "比亚克拉拉省"
+          ],
+          "CU-04": [
+            "Matanzas",
+            "马坦萨斯省"
+          ],
+          "CU-10": [
+            "Las Tunas",
+            "拉斯图纳斯省"
+          ],
+          "CU-16": [
+            "Mayabeque",
+            "马亚贝克省"
+          ],
+          "CU-03": [
+            "Havana",
+            "哈瓦那"
+          ],
+          "CU-15": [
+            "Artemisa",
+            "阿尔特米萨省"
+          ],
+          "CU-01": [
+            "Pinar del Río",
+            "比那尔德里奥省"
+          ],
+          "CU-06": [
+            "Cienfuegos",
+            "西恩富戈斯省"
+          ],
+          "CU-12": [
+            "Granma",
+            "格拉玛省"
+          ],
+          "CU-13": [
+            "Santiago de Cuba",
+            "圣地亚哥-德古巴省"
+          ]
+        }
+      },
+      "data": [
+        "data/cu/geo.js",
+        "data/cu/books.js",
+        "data/cu/places.js",
+        "data/cu/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "CU-03"
+      ],
+      "wash": {}
     }
   ]
 }
