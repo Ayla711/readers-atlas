@@ -10742,6 +10742,216 @@
         "IN-TR"
       ],
       "wash": {}
+    },
+    {
+      "code": "id",
+      "iso": "IDN",
+      "name": "Indonesia",
+      "name_zh": "印度尼西亚",
+      "short": "Indonesia",
+      "short_zh": "印尼",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        94.61,
+        -11.32,
+        141.38,
+        6.31
+      ],
+      "step": 0.01,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "ID-KI": "ID-KI",
+              "ID-NT": "ID-NT",
+              "ID-KB": "ID-KB",
+              "ID-PA": "ID-PA",
+              "ID-JI": "ID-JI",
+              "ID-MA": "ID-MA",
+              "ID-NB": "ID-NB",
+              "ID-SN": "ID-SN",
+              "ID-JT": "ID-JT",
+              "ID-JB": "ID-JB",
+              "ID-JK": "ID-JK",
+              "ID-BT": "ID-BT",
+              "ID-YO": "ID-YO",
+              "ID-SG": "ID-SG",
+              "ID-PB": "ID-PB",
+              "ID-ST": "ID-ST",
+              "ID-MU": "ID-MU",
+              "ID-KR": "ID-KR",
+              "ID-RI": "ID-RI",
+              "ID-GO": "ID-GO",
+              "ID-SA": "ID-SA",
+              "ID-SR": "ID-SR",
+              "ID-JA": "ID-JA",
+              "ID-SS": "ID-SS",
+              "ID-LA": "ID-LA",
+              "ID-BE": "ID-BE",
+              "ID-SB": "ID-SB",
+              "ID-SU": "ID-SU",
+              "ID-AC": "ID-AC",
+              "ID-KT": "ID-KT",
+              "ID-KS": "ID-KS",
+              "ID-BA": "ID-BA",
+              "ID-BB": "ID-BB"
+            }
+          }
+        ],
+        "names": {
+          "ID-KI": [
+            "Kalimantan Timur",
+            "东加里曼丹省"
+          ],
+          "ID-NT": [
+            "Nusa Tenggara Timur",
+            "东努沙登加拉省"
+          ],
+          "ID-KB": [
+            "Kalimantan Barat",
+            "西加里曼丹省"
+          ],
+          "ID-PA": [
+            "Papua",
+            "巴布亚省"
+          ],
+          "ID-JI": [
+            "Jawa Timur",
+            "东爪哇省"
+          ],
+          "ID-MA": [
+            "Maluku",
+            "马鲁古省"
+          ],
+          "ID-NB": [
+            "Nusa Tenggara Barat",
+            "西努沙登加拉省"
+          ],
+          "ID-SN": [
+            "Sulawesi Selatan",
+            "南苏拉威西省"
+          ],
+          "ID-JT": [
+            "Jawa Tengah",
+            "中爪哇省"
+          ],
+          "ID-JB": [
+            "Jawa Barat",
+            "西爪哇省"
+          ],
+          "ID-JK": [
+            "Jakarta Raya",
+            "雅加达首都特区"
+          ],
+          "ID-BT": [
+            "Banten",
+            "万丹省"
+          ],
+          "ID-YO": [
+            "Yogyakarta",
+            "日惹特区"
+          ],
+          "ID-SG": [
+            "Sulawesi Tenggara",
+            "东南苏拉威西省"
+          ],
+          "ID-PB": [
+            "Papua Barat",
+            "西巴布亚省"
+          ],
+          "ID-ST": [
+            "Sulawesi Tengah",
+            "中苏拉威西省"
+          ],
+          "ID-MU": [
+            "Maluku Utara",
+            "北马鲁古省"
+          ],
+          "ID-KR": [
+            "Kepulauan Riau",
+            "廖内群岛省"
+          ],
+          "ID-RI": [
+            "Riau",
+            "廖内省"
+          ],
+          "ID-GO": [
+            "Gorontalo",
+            "哥伦打洛省"
+          ],
+          "ID-SA": [
+            "Sulawesi Utara",
+            "北苏拉威西省"
+          ],
+          "ID-SR": [
+            "Sulawesi Barat",
+            "西苏拉威西省"
+          ],
+          "ID-JA": [
+            "Jambi",
+            "占碑省"
+          ],
+          "ID-SS": [
+            "Sumatera Selatan",
+            "南苏门答腊省"
+          ],
+          "ID-LA": [
+            "Lampung",
+            "楠榜省"
+          ],
+          "ID-BE": [
+            "Bengkulu",
+            "明古鲁省"
+          ],
+          "ID-SB": [
+            "Sumatera Barat",
+            "西苏门答腊省"
+          ],
+          "ID-SU": [
+            "Sumatera Utara",
+            "北苏门答腊省"
+          ],
+          "ID-AC": [
+            "Aceh",
+            "亚齐"
+          ],
+          "ID-KT": [
+            "Kalimantan Tengah",
+            "中加里曼丹省"
+          ],
+          "ID-KS": [
+            "Kalimantan Selatan",
+            "南加里曼丹省"
+          ],
+          "ID-BA": [
+            "Bali",
+            "巴厘省"
+          ],
+          "ID-BB": [
+            "Bangka-Belitung",
+            "邦加-勿里洞省"
+          ]
+        }
+      },
+      "data": [
+        "data/id/geo.js",
+        "data/id/books.js",
+        "data/id/places.js",
+        "data/id/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "ID-JK",
+        "ID-YO",
+        "ID-BT",
+        "ID-BA"
+      ],
+      "wash": {}
     }
   ]
 }

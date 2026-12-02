@@ -1,0 +1,10 @@
+{
+ "id-wonokromo": {"lat": -7.2986, "lon": 112.7364, "st": "Wonokromo, Surabaya (Indonesian Wikipedia, article coordinates)", "su": "https://id.wikipedia.org/wiki/Wonokromo,_Surabaya"},
+ "id-gantung": {"lat": -2.975, "lon": 108.158, "st": "Gantung, Belitung Timur (Indonesian Wikipedia, article coordinates)", "su": "https://id.wikipedia.org/wiki/Gantung,_Belitung_Timur"},
+ "id-seyegan": {"lat": -7.72115989, "lon": 110.30853832, "st": "Seyegan, Sleman (Indonesian Wikipedia, article coordinates)", "su": "https://id.wikipedia.org/wiki/Seyegan,_Sleman"},
+ "id-pangandaran": {"lat": -7.6969, "lon": 108.6568, "st": "Pangandaran (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Pangandaran"},
+ "id-prabumulih": {"lat": -3.43277778, "lon": 104.23555556, "st": "Prabumulih (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Prabumulih"},
+ "id-gontor": {"lat": -7.928277777777778, "lon": 111.49847222222222, "st": "Darussalam Gontor Modern Islamic Boarding School (Wikidata Q12506117, coordinate location)", "su": "https://www.wikidata.org/wiki/Q12506117"},
+ "id-bandung": {"lat": -6.92194444, "lon": 107.60694444, "st": "Bandung (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Bandung"},
+ "id-rangkasbitung": {"lat": -6.35555556, "lon": 106.25111111, "st": "Rangkasbitung (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Rangkasbitung"}
+}

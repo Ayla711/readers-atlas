@@ -1,0 +1,36 @@
+Indonesia, selection sources (read 2026-12-02; see tools/selection/id.md)
+
+A   No national poll or critics' list of the best Indonesian books was found. Searched (12-02): Tempo, Kompas and
+    other press lists (all unsigned "recommendation" articles or single-author picks), Goodreads Indonesia lists
+    (user-made), GoodStats "10 novel Indonesia terbaik" (a ranking of Goodreads scores, so E, not A).
+
+B   Sastra Masuk Kurikulum (Literature in the Curriculum), Ministry of Education, Culture, Research and Technology,
+    launched 20 May 2024: 177 recommended titles (43 primary, 29 junior secondary, 105 senior secondary), chosen by
+    curators (academics, writers, teachers; Eka Kurniawan was one). Recommendations for teachers, not required.
+    The guide was withdrawn for revision on 30 May 2024; the junior secondary list was then fixed by decree.
+    Junior secondary: Keputusan Menteri 056/H/P/2024, 17 October 2024, appendix
+      https://static.buku.kemdikbud.go.id/content/undang-undang/Kepmen_No_056_H_P_2024.pdf
+      includes Laskar Pelangi (Andrea Hirata), Perahu Kertas (Dee Lestari), Negeri 5 Menara (A. Fuadi).
+    Senior secondary (no decree appendix found; from reports on the May 2024 list):
+      NU Online, 20 May 2024 https://www.nu.or.id/nasional/sastra-masuk-kurikulum-sekolah-ini-panduannya-uVLm9
+        Ronggeng Dukuh Paruk (Ahmad Tohari), Burung-Burung Manyar (Rama Mangun), Bumi Manusia ...
+      NU Online, 21 May 2024 https://www.nu.or.id/nasional/sastra-resmi-masuk-kurikulum-sekolah-sebagai-upaya-tumbuhkan-kemampuan-literasi-UktfU
+        ... Bumi Manusia (Pramoedya Ananta Toer), Laut Bercerita (Leila Chudori), Saman (Ayu Utami)
+      Jurnal Bahasa (Undiksha) article on Cantik Itu Luka as a Sastra Masuk Kurikulum text
+        https://ejournal2.undiksha.ac.id/index.php/jurnal_bahasa/article/download/4840/1607
+
+C   Saman: winner of the Jakarta Arts Council (Dewan Kesenian Jakarta) novel competition, which led to its
+    publication in 1998 (English Wikipedia "Saman (novel)"; Indonesian Wikipedia "Ayu Utami").
+
+D   thegreatestbooks.org, Indonesian authors (https://thegreatestbooks.org/the-greatest-books/written-by/indonesian/authors, 12-02):
+      1 Beauty Is a Wound 7012 · 2 This Earth of Mankind 7037 · 3 Letters of a Javanese Princess 7993 ·
+      4 Dial A for Aunties 11471 · 5 Buru Quartet 12092 · 6 The Painted Alphabet 12814 · 7 People from Bloomington
+      17336 · 8 Gadis Kretek 17336 · 9 Laut Bercerita 17336
+    Dutch authors: Max Havelaar 545. British authors: Lord Jim 150.
+
+E   Goodreads ratings (autocomplete, largest entry with a matching author, 12-02):
+      Laskar Pelangi 30,461 · Laut Bercerita 29,392 · Bumi Manusia 24,008 · Cantik Itu Luka 20,030 ·
+      Perahu Kertas 19,190 · Supernova 15,757 · Ayat-Ayat Cinta 15,456 · Negeri 5 Menara 14,679 · Pulang 11,450 ·
+      Max Havelaar 11,392 · Ronggeng Dukuh Paruk 9,612 · Lelaki Harimau 7,985 · Saman 7,848 ·
+      Tenggelamnya Kapal Van der Wijck 6,396 · Gadis Pantai 5,271 · Amba 4,284 · Burung-Burung Manyar 4,196 ·
+      Atheis 2,301 · Layar Terkembang 1,783 · Lord Jim 33,966 · The Year of Living Dangerously 2,001

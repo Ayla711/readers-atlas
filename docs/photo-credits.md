@@ -2018,3 +2018,11 @@
 | Jorasanko Thakur Bari: Rabindranath Tagore's birthplace | Anik Sarker | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AJorasanko_Thakur_Bari_-9.jpg) |
 | Lamhi: Premchand's birthplace | KumarWPE | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3APremchand%27s_house_in_Lahmi.jpg) |
 | Barabar Caves (the Marabar Caves) | Thomas Fraser Peppé | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ASudama_and_Lomas_Rishi_Caves_at_Barabar%2C_Bihar%2C_1870.jpg) |
+| Wonokromo, Surabaya | Hendrik Veen | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Schutsluizen_te_Wonokromo_Surabaya_TMnr_10021080.jpg) |
+| Gantung, Belitung | Raflinoer32 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AReplika_Sekolah_Laskar_Pelangi_SD_Muhammadiyah_Gantong_02.jpg) |
+| Seyegan, Sleman (Yogyakarta) | Altair Netraphim | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKurahan_III%2C_Margodadi%2C_Seyegan%2C_Sleman.jpg) |
+| Pangandaran: Eka Kurniawan's home town | Hahnsaja | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APantai_Pangandaran.jpg) |
+| Prabumulih | mightybowo | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AThe_Station_of_Prabumulih.jpg) |
+| Pondok Modern Gontor (Pondok Madani) | Nur handawati putri | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGontor_Ponorogo.jpg) |
+| Bandung | Gunawan Kartapranata | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGedung_Sate_Bandung.jpg) |
+| Rangkasbitung, Lebak | Makescience | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMuseum_multatuli_rangkasbitung_lebak.jpg) |

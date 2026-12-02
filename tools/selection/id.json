@@ -1,0 +1,249 @@
+{
+ "cc": "id",
+ "name": "印度尼西亚",
+ "date": "2026-12-02",
+ "rule": "v2",
+ "sources": {
+  "B": "印尼教育部「文学进课程」（Sastra Masuk Kurikulum）2024 年推荐书目：学者、作家、教师组成的评审选出 177 种，小学 43、初中 29、高中 105；是给教师的推荐，不是必读，所以记 1 分。初中部分按 2024-10-17 教育部长令 056/H/P/2024 的附件核对（《天虹战队小学》《五塔之国》《纸船》）；高中部分没有找到正式附件，按 NU Online 2024-05-20、21 的报道（《人世间》《大海在诉说》《萨曼》《舞女村庄》《织布鸟》）和印尼研究者对《美丽是伤痕》进入该书目的论文（verify/src_1202/id_lists.txt）",
+  "C": "雅加达艺术委员会长篇小说征文（《萨曼》，1997/98）。国际奖没有本书获奖的",
+  "D": "thegreatestbooks.org：印尼作家名单（/written-by/indonesian/authors，12-02，全部 9 本，前 2000 名里没有一本）；《马格斯·哈弗拉尔》按荷兰作家名单，《吉姆爷》按英国作家名单",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-02）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。印尼第一次评（12-01 用户定：先做文学大国，每国 5–10 本）。没有找到全国性的评选或评论界的书单，所以没有 A 类；按「文学进课程」书目加奖项或 Goodreads，够格 7 本，都有能确认的地点，全部收下；荷兰作家穆尔塔图里的《马格斯·哈弗拉尔》已在应用里（荷兰），这次加勒巴克的朗卡斯比通。《舞女村庄》《织布鸟》只有书目一项，不收",
+ "rows": [
+  {
+   "title": "This Earth of Mankind (Bumi Manusia)",
+   "author": "Pramoedya Ananta Toer",
+   "kind": "本国",
+   "points": {
+    "B": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "B",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "文学进课程（高中）· D 7037 · Goodreads 24,008；泗水沃诺克罗莫"
+  },
+  {
+   "title": "The Rainbow Troops (Laskar Pelangi)",
+   "author": "Andrea Hirata",
+   "kind": "本国",
+   "points": {
+    "B": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "B",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "文学进课程（初中）· Goodreads 30,461 · 销量五百万册；勿里洞甘东"
+  },
+  {
+   "title": "Laut Bercerita",
+   "author": "Leila S. Chudori",
+   "kind": "本国",
+   "points": {
+    "B": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "B",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "文学进课程（高中）· D 17336 · Goodreads 29,392；日惹塞耶甘"
+  },
+  {
+   "title": "Beauty Is a Wound (Cantik Itu Luka)",
+   "author": "Eka Kurniawan",
+   "kind": "本国",
+   "points": {
+    "B": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "B",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "文学进课程（高中）· D 7012 · Goodreads 20,030；哈里蒙达是虚构的，挂作者长大的庞岸达兰"
+  },
+  {
+   "title": "Saman",
+   "author": "Ayu Utami",
+   "kind": "本国",
+   "points": {
+    "B": 1,
+    "C": 2
+   },
+   "score": 3,
+   "cats": [
+    "B",
+    "C"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "文学进课程（高中）· 雅加达艺术委员会长篇征文 · Goodreads 7,848；普拉布穆利"
+  },
+  {
+   "title": "Negeri 5 Menara",
+   "author": "Ahmad Fuadi",
+   "kind": "本国",
+   "points": {
+    "B": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "B",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "文学进课程（初中）· Goodreads 14,679；贡托尔学校"
+  },
+  {
+   "title": "Perahu Kertas",
+   "author": "Dewi Lestari",
+   "kind": "本国",
+   "points": {
+    "B": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "B",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "文学进课程（初中）· Goodreads 19,190；万隆"
+  },
+  {
+   "title": "Ronggeng Dukuh Paruk",
+   "author": "Ahmad Tohari",
+   "kind": "本国",
+   "points": {
+    "B": 1
+   },
+   "score": 1,
+   "cats": [
+    "B"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "文学进课程（高中）· Goodreads 9,612"
+  },
+  {
+   "title": "Burung-Burung Manyar",
+   "author": "Y. B. Mangunwijaya",
+   "kind": "本国",
+   "points": {
+    "B": 1
+   },
+   "score": 1,
+   "cats": [
+    "B"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "文学进课程（高中）· Goodreads 4,196"
+  },
+  {
+   "title": "Gadis Pantai",
+   "author": "Pramoedya Ananta Toer",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 5,271；同一作者取《人世间》"
+  },
+  {
+   "title": "Lelaki Harimau",
+   "author": "Eka Kurniawan",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 7,985；同一作者取《美丽是伤痕》"
+  },
+  {
+   "title": "Ayat-Ayat Cinta",
+   "author": "Habiburrahman El Shirazy",
+   "kind": "本国",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 15,456；故事在埃及"
+  },
+  {
+   "title": "Max Havelaar",
+   "author": "Multatuli",
+   "kind": "外国（荷兰作家写爪哇）",
+   "points": {
+    "D": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "D 545 · Goodreads 11,392；已在应用里（荷兰），这次加勒巴克的朗卡斯比通"
+  },
+  {
+   "title": "Lord Jim",
+   "author": "Joseph Conrad",
+   "kind": "外国（英国作家写南洋）",
+   "points": {
+    "D": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "没有真实地点：书里的帕图桑是虚构的（12-02）",
+   "first_draft": "没有真实地点：书里的帕图桑是虚构的（12-02）",
+   "note": "D 150 · Goodreads 33,966"
+  }
+ ]
+}
