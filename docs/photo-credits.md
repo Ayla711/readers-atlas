@@ -2026,3 +2026,9 @@
 | Pondok Modern Gontor (Pondok Madani) | Nur handawati putri | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGontor_Ponorogo.jpg) |
 | Bandung | Gunawan Kartapranata | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGedung_Sate_Bandung.jpg) |
 | Rangkasbitung, Lebak | Makescience | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMuseum_multatuli_rangkasbitung_lebak.jpg) |
+| Rizal Shrine, Calamba: José Rizal's birthplace | RaywollesenFortes | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ARizal_Shrine_Calamba.jpg) |
+| Balagtas, Bulacan: Francisco Balagtas's birthplace | Judgefloro | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3A0994jfMacArthur_Highway_Wawa_Panginay_Road_Hall_Balagtas_Church_Bulacanfvf_02.jpg) |
+| Plaza Miranda, Quiapo, Manila | patrickroque01 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AQuiapo_Church%2C_Plaza_Miranda_%28Quezon_Boulevard%2C_Quiapo%2C_Manila%3B_01-08-2020%29.jpg) |
+| Payatas, Quezon City | Patrick Roque | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APayatas_Dumpsite_%28Payatas%2C_Quezon_City%29%282010-08-23%29.jpg) |
+| Binalonan, Pangasinan | Ramon FVelasquez | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABinalonanPangasinanjf617.JPG) |
+| Rosales, Pangasinan | Judgefloro | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3A441San_Antonio%2C_Rosales%2C_Pangasinan_18.jpg) |

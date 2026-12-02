@@ -1,0 +1,25 @@
+EX='破例收（12-02 用户选「破例收经典」：菲律宾没有找到 A 名单，按规则没有一本够格）'
+SPEC=dict(cc="ph",
+name="菲律宾",date="2026-12-02",
+sources={
+'B':'《黎刹法》（1956 年第 1425 号共和国法）规定全国高中生必读《社会毒瘤》《起义者》（英文维基「Noli Me Tángere (novel)」）；教育部 K–12 菲律宾语课程：八年级读《弗洛兰特与劳拉》（教育部学习资源库 LRMDS 教师用书，https://lrmds.deped.gov.ph/detail/6997）。必读，记 2 分',
+'C':'帕兰卡文学奖长篇首奖（《七十年代》1983；《越来越小的圆》1999 英文长篇）、国家图书奖（《越来越小的圆》2002）',
+'D':'thegreatestbooks.org：菲律宾作家名单（/written-by/filipino/authors，12-02，全部 19 本，前 2000 名里没有一本）',
+'E':'Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-02）',
+},
+size_note='规则 v2：两项证据或进 A 名单前 10 就够格。菲律宾第一次评（12-01 用户定：先做文学大国，每国 5–10 本）。没有找到全国性的评选或评论界的书单（报刊上只有年度好书和个人推荐），按规则没有一本够格：连《社会毒瘤》也只有必读一项，Goodreads 9,221 人。12-02 用户选择破例收经典（与伊朗相同）：两部学校必读的经典《社会毒瘤》《弗洛兰特与劳拉》，加四部得过本国大奖或读者较多的小说《七十年代》《越来越小的圆》《美国在心中》《波恩》',
+rows=[
+('Noli Me Tángere','José Rizal',"本国（西班牙文）",{'B': 2},EX,'黎刹法必读 · D 6835 · Goodreads 9,221；圣迭戈是虚构的，挂拉古纳省卡兰巴的黎刹故居'),
+('El filibusterismo','José Rizal',"本国（西班牙文）",{'B': 2},'','黎刹法必读 · D 9672 · Goodreads 6,717；同一作者取《社会毒瘤》'),
+('Florante at Laura','Francisco Balagtas',"本国（他加禄文，诗）",{'B': 2},EX,'八年级必读 · Goodreads 2,549；挂作者故乡布拉干省巴拉格塔斯'),
+("Dekada '70",'Lualhati Bautista',"本国（他加禄文）",{'C': 2},EX,"帕兰卡首奖 1983 · D 10412 · Goodreads 4,968；马尼拉米兰达广场"),
+('Smaller and Smaller Circles','F. H. Batacan',"本国（英语）",{'C': 2},EX,'帕兰卡首奖 1999 · 国家图书奖 2002 · Goodreads 6,989；奎松市帕亚塔斯'),
+('America Is in the Heart','Carlos Bulosan',"本国（英语，作者移居美国）",{},EX,'D 16001 · Goodreads 4,075；邦阿西楠省比纳洛南'),
+('Po-on','F. Sionil José',"本国（英语）",{},EX,'D 17336 · Goodreads 查不到（书名太短）；邦阿西楠省罗萨莱斯'),
+('Bata, Bata... Pa\'no Ka Ginawa?','Lualhati Bautista',"本国（他加禄文）",{'C': 2},'','帕兰卡奖 1984 · D 10315 · Goodreads 4,235；同一作者取《七十年代》'),
+('The Woman Who Had Two Navels','Nick Joaquín',"本国（英语）",{},'','D 16001 · Goodreads 查不到'),
+('Mga Ibong Mandaragit','Amado V. Hernandez',"本国（他加禄文）",{},'','D 16657 · Goodreads 970'),
+('ABNKKBSNPLAko?!','Bob Ong',"本国（他加禄文）",{'E': 1},'','Goodreads 17,273；校园回忆录'),
+('Dogeaters','Jessica Hagedorn',"本国（英语，作者移居美国）",{},'','Goodreads 3,241'),
+('Ilustrado','Miguel Syjuco',"本国（英语）",{},'','Goodreads 2,737'),
+])

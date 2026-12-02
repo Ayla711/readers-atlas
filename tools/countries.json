@@ -10952,6 +10952,133 @@
         "ID-BA"
       ],
       "wash": {}
+    },
+    {
+      "code": "ph",
+      "iso": "PHL",
+      "name": "Philippines",
+      "name_zh": "菲律宾",
+      "short": "Philippines",
+      "short_zh": "菲律宾",
+      "region_term": {
+        "en": "region",
+        "zh": "大区"
+      },
+      "bounds": [
+        116.55,
+        4.26,
+        127.02,
+        21.52
+      ],
+      "step": 0.006,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "region_cod",
+            "map": {
+              "PH-00": "PH-00",
+              "PH-01": "PH-01",
+              "PH-02": "PH-02",
+              "PH-03": "PH-03",
+              "PH-40": "PH-40",
+              "PH-41": "PH-41",
+              "PH-05": "PH-05",
+              "PH-06": "PH-06",
+              "PH-07": "PH-07",
+              "PH-08": "PH-08",
+              "PH-09": "PH-09",
+              "PH-10": "PH-10",
+              "PH-11": "PH-11",
+              "PH-12": "PH-12",
+              "PH-13": "PH-13",
+              "PH-14": "PH-14",
+              "PH-15": "PH-15"
+            }
+          }
+        ],
+        "names": {
+          "PH-00": [
+            "Metro Manila (National Capital Region)",
+            "马尼拉大都会（首都区）"
+          ],
+          "PH-01": [
+            "Ilocos Region",
+            "伊罗戈大区"
+          ],
+          "PH-02": [
+            "Cagayan Valley",
+            "卡加延河谷"
+          ],
+          "PH-03": [
+            "Central Luzon",
+            "中吕宋"
+          ],
+          "PH-40": [
+            "Calabarzon",
+            "甲拉巴松"
+          ],
+          "PH-41": [
+            "Mimaropa",
+            "民马罗巴"
+          ],
+          "PH-05": [
+            "Bicol Region",
+            "比科尔大区"
+          ],
+          "PH-06": [
+            "Western Visayas",
+            "西米沙鄢"
+          ],
+          "PH-07": [
+            "Central Visayas",
+            "中米沙鄢"
+          ],
+          "PH-08": [
+            "Eastern Visayas",
+            "东米沙鄢"
+          ],
+          "PH-09": [
+            "Zamboanga Peninsula",
+            "三宝颜半岛"
+          ],
+          "PH-10": [
+            "Northern Mindanao",
+            "北棉兰老"
+          ],
+          "PH-11": [
+            "Davao Region",
+            "达沃大区"
+          ],
+          "PH-12": [
+            "Soccsksargen",
+            "南哥苏萨将"
+          ],
+          "PH-13": [
+            "Caraga",
+            "卡拉加"
+          ],
+          "PH-14": [
+            "Muslim Mindanao (ARMM)",
+            "棉兰老穆斯林自治区"
+          ],
+          "PH-15": [
+            "Cordillera Administrative Region",
+            "科迪勒拉行政区"
+          ]
+        }
+      },
+      "data": [
+        "data/ph/geo.js",
+        "data/ph/books.js",
+        "data/ph/places.js",
+        "data/ph/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "PH-00"
+      ],
+      "wash": {}
     }
   ]
 }

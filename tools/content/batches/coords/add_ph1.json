@@ -1,0 +1,8 @@
+{
+ "ph-rizal-shrine": {"lat": 14.213677, "lon": 121.166827, "st": "Rizal Shrine (Calamba) (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Rizal_Shrine_(Calamba)"},
+ "ph-balagtas": {"lat": 14.81447, "lon": 120.90847, "st": "Balagtas, Bulacan (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Balagtas,_Bulacan"},
+ "ph-plaza-miranda": {"lat": 14.59805556, "lon": 120.98361111, "st": "Plaza Miranda (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Plaza_Miranda"},
+ "ph-payatas": {"lat": 14.70988889, "lon": 121.09966667, "st": "Payatas (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Payatas"},
+ "ph-binalonan": {"lat": 16.05, "lon": 120.6, "st": "Binalonan (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Binalonan"},
+ "ph-rosales": {"lat": 15.89444, "lon": 120.63278, "st": "Rosales, Pangasinan (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Rosales,_Pangasinan"}
+}

@@ -1,0 +1,27 @@
+Philippines, selection sources (read 2026-12-02; see tools/selection/ph.md)
+
+A   No national poll or critics' list of the best Filipino books was found. Searched (12-02): Philippine Daily
+    Inquirer and Rappler (yearly best-books picks and award results only), Manila Bulletin and blog lists (single
+    authors), a 2015 personal list of 20th-century novels in English.
+
+B   Rizal Law (Republic Act 1425, 1956): Noli Me Tangere and El filibusterismo required reading for all high-school
+    students (English Wikipedia, "Noli Me Tángere (novel)").
+    DepEd K to 12 Filipino, Grade 8: Florante at Laura, teacher's guide in the DepEd Learning Resources portal,
+    https://lrmds.deped.gov.ph/detail/6997 (published 2014-12-04).
+
+C   Palanca Awards grand prize: Dekada '70 (1983; English Wikipedia "Dekada '70 (novel)", "Lualhati Bautista"),
+    Smaller and Smaller Circles (1999, English novel). National Book Award: Smaller and Smaller Circles (2002)
+    (English Wikipedia "Smaller and Smaller Circles").
+
+D   thegreatestbooks.org, Filipino authors (https://thegreatestbooks.org/the-greatest-books/written-by/filipino/authors, 12-02):
+      1 Noli Me Tangere 6835 · 2 The Reign of Greed (El filibusterismo) 9672 · 3 Bata, Bata... Pa'no Ka Ginawa? 10315 ·
+      4 Dekada '70 10412 · 5 'Gapo 10735 · 6 Si 13336 · 10 America Is in the Heart 16001 · 11 The Woman Who Had Two
+      Navels 16001 · 12 Banaag at Sikat 16001 · 13 Sa Mga Kuko ng Liwanag 16001 · 14 Mga Ibong Mandaragit 16657 ·
+      15 Po-on 17336 · 16 State of War 17336 · 19 But for the Lovers 17284
+
+E   Goodreads ratings (autocomplete, largest entry with a matching author, 12-02):
+      ABNKKBSNPLAko?! 17,273 · Noli Me Tangere 9,221 · Ang mga Kaibigan ni Mama Susan 7,969 ·
+      Smaller and Smaller Circles 6,989 · El filibusterismo 6,717 · Dekada '70 4,968 · Bata, Bata... 4,235 ·
+      America Is in the Heart 4,075 · Dogeaters 3,241 · Ilustrado 2,737 · Florante at Laura 2,549 · Insurrecto 1,902 ·
+      Mga Ibong Mandaragit 970 · Without Seeing the Dawn 864 · State of War 766 · Banaag at Sikat 346
+      Po-on, The Woman Who Had Two Navels: no matching entry.
