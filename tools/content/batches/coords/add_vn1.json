@@ -1,0 +1,7 @@
+{
+ "vn-hanoi": {"lat": 21.0, "lon": 105.85, "st": "Hanoi (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Hanoi"},
+ "vn-haiphong": {"lat": 20.86513889, "lon": 106.68383333, "st": "Haiphong (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Haiphong"},
+ "vn-sa-dec": {"lat": 10.29222222, "lon": 105.76694444, "st": "Sa Đéc (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Sa_%C4%90%C3%A9c"},
+ "vn-continental": {"lat": 10.7769, "lon": 106.7025, "st": "Hotel Continental Saigon (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Hotel_Continental_Saigon"},
+ "vn-saigon": {"lat": 10.77555556, "lon": 106.70194444, "st": "Ho Chi Minh City (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City"}
+}

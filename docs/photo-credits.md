@@ -2003,3 +2003,8 @@
 | Gibran Museum, Bsharri | Xtcrider | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3AGibran_Museum.JPG) |
 | Shatila refugee camp, Beirut | Kamel Doraï | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3AV%C3%A9tust%C3%A9_des_infrastructures_du_camp_de_Shatila_%28M%C3%A9diHAL_675622%29.jpg) |
 | Beirut | Vyacheslav Argenberg | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APigeon_Rocks_of_Beirut%2C_Rock_of_Raouche%2C_Beirut%2C_Lebanon.jpg) |
+| Hanoi | Vyacheslav Argenberg | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHanoi%2C_Vietnam%2C_Tree_branches_at_Hoan_Kiem_Lake.jpg) |
+| Haiphong | HoangTuanAnh | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A03-OPERA_HOUSE.jpg) |
+| Sa Đéc | Jean-Pierre Dalbéra | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALa_maison_de_Huynh_Thuy_Le_%28Sa_Dec%2C_Vietnam%29_%286662996139%29.jpg) |
+| Hotel Continental, Saigon | bizmac | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHotel_Continental_Saigon_-_16009943087.jpg) |
+| Saigon (Ho Chi Minh City) | Steffen Schmitz | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHo_Chi_Minh_City%2C_Central_Post_Office%2C_2020-01_CN-01.jpg) |
