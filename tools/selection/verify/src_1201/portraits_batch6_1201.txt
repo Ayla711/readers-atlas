@@ -1,0 +1,13 @@
+# Literary portraits, batch 6 (al ve py me mk mt), 2026-12-01 night, for data/portraits.js (docs/selection-rubric.md
+# section 13). The reader chose (12-01) to make these on the maps as they are: each of the six has one native writer
+# on its map (each country's selection table, tools/selection/<code>.md, column "本国"), so each card has one writer and
+# the one book by a native writer on the map. The author list and the national lists were read the same night in the
+# built-in browser on thegreatestbooks.org (759 lists), with batch 5 (portraits_batch5_1201.txt, which has them in full):
+#   al  Kadare 398 on the author list; The General of the Dead Army 1 on the Albanian list [1222]
+#   ve  Gallegos not in the first 2000; Doña Bárbara 1 on the Venezuelan list [4332]
+#   py  Roa Bastos not in the first 2000; I, the Supreme 2 on the Paraguayan list [17336] (1, Vigilia del Almirante,
+#       is not on the map)
+#   me  Njegoš not in the first 2000; the Montenegrin list (Šćepanović, Spahić) has no book on the map
+#   mk  Andreevski not in the first 2000; the Macedonian list (Stefanovski, Dimkovska, Bužarovska) has no book on the map
+#   mt  Dun Karm not in the first 2000; the site has no Maltese list (the page is empty)
+# APPROVED by the reader 12-01 with the proposed landmarks.

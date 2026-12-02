@@ -24,7 +24,9 @@
 //            Algiers, by Mir Castle, ma the Koutoubia, lv St Peter's in Riga; batch 5 (2026-12-01 night): ke Mount Kenya
 //            with an acacia, bg Rila Monastery, ba the Mehmed Paša Sokolović Bridge at Višegrad, md Soroca Fortress,
 //            si Lake Bled, rs the clock tower of Petrovaradin, bo a reed boat on Lake Titicaca, sk Spiš Castle,
-//            cy St Nicholas in Famagusta, lu the cliffs of Luxembourg's old town
+//            cy St Nicholas in Famagusta, lu the cliffs of Luxembourg's old town; batch 6 (2026-12-01 night): al Gjirokastër,
+//            ve Angel Falls, py the Jesuit ruins of Trinidad, me Njegoš's mausoleum on Lovćen, mk St John at Kaneo,
+//            Ohrid, mt Valletta from the Grand Harbour
 //            (batches 1 and 2 redrawn 2026-12-01 late, larger and in fuller detail, to the standard of uk; the
 //            Matterhorn, the Opera House, Christ the Redeemer and all of batch 3 redrawn again that evening, the reader having
 //            found them flat: buildings modelled as blocks in perspective again, shaded sides and far things back on the
@@ -40,6 +42,7 @@
 // Batch 3 (2026-12-01): ua nl be pe cl za hu fi co ng (src_1201/portraits_batch3_1201.txt).
 // Batch 4 (2026-12-01): ee ro uy lt is hr dz by ma lv (src_1201/portraits_batch4_1201.txt).
 // Batch 5 (2026-12-01): ke bg ba md si rs bo sk cy lu, on the maps as they are (src_1201/portraits_batch5_1201.txt).
+// Batch 6 (2026-12-01): al ve py me mk mt, one writer each (src_1201/portraits_batch6_1201.txt).
 // THIRD VERSION, 2026-11-30 night (docs/selection-rubric.md section 13 has the rule in full): the writers are one
 // to an era over four eras, by the site's author list, with the reader's decisions where she made one; the book is
 // chosen apart from the writers, by comparing five lists (tools/selection/verify/src_1130/signature_books_1130.txt).
@@ -462,5 +465,47 @@ window.RA_PORTRAITS = {
     writers: ["Jhemp Hoscheit", "Tullio Forgiarini"],
     book: "perl-oder-pica",
     style: { en: "the novel in Luxembourgish", zh: "卢森堡语小说" },
+  },
+  al: {
+    emblem: "dee8600a49",
+    // ranks: batch 6 (12-01, approved by the reader; one native writer on the map, so one writer and that writer's book): author list and national lists read 12-01 in a browser (759 lists), src_1201/portraits_batch6_1201.txt: Kadare 398. Book: The General of the Dead Army, 1 on the Albanian list
+    writers: ["Ismail Kadare"],
+    book: "general-of-the-dead-army",
+    style: { en: "myth and history under the dictatorship", zh: "独裁年代的神话与历史" },
+  },
+  ve: {
+    emblem: "2612e75067",
+    // ranks: batch 6 (12-01, approved by the reader; one native writer on the map, so one writer and that writer's book): author list and national lists read 12-01 in a browser (759 lists), src_1201/portraits_batch6_1201.txt: Gallegos is not on the author list. Book: Doña Bárbara, 1 on the Venezuelan list
+    writers: ["Rómulo Gallegos"],
+    book: "dona-barbara",
+    style: { en: "the novel of the llanos", zh: "平原小说" },
+  },
+  py: {
+    emblem: "af58a183bb",
+    // ranks: batch 6 (12-01, approved by the reader; one native writer on the map, so one writer and that writer's book): author list and national lists read 12-01 in a browser (759 lists), src_1201/portraits_batch6_1201.txt: Roa Bastos is not on the author list. Book: I the Supreme, 2 on the Paraguayan list (1, Vigilia del Almirante, is not on the map)
+    writers: ["Augusto Roa Bastos"],
+    book: "i-the-supreme",
+    style: { en: "the dictator novel", zh: "独裁者小说" },
+  },
+  me: {
+    emblem: "4d21eb3523",
+    // ranks: batch 6 (12-01, approved by the reader; one native writer on the map, so one writer and that writer's book): author list and national lists read 12-01 in a browser (759 lists), src_1201/portraits_batch6_1201.txt: Njegoš is not on the author list; the Montenegrin list has no book on the map. Book: The Mountain Wreath
+    writers: ["Petar II Petrović-Njegoš"],
+    book: "gorski-vijenac",
+    style: { en: "the epic in verse", zh: "诗体史诗" },
+  },
+  mk: {
+    emblem: "1971b23055",
+    // ranks: batch 6 (12-01, approved by the reader; one native writer on the map, so one writer and that writer's book): author list and national lists read 12-01 in a browser (759 lists), src_1201/portraits_batch6_1201.txt: Andreevski is not on the author list; the Macedonian list has no book on the map. Book: Couch Grass
+    writers: ["Petre M. Andreevski"],
+    book: "pirej",
+    style: { en: "the village novel of the war years", zh: "战争年代的乡村小说" },
+  },
+  mt: {
+    emblem: "eaf8cbe667",
+    // ranks: batch 6 (12-01, approved by the reader; one native writer on the map, so one writer and that writer's book): author list and national lists read 12-01 in a browser (759 lists), src_1201/portraits_batch6_1201.txt: Dun Karm is not on the author list; the site has no Maltese list. Book: his poems
+    writers: ["Dun Karm Psaila"],
+    book: "dun-karm-poems",
+    style: { en: "poetry in Maltese", zh: "马耳他语诗歌" },
   },
 };
