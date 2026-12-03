@@ -2126,3 +2126,5 @@
 | Jeddah | Tahir mq | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AJeddah_Corniche_18.jpg) |
 | Al-Wajh | Leo Frobenius | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AHarbour_of_Al_Wajh-_the_expedition_dhaw%2C_1915.jpg) |
 | Riyadh | Francisco Anzola | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMasmak_Fort_%28221650667%29.jpeg) |
+| Aqaba | watchsmart | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAqaba-fort-flickr01.jpg) |
+| Wadi Rum | Peter Chisholm | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3AWadi_rum_desert.jpg) |
