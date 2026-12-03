@@ -1,0 +1,10 @@
+// Saudi Arabia, hand-written content (tools/content/batches/add_ks1.py, 2026-12-03).
+window.RA_DATA = window.RA_DATA || {};
+window.RA_DATA.books = [
+  { id: "cities-of-salt", title: "Cities of Salt", title_zh: "盐的城市", title_orig: "مدن الملح", author: "Abdul Rahman Munif", author_zh: "阿卜杜勒-拉赫曼·穆尼夫", year: "1984", orig_lang: "ar", public_domain: false, source_url: null, aliases: ["Mudun al-Milh", "al-Tih", "Wadi al-Uyoun", "Harran", "Miteb al-Hathal"] },
+  { id: "the-doves-necklace", title: "The Dove's Necklace", title_zh: "鸽子项圈", title_orig: "طوق الحمام", author: "Raja Alem", author_zh: "拉贾·阿利姆", year: "2010", orig_lang: "ar", public_domain: false, source_url: null, aliases: ["Tawq al-Hamam", "Lane of Many Heads", "Abu al-Roos", "Nasser al-Qahtani", "Azza", "Aisha"] },
+  { id: "throwing-sparks", title: "Throwing Sparks", title_zh: "抛出火星", title_orig: "ترمي بشرر", author: "Abdo Khal", author_zh: "阿卜杜·哈勒", year: "2009", orig_lang: "ar", public_domain: false, source_url: null, aliases: ["Tarmi bi-Sharar", "Spewing Sparks as Big as Castles", "She Throws Sparks", "Tariq Fadel"] },
+  { id: "a-small-death", title: "A Small Death", title_zh: "小小的死亡", title_orig: "موت صغير", author: "Mohammed Hasan Alwan", author_zh: "穆罕默德·哈桑·阿勒万", year: "2016", orig_lang: "ar", public_domain: false, source_url: null, aliases: ["Mawt Saghir", "Ibn Arabi's Small Death", "Ibn Arabi"] },
+  { id: "voyage-of-the-cranes", title: "Voyage of the Cranes in the Cities of Agate", title_zh: "鹤群飞过玛瑙之城", title_orig: "مسرى الغرانيق في مدن العقيق", author: "Omaima Al-Khamis", author_zh: "乌麦玛·哈米斯", year: "2017", orig_lang: "ar", public_domain: false, source_url: null, aliases: ["Masra al-Gharaniq fi Mudun al-Aqiq", "The Book Smuggler", "Mazid al-Hanafi"] },
+  { id: "seven-pillars-of-wisdom", title: "Seven Pillars of Wisdom", title_zh: "智慧的七柱", author: "T. E. Lawrence", author_zh: "T. E. 劳伦斯", year: "1926", orig_lang: "en", public_domain: true, source_url: null, aliases: ["Lawrence of Arabia", "Revolt in the Desert", "Arab Revolt"] }
+];

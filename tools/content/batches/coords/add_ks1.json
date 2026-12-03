@@ -1,0 +1,8 @@
+{
+ "ks-dhahran": {"lat": 26.26666667, "lon": 50.15, "st": "Dhahran (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Dhahran"},
+ "ks-mecca": {"lat": 21.4225, "lon": 39.82333333, "st": "Mecca (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Mecca"},
+ "ks-masjid-al-haram": {"lat": 21.4225, "lon": 39.82611111, "st": "Masjid al-Haram (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Masjid_al-Haram"},
+ "ks-jeddah": {"lat": 21.54333333, "lon": 39.17277778, "st": "Jeddah (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Jeddah"},
+ "ks-al-wajh": {"lat": 26.19833333, "lon": 36.47611111, "st": "Al-Wajh Domestic Airport (English Wikipedia, article coordinates; the town's own coordinates, 26.2833, 36.4167, fall just offshore on the map's coastline)", "su": "https://en.wikipedia.org/wiki/Al_Wajh_Domestic_Airport"},
+ "ks-riyadh": {"lat": 24.6383, "lon": 46.715, "st": "Riyadh (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Riyadh"}
+}

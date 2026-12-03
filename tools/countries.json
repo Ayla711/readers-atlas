@@ -13611,6 +13611,113 @@
         "JO-JA"
       ],
       "wash": {}
+    },
+    {
+      "code": "ks",
+      "iso": "SAU",
+      "name": "Saudi Arabia",
+      "name_zh": "沙特阿拉伯",
+      "short": "Saudi Arabia",
+      "short_zh": "沙特",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        34.17,
+        15.97,
+        56.04,
+        32.52
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "SA-04": "SA-04",
+              "SA-08": "SA-08",
+              "SA-12": "SA-12",
+              "SA-10": "SA-10",
+              "SA-14": "SA-14",
+              "SA-09": "SA-09",
+              "SA-07": "SA-07",
+              "SA-03": "SA-03",
+              "SA-02": "SA-02",
+              "SA-01": "SA-01",
+              "SA-05": "SA-05",
+              "SA-06": "SA-06",
+              "SA-11": "SA-11"
+            }
+          }
+        ],
+        "names": {
+          "SA-04": [
+            "Eastern Province",
+            "东部省"
+          ],
+          "SA-08": [
+            "Northern Borders",
+            "北部边疆省"
+          ],
+          "SA-12": [
+            "Al-Jawf",
+            "焦夫省"
+          ],
+          "SA-10": [
+            "Najran",
+            "奈季兰省"
+          ],
+          "SA-14": [
+            "Asir",
+            "阿西尔省"
+          ],
+          "SA-09": [
+            "Jazan",
+            "吉赞省"
+          ],
+          "SA-07": [
+            "Tabuk",
+            "塔布克省"
+          ],
+          "SA-03": [
+            "Medina",
+            "麦地那省"
+          ],
+          "SA-02": [
+            "Mecca",
+            "麦加省"
+          ],
+          "SA-01": [
+            "Riyadh",
+            "利雅得省"
+          ],
+          "SA-05": [
+            "Al-Qassim",
+            "盖西姆省"
+          ],
+          "SA-06": [
+            "Ha'il",
+            "哈伊勒省"
+          ],
+          "SA-11": [
+            "Al-Bahah",
+            "巴哈省"
+          ]
+        }
+      },
+      "data": [
+        "data/ks/geo.js",
+        "data/ks/books.js",
+        "data/ks/places.js",
+        "data/ks/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "SA-11"
+      ],
+      "wash": {}
     }
   ]
 }

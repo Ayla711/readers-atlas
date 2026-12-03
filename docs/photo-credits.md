@@ -2120,3 +2120,9 @@
 | Amman | Falcodigiada | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AView_of_Amman_from_Citadel_Hill.jpeg) |
 | Downtown Amman | Justwiki | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ADowntown_Amman_2026_na_%2813%29.jpg) |
 | Baqa'a refugee camp | George Nehmeh, UNRWA | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ABaqa%27a_refugee_camp_1969_ii.jpg) |
+| Dhahran | Eagleamn | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AAramcoCoreArea.jpg) |
+| Mecca | Adiput | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AMecca_from_Jabal_Nur.JPG) |
+| Masjid al-Haram, Mecca | Post of Switzerland | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AKaaba_during_the_Hajj_-_1886.jpg) |
+| Jeddah | Tahir mq | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AJeddah_Corniche_18.jpg) |
+| Al-Wajh | Leo Frobenius | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AHarbour_of_Al_Wajh-_the_expedition_dhaw%2C_1915.jpg) |
+| Riyadh | Francisco Anzola | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMasmak_Fort_%28221650667%29.jpeg) |

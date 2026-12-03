@@ -1,0 +1,30 @@
+Saudi Arabia (app code ks), selection sources (read 2026-12-03; see tools/selection/ks.md)
+
+No Saudi national list was found; as in the Egyptian, Lebanese, Iraqi, Syrian and Jordanian tables, the pan-Arab lists
+count as A lists.
+
+A1  Arab Writers Union, 105 best Arabic novels of the 20th century (2001), as listed at https://arablit.org/top-105 .
+    Entries by Saudi authors: 35 The Return of the Absent (Munther al-Qabbani) · 99 Al Wasmiya (Abdel-aziz Mishri) ·
+    105 The Cities of Salt quintet (Abdul Rahman Munif)
+
+A2  Banipal, 100 best Arabic novels (2018), as reported at https://arablit.org/2018/11/19/on-banipals-100-best-arabic-novels
+    Top ten: 7 Cities of Salt. Also named in the article: 64 The Dove's Necklace (Raja Alem) · Throwing Sparks (Abdo Khal).
+
+A3  The National, the most important Arabic novels of the 20th century
+    (https://thenational.shorthandstories.com/best-arabic-books-literature-20th-century-influential-novels/), Saudi Arabia:
+    The Twins (1930) · Cities of Salt (1984) · Four Zero (1987) · Phantoms of the Deserted Alleys (1995).
+    The National, the most important Arabic novels of the 21st century
+    (https://thenational.shorthandstories.com/top-best-arabic-books-literature-fiction), Saudi Arabia:
+    The Dove's Necklace (2011) · Throwing Sparks (2010) · A Small Death (2017) ·
+    Voyage of the Cranes in the Cities of Agate (2017).
+
+C   International Prize for Arabic Fiction: Throwing Sparks 2010 · The Dove's Necklace 2011 (joint) · A Small Death 2017.
+    Naguib Mahfouz Medal for Literature: Voyage of the Cranes in the Cities of Agate 2018.
+D   thegreatestbooks.org, books set in Saudi Arabia (https://thegreatestbooks.org/the-greatest/saudi-arabia/books):
+    The Autobiography of Malcolm X 336 · The Quran 485 (scripture, not taken) · Seven Pillars of Wisdom 524 ·
+    The Looming Tower 1850 (non-fiction reportage, not taken) · Travels in Arabia Deserta 2741 · Arabian Sands 5265 ·
+    Cities of Salt 9147 · Goat Days 9950
+E   Goodreads ratings count (book/auto_complete): The Autobiography of Malcolm X 303,534 · Girls of Riyadh 21,643 ·
+    Goat Days 16,283 · Seven Pillars of Wisdom 12,684 · A Small Death 12,354 · Arabian Sands 6,296 ·
+    Cities of Salt 5,089 · Throwing Sparks 3,517 · The Dove's Necklace 837 · Voyage of the Cranes 367 ·
+    Travels in Arabia Deserta 117 · The Twins 12
