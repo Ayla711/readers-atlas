@@ -422,7 +422,7 @@ window.RA_COUNTRIES = [
    "places": 87,
    "lines": 84
   },
-  "tint": "--wash-aqua"
+  "tint": "--wash-peach"
  },
  {
   "code": "ie",
@@ -1370,7 +1370,7 @@ window.RA_COUNTRIES = [
    "places": 10,
    "lines": 4
   },
-  "tint": "--wash-ochre"
+  "tint": "--wash-peach"
  },
  {
   "code": "fi",
@@ -1559,7 +1559,7 @@ window.RA_COUNTRIES = [
    "places": 20,
    "lines": 30
   },
-  "tint": "--wash-peach"
+  "tint": "--wash-ochre"
  },
  {
   "code": "za",
@@ -1597,7 +1597,7 @@ window.RA_COUNTRIES = [
    "places": 17,
    "lines": 14
   },
-  "tint": "--wash-ochre"
+  "tint": "--wash-peach"
  },
  {
   "code": "ng",
@@ -1637,7 +1637,7 @@ window.RA_COUNTRIES = [
    "places": 9,
    "lines": 12
   },
-  "tint": "--wash-sage"
+  "tint": "--wash-aqua"
  },
  {
   "code": "dz",
@@ -1715,7 +1715,7 @@ window.RA_COUNTRIES = [
    "places": 7,
    "lines": 7
   },
-  "tint": "--wash-aqua"
+  "tint": "--wash-rose"
  },
  {
   "code": "ma",
@@ -1790,7 +1790,7 @@ window.RA_COUNTRIES = [
    "places": 35,
    "lines": 28
   },
-  "tint": "--wash-sage"
+  "tint": "--wash-peach"
  },
  {
   "code": "nz",
@@ -1825,7 +1825,7 @@ window.RA_COUNTRIES = [
    "places": 18,
    "lines": 19
   },
-  "tint": "--wash-peach"
+  "tint": "--wash-sage"
  },
  {
   "code": "bg",
@@ -2388,7 +2388,7 @@ window.RA_COUNTRIES = [
    "places": 2,
    "lines": 2
   },
-  "tint": "--wash-peach"
+  "tint": "--wash-ochre"
  },
  {
   "code": "lu",
@@ -2454,7 +2454,7 @@ window.RA_COUNTRIES = [
    "places": 1,
    "lines": 1
   },
-  "tint": "--wash-sage"
+  "tint": "--wash-aqua"
  },
  {
   "code": "mx",
@@ -2535,7 +2535,7 @@ window.RA_COUNTRIES = [
    "places": 5,
    "lines": 8
   },
-  "tint": "--wash-peach"
+  "tint": "--wash-aqua"
  },
  {
   "code": "kr",
@@ -2813,7 +2813,7 @@ window.RA_COUNTRIES = [
    "places": 8,
    "lines": 8
   },
-  "tint": "--wash-rose"
+  "tint": "--wash-sage"
  },
  {
   "code": "ph",
@@ -2848,7 +2848,7 @@ window.RA_COUNTRIES = [
    "places": 6,
    "lines": 6
   },
-  "tint": "--wash-ochre"
+  "tint": "--wash-aqua"
  },
  {
   "code": "pk",
@@ -2988,7 +2988,7 @@ window.RA_COUNTRIES = [
    "places": 7,
    "lines": 10
   },
-  "tint": "--wash-rose"
+  "tint": "--wash-sage"
  },
  {
   "code": "tt",
@@ -3062,7 +3062,7 @@ window.RA_COUNTRIES = [
    "places": 6,
    "lines": 7
   },
-  "tint": "--wash-rose"
+  "tint": "--wash-ochre"
  },
  {
   "code": "gh",
@@ -3097,8 +3097,44 @@ window.RA_COUNTRIES = [
    "places": 3,
    "lines": 3
   },
-  "tint": "--wash-aqua"
+  "tint": "--wash-rose"
+ },
+ {
+  "code": "zw",
+  "iso": "ZWE",
+  "name": "Zimbabwe",
+  "name_zh": "津巴布韦",
+  "short": "Zimbabwe",
+  "short_zh": "津巴布韦",
+  "region_term": {
+   "en": "province",
+   "zh": "省"
+  },
+  "bounds": [
+   24.82,
+   -22.8,
+   33.44,
+   -15.21
+  ],
+  "small_regions": [
+   "ZW-HA",
+   "ZW-BU"
+  ],
+  "wash": {},
+  "data": [
+   "data/zw/geo.js",
+   "data/zw/books.js",
+   "data/zw/places.js",
+   "data/zw/lines.js"
+  ],
+  "open": true,
+  "stats": {
+   "books": 4,
+   "places": 4,
+   "lines": 4
+  },
+  "tint": "--wash-rose"
  }
 ];
 // Totals over every open country, for the world page.
-window.RA_WORLD_STATS = {"countries": 83, "books": 2243, "lines": 1969, "places": 2255};
+window.RA_WORLD_STATS = {"countries": 84, "books": 2247, "lines": 1973, "places": 2259};

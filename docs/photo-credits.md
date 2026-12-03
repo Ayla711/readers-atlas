@@ -2071,3 +2071,7 @@
 | Cape Coast Castle | Rjruiziii | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACape_Coast_Castle%2C_Cape_Coast%2C_Ghana.JPG) |
 | Sekondi-Takoradi | Kwameghana | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AResidential_houses_in_Secondi_Takoradi_%CC%A0_2.jpg) |
 | Accra | Elegant Machines | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAccra_Skyline_3.jpg) |
+| Mutare (Umtali) | Seabifar | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMutare_Area%2C_Zimbabwe.jpg) |
+| Rusape: Dambudzo Marechera's township | Tatenda Chipwanya | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ARusape_Town.jpg) |
+| Harare | Macvivo | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHarare_Skyline.jpg) |
+| Makokoba, Bulawayo | Unknown photographer | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3ABulawayo%2C_Main_Street_from_Grand_Hotel%2C_asset_MXLYEnocHXlYoZKUrZPdMDbJ.jpg) |

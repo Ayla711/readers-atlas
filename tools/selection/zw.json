@@ -1,0 +1,300 @@
+{
+ "cc": "zw",
+ "name": "津巴布韦",
+ "date": "2026-12-03",
+ "rule": "v2",
+ "sources": {
+  "A1": "津巴布韦国际书展“二十世纪津巴布韦 75 本最佳图书”（2004，英语、绍纳语、恩德贝莱语各 25 本，各标出前五；三组前五合起来按“前 10”算），见 africanreviewofbooks.com/Newsitems/040830zim75best",
+  "B": "没有逐本对照课程",
+  "C": "英联邦作家奖；非洲出版野间奖；《卫报》小说奖",
+  "D": "thegreatestbooks.org“以津巴布韦为背景”条目（12-03）",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-03）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。津巴布韦第一次评（12-01 用户定：先做文学大国，每国 5–10 本；12-03 用户补充：没有够格的少几本也可以）。有一份全国性的书单：津巴布韦国际书展 2004 年的“75 本最佳图书”，三种语言各标出前五。英语前五里《紧张状况》《饥饿之屋》《骨》《燃烧的蝴蝶》有真实地点，收 4 本；《很久以前的一天》是民间故事集，绍纳语和恩德贝莱语的前五也查不到书里能确认的地点，这一轮不放。《野草在歌唱》（D 989＋Goodreads）也够格，但书里的恩杰西地区是虚构的，这一轮不放",
+ "rows": [
+  {
+   "title": "Nervous Conditions",
+   "author": "Tsitsi Dangarembga",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 4,
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 8,
+   "cats": [
+    "A1",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "75 本前五 · 1989 年英联邦作家奖非洲奖 · D 746 · Goodreads 24,792；穆塔雷"
+  },
+  {
+   "title": "The House of Hunger",
+   "author": "Dambudzo Marechera",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 4,
+    "C": 2
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "C"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "75 本前五 · 1979 年《卫报》小说奖 · D 5954 · Goodreads 1,515；挂作者故乡鲁萨佩"
+  },
+  {
+   "title": "Bones",
+   "author": "Chenjerai Hove",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 4,
+    "C": 2
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "C"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "75 本前五 · 1989 年野间奖 · D 6951；哈拉雷"
+  },
+  {
+   "title": "Butterfly Burning",
+   "author": "Yvonne Vera",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "75 本前五 · D 8728 · Goodreads 650；布拉瓦约马科科巴"
+  },
+  {
+   "title": "One Day Long Ago",
+   "author": "Charles Mungoshi",
+   "kind": "本国（英语，民间故事）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "first_draft": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "note": "75 本前五"
+  },
+  {
+   "title": "The Grass Is Singing",
+   "author": "Doris Lessing",
+   "kind": "英国作家写南罗得西亚",
+   "points": {
+    "D": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：书里的恩杰西地区是虚构的，查不到能确认的真实地点（12-03）",
+   "first_draft": "这一轮不算：书里的恩杰西地区是虚构的，查不到能确认的真实地点（12-03）",
+   "note": "D 989 · Goodreads 16,007"
+  },
+  {
+   "title": "We Need New Names",
+   "author": "NoViolet Bulawayo",
+   "kind": "本国（英语）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 23,977；布克奖短名单不算获奖；只有一项证据"
+  },
+  {
+   "title": "Feso",
+   "author": "Solomon Mutswairo",
+   "kind": "本国（绍纳语）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "first_draft": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "note": "75 本绍纳语前五"
+  },
+  {
+   "title": "Hakurarwi",
+   "author": "Chirikure Chirikure",
+   "kind": "本国（绍纳语，诗）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "first_draft": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "note": "75 本绍纳语前五"
+  },
+  {
+   "title": "Ndiko Kupindana Kwemazuva",
+   "author": "Charles Mungoshi",
+   "kind": "本国（绍纳语）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "first_draft": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "note": "75 本绍纳语前五"
+  },
+  {
+   "title": "Misodzi Dikita Neropa",
+   "author": "Nobert Mutasa",
+   "kind": "本国（绍纳语）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "first_draft": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "note": "75 本绍纳语前五"
+  },
+  {
+   "title": "Pafunge",
+   "author": "Kumbirai Tsodzo",
+   "kind": "本国（绍纳语）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "first_draft": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "note": "75 本绍纳语前五"
+  },
+  {
+   "title": "Umvukela WaMaNdebele",
+   "author": "Ndabaningi Sithole",
+   "kind": "本国（恩德贝莱语）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "first_draft": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "note": "75 本恩德贝莱语前五"
+  },
+  {
+   "title": "Laphuma Elinye Lingakatshoni",
+   "author": "Bernard D. Ndlovu",
+   "kind": "本国（恩德贝莱语）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "first_draft": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "note": "75 本恩德贝莱语前五"
+  },
+  {
+   "title": "Wangithembisa Lami",
+   "author": "Isaac N. Mpofu",
+   "kind": "本国（恩德贝莱语）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "first_draft": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "note": "75 本恩德贝莱语前五"
+  },
+  {
+   "title": "Lokhu Akungeke Kwenzeke",
+   "author": "Bekithemba S. Ncube",
+   "kind": "本国（恩德贝莱语）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "first_draft": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "note": "75 本恩德贝莱语前五"
+  },
+  {
+   "title": "ULobhengula kaMzilikazi KaMatshobane",
+   "author": "G. N. S. Khumalo",
+   "kind": "本国（恩德贝莱语）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "first_draft": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "note": "75 本恩德贝莱语前五"
+  }
+ ]
+}

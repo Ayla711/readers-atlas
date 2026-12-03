@@ -11794,6 +11794,99 @@
         "GH-AA"
       ],
       "wash": {}
+    },
+    {
+      "code": "zw",
+      "iso": "ZWE",
+      "name": "Zimbabwe",
+      "name_zh": "津巴布韦",
+      "short": "Zimbabwe",
+      "short_zh": "津巴布韦",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        24.82,
+        -22.8,
+        33.44,
+        -15.21
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "ZW-MN": "ZW-MN",
+              "ZW-MS": "ZW-MS",
+              "ZW-MV": "ZW-MV",
+              "ZW-MW": "ZW-MW",
+              "ZW-MC": "ZW-MC",
+              "ZW-ME": "ZW-ME",
+              "ZW-MA": "ZW-MA",
+              "ZW-MI": "ZW-MI",
+              "ZW-HA": "ZW-HA",
+              "ZW-BU": "ZW-BU"
+            }
+          }
+        ],
+        "names": {
+          "ZW-MN": [
+            "Matabeleland North",
+            "北马塔贝莱兰省"
+          ],
+          "ZW-MS": [
+            "Matabeleland South",
+            "南马塔贝莱兰省"
+          ],
+          "ZW-MV": [
+            "Masvingo",
+            "马斯温戈省"
+          ],
+          "ZW-MW": [
+            "Mashonaland West",
+            "西马绍纳兰省"
+          ],
+          "ZW-MC": [
+            "Mashonaland Central",
+            "中马绍纳兰省"
+          ],
+          "ZW-ME": [
+            "Mashonaland East",
+            "东马绍纳兰省"
+          ],
+          "ZW-MA": [
+            "Manicaland",
+            "马尼卡兰省"
+          ],
+          "ZW-MI": [
+            "Midlands",
+            "中部省"
+          ],
+          "ZW-HA": [
+            "Harare",
+            "哈拉雷"
+          ],
+          "ZW-BU": [
+            "Bulawayo",
+            "布拉瓦约"
+          ]
+        }
+      },
+      "data": [
+        "data/zw/geo.js",
+        "data/zw/books.js",
+        "data/zw/places.js",
+        "data/zw/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "ZW-HA",
+        "ZW-BU"
+      ],
+      "wash": {}
     }
   ]
 }
