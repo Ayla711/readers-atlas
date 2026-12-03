@@ -1,0 +1,8 @@
+{
+ "sn-dakar": {"lat": 14.69277778, "lon": -17.44666667, "st": "Dakar (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Dakar"},
+ "sn-gandiol": {"lat": 15.895, "lon": -16.507778, "st": "Gandiol (French Wikipedia, article coordinates)", "su": "https://fr.wikipedia.org/wiki/Gandiol"},
+ "sn-thies": {"lat": 14.78333333, "lon": -16.91666667, "st": "Thiès (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Thi%C3%A8s"},
+ "sn-matam": {"lat": 15.61666667, "lon": -13.33333333, "st": "Matam, Senegal (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Matam,_Senegal"},
+ "sn-joal": {"lat": 14.16666667, "lon": -16.83333333, "st": "Joal-Fadiouth (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Joal-Fadiouth"},
+ "sn-niodior": {"lat": 13.85725, "lon": -16.72413889, "st": "Niodior (French Wikipedia, article coordinates)", "su": "https://fr.wikipedia.org/wiki/Niodior"}
+}

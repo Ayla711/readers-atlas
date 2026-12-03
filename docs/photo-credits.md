@@ -2062,3 +2062,9 @@
 | San Fernando | Kalamazadkhan | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AAlexander_Hill_San_Fernando.jpg) |
 | Charlotteville, Tobago (Black Conch) | wikifurn | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3ATobago_WI_Charlotteville.JPG) |
 | Notting Hill and Bayswater: 'the Gate' and 'the Water' | DiscoA340 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ANotting_Hill_Gate%2C_London_%28August_2023%29_02.jpg) |
+| Dakar | Ji-Elle | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3ADakar-Aerial2.jpg) |
+| Gandiol | Noreyni | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALes_Oiseaux_de_Gandiol_05.jpg) |
+| Thiès | Babacar Dioum | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALa_gare_de_Thi%C3%A8s.jpg) |
+| Matam: Cheikh Hamidou Kane's birthplace | François-Edmond Fortier | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AS%C3%A9n%C3%A9gal-Bords_du_fleuve_aux_environs_de_Matam_%28AOF%29.jpg) |
+| Joal | Wuzyprod | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAire_Marine_Prot%C3%A9g%C3%A9e_de_Joal-Fadiouth_21.jpg) |
+| Niodior | Ji-Elle | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3ANiodior1.jpg) |

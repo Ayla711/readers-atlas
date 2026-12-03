@@ -1,0 +1,141 @@
+{
+ "cc": "sn",
+ "name": "塞内加尔",
+ "date": "2026-12-03",
+ "rule": "v2",
+ "sources": {
+  "B": "塞内加尔学校课程：Fnac 选书文章称《一封如此长的信》已列入塞内加尔学校教学大纲（2026-08-04，leclaireur.fnac.com）",
+  "C": "龚古尔奖；国际布克奖；非洲出版野间奖",
+  "D": "thegreatestbooks.org“以塞内加尔为背景”条目（12-03）",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-03）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。塞内加尔第一次评（12-01 用户定：先做文学大国，每国 5–10 本）。没有找到全国性的评选或评论界的书单。按规则够格的有《一封如此长的信》（野间奖＋课程＋D 1278＋Goodreads）、《人类最秘密的记忆》（2021 年龚古尔奖＋Goodreads）和《灵魂兄弟》（2021 年国际布克奖＋Goodreads）。按 12-02 用户定的办法破例收 4 部经典：《上帝的木片》《模棱两可的冒险》、桑戈尔《阴影之歌》《大西洋的肚腹》，共 7 本",
+ "rows": [
+  {
+   "title": "So Long a Letter",
+   "author": "Mariama Bâ",
+   "kind": "本国（法文）",
+   "points": {
+    "B": 2,
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 6,
+   "cats": [
+    "B",
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "1980 年野间奖 · 学校课程 · D 1278 · Goodreads 14,016；达喀尔"
+  },
+  {
+   "title": "The Most Secret Memory of Men",
+   "author": "Mohamed Mbougar Sarr",
+   "kind": "本国（法文）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "2021 年龚古尔奖 · Goodreads 18,120；达喀尔"
+  },
+  {
+   "title": "At Night All Blood Is Black",
+   "author": "David Diop",
+   "kind": "法国作家写塞内加尔人（法文）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "2021 年国际布克奖 · D 5424 · Goodreads 31,244；冈迪奥勒"
+  },
+  {
+   "title": "God's Bits of Wood",
+   "author": "Ousmane Sembène",
+   "kind": "本国（法文）",
+   "points": {
+    "D": 1
+   },
+   "score": 1,
+   "cats": [
+    "I"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "note": "D 771 · Goodreads 3,258；捷斯"
+  },
+  {
+   "title": "Ambiguous Adventure",
+   "author": "Cheikh Hamidou Kane",
+   "kind": "本国（法文）",
+   "points": {
+    "D": 1
+   },
+   "score": 1,
+   "cats": [
+    "I"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "note": "D 1025 · 1962 年黑非洲文学大奖（地区奖，这一轮没有算 C） · Goodreads 1,440；挂作者故乡马塔姆"
+  },
+  {
+   "title": "Chants d'ombre",
+   "author": "Léopold Sédar Senghor",
+   "kind": "本国（法文，诗）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "note": "《诗歌全集》D 4744；若阿勒"
+  },
+  {
+   "title": "The Belly of the Atlantic",
+   "author": "Fatou Diome",
+   "kind": "本国（法文）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "note": "Goodreads 1,838；尼奥迪奥尔"
+  },
+  {
+   "title": "Three Strong Women",
+   "author": "Marie NDiaye",
+   "kind": "外国（法国作家）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 3285；2009 年龚古尔奖，故事一部分在达喀尔"
+  }
+ ]
+}

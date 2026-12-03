@@ -1597,7 +1597,7 @@ window.RA_COUNTRIES = [
    "places": 17,
    "lines": 14
   },
-  "tint": "--wash-rose"
+  "tint": "--wash-sage"
  },
  {
   "code": "ng",
@@ -2454,7 +2454,7 @@ window.RA_COUNTRIES = [
    "places": 1,
    "lines": 1
   },
-  "tint": "--wash-peach"
+  "tint": "--wash-rose"
  },
  {
   "code": "mx",
@@ -3028,7 +3028,42 @@ window.RA_COUNTRIES = [
    "lines": 6
   },
   "tint": "--wash-sage"
+ },
+ {
+  "code": "sn",
+  "iso": "SEN",
+  "name": "Senegal",
+  "name_zh": "塞内加尔",
+  "short": "Senegal",
+  "short_zh": "塞内加尔",
+  "region_term": {
+   "en": "region",
+   "zh": "区"
+  },
+  "bounds": [
+   -17.94,
+   11.91,
+   -10.98,
+   17.09
+  ],
+  "small_regions": [
+   "SN-DK"
+  ],
+  "wash": {},
+  "data": [
+   "data/sn/geo.js",
+   "data/sn/books.js",
+   "data/sn/places.js",
+   "data/sn/lines.js"
+  ],
+  "open": true,
+  "stats": {
+   "books": 7,
+   "places": 6,
+   "lines": 7
+  },
+  "tint": "--wash-peach"
  }
 ];
 // Totals over every open country, for the world page.
-window.RA_WORLD_STATS = {"countries": 81, "books": 2233, "lines": 1959, "places": 2246};
+window.RA_WORLD_STATS = {"countries": 82, "books": 2240, "lines": 1966, "places": 2252};

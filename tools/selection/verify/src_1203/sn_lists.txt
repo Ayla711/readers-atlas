@@ -1,0 +1,11 @@
+Senegal, selection sources (read 2026-12-03; see tools/selection/sn.md)
+
+A   No national poll or critics' list of the best Senegalese books was found (12-03).
+B   So Long a Letter is on the Senegalese school programme (Fnac, "Les romans incontournables de la littérature africaine", 2026-08-04).
+C   Prix Goncourt 2021: The Most Secret Memory of Men. International Booker Prize 2021: At Night All Blood Is Black.
+    Noma Award for Publishing in Africa 1980: So Long a Letter. Grand prix littéraire d'Afrique noire 1962: Ambiguous Adventure (not scored).
+D   thegreatestbooks.org, books set in Senegal (12-03): God's Bits of Wood 771 · Ambiguous Adventure 1025 ·
+    So Long a Letter 1278 · Three Strong Women 3285 · Oeuvre Poétique (Senghor) 4744 · At Night All Blood Is Black 5424.
+E   Goodreads ratings (autocomplete, 12-03): At Night All Blood Is Black 31,244 · The Most Secret Memory of Men 18,120 ·
+    So Long a Letter 14,016 · God's Bits of Wood 3,258 · Le Ventre de l'Atlantique 1,838 · Ambiguous Adventure 1,440.
+Decision (12-02): for countries with no national list the reader chose to take recognised classics as exceptions.

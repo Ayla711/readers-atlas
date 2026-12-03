@@ -11590,6 +11590,118 @@
         "TT-PTF"
       ],
       "wash": {}
+    },
+    {
+      "code": "sn",
+      "iso": "SEN",
+      "name": "Senegal",
+      "name_zh": "塞内加尔",
+      "short": "Senegal",
+      "short_zh": "塞内加尔",
+      "region_term": {
+        "en": "region",
+        "zh": "区"
+      },
+      "bounds": [
+        -17.94,
+        11.91,
+        -10.98,
+        17.09
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "SN-KE": "SN-KE",
+              "SN-TC": "SN-TC",
+              "SN-KD": "SN-KD",
+              "SN-SE": "SN-SE",
+              "SN-ZG": "SN-ZG",
+              "SN-SL": "SN-SL",
+              "SN-MT": "SN-MT",
+              "SN-KA": "SN-KA",
+              "SN-KL": "SN-KL",
+              "SN-FK": "SN-FK",
+              "SN-LG": "SN-LG",
+              "SN-TH": "SN-TH",
+              "SN-DK": "SN-DK",
+              "SN-DB": "SN-DB"
+            }
+          }
+        ],
+        "names": {
+          "SN-KE": [
+            "Kédougou",
+            "凯杜古区"
+          ],
+          "SN-TC": [
+            "Tambacounda",
+            "坦巴昆达区"
+          ],
+          "SN-KD": [
+            "Kolda",
+            "科尔达区"
+          ],
+          "SN-SE": [
+            "Sédhiou",
+            "塞久区"
+          ],
+          "SN-ZG": [
+            "Ziguinchor",
+            "济金绍尔区"
+          ],
+          "SN-SL": [
+            "Saint-Louis",
+            "圣路易区"
+          ],
+          "SN-MT": [
+            "Matam",
+            "马塔姆区"
+          ],
+          "SN-KA": [
+            "Kaffrine",
+            "卡夫林区"
+          ],
+          "SN-KL": [
+            "Kaolack",
+            "考拉克区"
+          ],
+          "SN-FK": [
+            "Fatick",
+            "法蒂克区"
+          ],
+          "SN-LG": [
+            "Louga",
+            "卢加区"
+          ],
+          "SN-TH": [
+            "Thiès",
+            "捷斯区"
+          ],
+          "SN-DK": [
+            "Dakar",
+            "达喀尔区"
+          ],
+          "SN-DB": [
+            "Diourbel",
+            "久尔贝勒区"
+          ]
+        }
+      },
+      "data": [
+        "data/sn/geo.js",
+        "data/sn/books.js",
+        "data/sn/places.js",
+        "data/sn/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "SN-DK"
+      ],
+      "wash": {}
     }
   ]
 }
