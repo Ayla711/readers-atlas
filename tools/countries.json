@@ -11887,6 +11887,203 @@
         "ZW-BU"
       ],
       "wash": {}
+    },
+    {
+      "code": "tz",
+      "iso": "TZA",
+      "name": "Tanzania",
+      "name_zh": "坦桑尼亚",
+      "short": "Tanzania",
+      "short_zh": "坦桑尼亚",
+      "region_term": {
+        "en": "region",
+        "zh": "区"
+      },
+      "bounds": [
+        28.92,
+        -12.13,
+        40.85,
+        -0.59
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "TZ-14": "TZ-14",
+              "TZ-29": "TZ-29",
+              "TZ-21": "TZ-21",
+              "TZ-08": "TZ-08",
+              "TZ-28": "TZ-28",
+              "TZ-20": "TZ-20",
+              "TZ-05": "TZ-05",
+              "TZ-17": "TZ-17",
+              "TZ-13": "TZ-13",
+              "TZ-01": "TZ-01",
+              "TZ-09": "TZ-09",
+              "TZ-25": "TZ-25",
+              "TZ-12": "TZ-12",
+              "TZ-19": "TZ-19",
+              "TZ-02": "TZ-02",
+              "TZ-11": "TZ-11",
+              "TZ-07": "TZ-07",
+              "TZ-15": "TZ-15",
+              "TZ-10": "TZ-10",
+              "TZ-06": "TZ-06",
+              "TZ-16": "TZ-16",
+              "TZ-03": "TZ-03",
+              "TZ-26": "TZ-26",
+              "TZ-23": "TZ-23",
+              "TZ-24": "TZ-24",
+              "TZ-04": "TZ-04",
+              "TZ-18": "TZ-18",
+              "TZ-30": "TZ-30",
+              "TZ-27": "TZ-27",
+              "TZ-22": "TZ-22"
+            }
+          }
+        ],
+        "names": {
+          "TZ-14": [
+            "Mbeya",
+            "姆贝亚区"
+          ],
+          "TZ-29": [
+            "Njombe",
+            "恩琼贝区"
+          ],
+          "TZ-21": [
+            "Ruvuma",
+            "鲁伍马区"
+          ],
+          "TZ-08": [
+            "Kigoma",
+            "基戈马区"
+          ],
+          "TZ-28": [
+            "Katavi",
+            "卡塔维区"
+          ],
+          "TZ-20": [
+            "Rukwa",
+            "鲁夸区"
+          ],
+          "TZ-05": [
+            "Kagera",
+            "卡盖拉区"
+          ],
+          "TZ-17": [
+            "Mtwara",
+            "姆特瓦拉区"
+          ],
+          "TZ-13": [
+            "Mara",
+            "马拉区"
+          ],
+          "TZ-01": [
+            "Arusha",
+            "阿鲁沙区"
+          ],
+          "TZ-09": [
+            "Kilimanjaro",
+            "乞力马扎罗区"
+          ],
+          "TZ-25": [
+            "Tanga",
+            "坦噶区"
+          ],
+          "TZ-12": [
+            "Lindi",
+            "林迪区"
+          ],
+          "TZ-19": [
+            "Pwani (Coast)",
+            "滨海区"
+          ],
+          "TZ-02": [
+            "Dar es Salaam",
+            "达累斯萨拉姆区"
+          ],
+          "TZ-11": [
+            "Unguja South",
+            "南温古贾区"
+          ],
+          "TZ-07": [
+            "Unguja North",
+            "北温古贾区"
+          ],
+          "TZ-15": [
+            "Mjini Magharibi (Zanzibar Urban West)",
+            "城西区（桑给巴尔）"
+          ],
+          "TZ-10": [
+            "Pemba South",
+            "南奔巴区"
+          ],
+          "TZ-06": [
+            "Pemba North",
+            "北奔巴区"
+          ],
+          "TZ-16": [
+            "Morogoro",
+            "莫罗戈罗区"
+          ],
+          "TZ-03": [
+            "Dodoma",
+            "多多马区"
+          ],
+          "TZ-26": [
+            "Manyara",
+            "曼亚拉区"
+          ],
+          "TZ-23": [
+            "Singida",
+            "辛吉达区"
+          ],
+          "TZ-24": [
+            "Tabora",
+            "塔波拉区"
+          ],
+          "TZ-04": [
+            "Iringa",
+            "伊林加区"
+          ],
+          "TZ-18": [
+            "Mwanza",
+            "姆万扎区"
+          ],
+          "TZ-30": [
+            "Simiyu",
+            "锡米尤区"
+          ],
+          "TZ-27": [
+            "Geita",
+            "盖塔区"
+          ],
+          "TZ-22": [
+            "Shinyanga",
+            "欣延加区"
+          ]
+        }
+      },
+      "data": [
+        "data/tz/geo.js",
+        "data/tz/books.js",
+        "data/tz/places.js",
+        "data/tz/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "TZ-02",
+        "TZ-15",
+        "TZ-07",
+        "TZ-11",
+        "TZ-06",
+        "TZ-10"
+      ],
+      "wash": {}
     }
   ]
 }

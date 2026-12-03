@@ -1,0 +1,6 @@
+{
+ "tz-moshi": {"lat": -3.33488333, "lon": 37.34038056, "st": "Moshi, Tanzania (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Moshi,_Tanzania"},
+ "tz-stone-town": {"lat": -6.1624, "lon": 39.1913, "st": "Stone Town (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Stone_Town"},
+ "tz-kilimanjaro": {"lat": -3.06666667, "lon": 37.35916667, "st": "Mount Kilimanjaro (Wikidata Q7296, coordinate location)", "su": "https://www.wikidata.org/wiki/Q7296"},
+ "tz-tanga": {"lat": -5.07416667, "lon": 39.09916667, "st": "Tanga, Tanzania (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Tanga,_Tanzania"}
+}

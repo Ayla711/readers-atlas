@@ -2075,3 +2075,7 @@
 | Rusape: Dambudzo Marechera's township | Tatenda Chipwanya | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ARusape_Town.jpg) |
 | Harare | Macvivo | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHarare_Skyline.jpg) |
 | Makokoba, Bulawayo | Unknown photographer | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3ABulawayo%2C_Main_Street_from_Grand_Hotel%2C_asset_MXLYEnocHXlYoZKUrZPdMDbJ.jpg) |
+| Moshi, under Kilimanjaro (Paradise) | Ruud Zwart | [CC BY-SA 2.5 nl](https://creativecommons.org/licenses/by-sa/2.5/nl/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3AMoshi_view_kilimanjaro.jpg) |
+| Stone Town, Zanzibar: Abdulrazak Gurnah's island | Timothy A. Gonsalves | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABeach_Stone_Town_Zanzibar_Oct26_A7CR_14408.jpg) |
+| Mount Kilimanjaro | Altezzatravel | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AReusch_Crater_Mount_Kilimanjaro_Tanzania.jpg) |
+| Tanga: Shaaban Robert's home | Vincent van Zeijst | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATanga%2C_Tanzania%2C_town_centre.JPG) |

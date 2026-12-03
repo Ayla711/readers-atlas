@@ -1,0 +1,25 @@
+EX='破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）'
+SPEC=dict(cc="tz",
+name="坦桑尼亚",date="2026-12-03",
+sources={
+'C':'布克奖（入围不算）；吉勒奖',
+'N':'诺贝尔文学奖（古尔纳 2021），加在他得分最高的一本',
+'D':'thegreatestbooks.org“以坦桑尼亚为背景”条目（12-03）',
+'E':'Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-03）',
+},
+size_note='规则 v2：两项证据或进 A 名单前 10 就够格。坦桑尼亚第一次评（12-01 用户定：先做文学大国，每国 5–10 本；12-03 用户补充：实在没有够格的，少几本也可以）。没有找到全国性的评选或评论界的书单；“非洲 20 世纪百佳图书”是全洲名单，和加纳、塞内加尔一样不算 A。按规则够格的只有古尔纳《天堂》（Goodreads＋诺贝尔奖）。按 12-02 用户定的办法破例收两部公认的经典：海明威《乞力马扎罗的雪》和夏班·罗伯特《自由之战长诗》（进了百佳图书），共 3 本',
+rows=[
+('Paradise','Abdulrazak Gurnah',"本国（英语）",{'E': 1, 'N': 1},'','D 5996 · Goodreads 15,183 · 1994 年布克奖短名单（入围，不算 C） · 2021 年诺贝尔奖：古尔纳《天堂》和《来世》都是 Goodreads 1 分，按 D 名次加在《天堂》；挂莫希（山城原型）和桑给巴尔石头城'),
+('The Snows of Kilimanjaro','Ernest Hemingway',"外国（美国作家）",{'E': 1},EX,'Goodreads 47,103（《乞力马扎罗的雪及其他故事》）；海明威自认最好的短篇；诺贝尔加分在他别的书上；乞力马扎罗山'),
+('Utenzi wa Vita vya Uhuru','Shaaban Robert',"本国（斯瓦希里文，诗）",{},EX,'D 4992 · 进“非洲 20 世纪百佳图书”（2002，全洲名单，不算 A） · Goodreads 2；挂作者家乡坦噶'),
+('Afterlives','Abdulrazak Gurnah',"本国（英语）",{'E': 1},'','D 9852 · Goodreads 15,217；只有一项；故事在德属东非一座没写名字的海边小城'),
+('Desertion','Abdulrazak Gurnah',"本国（英语）",{},'','D 8840 · Goodreads 2,859；后半在 1950 年代的桑给巴尔'),
+('By the Sea','Abdulrazak Gurnah',"本国（英语）",{},'','D 9184 · Goodreads 6,186；大半在英国'),
+('Gravel Heart','Abdulrazak Gurnah',"本国（英语）",{},'','Goodreads 4,284'),
+('The Book of Secrets','M. G. Vassanji',"外国（加拿大作家）",{'C': 2},'','1994 年吉勒奖 · D 17122 · Goodreads 1,302；只有一项'),
+('The Gunny Sack','M. G. Vassanji',"外国（加拿大作家）",{},'','Goodreads 215'),
+('Green Hills of Africa','Ernest Hemingway',"外国（美国作家，游记）",{'E': 1},'','Goodreads 14,015；只有一项'),
+('Going Solo','Roald Dahl',"外国（英国作家，回忆录）",{'E': 1},'','D 17122 · Goodreads 34,934；只有一项；达累斯萨拉姆'),
+('How I Found Livingstone','Henry M. Stanley',"外国（游记）",{},'','D 3637 · Goodreads 811；乌吉吉'),
+('Kusadikika','Shaaban Robert',"本国（斯瓦希里文）",{},'','Goodreads 45；写的是一个想象的国度，没有真实地点'),
+])
