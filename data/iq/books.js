@@ -8,5 +8,7 @@ window.RA_DATA.books = [
   { id: "the-long-way-back", title: "The Long Way Back", title_zh: "漫长的归途", title_orig: "الرجع البعيد", author: "Fuad al-Takarli", author_zh: "福阿德·塔克尔利", year: "1980", orig_lang: "ar", public_domain: false, source_url: null, aliases: ["al-Raj' al-Ba'id", "Munira"] },
   { id: "frankenstein-in-baghdad", title: "Frankenstein in Baghdad", title_zh: "弗兰肯斯坦在巴格达", title_orig: "فرانكشتاين في بغداد", author: "Ahmed Saadawi", author_zh: "艾哈迈德·萨达维", year: "2013", orig_lang: "ar", public_domain: false, source_url: null, aliases: ["Whatsitsname", "Hadi al-Attag", "Elishva"] },
   { id: "redeployment", title: "Redeployment", title_zh: "重新部署", author: "Phil Klay", author_zh: "菲尔·克莱", year: "2014", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Operation Scooby"] },
-  { id: "the-yellow-birds", title: "The Yellow Birds", title_zh: "黄鸟", author: "Kevin Powers", author_zh: "凯文·鲍尔斯", year: "2012", orig_lang: "en", public_domain: false, source_url: null, aliases: ["John Bartle", "Murph", "Al Tafar"] }
+  { id: "the-yellow-birds", title: "The Yellow Birds", title_zh: "黄鸟", author: "Kevin Powers", author_zh: "凯文·鲍尔斯", year: "2012", orig_lang: "en", public_domain: false, source_url: null, aliases: ["John Bartle", "Murph", "Al Tafar"] },
+  // —— 12-03: second pack, The Tattoo Mark (tools/content/batches/add_iq2.py) ——
+  { id: "tattoo-rubaie", title: "The Tattoo Mark", title_zh: "文身", title_orig: "الوشم", author: "Abdul Rahman Majeed al-Rubaie", author_zh: "阿卜杜勒-拉赫曼·马吉德·鲁拜伊", year: "1972", orig_lang: "ar", public_domain: false, source_url: null, aliases: ["Al-Washm", "Tattoo", "The Tattoo", "Karim al-Nasiri"] }
 ];
