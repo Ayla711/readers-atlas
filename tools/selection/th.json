@@ -1,0 +1,189 @@
+{
+ "cc": "th",
+ "name": "泰国",
+ "date": "2026-12-03",
+ "rule": "v2",
+ "sources": {
+  "A1": "泰国研究基金会（สกว.）资助、维他雅功·清恭等 11 人 1997—1998 年评选的“泰国人应读的 100 本好书”（1868—1976 年的泰文书，按类别列，不排名，不加前 10 分）— 泰文维基百科",
+  "C": "东盟文学奖（S.E.A. Write）泰国得主，作为泰国最高文学奖计入（每年由泰国单独评出一位，和加勒比“博卡斯奖”那种多国同场竞争的地区奖不同）",
+  "D": "thegreatestbooks.org“以泰国为背景”条目（12-03）",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-03）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。泰国第一次评（12-01 用户定：先做文学大国，每国 5–10 本；12-03 用户补充：实在没有够格的，少几本也可以）。找到一份本国书单（“泰国人应读的 100 本好书”，不排名）。按规则够格的只有坎蓬《东北之子》（书单＋1979 年东盟文学奖）。泰国有本国书单，本来不破例；12-03 用户定另收 4 本：《四朝代》（只有书单一项）、《海滩》《曼谷八号》《站台》（只有 Goodreads 一项），共 5 本",
+ "rows": [
+  {
+   "title": "Luk Isan (A Child of the Northeast)",
+   "author": "Kampoon Boontawee",
+   "kind": "本国（泰文）",
+   "points": {
+    "A1": 3,
+    "C": 2
+   },
+   "score": 5,
+   "cats": [
+    "A1",
+    "C"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "“100 本好书” · 1979 年东盟文学奖（泰国第一位）· Goodreads 273；益梭通府赛门（作者家乡）"
+  },
+  {
+   "title": "Si Phaendin (Four Reigns)",
+   "author": "Kukrit Pramoj",
+   "kind": "本国（泰文）",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-03 用户定：泰国另收《四朝代》《海滩》《曼谷八号》《站台》）",
+   "first_draft": "破例收（12-03 用户定：泰国另收《四朝代》《海滩》《曼谷八号》《站台》）",
+   "note": "“100 本好书” · Goodreads 1,054；曼谷大王宫"
+  },
+  {
+   "title": "Phisat",
+   "author": "Seni Saowaphong",
+   "kind": "本国（泰文）",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "“100 本好书” · Goodreads 592；只有一项"
+  },
+  {
+   "title": "Chotmai chak mueang Thai (Letters from Thailand)",
+   "author": "Botan",
+   "kind": "本国（泰文）",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "“100 本好书” · 1969 年东南亚条约组织文学奖（地区奖，不算 C）· Goodreads 505；只有一项"
+  },
+  {
+   "title": "Thung Maharat",
+   "author": "Malai Chupinit",
+   "kind": "本国（泰文）",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "“100 本好书”；只有一项"
+  },
+  {
+   "title": "Lae pai khang na",
+   "author": "Sriburapha",
+   "kind": "本国（泰文）",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "“100 本好书”；只有一项"
+  },
+  {
+   "title": "Kham phiphaksa (The Judgment)",
+   "author": "Chart Korbjitti",
+   "kind": "本国（泰文）",
+   "points": {
+    "C": 2
+   },
+   "score": 2,
+   "cats": [
+    "C"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "1982 年东盟文学奖 · Goodreads 814；只有一项"
+  },
+  {
+   "title": "The Beach",
+   "author": "Alex Garland",
+   "kind": "外国（英国作家）",
+   "points": {
+    "E": 2
+   },
+   "score": 2,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-03 用户定：泰国另收《四朝代》《海滩》《曼谷八号》《站台》）",
+   "first_draft": "破例收（12-03 用户定：泰国另收《四朝代》《海滩》《曼谷八号》《站台》）",
+   "note": "D 3818 · Goodreads 106,460；曼谷考山路"
+  },
+  {
+   "title": "Bangkok 8",
+   "author": "John Burdett",
+   "kind": "外国（英国作家）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-03 用户定：泰国另收《四朝代》《海滩》《曼谷八号》《站台》）",
+   "first_draft": "破例收（12-03 用户定：泰国另收《四朝代》《海滩》《曼谷八号》《站台》）",
+   "note": "D 9139 · Goodreads 11,468；曼谷"
+  },
+  {
+   "title": "Platform",
+   "author": "Michel Houellebecq",
+   "kind": "外国（法国作家）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-03 用户定：泰国另收《四朝代》《海滩》《曼谷八号》《站台》）",
+   "first_draft": "破例收（12-03 用户定：泰国另收《四朝代》《海滩》《曼谷八号》《站台》）",
+   "note": "D 2424 · Goodreads 27,165；芭提雅"
+  },
+  {
+   "title": "The Shadow-Line",
+   "author": "Joseph Conrad",
+   "kind": "外国（英国作家）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 3381 · Goodreads 7,455"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "th-sai-mun": {"lat": 15.93944444, "lon": 104.20888889, "st": "Sai Mun district (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Sai_Mun_district"},
+ "th-grand-palace": {"lat": 13.7501, "lon": 100.492, "st": "Grand Palace (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Grand_Palace"},
+ "th-khao-san": {"lat": 13.75888889, "lon": 100.49722222, "st": "Khaosan Road (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Khaosan_Road"},
+ "th-bangkok": {"lat": 13.7525, "lon": 100.49416667, "st": "Bangkok (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Bangkok"},
+ "th-pattaya": {"lat": 12.9357, "lon": 100.889, "st": "Pattaya (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Pattaya"}
+}

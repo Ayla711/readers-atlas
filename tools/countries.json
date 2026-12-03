@@ -12825,6 +12825,442 @@
         "LK-11"
       ],
       "wash": {}
+    },
+    {
+      "code": "th",
+      "iso": "THA",
+      "name": "Thailand",
+      "name_zh": "泰国",
+      "short": "Thailand",
+      "short_zh": "泰国",
+      "region_term": {
+        "en": "province",
+        "zh": "府"
+      },
+      "bounds": [
+        96.95,
+        5.23,
+        106.05,
+        20.85
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "TH-32": "TH-32",
+              "TH-33": "TH-33",
+              "TH-34": "TH-34",
+              "TH-27": "TH-27",
+              "TH-31": "TH-31",
+              "TH-23": "TH-23",
+              "TH-22": "TH-22",
+              "TH-91": "TH-91",
+              "TH-90": "TH-90",
+              "TH-95": "TH-95",
+              "TH-96": "TH-96",
+              "TH-57": "TH-57",
+              "TH-50": "TH-50",
+              "TH-58": "TH-58",
+              "TH-63": "TH-63",
+              "TH-71": "TH-71",
+              "TH-77": "TH-77",
+              "TH-76": "TH-76",
+              "TH-70": "TH-70",
+              "TH-86": "TH-86",
+              "TH-85": "TH-85",
+              "TH-56": "TH-56",
+              "TH-55": "TH-55",
+              "TH-53": "TH-53",
+              "TH-65": "TH-65",
+              "TH-42": "TH-42",
+              "TH-38": "TH-38",
+              "TH-43": "TH-43",
+              "TH-48": "TH-48",
+              "TH-49": "TH-49",
+              "TH-37": "TH-37",
+              "TH-82": "TH-82",
+              "TH-81": "TH-81",
+              "TH-92": "TH-92",
+              "TH-94": "TH-94",
+              "TH-93": "TH-93",
+              "TH-80": "TH-80",
+              "TH-84": "TH-84",
+              "TH-75": "TH-75",
+              "TH-74": "TH-74",
+              "TH-10": "TH-10",
+              "TH-11": "TH-11",
+              "TH-24": "TH-24",
+              "TH-20": "TH-20",
+              "TH-21": "TH-21",
+              "TH-83": "TH-83",
+              "TH-40": "TH-40",
+              "TH-47": "TH-47",
+              "TH-72": "TH-72",
+              "TH-17": "TH-17",
+              "TH-18": "TH-18",
+              "TH-15": "TH-15",
+              "TH-19": "TH-19",
+              "TH-30": "TH-30",
+              "TH-26": "TH-26",
+              "TH-13": "TH-13",
+              "TH-61": "TH-61",
+              "TH-46": "TH-46",
+              "TH-45": "TH-45",
+              "TH-44": "TH-44",
+              "TH-39": "TH-39",
+              "TH-16": "TH-16",
+              "TH-41": "TH-41",
+              "TH-14": "TH-14",
+              "TH-12": "TH-12",
+              "TH-73": "TH-73",
+              "TH-62": "TH-62",
+              "TH-52": "TH-52",
+              "TH-64": "TH-64",
+              "TH-60": "TH-60",
+              "TH-67": "TH-67",
+              "TH-66": "TH-66",
+              "TH-36": "TH-36",
+              "TH-54": "TH-54",
+              "TH-51": "TH-51",
+              "TH-25": "TH-25",
+              "TH-35": "TH-35"
+            }
+          }
+        ],
+        "names": {
+          "TH-32": [
+            "Surin",
+            "素林府"
+          ],
+          "TH-33": [
+            "Si Sa Ket",
+            "四色菊府"
+          ],
+          "TH-34": [
+            "Ubon Ratchathani",
+            "乌汶府"
+          ],
+          "TH-27": [
+            "Sa Kaeo",
+            "沙缴府"
+          ],
+          "TH-31": [
+            "Buri Ram",
+            "武里南府"
+          ],
+          "TH-23": [
+            "Trat",
+            "达叻府"
+          ],
+          "TH-22": [
+            "Chanthaburi",
+            "庄他武里府"
+          ],
+          "TH-91": [
+            "Satun",
+            "沙敦府"
+          ],
+          "TH-90": [
+            "Songkhla",
+            "宋卡府"
+          ],
+          "TH-95": [
+            "Yala",
+            "也拉府"
+          ],
+          "TH-96": [
+            "Narathiwat",
+            "那拉提瓦府"
+          ],
+          "TH-57": [
+            "Chiang Rai",
+            "清莱府"
+          ],
+          "TH-50": [
+            "Chiang Mai",
+            "清迈府"
+          ],
+          "TH-58": [
+            "Mae Hong Son",
+            "夜丰颂府"
+          ],
+          "TH-63": [
+            "Tak",
+            "达府"
+          ],
+          "TH-71": [
+            "Kanchanaburi",
+            "北碧府"
+          ],
+          "TH-77": [
+            "Prachuap Khiri Khan",
+            "巴蜀府"
+          ],
+          "TH-76": [
+            "Phetchaburi",
+            "佛丕府"
+          ],
+          "TH-70": [
+            "Ratchaburi",
+            "叻武里府"
+          ],
+          "TH-86": [
+            "Chumphon",
+            "春蓬府"
+          ],
+          "TH-85": [
+            "Ranong",
+            "拉廊府"
+          ],
+          "TH-56": [
+            "Phayao",
+            "帕尧府"
+          ],
+          "TH-55": [
+            "Nan",
+            "难府"
+          ],
+          "TH-53": [
+            "Uttaradit",
+            "程逸府"
+          ],
+          "TH-65": [
+            "Phitsanulok",
+            "彭世洛府"
+          ],
+          "TH-42": [
+            "Loei",
+            "黎府"
+          ],
+          "TH-38": [
+            "Bueng Kan",
+            "汶干府"
+          ],
+          "TH-43": [
+            "Nong Khai",
+            "廊开府"
+          ],
+          "TH-48": [
+            "Nakhon Phanom",
+            "那空拍侬府"
+          ],
+          "TH-49": [
+            "Mukdahan",
+            "穆达汉府"
+          ],
+          "TH-37": [
+            "Amnat Charoen",
+            "安纳乍伦府"
+          ],
+          "TH-82": [
+            "Phangnga",
+            "攀牙府"
+          ],
+          "TH-81": [
+            "Krabi",
+            "甲米府"
+          ],
+          "TH-92": [
+            "Trang",
+            "董里府"
+          ],
+          "TH-94": [
+            "Pattani",
+            "北大年府"
+          ],
+          "TH-93": [
+            "Phatthalung",
+            "博他仑府"
+          ],
+          "TH-80": [
+            "Nakhon Si Thammarat",
+            "那空是贪玛叻府"
+          ],
+          "TH-84": [
+            "Surat Thani",
+            "素叻府"
+          ],
+          "TH-75": [
+            "Samut Songkhram",
+            "沙没颂堪府"
+          ],
+          "TH-74": [
+            "Samut Sakhon",
+            "沙没沙空府"
+          ],
+          "TH-10": [
+            "Bangkok",
+            "曼谷"
+          ],
+          "TH-11": [
+            "Samut Prakan",
+            "沙没巴干府"
+          ],
+          "TH-24": [
+            "Chachoengsao",
+            "差春骚府"
+          ],
+          "TH-20": [
+            "Chon Buri",
+            "春武里府"
+          ],
+          "TH-21": [
+            "Rayong",
+            "罗勇府"
+          ],
+          "TH-83": [
+            "Phuket",
+            "普吉府"
+          ],
+          "TH-40": [
+            "Khon Kaen",
+            "孔敬府"
+          ],
+          "TH-47": [
+            "Sakon Nakhon",
+            "沙功那空府"
+          ],
+          "TH-72": [
+            "Suphan Buri",
+            "素攀府"
+          ],
+          "TH-17": [
+            "Sing Buri",
+            "信武里府"
+          ],
+          "TH-18": [
+            "Chai Nat",
+            "猜纳府"
+          ],
+          "TH-15": [
+            "Ang Thong",
+            "红统府"
+          ],
+          "TH-19": [
+            "Saraburi",
+            "北标府"
+          ],
+          "TH-30": [
+            "Nakhon Ratchasima",
+            "那空叻差是玛府"
+          ],
+          "TH-26": [
+            "Nakhon Nayok",
+            "那空那育府"
+          ],
+          "TH-13": [
+            "Pathum Thani",
+            "巴吞他尼府"
+          ],
+          "TH-61": [
+            "Uthai Thani",
+            "乌泰他尼府"
+          ],
+          "TH-46": [
+            "Kalasin",
+            "加拉信府"
+          ],
+          "TH-45": [
+            "Roi Et",
+            "黎逸府"
+          ],
+          "TH-44": [
+            "Maha Sarakham",
+            "马哈沙拉堪府"
+          ],
+          "TH-39": [
+            "Nong Bua Lam Phu",
+            "农磨兰普府"
+          ],
+          "TH-16": [
+            "Lop Buri",
+            "华富里府"
+          ],
+          "TH-41": [
+            "Udon Thani",
+            "乌隆府"
+          ],
+          "TH-14": [
+            "Phra Nakhon Si Ayutthaya",
+            "大城府"
+          ],
+          "TH-12": [
+            "Nonthaburi",
+            "暖武里府"
+          ],
+          "TH-73": [
+            "Nakhon Pathom",
+            "佛统府"
+          ],
+          "TH-62": [
+            "Kamphaeng Phet",
+            "甘烹碧府"
+          ],
+          "TH-52": [
+            "Lampang",
+            "南邦府"
+          ],
+          "TH-64": [
+            "Sukhothai",
+            "素可泰府"
+          ],
+          "TH-60": [
+            "Nakhon Sawan",
+            "那空沙旺府"
+          ],
+          "TH-67": [
+            "Phetchabun",
+            "碧差汶府"
+          ],
+          "TH-66": [
+            "Phichit",
+            "披集府"
+          ],
+          "TH-36": [
+            "Chaiyaphum",
+            "猜也蓬府"
+          ],
+          "TH-54": [
+            "Phrae",
+            "帕府"
+          ],
+          "TH-51": [
+            "Lamphun",
+            "南奔府"
+          ],
+          "TH-25": [
+            "Prachin Buri",
+            "巴真府"
+          ],
+          "TH-35": [
+            "Yasothon",
+            "益梭通府"
+          ]
+        }
+      },
+      "data": [
+        "data/th/geo.js",
+        "data/th/books.js",
+        "data/th/places.js",
+        "data/th/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "TH-10",
+        "TH-11",
+        "TH-12",
+        "TH-13",
+        "TH-15",
+        "TH-17",
+        "TH-74",
+        "TH-75",
+        "TH-83",
+        "TH-26"
+      ],
+      "wash": {}
     }
   ]
 }

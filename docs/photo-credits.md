@@ -2095,3 +2095,8 @@
 | Beira Lake, Colombo | David Stanley from Nanaimo, Canada | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASouth_Beira_Lake_%2844405479521%29.jpg) |
 | Bandarawela | Gayancliyanage | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABandarawela_Peace_Pagoda.jpg) |
 | Koggala | Astronomyinertia | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKoggala.JPG) |
+| Sai Mun, Yasothon: Kampoon Boontawee's village | ชลวิชญ์ ประกอบสุข | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%A0%E0%B8%B9%E0%B8%AA%E0%B8%B9%E0%B8%87.jpg) |
+| Grand Palace, Bangkok | Slyronit | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGrand_Palace%2C_Bangkok_4.jpg) |
+| Khaosan Road, Bangkok | Marcin Konsek | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A2016_Bangkok%2C_Dystrykt_Phra_Nakhon%2C_Ulica_Khaosan_%2808%29.jpg) |
+| Bangkok | Piyatad | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AChao_Phraya_River_Skyline_-_panoramio.jpg) |
+| Pattaya | iMahesh | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASkyline_of_Pattaya_from_the_Pier_on_a_morning.jpg) |
