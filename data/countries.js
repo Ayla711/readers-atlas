@@ -2629,8 +2629,8 @@ window.RA_COUNTRIES = [
   "bounds": [
    33.85,
    29.09,
-   36.29,
-   33.81
+   36.07,
+   33.68
   ],
   "small_regions": [
    "IL-TA"
