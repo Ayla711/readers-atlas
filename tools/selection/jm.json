@@ -1,0 +1,438 @@
+{
+ "cc": "jm",
+ "name": "牙买加",
+ "date": "2026-12-02",
+ "rule": "v2",
+ "sources": {
+  "A1": "牙买加国家图书馆 2005 年“我最喜爱的牙买加小说”公众投票（260 人投票，50 部候选；前 10 和第 11—20 名各按字母顺序公布，所以前 10 整组都算前 10），见《拾穗者报》2005-06-26 old.jamaica-gleaner.com/gleaner/20050626/arts/arts3.html",
+  "B": "没有逐本对照课程",
+  "C": "布克奖；英联邦作家奖",
+  "D": "thegreatestbooks.org“以牙买加为背景”和“牙买加作家”两个条目（12-02）",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-02）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。牙买加第一次评（12-01 用户定：先做文学大国，每国 5–10 本）。有一份全国性的书单：国家图书馆 2005 年的公众投票。前 10 名都够格，其中《鬼魂》书里没有真实地点、《徒然等待》主要发生在纽约和伦敦，这一轮不放，收 8 本（帕尔默一人 3 本，按第 5 节同一作者都收）。另外《七杀简史》（布克奖＋D 1390＋Goodreads 4 万）和琼·里斯的《藻海无边》（D 158＋Goodreads 11 万）各有两项以上证据，共 10 本。《牙买加飓风》也够格，但书里没有能确认的牙买加真实地点，这一轮不放",
+ "rows": [
+  {
+   "title": "A Brief History of Seven Killings",
+   "author": "Marlon James",
+   "kind": "本国（英语）",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "2015 年布克奖 · D 1390 · Goodreads 40,201；金斯敦希望路 56 号"
+  },
+  {
+   "title": "Wide Sargasso Sea",
+   "author": "Jean Rhys",
+   "kind": "外国（多米尼克出生的英国作家写牙买加）",
+   "points": {
+    "D": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "D 158 · Goodreads 114,197；西班牙镇"
+  },
+  {
+   "title": "The Harder They Come",
+   "author": "Michael Thelwell",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "国家图书馆投票前 10；金斯敦"
+  },
+  {
+   "title": "Hurricane",
+   "author": "Andrew Salkey",
+   "kind": "本国（英语，儿童小说）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "国家图书馆投票前 10；金斯敦"
+  },
+  {
+   "title": "Sprat Morrison",
+   "author": "Jean D'Costa",
+   "kind": "本国（英语，儿童小说）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "国家图书馆投票前 10 · 1972 年起是中学一年级读物；帕平"
+  },
+  {
+   "title": "The Lunatic",
+   "author": "Anthony C. Winkler",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "国家图书馆投票前 10；莫尼格"
+  },
+  {
+   "title": "Escape to Last Man Peak",
+   "author": "Jean D'Costa",
+   "kind": "本国（英语，儿童小说）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "国家图书馆投票前 10；布朗斯敦"
+  },
+  {
+   "title": "The Cloud with the Silver Lining",
+   "author": "C. Everard Palmer",
+   "kind": "本国（英语，儿童小说）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "国家图书馆投票前 10 · Goodreads 379；肯德尔（图钉在汉诺威区）"
+  },
+  {
+   "title": "A Cow Called Boy",
+   "author": "C. Everard Palmer",
+   "kind": "本国（英语，儿童小说）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "国家图书馆投票前 10 · Goodreads 1,093；肯德尔（图钉在汉诺威区）"
+  },
+  {
+   "title": "My Father, Sun-Sun Johnson",
+   "author": "C. Everard Palmer",
+   "kind": "本国（英语，儿童小说）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "国家图书馆投票前 10 · Goodreads 1,111；肯德尔（图钉在汉诺威区）"
+  },
+  {
+   "title": "The Duppy",
+   "author": "Anthony C. Winkler",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：故事在一个不具名的村子和“牙买加天堂”，没有真实地点（12-02）",
+   "first_draft": "这一轮不算：故事在一个不具名的村子和“牙买加天堂”，没有真实地点（12-02）",
+   "note": "国家图书馆投票前 10"
+  },
+  {
+   "title": "Waiting in Vain",
+   "author": "Colin Channer",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：故事主要在纽约和伦敦，牙买加境内没有能确认的场景（12-02）",
+   "first_draft": "这一轮不算：故事主要在纽约和伦敦，牙买加境内没有能确认的场景（12-02）",
+   "note": "国家图书馆投票前 10"
+  },
+  {
+   "title": "A High Wind in Jamaica",
+   "author": "Richard Hughes",
+   "kind": "外国（英国作家写牙买加）",
+   "points": {
+    "D": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：没有查到书里能确认的牙买加真实地点（12-02）",
+   "first_draft": "这一轮不算：没有查到书里能确认的牙买加真实地点（12-02）",
+   "note": "D 1277 · Goodreads 10,927；书里的庄园不具名"
+  },
+  {
+   "title": "Summer Lightning and Other Stories",
+   "author": "Olive Senior",
+   "kind": "本国（英语，短篇）",
+   "points": {
+    "A1": 3,
+    "C": 2
+   },
+   "score": 5,
+   "cats": [
+    "A1",
+    "C"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：没有查到书里能确认的牙买加真实地点（12-02）",
+   "first_draft": "这一轮不算：没有查到书里能确认的牙买加真实地点（12-02）",
+   "note": "投票第 11—20 名 · 1987 年英联邦作家奖；写 40、50 年代的乡村，没有具名地点"
+  },
+  {
+   "title": "The Book of Night Women",
+   "author": "Marlon James",
+   "kind": "本国（英语）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 8528 · Goodreads 15,950；只有一项证据"
+  },
+  {
+   "title": "Here Comes the Sun",
+   "author": "Nicole Dennis-Benn",
+   "kind": "本国（英语）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 12,105；只有一项证据（兰姆达文学奖属类型奖，不算 C）"
+  },
+  {
+   "title": "Augustown",
+   "author": "Kei Miller",
+   "kind": "本国（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 4,289；博卡斯奖 2017（加勒比地区奖，这一轮没有算 C）"
+  },
+  {
+   "title": "Banana Bottom",
+   "author": "Claude McKay",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "投票第 11—20 名"
+  },
+  {
+   "title": "Brother Man",
+   "author": "Roger Mais",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "投票第 11—20 名"
+  },
+  {
+   "title": "The Children of Sisyphus",
+   "author": "Orlando Patterson",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "投票第 11—20 名"
+  },
+  {
+   "title": "The Hills Were Joyful Together",
+   "author": "Roger Mais",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "投票第 11—20 名"
+  },
+  {
+   "title": "New Day",
+   "author": "V. S. Reid",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "投票第 11—20 名"
+  },
+  {
+   "title": "The Painted Canoe",
+   "author": "Anthony C. Winkler",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "投票第 11—20 名"
+  },
+  {
+   "title": "Passing Through",
+   "author": "Colin Channer",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "投票第 11—20 名"
+  },
+  {
+   "title": "River Woman",
+   "author": "Donna Hemans",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "投票第 11—20 名"
+  },
+  {
+   "title": "Sixty-Five",
+   "author": "V. S. Reid",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "投票第 11—20 名"
+  }
+ ]
+}

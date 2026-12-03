@@ -1370,7 +1370,7 @@ window.RA_COUNTRIES = [
    "places": 10,
    "lines": 4
   },
-  "tint": "--wash-sage"
+  "tint": "--wash-peach"
  },
  {
   "code": "fi",
@@ -1597,7 +1597,7 @@ window.RA_COUNTRIES = [
    "places": 17,
    "lines": 14
   },
-  "tint": "--wash-aqua"
+  "tint": "--wash-peach"
  },
  {
   "code": "ng",
@@ -1637,7 +1637,7 @@ window.RA_COUNTRIES = [
    "places": 9,
    "lines": 12
   },
-  "tint": "--wash-rose"
+  "tint": "--wash-sage"
  },
  {
   "code": "dz",
@@ -1715,7 +1715,7 @@ window.RA_COUNTRIES = [
    "places": 7,
    "lines": 7
   },
-  "tint": "--wash-peach"
+  "tint": "--wash-rose"
  },
  {
   "code": "ma",
@@ -1825,7 +1825,7 @@ window.RA_COUNTRIES = [
    "places": 18,
    "lines": 19
   },
-  "tint": "--wash-sage"
+  "tint": "--wash-ochre"
  },
  {
   "code": "bg",
@@ -2454,7 +2454,7 @@ window.RA_COUNTRIES = [
    "places": 1,
    "lines": 1
   },
-  "tint": "--wash-ochre"
+  "tint": "--wash-aqua"
  },
  {
   "code": "mx",
@@ -2535,7 +2535,7 @@ window.RA_COUNTRIES = [
    "places": 5,
    "lines": 8
   },
-  "tint": "--wash-rose"
+  "tint": "--wash-peach"
  },
  {
   "code": "kr",
@@ -2813,7 +2813,7 @@ window.RA_COUNTRIES = [
    "places": 8,
    "lines": 8
   },
-  "tint": "--wash-peach"
+  "tint": "--wash-rose"
  },
  {
   "code": "ph",
@@ -2954,7 +2954,42 @@ window.RA_COUNTRIES = [
    "lines": 5
   },
   "tint": "--wash-aqua"
+ },
+ {
+  "code": "jm",
+  "iso": "JAM",
+  "name": "Jamaica",
+  "name_zh": "牙买加",
+  "short": "Jamaica",
+  "short_zh": "牙买加",
+  "region_term": {
+   "en": "parish",
+   "zh": "区"
+  },
+  "bounds": [
+   -78.77,
+   17.3,
+   -75.79,
+   18.93
+  ],
+  "small_regions": [
+   "JM-01"
+  ],
+  "wash": {},
+  "data": [
+   "data/jm/geo.js",
+   "data/jm/books.js",
+   "data/jm/places.js",
+   "data/jm/lines.js"
+  ],
+  "open": true,
+  "stats": {
+   "books": 10,
+   "places": 7,
+   "lines": 10
+  },
+  "tint": "--wash-sage"
  }
 ];
 // Totals over every open country, for the world page.
-window.RA_WORLD_STATS = {"countries": 79, "books": 2216, "lines": 1942, "places": 2232};
+window.RA_WORLD_STATS = {"countries": 80, "books": 2226, "lines": 1952, "places": 2239};

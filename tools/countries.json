@@ -11356,6 +11356,118 @@
         "AM-ER"
       ],
       "wash": {}
+    },
+    {
+      "code": "jm",
+      "iso": "JAM",
+      "name": "Jamaica",
+      "name_zh": "牙买加",
+      "short": "Jamaica",
+      "short_zh": "牙买加",
+      "region_term": {
+        "en": "parish",
+        "zh": "区"
+      },
+      "bounds": [
+        -78.77,
+        17.3,
+        -75.79,
+        18.93
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "JM-06": "JM-06",
+              "JM-07": "JM-07",
+              "JM-08": "JM-08",
+              "JM-09": "JM-09",
+              "JM-10": "JM-10",
+              "JM-11": "JM-11",
+              "JM-12": "JM-12",
+              "JM-13": "JM-13",
+              "JM-14": "JM-14",
+              "JM-02": "JM-02",
+              "JM-01": "JM-01",
+              "JM-03": "JM-03",
+              "JM-04": "JM-04",
+              "JM-05": "JM-05"
+            }
+          }
+        ],
+        "names": {
+          "JM-06": [
+            "Saint Ann",
+            "圣安娜区"
+          ],
+          "JM-07": [
+            "Trelawny",
+            "特里洛尼区"
+          ],
+          "JM-08": [
+            "Saint James",
+            "圣詹姆斯区"
+          ],
+          "JM-09": [
+            "Hanover",
+            "汉诺威区"
+          ],
+          "JM-10": [
+            "Westmoreland",
+            "西摩兰区"
+          ],
+          "JM-11": [
+            "Saint Elizabeth",
+            "圣伊丽莎白区"
+          ],
+          "JM-12": [
+            "Manchester",
+            "曼彻斯特区"
+          ],
+          "JM-13": [
+            "Clarendon",
+            "克拉伦登区"
+          ],
+          "JM-14": [
+            "Saint Catherine",
+            "圣凯瑟琳区"
+          ],
+          "JM-02": [
+            "Saint Andrew",
+            "圣安德鲁区"
+          ],
+          "JM-01": [
+            "Kingston",
+            "金斯敦区"
+          ],
+          "JM-03": [
+            "Saint Thomas",
+            "圣托马斯区"
+          ],
+          "JM-04": [
+            "Portland",
+            "波特兰区"
+          ],
+          "JM-05": [
+            "Saint Mary",
+            "圣玛丽区"
+          ]
+        }
+      },
+      "data": [
+        "data/jm/geo.js",
+        "data/jm/books.js",
+        "data/jm/places.js",
+        "data/jm/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "JM-01"
+      ],
+      "wash": {}
     }
   ]
 }

@@ -1,0 +1,9 @@
+{
+ "jm-hope-road": {"lat": 18.019615, "lon": -76.779832, "st": "Bob Marley Museum (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Bob_Marley_Museum"},
+ "jm-kingston": {"lat": 17.97138889, "lon": -76.79305556, "st": "Kingston, Jamaica (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Kingston,_Jamaica"},
+ "jm-papine": {"lat": 18.0182219, "lon": -76.7440832, "st": "University of Technology, Jamaica, Papine campus (English Wikipedia, article coordinates; Papine itself has none)", "su": "https://en.wikipedia.org/wiki/University_of_Technology,_Jamaica"},
+ "jm-moneague": {"lat": 18.26972222, "lon": -77.11555556, "st": "Moneague (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Moneague"},
+ "jm-browns-town": {"lat": 18.38916667, "lon": -77.3725, "st": "Brown's Town (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Brown%27s_Town"},
+ "jm-kendal": {"lat": 18.417, "lon": -78.133, "st": "Hanover Parish (English Wikipedia, article coordinates; Kendal, Hanover has none)", "su": "https://en.wikipedia.org/wiki/Hanover_Parish"},
+ "jm-spanish-town": {"lat": 17.9958766, "lon": -76.9551086, "st": "Spanish Town (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Spanish_Town"}
+}
