@@ -2100,3 +2100,11 @@
 | Khaosan Road, Bangkok | Marcin Konsek | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A2016_Bangkok%2C_Dystrykt_Phra_Nakhon%2C_Ulica_Khaosan_%2808%29.jpg) |
 | Bangkok | Piyatad | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AChao_Phraya_River_Skyline_-_panoramio.jpg) |
 | Pattaya | iMahesh | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASkyline_of_Pattaya_from_the_Pier_on_a_morning.jpg) |
+| Uruk | tobeytravels | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AUruk_ziggurat_%282%29.jpg) |
+| Baghdad | Don Christie | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATigris_in_Baghdad_1958_04.jpg) |
+| Basra | Abdulsalam Al Dabbagh | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AShatt_Al_Arab-Basra.jpg) |
+| Bataween, Baghdad | Robert Smith | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ABaghdad_Red_zone.jpg) |
+| Mansour, Baghdad: Jabra Ibrahim Jabra's house | Almansour photographer | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AAl_mansour.jpg) |
+| Bab al-Sheikh, Baghdad | Unknown author | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AMausoleum_of_Abdul-Qadir_Gilani%2C_Baghdad%2C_1960s.jpg) |
+| Fallujah | LCpl Joel A. Chaverri, USMC | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AFallujah.JPEG) |
+| Tal Afar | Kparker84 at English Wikipedia | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ATal_Afar_Castle.jpg) |

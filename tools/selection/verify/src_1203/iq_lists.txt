@@ -1,0 +1,26 @@
+Iraq, selection sources (read 2026-12-03; see tools/selection/iq.md)
+
+No Iraqi national list was found; as in the Egyptian and Lebanese tables, the two pan-Arab lists count as A lists.
+
+A1  Arab Writers Union, 105 best Arabic novels of the 20th century (2001), as listed at https://arablit.org/top-105 .
+    Entries by Iraqi authors, or set in Iraq: 2 In Search of Walid Masoud (Jabra Ibrahim Jabra, Palestinian-Iraqi; Baghdad) ·
+    5 Men in the Sun (Ghassan Kanafani, Palestinian; begins in Basra) · 12 Tattoo (Abdul Rahman Majeed al-Rubaie) ·
+    13 The Long Way Back (Fuad al-Takarli) · 34 The Palm and the Neighbours (Gha'ib Tu'ma Farman) ·
+    71 The Seventh Day of Creation (Abd al-Khaliq al-Rikabi) · 77 Murder and Anger (Muwaffaq Khidr) ·
+    81 Symbols of Modernity (Abdul Amir Khadir)
+
+A2  Banipal, 100 best Arabic novels (2018), as reported at https://arablit.org/2018/11/19/on-banipals-100-best-arabic-novels
+    Top ten includes 8 In Search of Walid Masoud. Other Iraqi entries named in the article: 15 Frankenstein in Baghdad
+    (Ahmed Saadawi) · 72 The American Granddaughter (Inaam Kachachi)
+
+C   Frankenstein in Baghdad: International Prize for Arabic Fiction 2014 (first Iraqi winner).
+    Redeployment: National Book Award for Fiction 2014.
+    The Yellow Birds: Guardian First Book Award 2012, PEN/Hemingway Award 2013 (National Book Award finalist, not counted).
+D   thegreatestbooks.org, books set in Iraq (https://thegreatestbooks.org/the-greatest/iraq/books), overall rank:
+    The Epic of Gilgamesh 254 · Men in the Sun 5697 · Frankenstein in Baghdad 8131 · Redeployment 8276 ·
+    The Yellow Birds 9161 · Poems of Wine and Revelry (Abu Nuwas) 5038.
+    One Thousand and One Nights: overall rank 47 (verify/tgb_top2000_subset_1124.txt).
+E   Goodreads ratings count (book/auto_complete): The Epic of Gilgamesh 125,988 · The Arabian Nights 83,981 ·
+    Redeployment 25,414 · The Yellow Birds 27,281 · Men in the Sun 26,507 · Frankenstein in Baghdad 21,737 ·
+    The Corpse Washer 8,870 · The Baghdad Clock 2,926 · The American Granddaughter 2,553 ·
+    In Search of Walid Masoud 1,438 · The Long Way Back 629

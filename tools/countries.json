@@ -13261,6 +13261,138 @@
         "TH-26"
       ],
       "wash": {}
+    },
+    {
+      "code": "iq",
+      "iso": "IRQ",
+      "name": "Iraq",
+      "name_zh": "伊拉克",
+      "short": "Iraq",
+      "short_zh": "伊拉克",
+      "region_term": {
+        "en": "governorate",
+        "zh": "省"
+      },
+      "bounds": [
+        38.37,
+        28.66,
+        48.96,
+        37.78
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "IQ-DA": "IQ-DA",
+              "IQ-AR": "IQ-AR",
+              "IQ-BA": "IQ-BA",
+              "IQ-MU": "IQ-MU",
+              "IQ-SU": "IQ-SU",
+              "IQ-DI": "IQ-DI",
+              "IQ-WA": "IQ-WA",
+              "IQ-MA": "IQ-MA",
+              "IQ-AN": "IQ-AN",
+              "IQ-NA": "IQ-NA",
+              "IQ-NI": "IQ-NI",
+              "IQ-SD": "IQ-SD",
+              "IQ-TS": "IQ-TS",
+              "IQ-BG": "IQ-BG",
+              "IQ-BB": "IQ-BB",
+              "IQ-QA": "IQ-QA",
+              "IQ-DQ": "IQ-DQ",
+              "IQ-KA": "IQ-KA"
+            }
+          }
+        ],
+        "names": {
+          "IQ-DA": [
+            "Duhok",
+            "杜胡克省"
+          ],
+          "IQ-AR": [
+            "Erbil",
+            "埃尔比勒省"
+          ],
+          "IQ-BA": [
+            "Basra",
+            "巴士拉省"
+          ],
+          "IQ-MU": [
+            "Muthanna",
+            "穆萨纳省"
+          ],
+          "IQ-SU": [
+            "Sulaymaniyah",
+            "苏莱曼尼亚省"
+          ],
+          "IQ-DI": [
+            "Diyala",
+            "迪亚拉省"
+          ],
+          "IQ-WA": [
+            "Wasit",
+            "瓦西特省"
+          ],
+          "IQ-MA": [
+            "Maysan",
+            "米桑省"
+          ],
+          "IQ-AN": [
+            "Anbar",
+            "安巴尔省"
+          ],
+          "IQ-NA": [
+            "Najaf",
+            "纳杰夫省"
+          ],
+          "IQ-NI": [
+            "Nineveh",
+            "尼尼微省"
+          ],
+          "IQ-SD": [
+            "Saladin",
+            "萨拉赫丁省"
+          ],
+          "IQ-TS": [
+            "Kirkuk",
+            "基尔库克省"
+          ],
+          "IQ-BG": [
+            "Baghdad",
+            "巴格达省"
+          ],
+          "IQ-BB": [
+            "Babylon",
+            "巴比伦省"
+          ],
+          "IQ-QA": [
+            "Al-Qadisiyyah",
+            "卡迪西亚省"
+          ],
+          "IQ-DQ": [
+            "Dhi Qar",
+            "济加尔省"
+          ],
+          "IQ-KA": [
+            "Karbala",
+            "卡尔巴拉省"
+          ]
+        }
+      },
+      "data": [
+        "data/iq/geo.js",
+        "data/iq/books.js",
+        "data/iq/places.js",
+        "data/iq/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "IQ-BG"
+      ],
+      "wash": {}
     }
   ]
 }

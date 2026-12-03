@@ -1,0 +1,10 @@
+{
+ "iq-uruk": {"lat": 31.32416667, "lon": 45.63722222, "st": "Uruk (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Uruk"},
+ "iq-baghdad": {"lat": 33.31527778, "lon": 44.36611111, "st": "Baghdad (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Baghdad"},
+ "iq-basra": {"lat": 30.515, "lon": 47.81, "st": "Basra (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Basra"},
+ "iq-bataween": {"lat": 33.3201, "lon": 44.4205, "st": "Bataween (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Bataween"},
+ "iq-mansour": {"lat": 33.311821511697815, "lon": 44.34912372651909, "st": "Mansour district, Baghdad (Wikidata Q6751860, coordinate location; the house has no coordinates of its own)", "su": "https://www.wikidata.org/wiki/Q6751860"},
+ "iq-bab-al-sheikh": {"lat": 33.33638889, "lon": 44.40805556, "st": "Hadhrat al-Qadiriyya, the shrine at the heart of Bab al-Sheikh (English Wikipedia, article coordinates; the neighbourhood article has none)", "su": "https://en.wikipedia.org/wiki/Hadhrat_al-Qadiriyya"},
+ "iq-fallujah": {"lat": 33.35, "lon": 43.78333333, "st": "Fallujah (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Fallujah"},
+ "iq-tal-afar": {"lat": 36.37416667, "lon": 42.44333333, "st": "Tal Afar (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Tal_Afar"}
+}
