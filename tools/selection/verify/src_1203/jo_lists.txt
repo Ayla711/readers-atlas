@@ -1,0 +1,27 @@
+Jordan, selection sources (read 2026-12-03; see tools/selection/jo.md)
+
+No Jordanian national list was found; as in the Egyptian, Lebanese, Iraqi and Syrian tables, the pan-Arab lists count as A lists.
+
+A1  Arab Writers Union, 105 best Arabic novels of the 20th century (2001), as listed at https://arablit.org/top-105 .
+    Entries by Jordanian authors: 40 Sultanah (Ghalib Halasa) · 56 Confessions of a Silencer (Mu'nis al-Razzaz) ·
+    96 Essential Pillars (Elias Farkouh). (105 Cities of Salt, by Abdul Rahman Munif, is listed as Saudi.)
+
+A2  Banipal, 100 best Arabic novels (2018), as reported at https://arablit.org/2018/11/19/on-banipals-100-best-arabic-novels
+    Named in the article: 84 Velvet (Huzama Habayeb; set in Baqa'a camp, Jordan).
+
+A3  The National, the most important Arabic novels of the 20th century
+    (https://thenational.shorthandstories.com/best-arabic-books-literature-20th-century-influential-novels/), Jordan:
+    You as of Today (Tayseer Sboul, 1968) · Sultana (Ghalib Halasa, 1987) · Sons of the Castle (Ziad Qassim, 1989) ·
+    Confessions of a Silencer (Munis Ar Razzaz).
+    The National, the most important Arabic novels of the 21st century
+    (https://thenational.shorthandstories.com/top-best-arabic-books-literature-fiction), Jordan: Notebooks of the
+    Bookseller (Jalal Barjas, 2021); under Palestine: Velvet (Huzama Habayeb, 2016).
+
+C   You as of Today: Al-Nahar Award for the best Arabic novel, 1968.
+    Notebooks of the Bookseller: International Prize for Arabic Fiction 2021.
+    Velvet: Naguib Mahfouz Medal for Literature 2017.
+D   thegreatestbooks.org: no Jordanian book in the top 2000.
+E   Goodreads ratings count (book/auto_complete): Appointment with Death 73,673 · Seven Pillars of Wisdom 12,684 ·
+    Notebooks of the Bookseller 1,862 · My Name Is Salma 1,552 · Pillars of Salt 737 · Story of a City 519 ·
+    Confessions of a Silencer 241 · Velvet 238 · Sons of the Castle 132 · You as of Today 129 · Sultana 105 ·
+    Essential Pillars 19

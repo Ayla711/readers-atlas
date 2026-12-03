@@ -1,0 +1,8 @@
+{
+ "jo-main": {"lat": 31.680753, "lon": 35.732323, "st": "Ma'in, Madaba (Wikidata Q12238281, coordinate location; Arabic Wikipedia ماعين)", "su": "https://www.wikidata.org/wiki/Q12238281"},
+ "jo-salt": {"lat": 32.03333333, "lon": 35.73333333, "st": "As-Salt (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/As-Salt"},
+ "jo-tafilah": {"lat": 30.84, "lon": 35.6, "st": "Tafilah (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Tafilah"},
+ "jo-downtown-amman": {"lat": 31.9525, "lon": 35.94, "st": "Downtown Amman (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Downtown_Amman"},
+ "jo-amman": {"lat": 31.94972222, "lon": 35.93277778, "st": "Amman (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Amman"},
+ "jo-baqaa": {"lat": 32.07361111, "lon": 35.84305556, "st": "Baqa'a refugee camp (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Baqa%27a_refugee_camp"}
+}

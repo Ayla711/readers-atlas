@@ -2114,3 +2114,9 @@
 | Latakia | فادي شاهين | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ALatakia_harbour.jpg) |
 | Quneitra | upyernoz from Haverford, USA | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AQuneitra_Church_%2848689462%29.jpg) |
 | Mashqita, Latakia: Hani al-Rahib's village | Abd Alsattar Ardati | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APanoramic_View_of_Mashqita_Lake_in_Latakia_Governorate%2C_Syria.jpg) |
+| Ma'in, Madaba: Ghalib Halasa's village | Matson Collection | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ATransjordan._East_of_the_Dead_Sea._Village_of_Main._At_the_head_of_Wady_Zerka_Main_LOC_matpc.15285.jpg) |
+| As-Salt: Mu'nis al-Razzaz's birthplace | Faraheed | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AOld_City_Of_Salt-Jad%27a_Stairs.jpg) |
+| Tafilah: Tayseer Sboul's town | Adeeb Atwan | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAt-Tafilah%2C_Jordan_-_panoramio_%282%29.jpg) |
+| Amman | Falcodigiada | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AView_of_Amman_from_Citadel_Hill.jpeg) |
+| Downtown Amman | Justwiki | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ADowntown_Amman_2026_na_%2813%29.jpg) |
+| Baqa'a refugee camp | George Nehmeh, UNRWA | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ABaqa%27a_refugee_camp_1969_ii.jpg) |

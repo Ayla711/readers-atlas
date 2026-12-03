@@ -13508,6 +13508,109 @@
         "SY-DI"
       ],
       "wash": {}
+    },
+    {
+      "code": "jo",
+      "iso": "JOR",
+      "name": "Jordan",
+      "name_zh": "约旦",
+      "short": "Jordan",
+      "short_zh": "约旦",
+      "region_term": {
+        "en": "governorate",
+        "zh": "省"
+      },
+      "bounds": [
+        34.55,
+        28.79,
+        39.69,
+        33.77
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "JO-IR": "JO-IR",
+              "JO-MD": "JO-MD",
+              "JO-KA": "JO-KA",
+              "JO-AT": "JO-AT",
+              "JO-AQ": "JO-AQ",
+              "JO-BA": "JO-BA",
+              "JO-MA": "JO-MA",
+              "JO-MN": "JO-MN",
+              "JO-AM": "JO-AM",
+              "JO-AZ": "JO-AZ",
+              "JO-AJ": "JO-AJ",
+              "JO-JA": "JO-JA"
+            }
+          }
+        ],
+        "names": {
+          "JO-IR": [
+            "Irbid",
+            "伊尔比德省"
+          ],
+          "JO-MD": [
+            "Madaba",
+            "马代巴省"
+          ],
+          "JO-KA": [
+            "Karak",
+            "卡拉克省"
+          ],
+          "JO-AT": [
+            "Tafilah",
+            "塔菲拉省"
+          ],
+          "JO-AQ": [
+            "Aqaba",
+            "亚喀巴省"
+          ],
+          "JO-BA": [
+            "Balqa",
+            "拜勒加省"
+          ],
+          "JO-MA": [
+            "Mafraq",
+            "马弗拉克省"
+          ],
+          "JO-MN": [
+            "Ma'an",
+            "马安省"
+          ],
+          "JO-AM": [
+            "Amman",
+            "安曼省"
+          ],
+          "JO-AZ": [
+            "Zarqa",
+            "扎尔卡省"
+          ],
+          "JO-AJ": [
+            "Ajloun",
+            "阿杰隆省"
+          ],
+          "JO-JA": [
+            "Jerash",
+            "杰拉什省"
+          ]
+        }
+      },
+      "data": [
+        "data/jo/geo.js",
+        "data/jo/books.js",
+        "data/jo/places.js",
+        "data/jo/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "JO-AJ",
+        "JO-JA"
+      ],
+      "wash": {}
     }
   ]
 }
