@@ -1,0 +1,5 @@
+{
+ "ni-leon": {"lat": 12.43333333, "lon": -86.88666667, "st": "León, Nicaragua (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Le%C3%B3n,_Nicaragua"},
+ "ni-leon-cathedral": {"lat": 12.435, "lon": -86.87805556, "st": "León Cathedral, Nicaragua (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Le%C3%B3n_Cathedral,_Nicaragua"},
+ "ni-solentiname": {"lat": 11.2, "lon": -85.03333333, "st": "Solentiname Islands (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Solentiname_Islands"}
+}

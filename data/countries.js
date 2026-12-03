@@ -1370,7 +1370,7 @@ window.RA_COUNTRIES = [
    "places": 10,
    "lines": 4
   },
-  "tint": "--wash-sage"
+  "tint": "--wash-ochre"
  },
  {
   "code": "fi",
@@ -1825,7 +1825,7 @@ window.RA_COUNTRIES = [
    "places": 18,
    "lines": 19
   },
-  "tint": "--wash-ochre"
+  "tint": "--wash-aqua"
  },
  {
   "code": "bg",
@@ -2454,7 +2454,7 @@ window.RA_COUNTRIES = [
    "places": 1,
    "lines": 1
   },
-  "tint": "--wash-peach"
+  "tint": "--wash-rose"
  },
  {
   "code": "mx",
@@ -3062,7 +3062,7 @@ window.RA_COUNTRIES = [
    "places": 6,
    "lines": 7
   },
-  "tint": "--wash-aqua"
+  "tint": "--wash-peach"
  },
  {
   "code": "gh",
@@ -3174,7 +3174,43 @@ window.RA_COUNTRIES = [
    "lines": 3
   },
   "tint": "--wash-peach"
+ },
+ {
+  "code": "ni",
+  "iso": "NIC",
+  "name": "Nicaragua",
+  "name_zh": "尼加拉瓜",
+  "short": "Nicaragua",
+  "short_zh": "尼加拉瓜",
+  "region_term": {
+   "en": "department",
+   "zh": "省"
+  },
+  "bounds": [
+   -88.09,
+   10.31,
+   -82.33,
+   15.43
+  ],
+  "small_regions": [
+   "NI-MS",
+   "NI-CA"
+  ],
+  "wash": {},
+  "data": [
+   "data/ni/geo.js",
+   "data/ni/books.js",
+   "data/ni/places.js",
+   "data/ni/lines.js"
+  ],
+  "open": true,
+  "stats": {
+   "books": 3,
+   "places": 3,
+   "lines": 3
+  },
+  "tint": "--wash-sage"
  }
 ];
 // Totals over every open country, for the world page.
-window.RA_WORLD_STATS = {"countries": 85, "books": 2250, "lines": 1976, "places": 2263};
+window.RA_WORLD_STATS = {"countries": 86, "books": 2253, "lines": 1979, "places": 2266};

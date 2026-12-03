@@ -12084,6 +12084,134 @@
         "TZ-10"
       ],
       "wash": {}
+    },
+    {
+      "code": "ni",
+      "iso": "NIC",
+      "name": "Nicaragua",
+      "name_zh": "尼加拉瓜",
+      "short": "Nicaragua",
+      "short_zh": "尼加拉瓜",
+      "region_term": {
+        "en": "department",
+        "zh": "省"
+      },
+      "bounds": [
+        -88.09,
+        10.31,
+        -82.33,
+        15.43
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "NI-SJ": "NI-SJ",
+              "NI-AN": "NI-AN",
+              "NI-JI": "NI-JI",
+              "NI-NS": "NI-NS",
+              "NI-CI": "NI-CI",
+              "NI-MD": "NI-MD",
+              "NI-RI": "NI-RI",
+              "NI-AS": "NI-AS",
+              "NI-LE": "NI-LE",
+              "NI-MN": "NI-MN",
+              "NI-CA": "NI-CA",
+              "NI-MT": "NI-MT",
+              "NI-BO": "NI-BO",
+              "NI-CO": "NI-CO",
+              "NI-ES": "NI-ES",
+              "NI-GR": "NI-GR",
+              "NI-MS": "NI-MS"
+            }
+          }
+        ],
+        "names": {
+          "NI-SJ": [
+            "Río San Juan",
+            "圣胡安河省"
+          ],
+          "NI-AN": [
+            "North Caribbean Coast",
+            "北加勒比海岸自治区"
+          ],
+          "NI-JI": [
+            "Jinotega",
+            "希诺特加省"
+          ],
+          "NI-NS": [
+            "Nueva Segovia",
+            "新塞哥维亚省"
+          ],
+          "NI-CI": [
+            "Chinandega",
+            "奇南德加省"
+          ],
+          "NI-MD": [
+            "Madriz",
+            "马德里斯省"
+          ],
+          "NI-RI": [
+            "Rivas",
+            "里瓦斯省"
+          ],
+          "NI-AS": [
+            "South Caribbean Coast",
+            "南加勒比海岸自治区"
+          ],
+          "NI-LE": [
+            "León",
+            "莱昂省"
+          ],
+          "NI-MN": [
+            "Managua",
+            "马那瓜省"
+          ],
+          "NI-CA": [
+            "Carazo",
+            "卡拉索省"
+          ],
+          "NI-MT": [
+            "Matagalpa",
+            "马塔加尔帕省"
+          ],
+          "NI-BO": [
+            "Boaco",
+            "博阿科省"
+          ],
+          "NI-CO": [
+            "Chontales",
+            "琼塔莱斯省"
+          ],
+          "NI-ES": [
+            "Estelí",
+            "埃斯特利省"
+          ],
+          "NI-GR": [
+            "Granada",
+            "格拉纳达省"
+          ],
+          "NI-MS": [
+            "Masaya",
+            "马萨亚省"
+          ]
+        }
+      },
+      "data": [
+        "data/ni/geo.js",
+        "data/ni/books.js",
+        "data/ni/places.js",
+        "data/ni/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "NI-MS",
+        "NI-CA"
+      ],
+      "wash": {}
     }
   ]
 }

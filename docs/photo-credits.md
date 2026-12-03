@@ -2079,3 +2079,6 @@
 | Stone Town, Zanzibar: Abdulrazak Gurnah's island | Timothy A. Gonsalves | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABeach_Stone_Town_Zanzibar_Oct26_A7CR_14408.jpg) |
 | Mount Kilimanjaro | Altezzatravel | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AReusch_Crater_Mount_Kilimanjaro_Tanzania.jpg) |
 | Tanga: Shaaban Robert's home | Vincent van Zeijst | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATanga%2C_Tanzania%2C_town_centre.JPG) |
+| León | eric molina | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AStreet_in_Le%C3%B3n%2C_Nicaragua_4.jpg) |
+| León Cathedral: Rubén Darío's tomb | Unknown photographer | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AL%C3%A9on_Cathedral_in_1907_%28Nicaragua%29.jpg) |
+| Solentiname Islands | Óscar Badillo Pérez | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAltar_de_la_iglesia_de_Santa_Mar%C3%ADa_de_Solentiname.jpg) |
