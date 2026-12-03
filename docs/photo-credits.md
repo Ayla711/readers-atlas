@@ -2092,3 +2092,6 @@
 | Santo Domingo | Martin Falbisoner | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASanto_Domingo_-_Calle_El_Conde.JPG) |
 | Baní | Ronny Medina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ADunas_de_Ban%C3%AD_6.jpg) |
 | Salcedo and Ojo de Agua: the Mirabal sisters' home | The Singularity | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMirabal_mausoleum.jpg) |
+| Beira Lake, Colombo | David Stanley from Nanaimo, Canada | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASouth_Beira_Lake_%2844405479521%29.jpg) |
+| Bandarawela | Gayancliyanage | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABandarawela_Peace_Pagoda.jpg) |
+| Koggala | Astronomyinertia | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKoggala.JPG) |

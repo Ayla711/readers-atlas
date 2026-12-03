@@ -12658,6 +12658,173 @@
         "DO-01"
       ],
       "wash": {}
+    },
+    {
+      "code": "lk",
+      "iso": "LKA",
+      "name": "Sri Lanka",
+      "name_zh": "斯里兰卡",
+      "short": "Sri Lanka",
+      "short_zh": "斯里兰卡",
+      "region_term": {
+        "en": "district",
+        "zh": "区"
+      },
+      "bounds": [
+        79.26,
+        5.52,
+        82.29,
+        10.23
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "LK-53": "LK-53",
+              "LK-45": "LK-45",
+              "LK-41": "LK-41",
+              "LK-42": "LK-42",
+              "LK-43": "LK-43",
+              "LK-62": "LK-62",
+              "LK-12": "LK-12",
+              "LK-11": "LK-11",
+              "LK-13": "LK-13",
+              "LK-31": "LK-31",
+              "LK-32": "LK-32",
+              "LK-33": "LK-33",
+              "LK-52": "LK-52",
+              "LK-51": "LK-51",
+              "LK-91": "LK-91",
+              "LK-82": "LK-82",
+              "LK-92": "LK-92",
+              "LK-81": "LK-81",
+              "LK-22": "LK-22",
+              "LK-72": "LK-72",
+              "LK-61": "LK-61",
+              "LK-71": "LK-71",
+              "LK-23": "LK-23",
+              "LK-44": "LK-44",
+              "LK-21": "LK-21"
+            }
+          }
+        ],
+        "names": {
+          "LK-11": [
+            "Colombo",
+            "科伦坡区"
+          ],
+          "LK-12": [
+            "Gampaha",
+            "加姆珀哈区"
+          ],
+          "LK-13": [
+            "Kalutara",
+            "卡卢特勒区"
+          ],
+          "LK-21": [
+            "Kandy",
+            "康提区"
+          ],
+          "LK-22": [
+            "Matale",
+            "马特莱区"
+          ],
+          "LK-23": [
+            "Nuwara Eliya",
+            "努沃勒埃利耶区"
+          ],
+          "LK-31": [
+            "Galle",
+            "加勒区"
+          ],
+          "LK-32": [
+            "Matara",
+            "马特勒区"
+          ],
+          "LK-33": [
+            "Hambantota",
+            "汉班托塔区"
+          ],
+          "LK-41": [
+            "Jaffna",
+            "贾夫纳区"
+          ],
+          "LK-42": [
+            "Kilinochchi",
+            "基利诺奇区"
+          ],
+          "LK-43": [
+            "Mannar",
+            "马纳尔区"
+          ],
+          "LK-44": [
+            "Vavuniya",
+            "瓦武尼亚区"
+          ],
+          "LK-45": [
+            "Mullaitivu",
+            "穆莱蒂武区"
+          ],
+          "LK-51": [
+            "Batticaloa",
+            "拜蒂克洛区"
+          ],
+          "LK-52": [
+            "Ampara",
+            "安帕赖区"
+          ],
+          "LK-53": [
+            "Trincomalee",
+            "亭可马里区"
+          ],
+          "LK-61": [
+            "Kurunegala",
+            "库鲁内格勒区"
+          ],
+          "LK-62": [
+            "Puttalam",
+            "普塔勒姆区"
+          ],
+          "LK-71": [
+            "Anuradhapura",
+            "阿努拉德普勒区"
+          ],
+          "LK-72": [
+            "Polonnaruwa",
+            "波隆纳鲁沃区"
+          ],
+          "LK-81": [
+            "Badulla",
+            "巴杜勒区"
+          ],
+          "LK-82": [
+            "Monaragala",
+            "莫讷勒格勒区"
+          ],
+          "LK-91": [
+            "Ratnapura",
+            "拉特纳普勒区"
+          ],
+          "LK-92": [
+            "Kegalle",
+            "凯格勒区"
+          ]
+        }
+      },
+      "data": [
+        "data/lk/geo.js",
+        "data/lk/books.js",
+        "data/lk/places.js",
+        "data/lk/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "LK-11"
+      ],
+      "wash": {}
     }
   ]
 }

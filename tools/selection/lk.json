@@ -1,0 +1,174 @@
+{
+ "cc": "lk",
+ "name": "斯里兰卡",
+ "date": "2026-12-03",
+ "rule": "v2",
+ "sources": {
+  "C": "布克奖（入围不算）；吉勒奖；英联邦图书奖总奖",
+  "D": "thegreatestbooks.org“以斯里兰卡为背景”条目（12-03）",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-03）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。斯里兰卡第一次评（12-01 用户定：先做文学大国，每国 5–10 本；12-03 用户补充：实在没有够格的，少几本也可以）。没有找到全国性的评选或评论界的书单（网上只有个人推荐清单）。按规则够格的 2 本：《马里·阿尔梅达的七个月亮》（2022 年布克奖＋Goodreads）、《阿尼尔的鬼魂》（2000 年吉勒奖＋Goodreads；加拿大复核时标“不算加拿大”，归到这里）。按 12-02 用户定的办法破例收一部公认的经典：马丁·维克拉马辛哈《乡村巨变》，共 3 本",
+ "rows": [
+  {
+   "title": "The Seven Moons of Maali Almeida",
+   "author": "Shehan Karunatilaka",
+   "kind": "本国（英语）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "2022 年布克奖 · D 9303 · Goodreads 66,242；科伦坡贝拉湖"
+  },
+  {
+   "title": "Anil's Ghost",
+   "author": "Michael Ondaatje",
+   "kind": "本国作家（加拿大籍，英语）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "2000 年吉勒奖、总督奖 · D 5738 · Goodreads 19,414；班达拉韦拉"
+  },
+  {
+   "title": "Gamperaliya",
+   "author": "Martin Wickramasinghe",
+   "kind": "本国（僧伽罗文）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "note": "Goodreads 1,093；科格勒"
+  },
+  {
+   "title": "Running in the Family",
+   "author": "Michael Ondaatje",
+   "kind": "本国作家（回忆录）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 10,294；只有一项"
+  },
+  {
+   "title": "Wave",
+   "author": "Sonali Deraniyagala",
+   "kind": "本国（回忆录）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 5623 · Goodreads 23,810；只有一项"
+  },
+  {
+   "title": "Chinaman",
+   "author": "Shehan Karunatilaka",
+   "kind": "本国（英语）",
+   "points": {
+    "C": 2
+   },
+   "score": 2,
+   "cats": [
+    "C"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "2012 年英联邦图书奖 · D 14984 · Goodreads 2,835；只有一项"
+  },
+  {
+   "title": "Funny Boy",
+   "author": "Shyam Selvadurai",
+   "kind": "本国（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 7835 · Goodreads 9,457"
+  },
+  {
+   "title": "A Passage North",
+   "author": "Anuk Arudpragasam",
+   "kind": "本国（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "2021 年布克奖短名单（入围，不算 C）· Goodreads 9,352"
+  },
+  {
+   "title": "Reef",
+   "author": "Romesh Gunesekera",
+   "kind": "本国（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "1994 年布克奖短名单（入围，不算 C）· Goodreads 2,283"
+  },
+  {
+   "title": "The Village in the Jungle",
+   "author": "Leonard Woolf",
+   "kind": "外国（英国作家）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 585"
+  },
+  {
+   "title": "The Great Railway Bazaar",
+   "author": "Paul Theroux",
+   "kind": "外国（游记）",
+   "points": {
+    "D": 1
+   },
+   "score": 1,
+   "cats": [
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算：横穿亚洲的游记，斯里兰卡只是其中一站（12-03）",
+   "first_draft": "不算：横穿亚洲的游记，斯里兰卡只是其中一站（12-03）",
+   "note": "D 1400"
+  }
+ ]
+}
