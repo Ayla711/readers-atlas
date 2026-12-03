@@ -11259,6 +11259,103 @@
         "GE-TB"
       ],
       "wash": {}
+    },
+    {
+      "code": "am",
+      "iso": "ARM",
+      "name": "Armenia",
+      "name_zh": "亚美尼亚",
+      "short": "Armenia",
+      "short_zh": "亚美尼亚",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        43.04,
+        38.46,
+        47.0,
+        41.69
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "AM-TV": "AM-TV",
+              "AM-LO": "AM-LO",
+              "AM-SH": "AM-SH",
+              "AM-GR": "AM-GR",
+              "AM-VD": "AM-VD",
+              "AM-SU": "AM-SU",
+              "AM-AR": "AM-AR",
+              "AM-AG": "AM-AG",
+              "AM-AV": "AM-AV",
+              "AM-KT": "AM-KT",
+              "AM-ER": "AM-ER"
+            }
+          }
+        ],
+        "names": {
+          "AM-TV": [
+            "Tavush",
+            "塔武什省"
+          ],
+          "AM-LO": [
+            "Lori",
+            "洛里省"
+          ],
+          "AM-SH": [
+            "Shirak",
+            "希拉克省"
+          ],
+          "AM-GR": [
+            "Gegharkunik",
+            "格加尔库尼克省"
+          ],
+          "AM-VD": [
+            "Vayots Dzor",
+            "瓦约茨佐尔省"
+          ],
+          "AM-SU": [
+            "Syunik",
+            "休尼克省"
+          ],
+          "AM-AR": [
+            "Ararat",
+            "阿拉拉特省"
+          ],
+          "AM-AG": [
+            "Aragatsotn",
+            "阿拉加措特恩省"
+          ],
+          "AM-AV": [
+            "Armavir",
+            "阿尔马维尔省"
+          ],
+          "AM-KT": [
+            "Kotayk",
+            "科泰克省"
+          ],
+          "AM-ER": [
+            "Yerevan",
+            "埃里温"
+          ]
+        }
+      },
+      "data": [
+        "data/am/geo.js",
+        "data/am/books.js",
+        "data/am/places.js",
+        "data/am/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "AM-ER"
+      ],
+      "wash": {}
     }
   ]
 }

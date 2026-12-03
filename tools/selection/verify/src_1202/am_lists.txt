@@ -1,0 +1,10 @@
+Armenia, selection sources (read 2026-12-02; see tools/selection/am.md)
+
+A   No national poll or critics' list of the best Armenian books was found (12-02).
+D   thegreatestbooks.org, Armenia page (12-02): Retreat Without Song 3279 · Three Apples Fell from the Sky 6559 ·
+      Beelzebub's Tales to His Grandson 16764 · The Gray House 17336 (none in the first 2000).
+C   Yasnaya Polyana Prize 2016: Narine Abgaryan, Three Apples Fell from the Sky.
+E   Goodreads ratings (autocomplete, largest entry with a matching author, 12-02):
+      Three Apples Fell from the Sky 22,418 · The Gray House 10,242 · The Forty Days of Musa Dagh 2,199 · An Armenian Sketchbook 1,369 · Journey to Armenia 549 · Abu Lala Mahari 215 ·
+      Wounds of Armenia 71 · Samvel 10 · Anush, Land of Nairi, David of Sassoun: no matching entry.
+Decision (12-02): for countries with no national list the reader chose to take recognised classics as exceptions.

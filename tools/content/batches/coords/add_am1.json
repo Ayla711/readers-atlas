@@ -1,0 +1,7 @@
+{
+ "am-kanaker": {"lat": 40.21801, "lon": 44.53459, "st": "Khachatur Abovian house-museum, Kanaker (Wikidata Q16364608, coordinate location)", "su": "https://www.wikidata.org/wiki/Q16364608"},
+ "am-dsegh": {"lat": 40.96333333, "lon": 44.65166667, "st": "Dsegh (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Dsegh"},
+ "am-charents": {"lat": 40.182775, "lon": 44.50933, "st": "Yeghishe Charents House-Museum (Wikidata Q16380023, coordinate location)", "su": "https://www.wikidata.org/wiki/Q16380023"},
+ "am-gyumri": {"lat": 40.78944444, "lon": 43.8475, "st": "Gyumri (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Gyumri"},
+ "am-berd": {"lat": 40.88083333, "lon": 45.39166667, "st": "Berd, Armenia (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Berd,_Armenia"}
+}

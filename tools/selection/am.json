@@ -1,0 +1,133 @@
+{
+ "cc": "am",
+ "name": "亚美尼亚",
+ "date": "2026-12-02",
+ "rule": "v2",
+ "sources": {
+  "B": "没有逐本对照课程",
+  "C": "亚斯纳亚·波利亚纳文学奖（俄罗斯，用俄语写作的亚美尼亚作家）",
+  "D": "thegreatestbooks.org 亚美尼亚条目（12-02）：Retreat Without Song 3279、Three Apples Fell from the Sky 6559、Beelzebub's Tales 16764、The Gray House 17336，都不在前 2000 名",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-02）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。亚美尼亚第一次评（12-01 用户定：先做文学大国，每国 5–10 本）。没有找到全国性的评选或评论界的书单，按 12-02 用户定的办法破例收公认的经典：阿博维扬《亚美尼亚的创伤》（第一部亚美尼亚长篇）、图马尼扬《阿努什》、恰连茨《奈里之国》、伊萨哈基扬《阿布·拉拉·马哈里》；另外阿布加良用俄语写的《天上掉下三个苹果》按规则本身够格（亚斯纳亚·波利亚纳奖＋Goodreads），共 5 本。民族史诗《萨逊的大卫》和韦尔弗《穆萨达的四十天》的地点都在今天的土耳其，这一轮不放",
+ "rows": [
+  {
+   "title": "Wounds of Armenia",
+   "author": "Khachatur Abovian",
+   "kind": "本国（亚美尼亚文）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "note": "Goodreads 71；卡纳克尔"
+  },
+  {
+   "title": "Anush",
+   "author": "Hovhannes Tumanyan",
+   "kind": "本国（亚美尼亚文，诗）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "note": "Goodreads 查不到；挂作者故乡德谢格"
+  },
+  {
+   "title": "Land of Nairi",
+   "author": "Yeghishe Charents",
+   "kind": "本国（亚美尼亚文）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "note": "Goodreads 查不到；故事在卡尔斯（今属土耳其），挂恰连茨故居"
+  },
+  {
+   "title": "Abu Lala Mahari",
+   "author": "Avetik Isahakyan",
+   "kind": "本国（亚美尼亚文，诗）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "note": "Goodreads 215；挂作者故乡久姆里"
+  },
+  {
+   "title": "Three Apples Fell from the Sky",
+   "author": "Narine Abgaryan",
+   "kind": "本国作家（俄文）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "2016 年亚斯纳亚·波利亚纳奖；Goodreads 22,418；D 6559；挂作者故乡别尔德"
+  },
+  {
+   "title": "The Gray House",
+   "author": "Mariam Petrosyan",
+   "kind": "本国作家（俄文）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 10,242；D 17336；只有一项证据"
+  },
+  {
+   "title": "The Forty Days of Musa Dagh",
+   "author": "Franz Werfel",
+   "kind": "外国（德文写亚美尼亚人）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "这一轮不算：穆萨达在今天的土耳其哈塔伊省（12-02）",
+   "first_draft": "这一轮不算：穆萨达在今天的土耳其哈塔伊省（12-02）",
+   "note": "Goodreads 2,199"
+  },
+  {
+   "title": "An Armenian Sketchbook",
+   "author": "Vasily Grossman",
+   "kind": "外国（俄文写亚美尼亚）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 1,369"
+  },
+  {
+   "title": "Journey to Armenia",
+   "author": "Osip Mandelstam",
+   "kind": "外国（俄文写亚美尼亚）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 549"
+  }
+ ]
+}
