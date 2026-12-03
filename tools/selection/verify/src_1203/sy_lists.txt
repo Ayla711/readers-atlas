@@ -1,0 +1,31 @@
+Syria, selection sources (read 2026-12-03; see tools/selection/sy.md)
+
+No Syrian national list was found; as in the Egyptian, Lebanese and Iraqi tables, the pan-Arab lists count as A lists.
+
+A1  Arab Writers Union, 105 best Arabic novels of the 20th century (2001), as listed at https://arablit.org/top-105 .
+    Entries by Syrian authors: 7 The Desolate Time (Haidar Haidar) · 10 Beirut Nightmares (Ghada Samman; Beirut) ·
+    14 The Sail and the Storm (Hanna Mina) · 20 The Cycles of the East (Nabil Suleiman) · 21 The Epidemic (Hani al-Raheb) ·
+    27 Legislation of al-Murr (Abdul-Karim Nassif) · 28 House of Pleasure (Walid Ikhlassi) · 51 The Crane (Halim Barakat) ·
+    54 Crazy Paradise (Ahmed Youssef) · 65 Hearts on a Wire (Abdel-Salam Ajili) · 78 The Whirlpool / The Vortex (Qamar Kilani) ·
+    87 Ras Beirut (Yasin Rifa'ieh; Beirut)
+
+A2  Banipal, 100 best Arabic novels (2018), as reported at https://arablit.org/2018/11/19/on-banipals-100-best-arabic-novels
+    Syrian entries named in the article: The Sages of Darkness (Salim Barakat) · 71 Beirut Nightmares (Ghada Samman)
+
+A3  The National, the most important Arabic novels of the 20th and of the 21st century (by country, not ranked).
+    Syrian entries as listed in The National, 17 April 2026, "Syria Independence Day: nine novels that chart a nation's
+    modern history" (https://www.thenationalnews.com/arts-culture/books/2026/04/17/syria-independence-day-nine-novels-that-chart-a-nations-modern-history/):
+    The Cane (Sidqi Ismail, 1964) · The Epidemic (Hani al-Rahib, 1981) · The Vortex (Qamar Kilani, 1981) ·
+    A Banquet for Seaweed (Haidar Haidar, 1983; Algeria) · The End of a Brave Man (Hanna Mina, 1989) ·
+    No Knives in the Kitchens of This City (Khaled Khalifa, 2013) · Remorse Test (Khalil Sweileh, 2017) ·
+    The Russian Quarter (Khalil Alrez, 2019) · Suleima's Ring (Rima Bali, 2022)
+
+C   No Knives in the Kitchens of This City: Naguib Mahfouz Medal for Literature 2013 (IPAF shortlist 2014, not counted).
+    Remorse Test: Sheikh Zayed Book Award for Literature 2018.
+D   thegreatestbooks.org, books set in Syria (https://thegreatestbooks.org/the-greatest/syria/books): no Syrian novel in
+    the top 2000; The Dark Side of Love (Rafik Schami) 9218.
+E   Goodreads ratings count (book/auto_complete): The Beekeeper of Aleppo 191,399 · Sea Prayer 62,251 ·
+    The Map of Salt and Stars 21,556 · The Shell 16,237 · Death Is Hard Work 5,091 · No Knives in the Kitchens of This City 3,671 ·
+    In Praise of Hatred 1,858 · Beirut Nightmares 1,821 · The Dark Side of Love 1,650 (German) · The End of a Brave Man 1,357 ·
+    A Banquet for Seaweed 1,107 · The Sail and the Storm 480 · The Desolate Time 282 · The Epidemic 67 · The Crane 55 ·
+    The Vortex 44

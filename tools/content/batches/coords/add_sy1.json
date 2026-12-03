@@ -1,0 +1,8 @@
+{
+ "sy-aleppo-citadel": {"lat": 36.199166666667, "lon": 37.1625, "st": "Citadel of Aleppo (Wikidata Q206231, coordinate location)", "su": "https://www.wikidata.org/wiki/Q206231"},
+ "sy-qasioun": {"lat": 33.54583, "lon": 36.28639, "st": "Mount Qasioun (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Mount_Qasioun"},
+ "sy-damascus": {"lat": 33.51305556, "lon": 36.30944444, "st": "Damascus (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Damascus"},
+ "sy-latakia": {"lat": 35.52, "lon": 35.77805556, "st": "Latakia (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Latakia"},
+ "sy-quneitra": {"lat": 33.12555556, "lon": 35.82388889, "st": "Quneitra (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Quneitra"},
+ "sy-mashqita": {"lat": 35.66305556, "lon": 35.91027778, "st": "Mashqita (Wikidata Q4120573, coordinate location)", "su": "https://www.wikidata.org/wiki/Q4120573"}
+}

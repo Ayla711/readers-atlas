@@ -13393,6 +13393,120 @@
         "IQ-BG"
       ],
       "wash": {}
+    },
+    {
+      "code": "sy",
+      "iso": "SYR",
+      "name": "Syria",
+      "admin1": "tools/sy_admin1.py output (China view; see that script)",
+      "name_zh": "叙利亚",
+      "short": "Syria",
+      "short_zh": "叙利亚",
+      "region_term": {
+        "en": "governorate",
+        "zh": "省"
+      },
+      "bounds": [
+        35.19,
+        31.91,
+        42.78,
+        37.72
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "SY-X01~": "SY-QU",
+              "SY-HI": "SY-HI",
+              "SY-TA": "SY-TA",
+              "SY-RD": "SY-RD",
+              "SY-HA": "SY-HA",
+              "SY-RA": "SY-RA",
+              "SY-HL": "SY-HL",
+              "SY-ID": "SY-ID",
+              "SY-LA": "SY-LA",
+              "SY-SU": "SY-SU",
+              "SY-DR": "SY-DR",
+              "SY-DY": "SY-DY",
+              "SY-QU": "SY-QU",
+              "SY-HM": "SY-HM",
+              "SY-DI": "SY-DI"
+            }
+          }
+        ],
+        "names": {
+          "SY-HI": [
+            "Homs",
+            "霍姆斯省"
+          ],
+          "SY-TA": [
+            "Tartus",
+            "塔尔图斯省"
+          ],
+          "SY-RD": [
+            "Rif Dimashq",
+            "大马士革农村省"
+          ],
+          "SY-HA": [
+            "Al-Hasakah",
+            "哈塞克省"
+          ],
+          "SY-RA": [
+            "Raqqa",
+            "拉卡省"
+          ],
+          "SY-HL": [
+            "Aleppo",
+            "阿勒颇省"
+          ],
+          "SY-ID": [
+            "Idlib",
+            "伊德利卜省"
+          ],
+          "SY-LA": [
+            "Latakia",
+            "拉塔基亚省"
+          ],
+          "SY-SU": [
+            "As-Suwayda",
+            "苏韦达省"
+          ],
+          "SY-DR": [
+            "Daraa",
+            "德拉省"
+          ],
+          "SY-DY": [
+            "Deir ez-Zor",
+            "代尔祖尔省"
+          ],
+          "SY-QU": [
+            "Quneitra",
+            "库奈特拉省"
+          ],
+          "SY-HM": [
+            "Hama",
+            "哈马省"
+          ],
+          "SY-DI": [
+            "Damascus",
+            "大马士革省"
+          ]
+        }
+      },
+      "data": [
+        "data/sy/geo.js",
+        "data/sy/books.js",
+        "data/sy/places.js",
+        "data/sy/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "SY-DI"
+      ],
+      "wash": {}
     }
   ]
 }

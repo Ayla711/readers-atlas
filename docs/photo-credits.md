@@ -2108,3 +2108,9 @@
 | Bab al-Sheikh, Baghdad | Unknown author | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AMausoleum_of_Abdul-Qadir_Gilani%2C_Baghdad%2C_1960s.jpg) |
 | Fallujah | LCpl Joel A. Chaverri, USMC | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AFallujah.JPEG) |
 | Tal Afar | Kparker84 at English Wikipedia | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ATal_Afar_Castle.jpg) |
+| Citadel of Aleppo | Memorino | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACitadel_of_Aleppo.jpg) |
+| Mount Qasioun, Damascus | JYB Devot | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ADamascus_Jabal_Qasioun_3121-3123mod.jpg) |
+| Damascus | Freedom's Falcon | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AOld_Damascus_20.jpg) |
+| Latakia | فادي شاهين | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ALatakia_harbour.jpg) |
+| Quneitra | upyernoz from Haverford, USA | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AQuneitra_Church_%2848689462%29.jpg) |
+| Mashqita, Latakia: Hani al-Rahib's village | Abd Alsattar Ardati | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APanoramic_View_of_Mashqita_Lake_in_Latakia_Governorate%2C_Syria.jpg) |
