@@ -1,0 +1,117 @@
+{
+ "cc": "gh",
+ "name": "加纳",
+ "date": "2026-12-03",
+ "rule": "v2",
+ "sources": {
+  "B": "没有逐本对照课程",
+  "C": "美国国家书评人协会约翰·伦纳德奖；笔会/海明威奖；英联邦作家奖",
+  "D": "thegreatestbooks.org“以加纳为背景”条目（12-03）",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-03）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。加纳第一次评（12-01 用户定：先做文学大国，每国 5–10 本；12-03 用户补充：实在没有够格的，少几本也可以）。没有找到全国性的评选或评论界的书单。按规则够格的只有《回家》（约翰·伦纳德奖、笔会/海明威奖＋Goodreads 43 万）。按 12-02 用户定的办法破例收两部公认的经典：《美好的人还没有出生》（D 1502）和《变化：一个爱情故事》（1992 年英联邦作家奖非洲最佳图书），共 3 本",
+ "rows": [
+  {
+   "title": "Homegoing",
+   "author": "Yaa Gyasi",
+   "kind": "本国（英语）",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "约翰·伦纳德奖 2016 · 笔会/海明威奖 2017 · D 2502 · Goodreads 435,566；海岸角城堡"
+  },
+  {
+   "title": "The Beautyful Ones Are Not Yet Born",
+   "author": "Ayi Kwei Armah",
+   "kind": "本国（英语）",
+   "points": {
+    "D": 1
+   },
+   "score": 1,
+   "cats": [
+    "I"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）",
+   "note": "D 1502 · Goodreads 3,560；塞孔第-塔科拉迪"
+  },
+  {
+   "title": "Changes: A Love Story",
+   "author": "Ama Ata Aidoo",
+   "kind": "本国（英语）",
+   "points": {
+    "C": 2
+   },
+   "score": 2,
+   "cats": [
+    "C"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）",
+   "note": "1992 年英联邦作家奖非洲最佳图书 · D 12513 · Goodreads 2,204；阿克拉"
+  },
+  {
+   "title": "Ghana Must Go",
+   "author": "Taiye Selasi",
+   "kind": "加纳裔作家（英语）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 15581 · Goodreads 12,619；只有一项证据"
+  },
+  {
+   "title": "Our Sister Killjoy",
+   "author": "Ama Ata Aidoo",
+   "kind": "本国（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 5403"
+  },
+  {
+   "title": "Anowa",
+   "author": "Ama Ata Aidoo",
+   "kind": "本国（英语，戏剧）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 5265"
+  },
+  {
+   "title": "The Hundred Wells of Salaga",
+   "author": "Ayesha Harruna Attah",
+   "kind": "本国（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 1,324"
+  }
+ ]
+}

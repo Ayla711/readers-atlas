@@ -2068,3 +2068,6 @@
 | Matam: Cheikh Hamidou Kane's birthplace | François-Edmond Fortier | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AS%C3%A9n%C3%A9gal-Bords_du_fleuve_aux_environs_de_Matam_%28AOF%29.jpg) |
 | Joal | Wuzyprod | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAire_Marine_Prot%C3%A9g%C3%A9e_de_Joal-Fadiouth_21.jpg) |
 | Niodior | Ji-Elle | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3ANiodior1.jpg) |
+| Cape Coast Castle | Rjruiziii | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACape_Coast_Castle%2C_Cape_Coast%2C_Ghana.JPG) |
+| Sekondi-Takoradi | Kwameghana | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AResidential_houses_in_Secondi_Takoradi_%CC%A0_2.jpg) |
+| Accra | Elegant Machines | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAccra_Skyline_3.jpg) |

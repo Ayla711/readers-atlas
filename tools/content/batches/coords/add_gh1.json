@@ -1,0 +1,5 @@
+{
+ "gh-cape-coast-castle": {"lat": 5.10361111, "lon": -1.24111111, "st": "Cape Coast Castle (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Cape_Coast_Castle"},
+ "gh-sekondi-takoradi": {"lat": 4.91666667, "lon": -1.76666667, "st": "Sekondi-Takoradi (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Sekondi-Takoradi"},
+ "gh-accra": {"lat": 5.55, "lon": -0.2, "st": "Accra (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Accra"}
+}

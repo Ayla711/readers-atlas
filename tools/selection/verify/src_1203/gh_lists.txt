@@ -1,0 +1,11 @@
+Ghana, selection sources (read 2026-12-03; see tools/selection/gh.md)
+
+A   No national poll or critics' list of the best Ghanaian books was found (12-03).
+C   National Book Critics Circle John Leonard Prize 2016 and PEN/Hemingway Award 2017: Homegoing.
+    Commonwealth Writers' Prize, best book (Africa) 1992: Changes: A Love Story.
+D   thegreatestbooks.org, books set in Ghana (12-03): The Beautyful Ones Are Not Yet Born 1502 · Homegoing 2502 ·
+    Anowa 5265 · Our Sister Killjoy 5403 · Changes 12513 · Ghana Must Go 15581.
+E   Goodreads ratings (autocomplete, 12-03): Homegoing 435,566 · Ghana Must Go 12,619 · The Beautyful Ones Are Not Yet
+    Born 3,560 · Changes: A Love Story 2,204 · The Hundred Wells of Salaga 1,324.
+Decisions: 12-02, for countries with no national list take recognised classics as exceptions; 12-03, fewer books are
+fine where few qualify.

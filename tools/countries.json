@@ -11702,6 +11702,98 @@
         "SN-DK"
       ],
       "wash": {}
+    },
+    {
+      "code": "gh",
+      "iso": "GHA",
+      "name": "Ghana",
+      "name_zh": "加纳",
+      "short": "Ghana",
+      "short_zh": "加纳",
+      "region_term": {
+        "en": "region",
+        "zh": "区"
+      },
+      "bounds": [
+        -3.66,
+        4.34,
+        1.59,
+        11.56
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "GH-UE": "GH-UE",
+              "GH-NP": "GH-NP",
+              "GH-TV": "GH-TV",
+              "GH-BA": "GH-BA",
+              "GH-WP": "GH-WP",
+              "GH-UW": "GH-UW",
+              "GH-CP": "GH-CP",
+              "GH-AA": "GH-AA",
+              "GH-AH": "GH-AH",
+              "GH-EP": "GH-EP"
+            }
+          }
+        ],
+        "names": {
+          "GH-UE": [
+            "Upper East",
+            "上东部区"
+          ],
+          "GH-NP": [
+            "Northern",
+            "北部区"
+          ],
+          "GH-TV": [
+            "Volta",
+            "沃尔特区"
+          ],
+          "GH-BA": [
+            "Brong Ahafo",
+            "布朗阿哈福区"
+          ],
+          "GH-WP": [
+            "Western",
+            "西部区"
+          ],
+          "GH-UW": [
+            "Upper West",
+            "上西部区"
+          ],
+          "GH-CP": [
+            "Central",
+            "中部区"
+          ],
+          "GH-AA": [
+            "Greater Accra",
+            "大阿克拉区"
+          ],
+          "GH-AH": [
+            "Ashanti",
+            "阿散蒂区"
+          ],
+          "GH-EP": [
+            "Eastern",
+            "东部区"
+          ]
+        }
+      },
+      "data": [
+        "data/gh/geo.js",
+        "data/gh/books.js",
+        "data/gh/places.js",
+        "data/gh/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "GH-AA"
+      ],
+      "wash": {}
     }
   ]
 }
