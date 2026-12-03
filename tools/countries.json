@@ -12212,6 +12212,160 @@
         "NI-CA"
       ],
       "wash": {}
+    },
+    {
+      "code": "gt",
+      "iso": "GTM",
+      "name": "Guatemala",
+      "name_zh": "危地马拉",
+      "short": "Guatemala",
+      "short_zh": "危地马拉",
+      "region_term": {
+        "en": "department",
+        "zh": "省"
+      },
+      "bounds": [
+        -92.65,
+        13.33,
+        -87.82,
+        18.22
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "GT-JU": "GT-JU",
+              "GT-CQ": "GT-CQ",
+              "GT-PE": "GT-PE",
+              "GT-SM": "GT-SM",
+              "GT-HU": "GT-HU",
+              "GT-QC": "GT-QC",
+              "GT-AV": "GT-AV",
+              "GT-IZ": "GT-IZ",
+              "GT-ZA": "GT-ZA",
+              "GT-RE": "GT-RE",
+              "GT-SU": "GT-SU",
+              "GT-ES": "GT-ES",
+              "GT-SR": "GT-SR",
+              "GT-CM": "GT-CM",
+              "GT-SA": "GT-SA",
+              "GT-GU": "GT-GU",
+              "GT-JA": "GT-JA",
+              "GT-PR": "GT-PR",
+              "GT-SO": "GT-SO",
+              "GT-QZ": "GT-QZ",
+              "GT-BV": "GT-BV",
+              "GT-TO": "GT-TO"
+            }
+          }
+        ],
+        "names": {
+          "GT-JU": [
+            "Jutiapa",
+            "胡蒂亚帕省"
+          ],
+          "GT-CQ": [
+            "Chiquimula",
+            "奇基穆拉省"
+          ],
+          "GT-PE": [
+            "Petén",
+            "佩滕省"
+          ],
+          "GT-SM": [
+            "San Marcos",
+            "圣马科斯省"
+          ],
+          "GT-HU": [
+            "Huehuetenango",
+            "韦韦特南戈省"
+          ],
+          "GT-QC": [
+            "Quiché",
+            "基切省"
+          ],
+          "GT-AV": [
+            "Alta Verapaz",
+            "上维拉帕斯省"
+          ],
+          "GT-IZ": [
+            "Izabal",
+            "伊萨瓦尔省"
+          ],
+          "GT-ZA": [
+            "Zacapa",
+            "萨卡帕省"
+          ],
+          "GT-RE": [
+            "Retalhuleu",
+            "雷塔卢莱乌省"
+          ],
+          "GT-SU": [
+            "Suchitepéquez",
+            "苏奇特佩克斯省"
+          ],
+          "GT-ES": [
+            "Escuintla",
+            "埃斯昆特拉省"
+          ],
+          "GT-SR": [
+            "Santa Rosa",
+            "圣罗萨省"
+          ],
+          "GT-CM": [
+            "Chimaltenango",
+            "奇马尔特南戈省"
+          ],
+          "GT-SA": [
+            "Sacatepéquez",
+            "萨卡特佩克斯省"
+          ],
+          "GT-GU": [
+            "Guatemala",
+            "危地马拉省"
+          ],
+          "GT-JA": [
+            "Jalapa",
+            "哈拉帕省"
+          ],
+          "GT-PR": [
+            "El Progreso",
+            "普罗格雷索省"
+          ],
+          "GT-SO": [
+            "Sololá",
+            "索洛拉省"
+          ],
+          "GT-QZ": [
+            "Quetzaltenango",
+            "克萨尔特南戈省"
+          ],
+          "GT-BV": [
+            "Baja Verapaz",
+            "下维拉帕斯省"
+          ],
+          "GT-TO": [
+            "Totonicapán",
+            "托托尼卡潘省"
+          ]
+        }
+      },
+      "data": [
+        "data/gt/geo.js",
+        "data/gt/books.js",
+        "data/gt/places.js",
+        "data/gt/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "GT-SA",
+        "GT-TO",
+        "GT-SO"
+      ],
+      "wash": {}
     }
   ]
 }

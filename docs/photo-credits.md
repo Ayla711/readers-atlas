@@ -2082,3 +2082,7 @@
 | León | eric molina | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AStreet_in_Le%C3%B3n%2C_Nicaragua_4.jpg) |
 | León Cathedral: Rubén Darío's tomb | Unknown photographer | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AL%C3%A9on_Cathedral_in_1907_%28Nicaragua%29.jpg) |
 | Solentiname Islands | Óscar Badillo Pérez | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAltar_de_la_iglesia_de_Santa_Mar%C3%ADa_de_Solentiname.jpg) |
+| Guatemala City (Mister President) | Toby Argüelles | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACatedral_Metropolitana_-_Guatemala_City_-_Air_View.jpg) |
+| San Miguel Acatán | Christian Van Der Henst S. | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASierra_de_los_Cuchumatanes01.jpg) |
+| Chichicastenango: where the Popol Vuh was written down | Bruno Rijsman | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AChichicastenango_Guatemala%2C_March_2020_-_Santo_Tomas.jpg) |
+| Ciudad Vieja (old Santiago de los Caballeros) | Simon Burchell | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACiudad_Vieja%2C_Sacatep%C3%A9quez_21.jpg) |

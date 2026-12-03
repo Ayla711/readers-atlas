@@ -1,0 +1,6 @@
+{
+ "gt-guatemala-city": {"lat": 14.6417, "lon": -90.5133, "st": "Guatemala City (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Guatemala_City"},
+ "gt-san-miguel-acatan": {"lat": 15.7, "lon": -91.61666667, "st": "San Miguel Acatán (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/San_Miguel_Acat%C3%A1n"},
+ "gt-chichicastenango": {"lat": 14.93333333, "lon": -91.11666667, "st": "Chichicastenango (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Chichicastenango"},
+ "gt-ciudad-vieja": {"lat": 14.52333333, "lon": -90.76666667, "st": "Ciudad Vieja (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Ciudad_Vieja"}
+}
