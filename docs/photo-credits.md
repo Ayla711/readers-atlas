@@ -2032,3 +2032,9 @@
 | Payatas, Quezon City | Patrick Roque | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APayatas_Dumpsite_%28Payatas%2C_Quezon_City%29%282010-08-23%29.jpg) |
 | Binalonan, Pangasinan | Ramon FVelasquez | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABinalonanPangasinanjf617.JPG) |
 | Rosales, Pangasinan | Judgefloro | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3A441San_Antonio%2C_Rosales%2C_Pangasinan_18.jpg) |
+| Karachi | Unknown photographer | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ABird%27s_eye_view_Suddar_Bazaar_-Karachi_in_1890-..jpg) |
+| Lyari, Karachi | Kskhh | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALyari_Expressway_SSS_Man_Interchange.jpg) |
+| Lahore | Romero Maia | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABadshahi_Mosque_front_picture.jpg) |
+| Bagh-e-Jinnah, Lahore | Amnagondal | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABagh-e-Jinnah_Lahore_Pakistan.jpg) |
+| Qissa Khwani Bazaar, Peshawar | franek2 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AQissa_Khwani_Bazaar%2C_Peshawar%2C_Pakistan_-_panoramio_-_franek2_%282%29.jpg) |
+| The Zamzama gun, Lahore | Shahzaib Damn Cruze | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AZamzama_Gun_4.jpg) |

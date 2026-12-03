@@ -1,0 +1,32 @@
+NP='这一轮不算：没有查到书里能确认的真实地点（12-02）'
+IN='不算巴基斯坦：作者按写作和文学传统算印度（分治前的勒克瑙或后来回到印度），见印度表'
+SPEC=dict(cc="pk",
+name="巴基斯坦",date="2026-12-02",
+sources={
+'A1':'《黎明报》「文学札记」专栏，劳夫·帕雷赫（Rauf Parekh）「100 部最好的乌尔都语书」（2015-03-16）：诗、散文、小说、辞书都有，按年代排，作者说明不分先后，整份按 3 分（https://www.dawn.com/news/1169798）',
+'A2':'《黎明报》「10 部最好的乌尔都语长篇……外加一部」（2014-02-11，巴基斯坦新闻基金会转载）：十部按出版年代排、不分名次，另有一部备选；十部都算进前 10（https://pakistanpressfoundation.org/the-10-best-urdu-novels-and-a-runner-up/）',
+'C':'阿达姆吉文学奖（《疲惫的一代》1963、《院子》1963、《恰基瓦拉的约会》1967）；女性小说奖（《家火》2018）。只记了 C 能多出一项证据的书',
+'D':'thegreatestbooks.org：巴基斯坦作家名单（/written-by/pakistani/authors，12-02，全部 13 本，前 2000 名里没有一本）；《基姆》按英国作家名单',
+'E':'Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-02）',
+},
+size_note='规则 v2：两项证据或进 A 名单前 10 就够格。巴基斯坦第一次评（12-01 用户定：先做文学大国，每国 5–10 本）。两份名单都出自《黎明报》，第二份十部长篇都算前 10，所以其中六部巴基斯坦作家的长篇都够格；《院子》查不到能确认的地点，这一轮不算。分治前勒克瑙的《乌姆拉奥·詹》《阿扎德传奇》和普列姆昌德、海德尔的书算印度。吉卜林的《基姆》在印度表里够格、按名额没收，开篇就在拉合尔的赞赞玛大炮上，这次放在巴基斯坦。共 6 本。地图：Natural Earth 的单元和中国视角的巴基斯坦轮廓完全重合，不用裁；联邦直辖部落地区按 2018 年的合并并入开伯尔-普赫图赫瓦省',
+rows=[
+('Khuda Ki Basti','Shaukat Siddiqui',"本国（乌尔都文）",{'A1': 3, 'A2': 4},'','帕雷赫 100 · 黎明报 10 · Goodreads 436；卡拉奇'),
+('Basti','Intizar Husain',"本国（乌尔都文）",{'A1': 3, 'A2': 4},'','帕雷赫 100 · 黎明报 10 · D 12029 · Goodreads 821；拉合尔'),
+('Aangan','Khadija Mastoor',"本国（乌尔都文）",{'A1': 3, 'A2': 4, 'C': 2},NP,'帕雷赫 100 · 黎明报 10 · 阿达姆吉奖 1963 · Goodreads 1,470'),
+('Udaas Naslain','Abdullah Hussain',"本国（乌尔都文）",{'A2': 4, 'C': 2},'','黎明报 10 · 阿达姆吉奖 1963 · Goodreads 1,150；白沙瓦说书人集市'),
+('Chakiwara mein Visaal','Muhammad Khalid Akhtar',"本国（乌尔都文）",{'A2': 4, 'C': 2},'','黎明报 10 · 阿达姆吉奖 1967 · Goodreads 1；卡拉奇利亚里'),
+('Raja Gidh','Bano Qudsia',"本国（乌尔都文）",{'A2': 4},'','黎明报 10 · Goodreads 3,537；拉合尔真纳花园'),
+('Aag ka Darya','Qurratulain Hyder',"乌尔都文（作者算印度）",{'A1': 3, 'A2': 4},IN,'帕雷赫 100 · 黎明报 10'),
+('Umrao Jaan Ada','Mirza Hadi Ruswa',"乌尔都文（分治前勒克瑙）",{'A1': 3, 'A2': 4},IN,'帕雷赫 100 · 黎明报 10'),
+('Fasana-i-Azad','Ratan Nath Sarshar',"乌尔都文（分治前勒克瑙）",{'A1': 3, 'A2': 4},IN,'帕雷赫 100 · 黎明报 10'),
+('Manto ke afsaane','Saadat Hasan Manto',"本国（乌尔都文，短篇）",{'A1': 3},'','帕雷赫 100 ·《托巴·特克·辛格》D 5038 · Goodreads 2,188'),
+('Kulliyat-i-Iqbal','Muhammad Iqbal',"本国（乌尔都文，诗）",{'A1': 3},'','帕雷赫 100 · Goodreads 892'),
+('Nuskha-ha-e-Wafa','Faiz Ahmed Faiz',"本国（乌尔都文，诗）",{'A1': 3},'','帕雷赫 100 · Goodreads 4'),
+('Exit West','Mohsin Hamid',"本国（英语）",{'E': 2},'','D 2192 · Goodreads 156,137'),
+('The Reluctant Fundamentalist','Mohsin Hamid',"本国（英语）",{'E': 1},'','D 6807 · Goodreads 87,098'),
+('Home Fire','Kamila Shamsie',"本国（英语）",{'C': 2, 'E': 1},'这一轮不算：故事主要在伦敦，没有巴基斯坦境内能确认的地点（12-02）','女性小说奖 2018 · Goodreads 75,069'),
+('A Case of Exploding Mangoes','Mohammed Hanif',"本国（英语）",{'E': 1},'','D 9443 · Goodreads 12,725'),
+('Ice-Candy-Man','Bapsi Sidhwa',"本国（英语）",{},'','D 5199 · Goodreads 6,207'),
+('Kim','Rudyard Kipling',"外国（英国作家写拉合尔）",{'D': 2, 'E': 1},'','D 257 · Goodreads 41,135；拉合尔赞赞玛大炮'),
+])

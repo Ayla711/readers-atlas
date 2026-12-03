@@ -11079,6 +11079,84 @@
         "PH-00"
       ],
       "wash": {}
+    },
+    {
+      "code": "pk",
+      "iso": "PAK",
+      "name": "Pakistan",
+      "name_zh": "巴基斯坦",
+      "short": "Pakistan",
+      "short_zh": "巴基斯坦",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        60.44,
+        23.29,
+        77.45,
+        37.45
+      ],
+      "step": 0.006,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "PK-GB": "PK-GB",
+              "PK-KP": "PK-KP",
+              "PK-TA": "PK-KP",
+              "PK-BA": "PK-BA",
+              "PK-PB": "PK-PB",
+              "PK-SD": "PK-SD",
+              "PK-JK": "PK-JK",
+              "PK-IS": "PK-IS"
+            }
+          }
+        ],
+        "names": {
+          "PK-GB": [
+            "Gilgit-Baltistan",
+            "吉尔吉特-巴尔蒂斯坦"
+          ],
+          "PK-KP": [
+            "Khyber Pakhtunkhwa",
+            "开伯尔-普赫图赫瓦省"
+          ],
+          "PK-BA": [
+            "Balochistan",
+            "俾路支省"
+          ],
+          "PK-PB": [
+            "Punjab",
+            "旁遮普省"
+          ],
+          "PK-SD": [
+            "Sindh",
+            "信德省"
+          ],
+          "PK-JK": [
+            "Azad Jammu and Kashmir",
+            "阿扎德查谟-克什米尔"
+          ],
+          "PK-IS": [
+            "Islamabad Capital Territory",
+            "伊斯兰堡首都区"
+          ]
+        }
+      },
+      "data": [
+        "data/pk/geo.js",
+        "data/pk/books.js",
+        "data/pk/places.js",
+        "data/pk/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "PK-IS"
+      ],
+      "wash": {}
     }
   ]
 }
