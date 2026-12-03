@@ -12366,6 +12366,96 @@
         "GT-SO"
       ],
       "wash": {}
+    },
+    {
+      "code": "ht",
+      "iso": "HTI",
+      "name": "Haiti",
+      "name_zh": "海地",
+      "short": "Haiti",
+      "short_zh": "海地",
+      "region_term": {
+        "en": "department",
+        "zh": "省"
+      },
+      "bounds": [
+        -74.89,
+        17.63,
+        -71.24,
+        20.49
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "HT-NE": "HT-NE",
+              "HT-CE": "HT-CE",
+              "HT-OU": "HT-OU",
+              "HT-SE": "HT-SE",
+              "HT-SD": "HT-SD",
+              "HT-GA": "HT-GA",
+              "HT-NO": "HT-NO",
+              "HT-ND": "HT-ND",
+              "HT-AR": "HT-AR",
+              "HT-NI": "HT-NI"
+            }
+          }
+        ],
+        "names": {
+          "HT-NE": [
+            "Nord-Est",
+            "东北省"
+          ],
+          "HT-CE": [
+            "Centre",
+            "中央省"
+          ],
+          "HT-OU": [
+            "Ouest",
+            "西部省"
+          ],
+          "HT-SE": [
+            "Sud-Est",
+            "东南省"
+          ],
+          "HT-SD": [
+            "Sud",
+            "南部省"
+          ],
+          "HT-GA": [
+            "Grand'Anse",
+            "大湾省"
+          ],
+          "HT-NO": [
+            "Nord-Ouest",
+            "西北省"
+          ],
+          "HT-ND": [
+            "Nord",
+            "北部省"
+          ],
+          "HT-AR": [
+            "L'Artibonite",
+            "阿蒂博尼特省"
+          ],
+          "HT-NI": [
+            "Nippes",
+            "尼普斯省"
+          ]
+        }
+      },
+      "data": [
+        "data/ht/geo.js",
+        "data/ht/books.js",
+        "data/ht/places.js",
+        "data/ht/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }

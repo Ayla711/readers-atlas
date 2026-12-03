@@ -2086,3 +2086,6 @@
 | San Miguel Acatán | Christian Van Der Henst S. | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASierra_de_los_Cuchumatanes01.jpg) |
 | Chichicastenango: where the Popol Vuh was written down | Bruno Rijsman | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AChichicastenango_Guatemala%2C_March_2020_-_Santo_Tomas.jpg) |
 | Ciudad Vieja (old Santiago de los Caballeros) | Simon Burchell | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACiudad_Vieja%2C_Sacatep%C3%A9quez_21.jpg) |
+| Sans-Souci Palace, Milot | Van | [CC BY-SA 1.0](https://creativecommons.org/licenses/by-sa/1.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASans_Souci_Palace.jpg) |
+| Hotel Oloffson, Port-au-Prince (Hotel Trianon) | Ketounette | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHotel_Oloffson_mars_2007.JPG) |
+| Bel Air, Port-au-Prince | Yoni Rubin | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABel_Air%2C_Port-au-Prince%2C_Haiti_-_panoramio_%288%29.jpg) |
