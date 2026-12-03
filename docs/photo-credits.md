@@ -2061,3 +2061,4 @@
 | Barataria | Grueslayer | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATnT_PoS_Barataria.jpg) |
 | San Fernando | Kalamazadkhan | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AAlexander_Hill_San_Fernando.jpg) |
 | Charlotteville, Tobago (Black Conch) | wikifurn | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3ATobago_WI_Charlotteville.JPG) |
+| Notting Hill and Bayswater: 'the Gate' and 'the Water' | DiscoA340 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ANotting_Hill_Gate%2C_London_%28August_2023%29_02.jpg) |

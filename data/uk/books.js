@@ -238,5 +238,7 @@ window.RA_DATA.books = [
   { id: "under-the-volcano", title: "Under the Volcano", title_zh: "火山下", author: "Malcolm Lowry", author_zh: "马尔科姆·劳瑞", year: "1947", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Geoffrey Firmin", "Quauhnahuac", "the Consul"] },
   { id: "golden-notebook", title: "The Golden Notebook", title_zh: "金色笔记", author: "Doris Lessing", author_zh: "多丽丝·莱辛", year: "1962", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Anna Wulf", "Free Women"] },
   // —— 12-01: novels, plays and poems found missing against the Irish, Greek and Austrian lists on thegreatestbooks.org (tools/content/batches/add_gaps_1201b.py) ——
-  { id: "judith-hearne", title: "The Lonely Passion of Judith Hearne", title_zh: "朱迪斯·赫恩的寂寞激情", author: "Brian Moore", author_zh: "布赖恩·穆尔", author_orig: "Brian Moore", year: "1955", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Judith Hearne"] }
+  { id: "judith-hearne", title: "The Lonely Passion of Judith Hearne", title_zh: "朱迪斯·赫恩的寂寞激情", author: "Brian Moore", author_zh: "布赖恩·穆尔", author_orig: "Brian Moore", year: "1955", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Judith Hearne"] },
+  // —— 12-03: The Lonely Londoners, found missing while Trinidad and Tobago was chosen (tools/content/batches/add_gaps_1203_uk.py) ——
+  { id: "the-lonely-londoners", title: "The Lonely Londoners", title_zh: "孤独的伦敦人", author: "Sam Selvon", author_zh: "萨姆·塞尔文", year: "1956", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Moses Aloetta", "the Water", "the Gate"] }
 ];
