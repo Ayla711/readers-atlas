@@ -2038,3 +2038,8 @@
 | Bagh-e-Jinnah, Lahore | Amnagondal | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABagh-e-Jinnah_Lahore_Pakistan.jpg) |
 | Qissa Khwani Bazaar, Peshawar | franek2 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AQissa_Khwani_Bazaar%2C_Peshawar%2C_Pakistan_-_panoramio_-_franek2_%282%29.jpg) |
 | The Zamzama gun, Lahore | Shahzaib Damn Cruze | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AZamzama_Gun_4.jpg) |
+| Rustavi, Meskheti: Shota Rustaveli's home village | Yasuhiro Kojima | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ARustavi_Village.jpg) |
+| Svetitskhoveli Cathedral, Mtskheta | Moahim | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A2017_-_Svetitskhoveli_Cathedral_-_01.jpg) |
+| Chargali: Vazha-Pshavela's village | Fiqriasidamonize | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AVaja_fshavelas_saxli_ezodan.JPG) |
+| Tbilisi | GeoO | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AOld_Tbilisi_town_in_Tbilisi%2C_Georgia.jpg) |
+| Jvari Monastery, Mtskheta | Alexxx1979 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGeorgia_Jvari_monastery_IMG_9345_2070.jpg) |

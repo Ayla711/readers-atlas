@@ -11157,6 +11157,108 @@
         "PK-IS"
       ],
       "wash": {}
+    },
+    {
+      "code": "ge",
+      "iso": "GEO",
+      "name": "Georgia",
+      "name_zh": "格鲁吉亚",
+      "short": "Georgia",
+      "short_zh": "格鲁吉亚",
+      "region_term": {
+        "en": "region",
+        "zh": "州"
+      },
+      "bounds": [
+        39.59,
+        40.64,
+        47.09,
+        43.98
+      ],
+      "step": 0.003,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "GE-AB": "GE-AB",
+              "GE-SZ": "GE-SZ",
+              "GE-SK": "GE-SK",
+              "GE-RL": "GE-RL",
+              "GE-MM": "GE-MM",
+              "GE-KA": "GE-KA",
+              "GE-SJ": "GE-SJ",
+              "GE-AJ": "GE-AJ",
+              "GE-KK": "GE-KK",
+              "GE-GU": "GE-GU",
+              "GE-TB": "GE-TB",
+              "GE-IM": "GE-IM"
+            }
+          }
+        ],
+        "names": {
+          "GE-AB": [
+            "Abkhazia",
+            "阿布哈兹自治共和国"
+          ],
+          "GE-SZ": [
+            "Samegrelo-Zemo Svaneti",
+            "萨梅格列罗-上斯瓦涅季"
+          ],
+          "GE-SK": [
+            "Shida Kartli",
+            "什达-卡特利"
+          ],
+          "GE-RL": [
+            "Racha-Lechkhumi-Kvemo Svaneti",
+            "拉恰-列其呼米-下斯瓦涅季"
+          ],
+          "GE-MM": [
+            "Mtskheta-Mtianeti",
+            "姆茨赫塔-姆季阿涅季"
+          ],
+          "GE-KA": [
+            "Kakheti",
+            "卡赫季"
+          ],
+          "GE-SJ": [
+            "Samtskhe-Javakheti",
+            "萨姆茨赫-扎瓦赫季"
+          ],
+          "GE-AJ": [
+            "Adjara",
+            "阿扎尔自治共和国"
+          ],
+          "GE-KK": [
+            "Kvemo Kartli",
+            "克维莫-卡特利"
+          ],
+          "GE-GU": [
+            "Guria",
+            "古利亚"
+          ],
+          "GE-TB": [
+            "Tbilisi",
+            "第比利斯"
+          ],
+          "GE-IM": [
+            "Imereti",
+            "伊梅列季"
+          ]
+        }
+      },
+      "data": [
+        "data/ge/geo.js",
+        "data/ge/books.js",
+        "data/ge/places.js",
+        "data/ge/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "GE-TB"
+      ],
+      "wash": {}
     }
   ]
 }

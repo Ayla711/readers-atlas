@@ -1,0 +1,7 @@
+{
+ "ge-rustavi-aspindza": {"lat": 41.62361111111111, "lon": 43.13111111111111, "st": "Rustavi, village in Aspindza Municipality (Wikidata Q12868456, coordinate location)", "su": "https://www.wikidata.org/wiki/Q12868456"},
+ "ge-svetitskhoveli": {"lat": 41.8419, "lon": 44.7211, "st": "Svetitskhoveli Cathedral (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Svetitskhoveli_Cathedral"},
+ "ge-chargali": {"lat": 42.32333333333333, "lon": 44.926944444444445, "st": "Chargali, village in Georgia (Wikidata Q12870732, coordinate location)", "su": "https://www.wikidata.org/wiki/Q12870732"},
+ "ge-tbilisi": {"lat": 41.7225, "lon": 44.7925, "st": "Tbilisi (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Tbilisi"},
+ "ge-jvari": {"lat": 41.83861111, "lon": 44.73388889, "st": "Jvari Monastery (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Jvari_Monastery"}
+}

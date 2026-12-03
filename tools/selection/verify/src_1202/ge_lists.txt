@@ -1,0 +1,20 @@
+Georgia, selection sources (read 2026-12-02; see tools/selection/ge.md)
+
+A   No national poll or critics' list of the best Georgian books was found. Searched (12-02): Goodreads user lists
+    ("Best Georgian Books", 36 voters), a Georgia Today interview with one writer (Turashvili's top 5), Five Books
+    (one translator's picks). The Georgian National Book Center's catalogue "Modern Classics from Georgia" (2015,
+    https://book.gov.ge/uploads/tinymce/documents/GNBC_ModernClassics_2015.pdf) presents 13 authors to foreign
+    publishers (Amirejibi, Chiladze, Chkheidze, Chokheli, Inanishvili, Javakhishvili, Kiacheli, Kldiashvili, Leonidze,
+    Lortkipanidze, Rcheulishvili, Robakidze, Vazha-Pshavela); it is a catalogue, not a selection of best books.
+
+D   thegreatestbooks.org, Georgian authors (https://thegreatestbooks.org/the-greatest-books/written-by/georgian/authors, 12-02):
+      1 The Eighth Life 3503 · 2 Flight from the USSR 7092 · 3-5 at 17336 (The Literature Express, A Man Was Going
+      Down the Road, Dagny or a Love Feast)
+
+E   Goodreads ratings (autocomplete, largest entry with a matching author, 12-02):
+      The Eighth Life 38,235 · Ali and Nino 10,378 · The Knight in the Panther's Skin 3,484 · Data Tutashkhia 1,315 ·
+      Host and Guest 1,240 · Kvachi 442 · A Man Was Going Down the Road 385
+      The Right Hand of the Grand Master, Mtsyri (as a single book): no matching entry.
+
+Decision (12-02): for countries with no national list the reader chose to take recognised classics as exceptions,
+without asking country by country.
