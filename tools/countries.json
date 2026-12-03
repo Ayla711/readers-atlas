@@ -12456,6 +12456,208 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "do",
+      "iso": "DOM",
+      "name": "Dominican Republic",
+      "name_zh": "多米尼加共和国",
+      "short": "Dominican Rep.",
+      "short_zh": "多米尼加",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        -72.41,
+        17.15,
+        -67.93,
+        20.34
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "DO-15": "DO-15",
+              "DO-05": "DO-05",
+              "DO-07": "DO-07",
+              "DO-10": "DO-10",
+              "DO-16": "DO-16",
+              "DO-11": "DO-11",
+              "DO-08": "DO-08",
+              "DO-30": "DO-30",
+              "DO-20": "DO-20",
+              "DO-14": "DO-14",
+              "DO-09": "DO-09",
+              "DO-18": "DO-18",
+              "DO-04": "DO-04",
+              "DO-02": "DO-02",
+              "DO-17": "DO-17",
+              "DO-21": "DO-21",
+              "DO-32": "DO-32",
+              "DO-01": "DO-01",
+              "DO-23": "DO-23",
+              "DO-12": "DO-12",
+              "DO-27": "DO-27",
+              "DO-26": "DO-26",
+              "DO-13": "DO-13",
+              "DO-19": "DO-19",
+              "DO-06": "DO-06",
+              "DO-25": "DO-25",
+              "DO-03": "DO-03",
+              "DO-22": "DO-22",
+              "DO-28": "DO-28",
+              "DO-24": "DO-24",
+              "DO-31": "DO-31",
+              "DO-29": "DO-29"
+            }
+          }
+        ],
+        "names": {
+          "DO-15": [
+            "Monte Cristi",
+            "蒙特克里斯蒂省"
+          ],
+          "DO-05": [
+            "Dajabón",
+            "达哈邦省"
+          ],
+          "DO-07": [
+            "Elías Piña",
+            "埃利亚斯皮尼亚省"
+          ],
+          "DO-10": [
+            "Independencia",
+            "独立省"
+          ],
+          "DO-16": [
+            "Pedernales",
+            "佩德纳莱斯省"
+          ],
+          "DO-11": [
+            "La Altagracia",
+            "拉阿尔塔格拉西亚省"
+          ],
+          "DO-08": [
+            "El Seybo",
+            "埃尔塞沃省"
+          ],
+          "DO-30": [
+            "Hato Mayor",
+            "阿托马约尔省"
+          ],
+          "DO-20": [
+            "Samaná",
+            "萨马纳省"
+          ],
+          "DO-14": [
+            "María Trinidad Sánchez",
+            "玛丽亚·特立尼达·桑切斯省"
+          ],
+          "DO-09": [
+            "Espaillat",
+            "埃斯派利亚特省"
+          ],
+          "DO-18": [
+            "Puerto Plata",
+            "普拉塔港省"
+          ],
+          "DO-04": [
+            "Barahona",
+            "巴拉奥纳省"
+          ],
+          "DO-02": [
+            "Azua",
+            "阿苏阿省"
+          ],
+          "DO-17": [
+            "Peravia",
+            "佩拉维亚省"
+          ],
+          "DO-21": [
+            "San Cristóbal",
+            "圣克里斯托瓦尔省"
+          ],
+          "DO-32": [
+            "Santo Domingo",
+            "圣多明各省"
+          ],
+          "DO-01": [
+            "Distrito Nacional",
+            "国家区"
+          ],
+          "DO-23": [
+            "San Pedro de Macorís",
+            "圣佩德罗-德马科里斯省"
+          ],
+          "DO-12": [
+            "La Romana",
+            "拉罗马纳省"
+          ],
+          "DO-27": [
+            "Valverde",
+            "巴尔韦德省"
+          ],
+          "DO-26": [
+            "Santiago Rodríguez",
+            "圣地亚哥·罗德里格斯省"
+          ],
+          "DO-13": [
+            "La Vega",
+            "拉维加省"
+          ],
+          "DO-19": [
+            "Hermanas Mirabal",
+            "米拉瓦尔姐妹省"
+          ],
+          "DO-06": [
+            "Duarte",
+            "杜阿尔特省"
+          ],
+          "DO-25": [
+            "Santiago",
+            "圣地亚哥省"
+          ],
+          "DO-03": [
+            "Bahoruco",
+            "巴奥鲁科省"
+          ],
+          "DO-22": [
+            "San Juan",
+            "圣胡安省"
+          ],
+          "DO-28": [
+            "Monseñor Nouel",
+            "蒙塞尼奥尔·诺埃尔省"
+          ],
+          "DO-24": [
+            "Sánchez Ramírez",
+            "桑切斯·拉米雷斯省"
+          ],
+          "DO-31": [
+            "San José de Ocoa",
+            "圣何塞-德奥科亚省"
+          ],
+          "DO-29": [
+            "Monte Plata",
+            "普拉塔山省"
+          ]
+        }
+      },
+      "data": [
+        "data/do/geo.js",
+        "data/do/books.js",
+        "data/do/places.js",
+        "data/do/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "DO-01"
+      ],
+      "wash": {}
     }
   ]
 }

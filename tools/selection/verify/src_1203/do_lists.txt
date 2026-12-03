@@ -1,0 +1,31 @@
+Dominican Republic sources checked 2026-12-03
+
+A1 "Los 100 mejores libros del siglo XX" -- jury selection of 1999 chaired by José Israel Cuello, ten signatories; republished in Diario Libre
+2014 (diariolibre.com/opinion/lecturas/los-100-mejores-libros-del-siglo-xx-JBDL810081). Alphabetical by author, not ranked. Fiction on it
+includes: En el tiempo de las mariposas (Julia Alvarez, 1996 Spanish ed.); La sangre (Cestero); Guanuma (García Godoy); Over (Marrero Aristy);
+Cañas y bueyes (Moscoso Puello); El Masacre se pasa a pie (Prestol Castillo); El buen ladrón (Veloz Maggiolo); Solo cenizas hallarás (Vergés);
+Yelidá; El hombre de piedra; Las devastaciones; Entre dos silencios; Cuentos (Bosch); ...
+A2 Miguel Collado, "Las 20 mejores novelas dominicanas de la historia (Resultado de una encuesta literaria)", El Nuevo Diario, 27 March 2023:
+survey run in 2015 with CEDIBIL, sent to 100 Dominican and foreign writers and scholars, 95 replied; listed by year, not ranked:
+Enriquillo 1882; Baní o Engracia y Antoñita 1892; Guanuma 1914; La sangre 1914; La Mañosa 1936; Over 1939; La mujer de agua 1949; Cañas y bueyes
+1953; Guazábara 1958; El buen ladrón 1960; El testimonio 1961; Magdalena 1964; Escalera para Electra 1970; El Masacre se pasa a pie 1973;
+Cuando amaban las tierras comuneras 1978; Goeíza 1980; Solo cenizas hallarás 1980; Curriculum 1982; El reino de Mandinga 1987; Las siempre
+insólitas cartas del destino 1999.
+A3/A4 (shared, see sa_lists_1127.txt): El País 2016 1 La fiesta del chivo; Semana 2007 2 La fiesta del chivo.
+
+thegreatestbooks.org: books set in the Dominican Republic (12-03, order only): Oscar Wao; The Feast of the Goat; How the Garcia Girls Lost Their
+Accents; In the Time of the Butterflies; Before We Were Free; The Farming of Bones; Drown; This Is How You Lose Her.
+Ranks: In the Time of the Butterflies 1570 (thegreatestbooks.org/books/2470); How the Garcia Girls Lost Their Accents 1607 (/books/1382);
+Oscar Wao 385 and The Feast of the Goat 700 (earlier tables).
+
+Goodreads (auto_complete, 12-03): In the Time of the Butterflies 83,000; How the García Girls Lost Their Accents 34,311; Before We Were Free 9,979;
+Over 254; El Masacre se pasa a pie 180; Enriquillo (no matching author record).
+
+Facts used: The Feast of the Goat -- en.wikipedia (Urania returns to Santo Domingo, once Ciudad Trujillo, in 1996, left at 14; father Agustín;
+Trujillo's last day; conspirators). Oscar Wao -- en.wikipedia (plot; Beli orphaned, raised by an aunt; Dionisio married to Trujillo's sister;
+cane field; La Inca's Lothlórien in Baní). How the García Girls -- en.wikipedia (three parts in reverse order; compound; plot against Trujillo;
+Chucha's voodoo goodbye); Goodreads description (from Santo Domingo to the Bronx). In the Time of the Butterflies -- litcharts chapter 1
+(1994, Dedé lives in the same house, life insurance, portraits); encyclopedia.com (1943, father predicting futures); Mirabal sisters
+(en.wikipedia: farm at Ojo de Agua near Salcedo; Las Mariposas); Commons file Mirabal mausoleum (remains of the three sisters and Manolo,
+in Salcedo).
+Coordinates: Santo Domingo, Baní, Salcedo -- English Wikipedia (Casa Museo Hermanas Mirabal, Wikidata Q119794896, has no coordinates).
