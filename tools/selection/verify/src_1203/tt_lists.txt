@@ -1,0 +1,13 @@
+Trinidad and Tobago, selection sources (read 2026-12-03; see tools/selection/tt.md)
+
+A   No national poll or critics' list of the best books of Trinidad and Tobago was found (searched for 50th-anniversary
+    lists of 2012, newspaper lists, NALIS and Bocas Lit Fest lists, 12-03).
+C   Nobel Prize 2001: V. S. Naipaul. Costa Book of the Year 2020: The Mermaid of Black Conch. Costa First Novel Award 2020:
+    Love After Love. Commonwealth Writers' Prize 1997: Salt. Somerset Maugham Award 1961: Miguel Street (not scored).
+D   thegreatestbooks.org, books by Trinidadian authors (12-03): A House for Mr. Biswas 183 · A Bend in the River 904 ·
+    The Lonely Londoners 970 · In a Free State 1235 · Guerrillas 4409 · Crick Crack, Monkey 5128 · Salt 5517 ·
+    Fireflies 7680 · The Wine of Astonishment 13983.
+E   Goodreads ratings (autocomplete, 12-03): A House for Mr Biswas 22,935 · The Mermaid of Black Conch 20,998 ·
+    The Lonely Londoners 14,885 · Love After Love 13,441 · Miguel Street 5,521 · The Mystic Masseur and Miguel Street
+    1,883 · The Dragon Can't Dance 1,201 · Crick Crack, Monkey 882.
+Decision (12-02): for countries with no national list the reader chose to take recognised classics as exceptions.

@@ -1370,7 +1370,7 @@ window.RA_COUNTRIES = [
    "places": 10,
    "lines": 4
   },
-  "tint": "--wash-peach"
+  "tint": "--wash-rose"
  },
  {
   "code": "fi",
@@ -1597,7 +1597,7 @@ window.RA_COUNTRIES = [
    "places": 17,
    "lines": 14
   },
-  "tint": "--wash-peach"
+  "tint": "--wash-rose"
  },
  {
   "code": "ng",
@@ -1637,7 +1637,7 @@ window.RA_COUNTRIES = [
    "places": 9,
    "lines": 12
   },
-  "tint": "--wash-sage"
+  "tint": "--wash-ochre"
  },
  {
   "code": "dz",
@@ -1715,7 +1715,7 @@ window.RA_COUNTRIES = [
    "places": 7,
    "lines": 7
   },
-  "tint": "--wash-rose"
+  "tint": "--wash-sage"
  },
  {
   "code": "ma",
@@ -1825,7 +1825,7 @@ window.RA_COUNTRIES = [
    "places": 18,
    "lines": 19
   },
-  "tint": "--wash-ochre"
+  "tint": "--wash-aqua"
  },
  {
   "code": "bg",
@@ -2388,7 +2388,7 @@ window.RA_COUNTRIES = [
    "places": 2,
    "lines": 2
   },
-  "tint": "--wash-aqua"
+  "tint": "--wash-peach"
  },
  {
   "code": "lu",
@@ -2454,7 +2454,7 @@ window.RA_COUNTRIES = [
    "places": 1,
    "lines": 1
   },
-  "tint": "--wash-aqua"
+  "tint": "--wash-peach"
  },
  {
   "code": "mx",
@@ -2988,8 +2988,47 @@ window.RA_COUNTRIES = [
    "places": 7,
    "lines": 10
   },
+  "tint": "--wash-aqua"
+ },
+ {
+  "code": "tt",
+  "iso": "TTO",
+  "name": "Trinidad and Tobago",
+  "name_zh": "特立尼达和多巴哥",
+  "short": "Trinidad and Tobago",
+  "short_zh": "特立尼达和多巴哥",
+  "region_term": {
+   "en": "region",
+   "zh": "区"
+  },
+  "bounds": [
+   -62.33,
+   9.64,
+   -60.12,
+   11.75
+  ],
+  "small_regions": [
+   "TT-POS",
+   "TT-CHA",
+   "TT-SFO",
+   "TT-ARI",
+   "TT-PTF"
+  ],
+  "wash": {},
+  "data": [
+   "data/tt/geo.js",
+   "data/tt/books.js",
+   "data/tt/places.js",
+   "data/tt/lines.js"
+  ],
+  "open": true,
+  "stats": {
+   "books": 6,
+   "places": 6,
+   "lines": 6
+  },
   "tint": "--wash-sage"
  }
 ];
 // Totals over every open country, for the world page.
-window.RA_WORLD_STATS = {"countries": 80, "books": 2226, "lines": 1952, "places": 2239};
+window.RA_WORLD_STATS = {"countries": 81, "books": 2232, "lines": 1958, "places": 2245};

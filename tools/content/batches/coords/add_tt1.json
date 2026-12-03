@@ -1,0 +1,8 @@
+{
+ "tt-lion-house": {"lat": 10.51666667, "lon": -61.4, "st": "Chaguanas (English Wikipedia, article coordinates; the Lion House has none of its own)", "su": "https://en.wikipedia.org/wiki/Chaguanas"},
+ "tt-woodbrook": {"lat": 10.66666667, "lon": -61.51666667, "st": "Port of Spain (English Wikipedia, article coordinates; Woodbrook has none)", "su": "https://en.wikipedia.org/wiki/Port_of_Spain"},
+ "tt-laventille": {"lat": 10.65, "lon": -61.48333333, "st": "Laventille (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Laventille"},
+ "tt-barataria": {"lat": 10.65, "lon": -61.46666667, "st": "Barataria, Trinidad and Tobago (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Barataria,_Trinidad_and_Tobago"},
+ "tt-san-fernando": {"lat": 10.28333333, "lon": -61.46666667, "st": "San Fernando, Trinidad and Tobago (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/San_Fernando,_Trinidad_and_Tobago"},
+ "tt-charlotteville": {"lat": 11.31666667, "lon": -60.55, "st": "Charlotteville (English Wikipedia, article coordinates)", "su": "https://en.wikipedia.org/wiki/Charlotteville"}
+}

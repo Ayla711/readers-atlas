@@ -1,0 +1,210 @@
+{
+ "cc": "tt",
+ "name": "特立尼达和多巴哥",
+ "date": "2026-12-03",
+ "rule": "v2",
+ "sources": {
+  "B": "没有逐本对照课程（《更明亮的太阳》《圣费尔南多的一年》多年在加勒比考试委员会 CXC 的英语文学书单上，属地区考纲，没有计分）",
+  "C": "科斯塔图书奖；英联邦作家奖",
+  "D": "thegreatestbooks.org“特立尼达作家”条目（12-03）",
+  "N": "诺贝尔奖：奈保尔（2001），加在他得分最高的一本《毕斯沃斯先生的房子》上",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-03）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。特立尼达和多巴哥第一次评（12-01 用户定：先做文学大国，每国 5–10 本）。没有找到全国性的评选或评论界的书单。按规则够格的有《毕斯沃斯先生的房子》（D 183＋Goodreads＋诺贝尔）和《黑海螺岛的美人鱼》（科斯塔年度图书＋Goodreads）；《爱之后的爱》也够格，但查不到书里能确认的真实地点，这一轮不放；《孤独的伦敦人》够格，但故事在伦敦，应补进英国包。按 12-02 用户定的办法破例收 4 部经典：《米格尔街》《龙不会跳舞》《更明亮的太阳》《圣费尔南多的一年》，共 6 本",
+ "rows": [
+  {
+   "title": "A House for Mr Biswas",
+   "author": "V. S. Naipaul",
+   "kind": "本国（英语）",
+   "points": {
+    "D": 2,
+    "E": 1,
+    "N": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "D 183 · Goodreads 22,935 · 2001 年诺贝尔奖；查瓜纳斯狮子屋"
+  },
+  {
+   "title": "The Mermaid of Black Conch",
+   "author": "Monique Roffey",
+   "kind": "本国（英语）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "2020 年科斯塔年度图书 · Goodreads 20,998；多巴哥岛夏洛特维尔"
+  },
+  {
+   "title": "Love After Love",
+   "author": "Ingrid Persaud",
+   "kind": "本国（英语）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "first_draft": "这一轮不算：没有查到书里能确认的真实地点（12-03）",
+   "note": "2020 年科斯塔最佳处女作 · Goodreads 13,441"
+  },
+  {
+   "title": "The Lonely Londoners",
+   "author": "Sam Selvon",
+   "kind": "本国（英语）",
+   "points": {
+    "D": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算特立尼达：故事在伦敦，应补进英国包（12-03）",
+   "first_draft": "不算特立尼达：故事在伦敦，应补进英国包（12-03）",
+   "note": "D 970 · Goodreads 14,885"
+  },
+  {
+   "title": "A Bend in the River",
+   "author": "V. S. Naipaul",
+   "kind": "本国（英语）",
+   "points": {
+    "D": 1
+   },
+   "score": 1,
+   "cats": [
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算特立尼达：故事在非洲",
+   "first_draft": "不算特立尼达：故事在非洲",
+   "note": "D 904"
+  },
+  {
+   "title": "In a Free State",
+   "author": "V. S. Naipaul",
+   "kind": "本国（英语）",
+   "points": {
+    "D": 1
+   },
+   "score": 1,
+   "cats": [
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算特立尼达：故事在非洲等地",
+   "first_draft": "不算特立尼达：故事在非洲等地",
+   "note": "D 1235"
+  },
+  {
+   "title": "Miguel Street",
+   "author": "V. S. Naipaul",
+   "kind": "本国（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "note": "1961 年毛姆奖 · Goodreads 5,521；伍德布鲁克路易斯街"
+  },
+  {
+   "title": "The Dragon Can't Dance",
+   "author": "Earl Lovelace",
+   "kind": "本国（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "note": "Goodreads 1,201；拉文蒂尔髑髅地山"
+  },
+  {
+   "title": "A Brighter Sun",
+   "author": "Sam Selvon",
+   "kind": "本国（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "note": "CXC 书单；巴拉塔利亚"
+  },
+  {
+   "title": "The Year in San Fernando",
+   "author": "Michael Anthony",
+   "kind": "本国（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问）",
+   "note": "CXC 书单；圣费尔南多"
+  },
+  {
+   "title": "The Mystic Masseur",
+   "author": "V. S. Naipaul",
+   "kind": "本国（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "与《米格尔街》合集 Goodreads 1,883"
+  },
+  {
+   "title": "Crick Crack, Monkey",
+   "author": "Merle Hodge",
+   "kind": "本国（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 5128 · Goodreads 882"
+  },
+  {
+   "title": "Salt",
+   "author": "Earl Lovelace",
+   "kind": "本国（英语）",
+   "points": {
+    "C": 2
+   },
+   "score": 2,
+   "cats": [
+    "C"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "1997 年英联邦作家奖 · D 5517；只有一项证据"
+  }
+ ]
+}

@@ -11468,6 +11468,128 @@
         "JM-01"
       ],
       "wash": {}
+    },
+    {
+      "code": "tt",
+      "iso": "TTO",
+      "name": "Trinidad and Tobago",
+      "name_zh": "特立尼达和多巴哥",
+      "short": "Trinidad and Tobago",
+      "short_zh": "特立尼达和多巴哥",
+      "region_term": {
+        "en": "region",
+        "zh": "区"
+      },
+      "bounds": [
+        -62.33,
+        9.64,
+        -60.12,
+        11.75
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "TT-TUP": "TT-TUP",
+              "TT-SJL": "TT-SJL",
+              "TT-DMN": "TT-DMN",
+              "TT-POS": "TT-POS",
+              "TT-CHA": "TT-CHA",
+              "TT-CTT": "TT-CTT",
+              "TT-SFO": "TT-SFO",
+              "TT-PED": "TT-PED",
+              "TT-SIP": "TT-SIP",
+              "TT-PTF": "TT-PTF",
+              "TT-PRT": "TT-PRT",
+              "TT-RCM": "TT-RCM",
+              "TT-SGE": "TT-SGE",
+              "TT-ETO": "TT-TOB",
+              "TT-WTO": "TT-TOB",
+              "TT-ARI": "TT-ARI"
+            }
+          }
+        ],
+        "names": {
+          "TT-TUP": [
+            "Tunapuna/Piarco",
+            "图纳普纳-皮亚尔科区"
+          ],
+          "TT-SJL": [
+            "San Juan-Laventille",
+            "圣胡安-拉文蒂尔区"
+          ],
+          "TT-DMN": [
+            "Diego Martin",
+            "迭戈马丁区"
+          ],
+          "TT-POS": [
+            "Port of Spain",
+            "西班牙港市"
+          ],
+          "TT-CHA": [
+            "Chaguanas",
+            "查瓜纳斯市"
+          ],
+          "TT-CTT": [
+            "Couva-Tabaquite-Talparo",
+            "库瓦-塔瓦基特-塔尔帕罗区"
+          ],
+          "TT-SFO": [
+            "San Fernando",
+            "圣费尔南多市"
+          ],
+          "TT-PED": [
+            "Penal-Debe",
+            "皮纳尔-德贝区"
+          ],
+          "TT-SIP": [
+            "Siparia",
+            "锡帕里亚区"
+          ],
+          "TT-PTF": [
+            "Point Fortin",
+            "波因特福廷市"
+          ],
+          "TT-PRT": [
+            "Princes Town",
+            "王子镇区"
+          ],
+          "TT-RCM": [
+            "Rio Claro-Mayaro",
+            "里奥克拉罗-马亚罗区"
+          ],
+          "TT-SGE": [
+            "Sangre Grande",
+            "大桑格雷区"
+          ],
+          "TT-ARI": [
+            "Arima",
+            "阿里马市"
+          ],
+          "TT-TOB": [
+            "Tobago",
+            "多巴哥岛"
+          ]
+        }
+      },
+      "data": [
+        "data/tt/geo.js",
+        "data/tt/books.js",
+        "data/tt/places.js",
+        "data/tt/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "TT-POS",
+        "TT-CHA",
+        "TT-SFO",
+        "TT-ARI",
+        "TT-PTF"
+      ],
+      "wash": {}
     }
   ]
 }

@@ -2055,3 +2055,9 @@
 | Brown's Town, St Ann | jbjelloid | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABrown%27s_Town_Market%2C_Jamaica.jpg) |
 | Kendal, Hanover: C. Everard Palmer's village | Don Ramey Logan | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHanover_Jamaica_3_photo_Don_Ramey_Logan.jpg) |
 | Spanish Town | James Hakewill | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AHakewill%2C_A_Picturesque_Tour_of_the_Island_of_Jamaica%2C_Plate_01.jpg) |
+| Lion House, Chaguanas (Hanuman House) | Grueslayer | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATnT_Chaguanas_1.jpg) |
+| Woodbrook, Port of Spain (Miguel Street) | Michel-Jean Cazabon | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AMichel_jean_cazabon_unloading_sugar_cane_at_the_woodbrook_estate_facto110344%29.jpg) |
+| Calvary Hill, Laventille | Michel-Jean Cazabon | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3AMichel-Jean_Cazabon_-_View_from_Laventille_Hill_-_B1975.3.329_-_Yale_Center_for_British_Art.jpg) |
+| Barataria | Grueslayer | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATnT_PoS_Barataria.jpg) |
+| San Fernando | Kalamazadkhan | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AAlexander_Hill_San_Fernando.jpg) |
+| Charlotteville, Tobago (Black Conch) | wikifurn | [Public domain](https://en.wikipedia.org/wiki/Public_domain) | [Commons](https://commons.wikimedia.org/wiki/File%3ATobago_WI_Charlotteville.JPG) |
