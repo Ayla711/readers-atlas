@@ -1,0 +1,5 @@
+{
+ "tm-turkmenbasy": {"lat": 40.01666667, "lon": 52.96666667, "st": "Türkmenbaşy (Wikipedia coordinates; Wikidata Q488987)", "su": "https://en.wikipedia.org/wiki/T%C3%BCrkmenba%C5%9Fy,_Turkmenistan"},
+ "tm-sarygamysh": {"lat": 42.0, "lon": 57.33333333, "st": "Sarygamysh Lake (Wikipedia coordinates; Wikidata Q257416)", "su": "https://en.wikipedia.org/wiki/Sarygamysh_Lake"},
+ "tm-karakum": {"lat": 40.5, "lon": 60.0, "st": "Karakum Desert (Wikipedia coordinates; Wikidata Q172702)", "su": "https://en.wikipedia.org/wiki/Karakum_Desert"}
+}

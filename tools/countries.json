@@ -17299,6 +17299,71 @@
         "TJ-DU"
       ],
       "wash": {}
+    },
+    {
+      "code": "tm",
+      "iso": "TKM",
+      "name": "Turkmenistan",
+      "name_zh": "土库曼斯坦",
+      "short": "Turkmenistan",
+      "short_zh": "土库曼斯坦",
+      "region_term": {
+        "en": "province",
+        "zh": "州"
+      },
+      "bounds": [
+        52.04,
+        34.74,
+        67.05,
+        43.19
+      ],
+      "step": 0.006,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "TM-L": "TM-L",
+              "TM-M": "TM-M",
+              "TM-A": "TM-A",
+              "TM-B": "TM-B",
+              "TM-D": "TM-D"
+            }
+          }
+        ],
+        "names": {
+          "TM-L": [
+            "Lebap",
+            "列巴普州"
+          ],
+          "TM-M": [
+            "Mary",
+            "马雷州"
+          ],
+          "TM-A": [
+            "Ahal",
+            "阿哈尔州"
+          ],
+          "TM-B": [
+            "Balkan",
+            "巴尔坎州"
+          ],
+          "TM-D": [
+            "Daşoguz",
+            "达沙古兹州"
+          ]
+        }
+      },
+      "data": [
+        "data/tm/geo.js",
+        "data/tm/books.js",
+        "data/tm/places.js",
+        "data/tm/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }

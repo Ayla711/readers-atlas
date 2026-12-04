@@ -2232,3 +2232,6 @@
 | Nizami's Mausoleum, Ganja | Wertuose | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ANizami_Ganjavi_mausoleum_in_Ganja%2C_Azerbaijan_2.JPG) |
 | Dushanbe | Prince Roy | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ADowntown_Dushanbe_2.jpg) |
 | Rudaki's Mausoleum, Panjrud | Satdeep Gill | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ARudaki%27s_mausoleum_near_Panjrudak.jpg) |
+| Türkmenbaşy, on the Caspian | Doron | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATurkmenbashiSea.jpg) |
+| Sarygamysh Lake | Chainbreaker | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASarykamysh02.jpg) |
+| Karakum Desert | David Stanley | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKarakum_Desert%2C_Turkmenistan.jpg) |
