@@ -1,0 +1,23 @@
+Israel, second table (app code il; read 2026-12-03; see tools/selection/il.md). Sources added to the 12-02 table.
+
+A3  Arab Writers Union, 105 best Arabic novels of the 20th century (2001), https://arablit.org/top-105 :
+    6 The Secret Life of Saeed the Pessoptimist (Emile Habiby)
+A4  Banipal, 100 best Arabic novels (2018), https://arablit.org/2018/11/19/on-banipals-100-best-arabic-novels :
+    top ten, 4 The Pessoptimist
+A5  The National, the most important Arabic novels of the 21st century
+    (https://thenational.shorthandstories.com/top-best-arabic-books-literature-fiction), Palestine section:
+    Destinies: Concerto of the Holocaust and the Nakba (2016)
+C   International Prize for Arabic Fiction: Destinies 2016
+D   thegreatestbooks.org, books set in Israel (https://thegreatestbooks.org/the-greatest/israel/books, read live
+    2026-12-03): The Bible 21 (scripture) · The Book of Job 780 (scripture) · Only Yesterday 821 ·
+    A Tale of Love and Darkness 858 · Der Judenstaat 1022 (non-fiction) · Eichmann in Jerusalem 1124 (reportage) ·
+    Exodus 1297 · Past Continuous 1556 · Drifting Cities 1804 · The Jewish War 1828 (history) ·
+    The History of Rome 1995 (history) · Operation Shylock 2191 · To the End of the Land 2279 · Life of Christ 2496 ·
+    The Last Temptation of Christ 2516 · Gospels 2530 · The Counterlife 2817 · Love Life 2871 · Dolly City 2900
+    Books set in Jerusalem (https://thegreatestbooks.org/the-greatest/jerusalem/books, live 2026-12-03):
+    Barabbas 579 · Only Yesterday 821 · A Tale of Love and Darkness 858 · Eichmann in Jerusalem 1124 ·
+    Nathan the Wise 1140 · Drifting Cities 1804 · The Jewish War 1828 · Ben-Hur 1963 · The History of Rome 1995 ·
+    Operation Shylock 2191 · ... · Jerusalem Delivered 5285
+E   Goodreads ratings count (book/auto_complete, 12-03): Exodus 102,251 · Eichmann in Jerusalem 36,963 ·
+    Ben-Hur 38,851 · Returning to Haifa 28,509 · Nathan the Wise 20,570 · Barabbas 6,647 · The Jewish War 4,063 ·
+    The Pessoptimist 2,954 · Destinies (Fractured Destinies) 1,208 · Drifting Cities 88 (Greek volumes 1,051 / 637 / 506)

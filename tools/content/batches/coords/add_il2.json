@@ -1,0 +1,5 @@
+{
+ "il-haifa": {"lat": 32.81916667, "lon": 34.99916667, "st": "Haifa (Wikidata Q41621, coordinate location)", "su": "https://www.wikidata.org/wiki/Q41621"},
+ "il-acre-old-city": {"lat": 32.92361111, "lon": 35.06916667, "st": "Acre Prison, in the citadel of the old city (Wikidata Q2912063, coordinate location; the Old City of Acre's own coordinates, Q133289945, 32.9214, 35.0689, fall just offshore on the map's coastline)", "su": "https://www.wikidata.org/wiki/Q2912063"},
+ "il-jerusalem-old-city": {"lat": 31.77666667, "lon": 35.23416667, "st": "Old City of Jerusalem (Wikidata Q213274, coordinate location)", "su": "https://www.wikidata.org/wiki/Q213274"}
+}

@@ -2135,3 +2135,6 @@
 | Bethlehem Psychiatric Hospital | أمين | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABethlehem_Psychiatric_Hospital_007.jpg) |
 | Church of the Nativity, Bethlehem | Neil Ward | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AChurch_of_the_Nativity_%287703592746%29.jpg) |
 | Ramallah: Mahmoud Darwish's tomb | Soman | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APS-Mahmoud_Darwish_memorial%2C_Ramallah_%2810%29.JPG) |
+| Haifa | Юкатан | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APanorama_Haifa_%28cropped%29.jpg) |
+| Old City of Acre | American Colony Photo Department (Matson Collection) | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AOld_Akko_walls._between_1934_and_1939._matpc.16546.jpg) |
+| Old City of Jerusalem | Yazan Jwailes | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AOld_City_of_Jerusalem_in_2017s.jpg) |
