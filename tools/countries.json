@@ -15480,6 +15480,116 @@
       "pov_units": [
         "-99-X05~"
       ]
+    },
+    {
+      "code": "np",
+      "iso": "NPL",
+      "name": "Nepal",
+      "name_zh": "尼泊尔",
+      "short": "Nepal",
+      "short_zh": "尼泊尔",
+      "region_term": {
+        "en": "zone",
+        "zh": "专区"
+      },
+      "bounds": [
+        79.63,
+        25.94,
+        88.57,
+        30.82
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "NP-KA": "NP-KA",
+              "NP-MA": "NP-MA",
+              "NP-SE": "NP-SE",
+              "NP-DH": "NP-DH",
+              "NP-GA": "NP-GA",
+              "NP-BA": "NP-BA",
+              "NP-JA": "NP-JA",
+              "NP-SA": "NP-SA",
+              "NP-KO": "NP-KO",
+              "NP-ME": "NP-ME",
+              "NP-NA": "NP-NA",
+              "NP-LU": "NP-LU",
+              "NP-RA": "NP-RA",
+              "NP-BH": "NP-BH"
+            }
+          }
+        ],
+        "names": {
+          "NP-KA": [
+            "Karnali",
+            "格尔纳利专区"
+          ],
+          "NP-MA": [
+            "Mahakali",
+            "马哈卡利专区"
+          ],
+          "NP-SE": [
+            "Seti",
+            "塞蒂专区"
+          ],
+          "NP-DH": [
+            "Dhaulagiri",
+            "道拉吉里专区"
+          ],
+          "NP-GA": [
+            "Gandaki",
+            "甘达基专区"
+          ],
+          "NP-BA": [
+            "Bagmati",
+            "巴格马蒂专区"
+          ],
+          "NP-JA": [
+            "Janakpur",
+            "贾纳克布尔专区"
+          ],
+          "NP-SA": [
+            "Sagarmatha",
+            "萨加玛塔专区"
+          ],
+          "NP-KO": [
+            "Kosi",
+            "科西专区"
+          ],
+          "NP-ME": [
+            "Mechi",
+            "梅吉专区"
+          ],
+          "NP-NA": [
+            "Narayani",
+            "纳拉亚尼专区"
+          ],
+          "NP-LU": [
+            "Lumbini",
+            "蓝毗尼专区"
+          ],
+          "NP-RA": [
+            "Rapti",
+            "拉布蒂专区"
+          ],
+          "NP-BH": [
+            "Bheri",
+            "佩里专区"
+          ]
+        }
+      },
+      "data": [
+        "data/np/geo.js",
+        "data/np/books.js",
+        "data/np/places.js",
+        "data/np/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }

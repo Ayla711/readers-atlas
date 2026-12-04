@@ -1,0 +1,5 @@
+{
+ "np-shey-gompa": {"lat": 29.352, "lon": 82.825, "st": "Shey Gompa (Wikipedia coordinates; Wikidata Q104849199)", "su": "https://en.wikipedia.org/wiki/Shey_Gompa"},
+ "np-annapurna": {"lat": 28.59611111, "lon": 83.82027778, "st": "Annapurna I (Wikipedia coordinates; Wikidata Q16466024)", "su": "https://en.wikipedia.org/wiki/Annapurna"},
+ "np-kathmandu": {"lat": 27.71, "lon": 85.32, "st": "Kathmandu (Wikipedia coordinates; Wikidata Q3037)", "su": "https://en.wikipedia.org/wiki/Kathmandu"}
+}

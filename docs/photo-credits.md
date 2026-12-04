@@ -2188,3 +2188,6 @@
 | Ekibastuz | Druschba 4 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AEkibastuz_GRES-1_Power_Station.jpg) |
 | Töretam | Nikolai Bulykin | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A%D0%A2%D0%BE%D1%80%D0%B5%D1%82%D0%B0%D0%BC%2C_%D0%B1%D0%B0%D0%B3%D0%B0%D0%B6%D0%BD%D0%BE%D0%B5_%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BD%D0%B0_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B8.jpg) |
 | Almaty (Alma-Ata) | Stomac | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAscension_Cathedral%2C_Almaty_KZ.JPG) |
+| Shey Gompa (the Crystal Monastery) | Sergey Pashko | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AShey_Gompa_and_the_valley_Hubaiung_Khola._-_panoramio.jpg) |
+| Annapurna | Dmitry A. Mottl | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAnnapurna_Massif_Panorama.jpg) |
+| Kathmandu | Bijay Chaurasia | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHistoric_Pagoda_Style_Architecture_in_Kathmandu_Durbar_Square-IMG_4069.jpg) |
