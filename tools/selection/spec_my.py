@@ -13,6 +13,7 @@ rows=[
 ('Hikayat Hang Tuah','佚名',"本国（古典马来语）",{},EX,'联合国教科文组织《世界记忆名录》2001；马六甲'),
 ('The Garden of Evening Mists','Tan Twan Eng',"本国（英语）",{'E': 1},EX,'曼亚洲文学奖、沃尔特·司各特奖、布克奖短名单；Goodreads 32,080；金马伦高原'),
 ('The Gift of Rain','Tan Twan Eng',"本国（英语）",{'E': 1},EX,'布克奖长名单；Goodreads 19,843；槟城'),
+('Liu Su Di 流俗地','Li Zishu 黎紫书',"本国（华文）",{},EX+'（12-04 用户提出补上）','《亚洲周刊》2020 十大好书；2023 山花文学双年奖小说奖；豆瓣 9.2；Goodreads 491；怡保（锡都的原型）'),
 ('The Night Tiger','Yangsze Choo',"本国（英语）",{'E': 1},'','Goodreads 68,981；只有一项'),
 ('Old Filth','Jane Gardam',"英国作家",{'E': 1},'','D 2493；Goodreads 21,100；只有童年一段在马来亚'),
 ('The Rice Mother','Rani Manicka',"本国（英语）",{},'','Goodreads 8,351'),
