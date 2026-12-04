@@ -1,0 +1,7 @@
+{
+ "mm-katha": {"lat": 24.18222222, "lon": 96.33055556, "st": "Katha, Myanmar (Wikipedia coordinates; Wikidata Q3428825)", "su": "https://en.wikipedia.org/wiki/Katha,_Myanmar"},
+ "mm-mandalay-palace": {"lat": 21.99294167, "lon": 96.09591111, "st": "Mandalay Palace (Wikidata Q2655670, coordinate location)", "su": "https://www.wikidata.org/wiki/Q2655670"},
+ "mm-mawlamyinegyun": {"lat": 16.383333333333, "lon": 95.266666666667, "st": "Mawlamyinegyun (Wikidata Q6794429, coordinate location)", "su": "https://www.wikidata.org/wiki/Q6794429"},
+ "mm-mawlamyine": {"lat": 16.43944, "lon": 97.65056, "st": "Mawlamyine University (Wikipedia coordinates; Mawlamyine's own coordinates, Wikidata Q685941, fall outside Natural Earth's coastline)", "su": "https://en.wikipedia.org/wiki/Mawlamyine_University"},
+ "mm-yangon": {"lat": 16.795, "lon": 96.16, "st": "Yangon (Wikidata Q37995, coordinate location)", "su": "https://www.wikidata.org/wiki/Q37995"}
+}

@@ -1,0 +1,15 @@
+Myanmar (app code mm), selection sources (read 2026-12-03; see tools/selection/mm.md)
+
+No Myanmar national list was found.
+
+D   thegreatestbooks.org, books set in Burma (https://thegreatestbooks.org/the-greatest/burma/books, read live 12-03):
+    Burmese Days 799 · The Narrow Road to the Deep North 6152 · Farthest Field 10402 · The Glass Palace 12088 ·
+    The Art of Hearing Heartbeats 14980 · Stories (Alun Lewis) 16002 · Golden Earth 16002 · ...
+    Books set in Myanmar (https://thegreatestbooks.org/the-greatest/myanmar/books): Povedal Mi Vestec 10770 ·
+    Latitudes of Longing 10866 · ... The Art of Hearing Heartbeats 14980 · Golden Earth 16002 · ...
+E   Goodreads ratings count (book/auto_complete, 12-03): The Art of Hearing Heartbeats 91,797 · Burmese Days 34,442 ·
+    The Glass Palace 28,966 · The Piano Tuner 17,571 · Shooting an Elephant 13,013 · Finding George Orwell in Burma 3,785 ·
+    Miss Burma 3,521 · Smile as They Bow 407 · Golden Earth 228 · Not Out of Hate 174 · The Lacquer Lady 81
+Classics taken by the 12-02 rule: The Glass Palace; Not Out of Hate (first Burmese novel published in English outside
+    Burma, https://silkwormbooks.com/products/not-out-of-hate); Shooting an Elephant; Barrack-Room Ballads ("Mandalay",
+    https://en.wikipedia.org/wiki/Mandalay_(poem)).

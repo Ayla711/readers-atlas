@@ -1,0 +1,25 @@
+EX='破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）'
+SPEC=dict(cc="mm",
+name="缅甸",date="2026-12-03",
+sources={
+'A':'没有找到缅甸本国的评选名单，A 空着',
+'B':'缅甸课本书目 12-03 没有去读，B 空着',
+'C':'没有找到计入的奖项。玛玛蕾的《不是出于恨》据说得过缅甸的文学大奖，具体奖名没有核实，不算',
+'D':'thegreatestbooks.org“以缅甸为背景”条目（/the-greatest/burma/books 和 /the-greatest/myanmar/books，12-03 现场读）；前 500 → 2，前 2000 → 1',
+'E':'Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-03）',
+},
+size_note='规则 v2：两项证据或进 A 名单前 10 就够格。缅甸第一次评（12-01 用户定：先做文学大国，每国 5–10 本；12-03 用户补充：实在没有够格的，少几本也可以）。没有找到本国评选名单。够格的只有 1 本：奥威尔《缅甸岁月》（D 799＋Goodreads）。按 12-02 的规则破例收公认的经典 4 部：高希《玻璃宫殿》（曼德勒王宫）、玛玛蕾《不是出于恨》（缅甸本国作家，毛淡棉江）、奥威尔的散文《射象》（毛淡棉）、吉卜林《营房谣》（为其中的《曼德勒》，毛淡棉的老佛塔），共 5 本。聂鲁达《大地上的居所》已经在库里（data/sa），这次给它加上第一个地点：他 1927–28 年当领事的仰光。森德克《心跳的声音》（Goodreads 9.2 万）、梅森《调琴师》（1.8 万）都只有 Goodreads 一项，也算不上公认的经典，不收；弗拉纳根《深入北方的小路》写的死亡铁路营地在泰国一侧，不放在这里',
+rows=[
+('Burmese Days','George Orwell',"英国作家（写缅甸）",{'D': 1, 'E': 1},'','D 799 · Goodreads 34,442；杰沙（皎达的原型）'),
+('The Glass Palace','Amitav Ghosh',"印度作家（写缅甸）",{'E': 1},EX,'D 12088 · Goodreads 28,966；曼德勒王宫'),
+('Not Out of Hate (Mone Ywe Mahu)','Journal Kyaw Ma Ma Lay',"本国",{},EX,'Goodreads 174；第一部在缅甸以外出版英译本的缅甸小说；毛淡棉江'),
+('Shooting an Elephant','George Orwell',"英国作家（散文，写自己在缅甸当警察）",{'E': 1},EX,'Goodreads 13,013；毛淡棉'),
+('Barrack-Room Ballads (Mandalay)','Rudyard Kipling',"英国作家（诗）",{},EX,'《曼德勒》开头写毛淡棉的老佛塔；Goodreads 不到 300'),
+('The Art of Hearing Heartbeats','Jan-Philipp Sendker',"德国作家",{'E': 1},'','D 14980 · Goodreads 91,797；只有一项，不算经典'),
+('The Piano Tuner','Daniel Mason',"美国作家",{'E': 1},'','Goodreads 17,571；只有一项'),
+('The Narrow Road to the Deep North','Richard Flanagan',"澳大利亚作家",{},'','D 6152 · 布克奖 2014；营地在泰国一侧，不放在缅甸'),
+('Finding George Orwell in Burma','Emma Larkin',"游记",{},'','Goodreads 3,785'),
+('Miss Burma','Charmaine Craig',"美国作家",{},'','Goodreads 3,521'),
+('Smile as They Bow','Nu Nu Yi',"本国",{},'','亚洲文学奖入围（不算）· Goodreads 407'),
+('Golden Earth','Norman Lewis',"游记",{},'','D 16002 · Goodreads 228'),
+])

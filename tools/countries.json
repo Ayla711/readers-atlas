@@ -14589,6 +14589,116 @@
         "KG-GB"
       ],
       "wash": {}
+    },
+    {
+      "code": "mm",
+      "iso": "MMR",
+      "name": "Myanmar",
+      "name_zh": "缅甸",
+      "short": "Myanmar",
+      "short_zh": "缅甸",
+      "region_term": {
+        "en": "region or state",
+        "zh": "省/邦"
+      },
+      "bounds": [
+        91.77,
+        9.39,
+        101.57,
+        28.94
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "MM-16": "MM-16",
+              "MM-14": "MM-14",
+              "MM-11": "MM-11",
+              "MM-01": "MM-01",
+              "MM-17": "MM-17",
+              "MM-12": "MM-12",
+              "MM-13": "MM-13",
+              "MM-15": "MM-15",
+              "MM-05": "MM-05",
+              "MM-07": "MM-07",
+              "MM-06": "MM-06",
+              "MM-02": "MM-02",
+              "MM-03": "MM-03",
+              "MM-04": "MM-04"
+            }
+          }
+        ],
+        "names": {
+          "MM-16": [
+            "Rakhine",
+            "若开邦"
+          ],
+          "MM-14": [
+            "Chin",
+            "钦邦"
+          ],
+          "MM-11": [
+            "Kachin",
+            "克钦邦"
+          ],
+          "MM-01": [
+            "Sagaing",
+            "实皆省"
+          ],
+          "MM-17": [
+            "Shan",
+            "掸邦"
+          ],
+          "MM-12": [
+            "Kayah",
+            "克耶邦"
+          ],
+          "MM-13": [
+            "Kayin",
+            "克伦邦"
+          ],
+          "MM-15": [
+            "Mon",
+            "孟邦"
+          ],
+          "MM-05": [
+            "Tanintharyi",
+            "德林达依省"
+          ],
+          "MM-07": [
+            "Ayeyarwady",
+            "伊洛瓦底省"
+          ],
+          "MM-06": [
+            "Yangon",
+            "仰光省"
+          ],
+          "MM-02": [
+            "Bago",
+            "勃固省"
+          ],
+          "MM-03": [
+            "Magway",
+            "马圭省"
+          ],
+          "MM-04": [
+            "Mandalay",
+            "曼德勒省"
+          ]
+        }
+      },
+      "data": [
+        "data/mm/geo.js",
+        "data/mm/books.js",
+        "data/mm/places.js",
+        "data/mm/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }

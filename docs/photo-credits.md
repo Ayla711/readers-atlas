@@ -2156,3 +2156,8 @@
 | Sheker: Chingiz Aitmatov's birthplace | Aktan Sovetbekov | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAytmatov_and_Manas_Peaks_at_Sunset.jpg) |
 | Issyk-Kul | Mzximvs VdB from Brussels, belgium | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AIssyk-Kul_lake_sunset_%2815126048685%29.jpg) |
 | Manas Ordo: the tomb of Manas | Mheidegger | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AManas_Mausoleum_2024.jpg) |
+| Katha: Orwell's Kyauktada | Oops mth | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKatha_2016.jpg) |
+| Mandalay Palace | Vyacheslav Argenberg | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMandalay%2C_Mandalay_Palace%2C_Myanmar.jpg) |
+| Mawlamyinegyun (Moulmeingyun) | Ye Wint Thu | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATransportation_in_Mangroves.jpg) |
+| Mawlamyine (Moulmein) | PsamatheM | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKyaikthanlan_Pagoda-21.jpg) |
+| Yangon: Pablo Neruda's Rangoon | Vyacheslav Argenberg | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AYangon%2C_Colonial_architecture%2C_Strand_Road%2C_Myanmar.jpg) |
