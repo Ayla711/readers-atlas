@@ -1,0 +1,5 @@
+{
+ "mz-maputo": {"lat": -25.96888889, "lon": 32.57333333, "st": "Maputo (Wikipedia coordinates; Wikidata Q3889)", "su": "https://en.wikipedia.org/wiki/Maputo"},
+ "mz-beira": {"lat": -19.83333333, "lon": 34.85, "st": "Beira (Wikipedia coordinates; Wikidata Q211563)", "su": "https://en.wikipedia.org/wiki/Beira,_Mozambique"},
+ "mz-moamba": {"lat": -25.600791, "lon": 32.242955, "st": "Moamba (Wikidata coordinates, Q10331294)", "su": "https://www.wikidata.org/wiki/Q10331294"}
+}

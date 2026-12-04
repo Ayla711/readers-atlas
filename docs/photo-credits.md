@@ -2209,3 +2209,6 @@
 | Luanda | Paulo César Santos | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3ABay_of_Luanda.jpg) |
 | Buco-Zau, in the Mayombe forest | BOKOBA veroly | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALe_mayombe.jpg) |
 | Malanje | L.Willms | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMalanje_centro_2011-08_IMG1321.jpg) |
+| Maputo | Andrew Moir from Cape Town, South Africa | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMaputo_skyline_from_cruiseship_East_Africa_-_Flickr_-_moron_noodle.jpg) |
+| Beira, Mia Couto's home town | SSgt Robert Talenti, USAF | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ABeira_center_2000.jpg) |
+| Moamba, where Luís Bernardo Honwana grew up | Rijksmuseum | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:Treinstation_in_Mozambique,_vermoedelijk_in_Pessene_Esta%C3%A7%C3%A3o_de_Pisene-_K._%C2%BA39_(titel_op_object)_Caminho_de_ferro_de_Louren%C3%A7o_Marques_(serietitel_op_object),_RP-F-2001-7-736-5.jpg) |

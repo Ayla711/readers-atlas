@@ -16374,6 +16374,103 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "mz",
+      "iso": "MOZ",
+      "name": "Mozambique",
+      "name_zh": "莫桑比克",
+      "short": "Mozambique",
+      "short_zh": "莫桑比克",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        29.81,
+        -27.26,
+        41.25,
+        -10.07
+      ],
+      "step": 0.006,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "adm1_code",
+            "map": {
+              "MOZ-1927": "MZ-L",
+              "MOZ-1198": "MZ-P",
+              "MOZ-1199": "MZ-A",
+              "MOZ-1190": "MZ-T",
+              "MOZ-1192": "MZ-B",
+              "MOZ-1207": "MZ-G",
+              "MOZ-1906": "MZ-Q",
+              "MOZ-5854": "MZ-MPM",
+              "MOZ-1925": "MZ-I",
+              "MOZ-1905": "MZ-S",
+              "MOZ-1200": "MZ-N"
+            }
+          }
+        ],
+        "names": {
+          "MZ-L": [
+            "Maputo Province",
+            "马普托省"
+          ],
+          "MZ-P": [
+            "Cabo Delgado",
+            "德尔加杜角省"
+          ],
+          "MZ-A": [
+            "Niassa",
+            "尼亚萨省"
+          ],
+          "MZ-T": [
+            "Tete",
+            "太特省"
+          ],
+          "MZ-B": [
+            "Manica",
+            "马尼卡省"
+          ],
+          "MZ-G": [
+            "Gaza",
+            "加扎省"
+          ],
+          "MZ-Q": [
+            "Zambézia",
+            "赞比西亚省"
+          ],
+          "MZ-MPM": [
+            "Maputo City",
+            "马普托市"
+          ],
+          "MZ-I": [
+            "Inhambane",
+            "伊尼扬巴内省"
+          ],
+          "MZ-S": [
+            "Sofala",
+            "索法拉省"
+          ],
+          "MZ-N": [
+            "Nampula",
+            "楠普拉省"
+          ]
+        }
+      },
+      "data": [
+        "data/mz/geo.js",
+        "data/mz/books.js",
+        "data/mz/places.js",
+        "data/mz/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "MZ-MPM"
+      ],
+      "wash": {}
     }
   ]
 }
