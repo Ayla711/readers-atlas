@@ -1,0 +1,13 @@
+Mongolia (app code mn), selection sources (read 2026-12-04; see tools/selection/mn.md)
+
+No Mongolian national list was found.
+
+D   thegreatestbooks.org, books set in Mongolia (https://thegreatestbooks.org/the-greatest/mongolia/books, read live 12-04):
+    Imperial China 900-1800 5852 · Under a Lucky Star 6087 · Riding the Iron Rooster 6319 · ... Beasts, Men and Gods 15658 ·
+    ... Secret History of the Mongols (Paul Kahn) 17337 · The Wind-Up Bird Chronicle 17337 · ...
+E   Goodreads ratings count (book/auto_complete, 12-04): The Wind-Up Bird Chronicle 329,021 · Wolf of the Plains 39,629 ·
+    Wolf Totem 5,207 · The Horse Boy 4,701 · The Blue Sky 1,020 · Hearing Birds Fly 655 ·
+    The Secret History of the Mongols (Harvard-Yenching edition) 154
+Classics taken by the 12-02 rule: The Secret History of the Mongols (https://en.wikipedia.org/wiki/Secret_History_of_the_Mongols);
+    Beasts, Men and Gods (https://www.gutenberg.org/ebooks/2067).
+Book already in the atlas that gets a place here: The Wind-Up Bird Chronicle (data/jp).

@@ -15133,6 +15133,161 @@
         "YE-AD"
       ],
       "wash": {}
+    },
+    {
+      "code": "mn",
+      "iso": "MNG",
+      "name": "Mongolia",
+      "name_zh": "蒙古国",
+      "short": "Mongolia",
+      "short_zh": "蒙古国",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        87.34,
+        41.19,
+        120.31,
+        52.53
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "MN-061": "MN-061",
+              "MN-071": "MN-071",
+              "MN-043": "MN-043",
+              "MN-051": "MN-051",
+              "MN-063": "MN-063",
+              "MN-065": "MN-065",
+              "MN-069": "MN-069",
+              "MN-053": "MN-053",
+              "MN-041": "MN-041",
+              "MN-067": "MN-067",
+              "MN-046": "MN-046",
+              "MN-049": "MN-049",
+              "MN-057": "MN-057",
+              "MN-039": "MN-039",
+              "MN-037": "MN-037",
+              "MN-047": "MN-047",
+              "MN-073": "MN-073",
+              "MN-035": "MN-035",
+              "MN-059": "MN-059",
+              "MN-055": "MN-055",
+              "MN-064": "MN-064",
+              "MN-1": "MN-1"
+            }
+          }
+        ],
+        "names": {
+          "MN-061": [
+            "Dornod",
+            "东方省"
+          ],
+          "MN-071": [
+            "Bayan-Ölgii",
+            "巴彦乌列盖省"
+          ],
+          "MN-043": [
+            "Khovd",
+            "科布多省"
+          ],
+          "MN-051": [
+            "Sükhbaatar",
+            "苏赫巴托尔省"
+          ],
+          "MN-063": [
+            "Dornogovi",
+            "东戈壁省"
+          ],
+          "MN-065": [
+            "Govi-Altai",
+            "戈壁阿尔泰省"
+          ],
+          "MN-069": [
+            "Bayankhongor",
+            "巴彦洪戈尔省"
+          ],
+          "MN-053": [
+            "Ömnögovi",
+            "南戈壁省"
+          ],
+          "MN-041": [
+            "Khövsgöl",
+            "库苏古尔省"
+          ],
+          "MN-067": [
+            "Bulgan",
+            "布尔干省"
+          ],
+          "MN-046": [
+            "Uvs",
+            "乌布苏省"
+          ],
+          "MN-049": [
+            "Selenge",
+            "色楞格省"
+          ],
+          "MN-057": [
+            "Zavkhan",
+            "扎布汗省"
+          ],
+          "MN-039": [
+            "Khentii",
+            "肯特省"
+          ],
+          "MN-037": [
+            "Darkhan-Uul",
+            "达尔汗乌勒省"
+          ],
+          "MN-047": [
+            "Töv",
+            "中央省"
+          ],
+          "MN-073": [
+            "Arkhangai",
+            "后杭爱省"
+          ],
+          "MN-035": [
+            "Orkhon",
+            "鄂尔浑省"
+          ],
+          "MN-059": [
+            "Dundgovi",
+            "中戈壁省"
+          ],
+          "MN-055": [
+            "Övörkhangai",
+            "前杭爱省"
+          ],
+          "MN-064": [
+            "Govisümber",
+            "戈壁苏木贝尔省"
+          ],
+          "MN-1": [
+            "Ulaanbaatar",
+            "乌兰巴托市"
+          ]
+        }
+      },
+      "data": [
+        "data/mn/geo.js",
+        "data/mn/books.js",
+        "data/mn/places.js",
+        "data/mn/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "MN-1",
+        "MN-037",
+        "MN-035",
+        "MN-064"
+      ],
+      "wash": {}
     }
   ]
 }

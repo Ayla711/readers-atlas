@@ -1,0 +1,20 @@
+{
+ "mn-burkhan-khaldun": {
+  "lat": 48.7619601,
+  "lon": 109.0102959,
+  "st": "Burkhan Khaldun (Wikipedia coordinates; Wikidata Q1010335)",
+  "su": "https://en.wikipedia.org/wiki/Burkhan_Khaldun"
+ },
+ "mn-ulaanbaatar": {
+  "lat": 47.92194444,
+  "lon": 106.91527778,
+  "st": "Ulaanbaatar (Wikipedia coordinates; Wikidata Q23430)",
+  "su": "https://en.wikipedia.org/wiki/Ulaanbaatar"
+ },
+ "mn-khalkhin-gol": {
+  "lat": 47.89555556,
+  "lon": 117.83555556,
+  "st": "Khalkhin Gol (Wikipedia coordinates; Wikidata Q715797)",
+  "su": "https://en.wikipedia.org/wiki/Khalkhin_Gol"
+ }
+}

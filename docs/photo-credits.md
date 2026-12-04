@@ -2176,3 +2176,6 @@
 | Aden | T3n60 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAden%2C_Yemen_Port.jpg) |
 | Sanaa University | Hamza Shiban | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AOld_City_Of_Sanaa_%2895129511%29.jpeg) |
 | Al-Qahira Castle, Taiz | أنس الحاج | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATaiz_%2815095300476%29_%28cropped%29.jpg) |
+| Burkhan Khaldun | Ganzorig Gavaa | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABurkhan_Khaldun_mount2.jpg) |
+| Ulaanbaatar (Urga) | Chongkian | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGandantegchinlen_Monastery_%282024%29.jpg) |
+| Khalkhin Gol (the Khalkha River) | Unknown Soviet war correspondent | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AKhalkhin_Gol_Soviet_tanks_1939.jpg) |

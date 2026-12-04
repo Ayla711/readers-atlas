@@ -41,7 +41,7 @@ for (const c of sandbox.window.RA_COUNTRIES) {
   if (c.code === COUNTRY_CODE || c.open === false) continue;
   const pr = flagProblem(c.code); if (pr) warn(`flag (${c.code}): ${pr}`);
 }
-const LANGS = ["en", "enm", "sco", "zh", "ja", "fr", "de", "it", "ru", "la", "cy", "es", "pt", "cs", "pl", "yi", "qu", "bo", "ca", "eu", "gl", "ga", "el", "grc", "da", "no", "sv", "nl", "ang", "non", "hu", "is", "fi", "tr", "uk", "ro", "fa", "ar", "gu", "af", "st", "bg", "sh", "hr", "sq", "et", "lv", "lt", "be", "sk", "sl", "mk", "mt", "lb", "ko", "he", "vi", "sa", "bn", "hi", "id", "tl", "ur", "ka", "hy", "sw", "quc", "si", "th", "akk", "chg", "ky", "my", "am", "uz"];
+const LANGS = ["en", "enm", "sco", "zh", "ja", "fr", "de", "it", "ru", "la", "cy", "es", "pt", "cs", "pl", "yi", "qu", "bo", "ca", "eu", "gl", "ga", "el", "grc", "da", "no", "sv", "nl", "ang", "non", "hu", "is", "fi", "tr", "uk", "ro", "fa", "ar", "gu", "af", "st", "bg", "sh", "hr", "sq", "et", "lv", "lt", "be", "sk", "sl", "mk", "mt", "lb", "ko", "he", "vi", "sa", "bn", "hi", "id", "tl", "ur", "ka", "hy", "sw", "quc", "si", "th", "akk", "chg", "ky", "my", "am", "uz", "mn"];
 const ID_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
 function checkIds(list, kind) {

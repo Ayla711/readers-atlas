@@ -1,0 +1,108 @@
+{
+ "cc": "mn",
+ "name": "蒙古国",
+ "date": "2026-12-04",
+ "rule": "v2",
+ "sources": {
+  "A": "没有找到蒙古国本国的评选名单，A 空着",
+  "B": "蒙古国课本书目 12-04 没有去读，B 空着",
+  "C": "没有计入的奖项",
+  "D": "thegreatestbooks.org“以蒙古为背景”条目（/the-greatest/mongolia/books，12-04 现场读）；前 500 → 2，前 2000 → 1",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-04）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。蒙古国第一次评（12-04 用户定：剩下的国家都尽量补上，每国 2–3 本也可以）。没有找到本国评选名单，背景在蒙古的书也没有一本有两项证据。按 12-02 的规则破例收公认的经典 2 部：《蒙古秘史》（最古老的蒙古文学作品，不儿罕山）、奥森多夫斯基《兽、人与神》（库伦）。库里已有的村上春树《奇鸟行状录》（data/jp）在哈拉哈河加地点。伊古尔登《草原之狼》Goodreads 3.9 万，只有一项，也算不上经典；姜戎《狼图腾》写的是中国内蒙古，不放在这里",
+ "rows": [
+  {
+   "title": "The Secret History of the Mongols",
+   "author": "佚名",
+   "kind": "本国（中古蒙古语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "D 17337（Paul Kahn 改写本）；不儿罕山"
+  },
+  {
+   "title": "Beasts, Men and Gods",
+   "author": "Ferdynand Ossendowski",
+   "kind": "波兰作家（回忆录）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "D 15658；库伦（乌兰巴托）"
+  },
+  {
+   "title": "The Wind-Up Bird Chronicle",
+   "author": "Haruki Murakami",
+   "kind": "日本作家（库里已有）",
+   "points": {
+    "E": 2
+   },
+   "score": 2,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算新书：已在 data/jp，这次加哈拉哈河地点",
+   "first_draft": "不算新书：已在 data/jp，这次加哈拉哈河地点",
+   "note": "Goodreads 329,021"
+  },
+  {
+   "title": "Wolf of the Plains",
+   "author": "Conn Iggulden",
+   "kind": "英国作家",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 39,629；只有一项"
+  },
+  {
+   "title": "The Blue Sky",
+   "author": "Galsan Tschinag",
+   "kind": "本国（德语写作）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 1,020"
+  },
+  {
+   "title": "Hearing Birds Fly",
+   "author": "Louisa Waugh",
+   "kind": "英国作家（游记）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 655"
+  },
+  {
+   "title": "Wolf Totem",
+   "author": "Jiang Rong",
+   "kind": "中国作家",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 5,207；写的是中国内蒙古，不放在这里"
+  }
+ ]
+}
