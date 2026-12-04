@@ -1,0 +1,20 @@
+{
+ "ye-al-qahira-castle": {
+  "lat": 13.567,
+  "lon": 44.0135,
+  "st": "Al-Qahira Castle (Wikipedia coordinates; Wikidata Q12233400)",
+  "su": "https://en.wikipedia.org/wiki/Al-Qahira_Castle"
+ },
+ "ye-aden": {
+  "lat": 12.8,
+  "lon": 45.03333333,
+  "st": "Aden (Wikipedia coordinates; Wikidata Q131694)",
+  "su": "https://en.wikipedia.org/wiki/Aden"
+ },
+ "ye-sanaa": {
+  "lat": 15.36509167,
+  "lon": 44.18446667,
+  "st": "Sanaa University (Wikipedia coordinates; Wikidata Q4115304)",
+  "su": "https://en.wikipedia.org/wiki/Sanaa_University"
+ }
+}

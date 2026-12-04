@@ -1,0 +1,18 @@
+Yemen (app code ye), selection sources (read 2026-12-03; see tools/selection/ye.md)
+
+No Yemeni national list was found; as in the other Arab tables, the pan-Arab lists count as A lists.
+
+A1  Arab Writers Union, 105 best Arabic novels of the 20th century (2001), https://arablit.org/top-105 . Yemeni entries:
+    45 The Hostage (Zayd Mutee Dammaj) · 58 Sana'a: An Open City (Mohammed Abdul Wali)
+A2  Banipal, 100 best Arabic novels (2018), https://arablit.org/2018/11/19/on-banipals-100-best-arabic-novels :
+    no Yemeni book named in the article.
+A3  The National, the most important Arabic novels of the 20th century, Yemen: The Hostage
+    (https://thenational.shorthandstories.com/best-arabic-books-literature-20th-century-influential-novels/).
+    The National, the most important Arabic novels of the 21st century, Yemen: A Land Without Jasmine (2008) ·
+    Revelation (2018) (https://thenational.shorthandstories.com/top-best-arabic-books-literature-fiction/).
+D   thegreatestbooks.org, books set in Yemen (https://thegreatestbooks.org/the-greatest/yemen/books, read live 12-03):
+    The Looming Tower 1850 · The Bible as History 3577 · Arabian Sands 11561 · ... The Hostage 17337 · Sana'a 17337 ·
+    The Monk of Mokha 17337 · ...
+E   Goodreads ratings count (book/auto_complete, English and Arabic titles, 12-03): The Monk of Mokha 23,115 ·
+    Salmon Fishing in the Yemen 17,663 · Arabian Sands 6,296 · The Handsome Jew 3,030 · The Hostage 911 · Hurma 770 ·
+    A Land Without Jasmine 453 · Sana'a: An Open City 182

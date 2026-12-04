@@ -1,0 +1,148 @@
+{
+ "cc": "ye",
+ "name": "也门",
+ "date": "2026-12-03",
+ "rule": "v2",
+ "sources": {
+  "A1": "阿拉伯作家联合会「20 世纪最佳阿拉伯语小说 105 部」（2001），arablit.org/top-105 全表（12-03 现场读）；在名单上记 3，前 10 记 4",
+  "A2": "Banipal 杂志「100 部最佳阿拉伯语小说」（2018），arablit.org 2018-11-19 介绍文；文中没有点到也门的书",
+  "A3": "《国民报》「20 世纪最重要的 50 部阿拉伯语小说」和「21 世纪最重要的 50 部阿拉伯语小说」（按国家列，不排名，12-03 现场读）；记 3",
+  "B": "也门课本书目 12-03 没有去读，B 空着",
+  "C": "阿拉伯小说国际奖（照其他阿拉伯国家表计入）。入围、长名单不算；卡塔拉奖、班尼帕尔翻译奖不在 C 表",
+  "D": "thegreatestbooks.org“以也门为背景”条目（/the-greatest/yemen/books，12-03 现场读）；前 500 → 2，前 2000 → 1",
+  "E": "Goodreads 评分人数（自动补全接口，按英文和阿拉伯文书名各查一次，取作者相符的最大一条，12-03）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。也门第一次评（12-01 用户定：先做文学大国，每国 5–10 本；12-03 用户补充：实在没有够格的，少几本也可以）。没有找到也门本国的评选名单；照其他阿拉伯国家表的办法，泛阿拉伯名单各算一项 A。够格的 1 本：达马吉《人质》（作家联合会第 45＋《国民报》20 世纪），收下（塔伊兹）。按 12-02 的规则破例收公认的经典 2 部：阿卜杜勒-瓦利《萨那，一座敞开的城》（作家联合会，亚丁）、阿赫达勒《没有茉莉的国度》（《国民报》21 世纪，萨那大学），共 3 本。萨鲁里《启示》（《国民报》21 世纪＋卡塔拉奖，卡塔拉奖不在 C 表）只有一项；托迪《也门钓鲑鱼》只有 Goodreads；《摩卡的僧侣》《巨塔杀机》是纪实作品，不收",
+ "rows": [
+  {
+   "title": "The Hostage (الرهينة)",
+   "author": "Zayd Mutee' Dammaj",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A3": 3
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "A3"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "作家联合会第 45 · 《国民报》20 世纪 · D 17337 · Goodreads 911；塔伊兹"
+  },
+  {
+   "title": "Sana'a: An Open City (صنعاء مدينة مفتوحة)",
+   "author": "Mohammad Abdul-Wali",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）",
+   "note": "作家联合会第 58 · D 17337 · Goodreads 182；亚丁"
+  },
+  {
+   "title": "A Land Without Jasmine (بلاد بلا سماء)",
+   "author": "Wajdi al-Ahdal",
+   "kind": "本国",
+   "points": {
+    "A3": 3
+   },
+   "score": 3,
+   "cats": [
+    "A3"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）",
+   "note": "《国民报》21 世纪 · 班尼帕尔翻译奖 2013（不在 C 表）· Goodreads 453；萨那大学"
+  },
+  {
+   "title": "Revelation",
+   "author": "Habib Abdulrab Sarori",
+   "kind": "本国",
+   "points": {
+    "A3": 3
+   },
+   "score": 3,
+   "cats": [
+    "A3"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "《国民报》21 世纪 · 卡塔拉奖 2019（不在 C 表）；只有一项"
+  },
+  {
+   "title": "The Handsome Jew (اليهودي الحالي)",
+   "author": "Ali al-Muqri",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "阿拉伯小说国际奖长名单（不算）· Goodreads 3,030"
+  },
+  {
+   "title": "Hurma",
+   "author": "Ali al-Muqri",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 770"
+  },
+  {
+   "title": "Salmon Fishing in the Yemen",
+   "author": "Paul Torday",
+   "kind": "英国作家",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 17,663；只有一项"
+  },
+  {
+   "title": "The Monk of Mokha",
+   "author": "Dave Eggers",
+   "kind": "美国作家（纪实）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 17337 · Goodreads 23,115；纪实作品不收"
+  },
+  {
+   "title": "Arabian Sands",
+   "author": "Wilfred Thesiger",
+   "kind": "英国作家（游记）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 11561 · Goodreads 6,296；主要写沙特和阿曼的空白之地"
+  }
+ ]
+}

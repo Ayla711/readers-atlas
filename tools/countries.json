@@ -14985,6 +14985,154 @@
         "UZ-TK"
       ],
       "wash": {}
+    },
+    {
+      "code": "ye",
+      "iso": "YEM",
+      "name": "Yemen",
+      "name_zh": "也门",
+      "short": "Yemen",
+      "short_zh": "也门",
+      "region_term": {
+        "en": "governorate",
+        "zh": "省"
+      },
+      "bounds": [
+        42.15,
+        11.71,
+        54.94,
+        19.4
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "YE-HD": "YE-HD",
+              "YE-MR": "YE-MR",
+              "YE-SD": "YE-SD",
+              "YE-HJ": "YE-HJ",
+              "YE-JA": "YE-JA",
+              "YE-HU": "YE-HU",
+              "YE-TA": "YE-TA",
+              "YE-LA": "YE-LA",
+              "YE-AD": "YE-AD",
+              "YE-AB": "YE-AB",
+              "YE-SH": "YE-SH",
+              "YE-MA": "YE-MA",
+              "YE-SN": "YE-SN",
+              "YE-RA": "YE-RA",
+              "YE-BA": "YE-BA",
+              "YE-AM": "YE-AM",
+              "YE-DA": "YE-DA",
+              "YE-IB": "YE-IB",
+              "YE-MW": "YE-MW",
+              "YE-DH": "YE-DH",
+              "YE-SA": "YE-SA"
+            }
+          }
+        ],
+        "names": {
+          "YE-HD": [
+            "Hadramaut",
+            "哈德拉毛省"
+          ],
+          "YE-MR": [
+            "Al Mahrah",
+            "迈赫拉省"
+          ],
+          "YE-SD": [
+            "Saada",
+            "萨达省"
+          ],
+          "YE-HJ": [
+            "Hajjah",
+            "哈杰省"
+          ],
+          "YE-JA": [
+            "Al Jawf",
+            "焦夫省"
+          ],
+          "YE-HU": [
+            "Al Hudaydah",
+            "荷台达省"
+          ],
+          "YE-TA": [
+            "Taiz",
+            "塔伊兹省"
+          ],
+          "YE-LA": [
+            "Lahij",
+            "拉赫季省"
+          ],
+          "YE-AD": [
+            "Aden",
+            "亚丁省"
+          ],
+          "YE-AB": [
+            "Abyan",
+            "阿比扬省"
+          ],
+          "YE-SH": [
+            "Shabwah",
+            "舍卜沃省"
+          ],
+          "YE-MA": [
+            "Marib",
+            "马里卜省"
+          ],
+          "YE-SN": [
+            "Sanaa Governorate",
+            "萨那省"
+          ],
+          "YE-RA": [
+            "Raymah",
+            "赖马省"
+          ],
+          "YE-BA": [
+            "Al Bayda",
+            "贝达省"
+          ],
+          "YE-AM": [
+            "Amran",
+            "阿姆兰省"
+          ],
+          "YE-DA": [
+            "Al Dhale",
+            "达利阿省"
+          ],
+          "YE-IB": [
+            "Ibb",
+            "伊卜省"
+          ],
+          "YE-MW": [
+            "Al Mahwit",
+            "迈赫维特省"
+          ],
+          "YE-DH": [
+            "Dhamar",
+            "扎马尔省"
+          ],
+          "YE-SA": [
+            "Sanaa City",
+            "萨那市"
+          ]
+        }
+      },
+      "data": [
+        "data/ye/geo.js",
+        "data/ye/books.js",
+        "data/ye/places.js",
+        "data/ye/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "YE-SA",
+        "YE-AD"
+      ],
+      "wash": {}
     }
   ]
 }
