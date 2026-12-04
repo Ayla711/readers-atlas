@@ -16711,6 +16711,113 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "ci",
+      "iso": "CIV",
+      "name": "Côte d'Ivoire",
+      "name_zh": "科特迪瓦",
+      "short": "Côte d'Ivoire",
+      "short_zh": "科特迪瓦",
+      "region_term": {
+        "en": "district",
+        "zh": "区"
+      },
+      "bounds": [
+        -9.02,
+        3.94,
+        -2.11,
+        11.13
+      ],
+      "step": 0.006,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "adm1_code",
+            "map": {
+              "CIV-3437": "CI-DN",
+              "CIV-3440": "CI-WR",
+              "CIV-3441": "CI-MG",
+              "CIV-3449": "CI-ZZ",
+              "CIV-3460": "CI-CM",
+              "CIV-3462": "CI-CM",
+              "CIV-3431": "CI-SV",
+              "CIV-3459": "CI-MG",
+              "CIV-3448": "CI-BS",
+              "CIV-3447": "CI-GD",
+              "CIV-3458": "CI-LG",
+              "CIV-3446": "CI-SM",
+              "CIV-3451": "CI-LG",
+              "CIV-3452": "CI-LC",
+              "CIV-3444": "CI-SM",
+              "CIV-3445": "CI-GD",
+              "CIV-3450": "CI-VB",
+              "CIV-3461": "CI-LC",
+              "CIV-3443": "CI-WR"
+            }
+          }
+        ],
+        "names": {
+          "CI-BS": [
+            "Bas-Sassandra",
+            "下萨桑德拉区"
+          ],
+          "CI-CM": [
+            "Comoé",
+            "科莫埃区"
+          ],
+          "CI-DN": [
+            "Denguélé",
+            "登盖莱区"
+          ],
+          "CI-GD": [
+            "Gôh-Djiboua",
+            "戈-吉布阿区"
+          ],
+          "CI-LC": [
+            "Lacs",
+            "湖泊区"
+          ],
+          "CI-LG": [
+            "Lagunes",
+            "潟湖区"
+          ],
+          "CI-MG": [
+            "Montagnes",
+            "山地区"
+          ],
+          "CI-SM": [
+            "Sassandra-Marahoué",
+            "萨桑德拉-马拉韦区"
+          ],
+          "CI-SV": [
+            "Savanes",
+            "萨瓦纳区"
+          ],
+          "CI-VB": [
+            "Vallée du Bandama",
+            "邦达马河谷区"
+          ],
+          "CI-WR": [
+            "Woroba",
+            "沃罗巴区"
+          ],
+          "CI-ZZ": [
+            "Zanzan",
+            "赞赞区"
+          ]
+        }
+      },
+      "data": [
+        "data/ci/geo.js",
+        "data/ci/books.js",
+        "data/ci/places.js",
+        "data/ci/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }

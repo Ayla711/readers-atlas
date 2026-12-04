@@ -2217,3 +2217,5 @@
 | Limbe | Blaizo 237 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ADOWN_BEACH_LIMBE_CAMEROON.jpg) |
 | Ebolowa, Ferdinand Oyono's home country | Le Kior11 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AWiki_Weekend_Ebolowa%2C_Sud._13.jpg) |
 | Mbalmayo, Mongo Beti's home country | Jean-Louis Heckly | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APaysage_%C3%A0_Mbalmayo_en_novembre_1972_%281%29.jpg) |
+| Grand-Bassam | Unknown author | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Grand-Bassam-Vue_prise_de_la_plage,_c%C3%B4t%C3%A9_Est.jpg) |
+| Boundiali, Ahmadou Kourouma's birthplace | Bound8 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Boundiali-montagnes1.jpg) |
