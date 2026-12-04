@@ -1,0 +1,6 @@
+{
+ "cd-matadi": {"lat": -5.8166666666667, "lon": 13.483333333333, "st": "Matadi (Wikidata Q211073, coordinate location)", "su": "https://www.wikidata.org/wiki/Q211073"},
+ "cd-kinshasa": {"lat": -4.321944444444444, "lon": 15.311944444444444, "st": "Kinshasa (Wikidata Q3838, coordinate location)", "su": "https://www.wikidata.org/wiki/Q3838"},
+ "cd-kisangani": {"lat": 0.51527777777778, "lon": 25.191111111111, "st": "Kisangani (Wikidata Q146723, coordinate location)", "su": "https://www.wikidata.org/wiki/Q146723"},
+ "cd-kikwit": {"lat": -5.0333333333333, "lon": 18.816666666667, "st": "Kikwit (Wikidata Q261887, coordinate location; Kilanga, the novel's village near the Kwilu River, is invented)", "su": "https://www.wikidata.org/wiki/Q261887"}
+}

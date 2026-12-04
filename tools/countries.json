@@ -14105,6 +14105,103 @@
       "small_regions": [],
       "wash": {},
       "admin1": "tools/af_admin1.py output (Panjshir and Daykundi given their own codes; see that script)"
+    },
+    {
+      "code": "cd",
+      "iso": "COD",
+      "name": "Democratic Republic of the Congo",
+      "name_zh": "刚果民主共和国",
+      "short": "DR Congo",
+      "short_zh": "刚果（金）",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        11.81,
+        -13.86,
+        31.68,
+        5.78
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "CD-EQ": "CD-EQ",
+              "CD-BN": "CD-BN",
+              "CD-KN": "CD-KN",
+              "CD-BC": "CD-BC",
+              "CD-OR": "CD-OR",
+              "CD-SK": "CD-SK",
+              "CD-KA": "CD-KA",
+              "CD-NK": "CD-NK",
+              "CD-KW": "CD-KW",
+              "CD-KE": "CD-KE",
+              "CD-MA": "CD-MA"
+            }
+          }
+        ],
+        "names": {
+          "CD-EQ": [
+            "Équateur",
+            "赤道省"
+          ],
+          "CD-BN": [
+            "Bandundu",
+            "班顿杜省"
+          ],
+          "CD-KN": [
+            "Kinshasa",
+            "金沙萨"
+          ],
+          "CD-BC": [
+            "Bas-Congo",
+            "下刚果省"
+          ],
+          "CD-OR": [
+            "Orientale",
+            "东方省"
+          ],
+          "CD-SK": [
+            "Sud-Kivu",
+            "南基伍省"
+          ],
+          "CD-KA": [
+            "Katanga",
+            "加丹加省"
+          ],
+          "CD-NK": [
+            "Nord-Kivu",
+            "北基伍省"
+          ],
+          "CD-KW": [
+            "Kasaï-Occidental",
+            "西开赛省"
+          ],
+          "CD-KE": [
+            "Kasaï-Oriental",
+            "东开赛省"
+          ],
+          "CD-MA": [
+            "Maniema",
+            "马涅马省"
+          ]
+        }
+      },
+      "data": [
+        "data/cd/geo.js",
+        "data/cd/books.js",
+        "data/cd/places.js",
+        "data/cd/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "CD-KN"
+      ],
+      "wash": {}
     }
   ]
 }

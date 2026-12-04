@@ -2144,3 +2144,7 @@
 | Bala Hissar, Kabul | John Burke | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ASouth_wall%2C_Bala_Hissar_and_Kabul_Residency%2C_1879.jpg) |
 | Maiwand, Kandahar | Abdul Qahar Nuristan… | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMaiwand%2C_Afghanistan_-_panoramio.jpg) |
 | Gardens of Babur, Kabul | Jim Kelly | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABabur_Gardens.jpg) |
+| Matadi | Shaloom Yave | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMatadi_Vu_Depuis_Kintuadi_Par_Shaloom_Yave.jpg) |
+| Kinshasa | EdwinAlden.1995 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AA_view_of_Congo_River_from_Kinshasa%2C_Democratic_Republic_of_the_Congo_%28DRC%29.jpg) |
+| Kisangani | Samuel BOLONGO | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABarrage_Tshopo%2C_%C3%A0_Kisangani%2C_RDC.jpg) |
+| Kikwit, on the Kwilu River | bDom | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AView_of_Kikwit_%281950-1960%2C_Kikwit%2C_Congo_belge%29.jpg) |

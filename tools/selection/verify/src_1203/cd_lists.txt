@@ -1,0 +1,18 @@
+DR Congo (app code cd), selection sources (read 2026-12-03; see tools/selection/cd.md)
+
+No Congolese national list was found.
+D   thegreatestbooks.org, books set in Congo (https://thegreatestbooks.org/the-greatest/congo/books, read live 12-03):
+    The Poisonwood Bible 865 · Le Mauvais Sang (Tchicaya U Tam'si) 4012 · On the Track of Unknown Animals 7696 ·
+    No Mercy 9718 · Travels in the Congo 10220 · Lumumba Speaks 10444 · Cobalt Red 14483 · King Leopold's Ghost 14980 ·
+    Born in Blackness 15685 · Through the Dark Continent 15945 · ...
+    Book pages: Heart of Darkness, 21st (https://thegreatestbooks.org/rc/8/books/135);
+    A Bend in the River, 336th (https://thegreatestbooks.org/books/249/ranking_details);
+    The Dream of the Celt, on no list (https://thegreatestbooks.org/books/111969).
+E   Goodreads ratings count (book/auto_complete, 12-03): The Poisonwood Bible 819,760 · Heart of Darkness 580,769 ·
+    Congo 182,178 · King Leopold's Ghost 74,780 · A Bend in the River 19,312 · Blood River 12,387 ·
+    The Dream of the Celt 10,821 · The Mission Song 7,617 · A Burnt-Out Case 5,699 · Tram 83 1,752 · Congo Inc. 511
+Heart of Darkness and Conrad's 1890 journey: Matadi as the Company's station and Kinshasa as the Central Station
+(https://www.scribd.com/document/684250732/Heart-of-Darkness-Context); Inner Station at Stanley Falls
+(https://www.pinkmonkey.com/booknotes/monkeynotes/pmHeartDarkness08.asp); the Roi des Belges from Kinshasa to Stanley
+Falls in about a month (https://muse.jhu.edu/article/452492); Matadi to Kinshasa on foot
+(https://core-prod.cambridgecore.org/core/books/cambridge-companion-to-travel-writing/africa-the-congo-the-politics-of-darkness/DE88042CBE8AF923CD1E23C098A117C9).

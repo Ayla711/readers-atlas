@@ -1,0 +1,182 @@
+{
+ "cc": "cd",
+ "name": "刚果（金）",
+ "date": "2026-12-03",
+ "rule": "v2",
+ "sources": {
+  "A": "没有找到刚果（金）本国的评选名单，A 空着",
+  "B": "刚果（金）课本书目 12-03 没有去读，B 空着",
+  "C": "没有对照到够格的奖项，C 空着",
+  "D": "thegreatestbooks.org 总榜名次（“以刚果为背景”条目 /the-greatest/congo/books 和各书页面，12-03）；前 500 → 2，前 2000 → 1",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-03）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。刚果（金）第一次评（12-01 用户定：先做文学大国，每国 5–10 本；12-03 用户补充：实在没有够格的，少几本也可以）。没有本国名单，只有 D、E 两类证据。够格的 3 本全部收下：《黑暗的心》（总榜第 21，已在英国包，这次补马塔迪、金沙萨、基桑加尼三段原文）、《毒木圣经》（D 865＋Goodreads）、《河湾》（D 336＋Goodreads）。没有找到公认的刚果（金）本国经典，这一轮不破例。克莱顿《刚果》只有 Goodreads 一项",
+ "rows": [
+  {
+   "title": "Heart of Darkness",
+   "author": "Joseph Conrad",
+   "kind": "外国（英国，已在英国包）",
+   "points": {
+    "D": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "D 21 · Goodreads 580,769；马塔迪（公司站点）、金沙萨（中央站）、基桑加尼（内地站）"
+  },
+  {
+   "title": "The Poisonwood Bible",
+   "author": "Barbara Kingsolver",
+   "kind": "外国（美国作家）",
+   "points": {
+    "D": 1,
+    "E": 2
+   },
+   "score": 3,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "D 865 · Goodreads 819,760；基奎特（虚构的基兰加在奎卢河边）、金沙萨"
+  },
+  {
+   "title": "A Bend in the River",
+   "author": "V. S. Naipaul",
+   "kind": "外国（英国作家，生于特立尼达）",
+   "points": {
+    "D": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "D 336 · Goodreads 19,312；基桑加尼（评论家的解读）"
+  },
+  {
+   "title": "Congo",
+   "author": "Michael Crichton",
+   "kind": "外国（美国作家）",
+   "points": {
+    "E": 2
+   },
+   "score": 2,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 182,178；只有一项"
+  },
+  {
+   "title": "King Leopold's Ghost",
+   "author": "Adam Hochschild",
+   "kind": "外国（美国，历史）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算：历史著作，不是文学作品",
+   "first_draft": "不算：历史著作，不是文学作品",
+   "note": "D 14980 · Goodreads 74,780"
+  },
+  {
+   "title": "Blood River",
+   "author": "Tim Butcher",
+   "kind": "外国（英国，游记）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 12,387；只有一项"
+  },
+  {
+   "title": "The Dream of the Celt (El sueño del celta)",
+   "author": "Mario Vargas Llosa",
+   "kind": "外国（秘鲁作家）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 10,821；只有一项"
+  },
+  {
+   "title": "The Mission Song",
+   "author": "John le Carré",
+   "kind": "外国（英国作家）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 7,617"
+  },
+  {
+   "title": "A Burnt-Out Case",
+   "author": "Graham Greene",
+   "kind": "外国（英国作家）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 5,699"
+  },
+  {
+   "title": "Tram 83",
+   "author": "Fiston Mwanza Mujila",
+   "kind": "本国（法语写作）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 12439 · Goodreads 1,752"
+  },
+  {
+   "title": "Congo Inc.: Bismarck's Testament",
+   "author": "In Koli Jean Bofane",
+   "kind": "本国（法语写作）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 511"
+  }
+ ]
+}
