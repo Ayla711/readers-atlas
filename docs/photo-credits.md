@@ -2161,3 +2161,6 @@
 | Mawlamyinegyun (Moulmeingyun) | Ye Wint Thu | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATransportation_in_Mangroves.jpg) |
 | Mawlamyine (Moulmein) | PsamatheM | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKyaikthanlan_Pagoda-21.jpg) |
 | Yangon: Pablo Neruda's Rangoon | Vyacheslav Argenberg | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AYangon%2C_Colonial_architecture%2C_Strand_Road%2C_Myanmar.jpg) |
+| Addis Ababa | Simfan34 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAddis_Ababa_skyline.jpg) |
+| Amba Geshen: the mountain of the princes | Asrade | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ADessie_TosssaView.JPG) |
+| Debre Markos: Haddis Alemayehu's birthplace | O.Mustafin | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3ADebreMarkos1.jpg) |

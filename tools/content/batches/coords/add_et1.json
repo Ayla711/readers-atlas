@@ -1,0 +1,5 @@
+{
+ "et-addis-ababa": {"lat": 9.035833333333333, "lon": 38.7525, "st": "Addis Ababa (Wikidata Q3624, coordinate location)", "su": "https://www.wikidata.org/wiki/Q3624"},
+ "et-amba-geshen": {"lat": 11.4986, "lon": 39.3184, "st": "Amba Geshen (Wikidata Q456561, coordinate location)", "su": "https://www.wikidata.org/wiki/Q456561"},
+ "et-debre-markos": {"lat": 10.333333333333, "lon": 37.716666666667, "st": "Debre Markos (Wikidata Q1024659, coordinate location)", "su": "https://www.wikidata.org/wiki/Q1024659"}
+}

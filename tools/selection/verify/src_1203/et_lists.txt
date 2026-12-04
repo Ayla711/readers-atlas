@@ -1,0 +1,15 @@
+Ethiopia (app code et), selection sources (read 2026-12-03; see tools/selection/et.md)
+
+No Ethiopian national list was found.
+
+C   Haile Selassie I Prize for Amharic Literature 1969: Love to the Grave (https://en.wikipedia.org/wiki/Love_to_the_Grave_(novel)).
+    Strega Prize 1947: Tempo di uccidere (Ennio Flaiano). Booker shortlist 2020: The Shadow King (shortlists do not count).
+D   thegreatestbooks.org, books set in Ethiopia (https://thegreatestbooks.org/the-greatest/ethiopia/books, read live 12-03):
+    Rasselas 795 · Ethiopia Unbound 3783 · Cutting for Stone 5005 · Le Lion 5018 · Imperium 5340 · ... The Emperor 7436 ·
+    The Shadow King 10975 · The Beautiful Things That Heaven Bears 12547 · ...
+    Books set in Abyssinia (https://thegreatestbooks.org/the-greatest/abyssinia/books): Rasselas 795 · A Time to Kill 5665
+E   Goodreads ratings count (book/auto_complete, 12-03): Cutting for Stone 442,554 · Scoop 23,438 · The Shadow King 15,568 ·
+    The Beautiful Things That Heaven Bears 9,079 · Rasselas 7,036 · Beneath the Lion's Gaze 4,015 · Black Mischief 3,775 ·
+    The Parking Lot Attendant 1,956 · A Time to Kill 1,577 · Notes from the Hyena's Belly 891 · Oromay 580 ·
+    Love Unto Crypt 48
+Classics taken by the 12-02 rule: all four of Cutting for Stone, The Shadow King, Rasselas, Love to the Grave.

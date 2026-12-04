@@ -14699,6 +14699,105 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "et",
+      "iso": "ETH",
+      "name": "Ethiopia",
+      "name_zh": "埃塞俄比亚",
+      "short": "Ethiopia",
+      "short_zh": "埃塞俄比亚",
+      "region_term": {
+        "en": "region",
+        "zh": "州"
+      },
+      "bounds": [
+        32.59,
+        3.0,
+        48.38,
+        15.28
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "ET-SN": "ET-SN",
+              "ET-SO": "ET-SO",
+              "ET-AF": "ET-AF",
+              "ET-AM": "ET-AM",
+              "ET-TI": "ET-TI",
+              "ET-BE": "ET-BE",
+              "ET-GA": "ET-GA",
+              "ET-OR": "ET-OR",
+              "ET-DD": "ET-DD",
+              "ET-AA": "ET-AA",
+              "ET-HA": "ET-HA"
+            }
+          }
+        ],
+        "names": {
+          "ET-SN": [
+            "Southern Nations, Nationalities and Peoples",
+            "南方各族州"
+          ],
+          "ET-SO": [
+            "Somali",
+            "索马里州"
+          ],
+          "ET-AF": [
+            "Afar",
+            "阿法尔州"
+          ],
+          "ET-AM": [
+            "Amhara",
+            "阿姆哈拉州"
+          ],
+          "ET-TI": [
+            "Tigray",
+            "提格雷州"
+          ],
+          "ET-BE": [
+            "Benishangul-Gumuz",
+            "本尚古勒-古穆兹州"
+          ],
+          "ET-GA": [
+            "Gambela",
+            "甘贝拉州"
+          ],
+          "ET-OR": [
+            "Oromia",
+            "奥罗米亚州"
+          ],
+          "ET-DD": [
+            "Dire Dawa",
+            "德雷达瓦市"
+          ],
+          "ET-AA": [
+            "Addis Ababa",
+            "亚的斯亚贝巴市"
+          ],
+          "ET-HA": [
+            "Harari",
+            "哈勒尔州"
+          ]
+        }
+      },
+      "data": [
+        "data/et/geo.js",
+        "data/et/books.js",
+        "data/et/places.js",
+        "data/et/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "ET-AA",
+        "ET-HA",
+        "ET-DD"
+      ],
+      "wash": {}
     }
   ]
 }
