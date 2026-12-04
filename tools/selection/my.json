@@ -1,0 +1,116 @@
+{
+ "cc": "my",
+ "name": "马来西亚",
+ "date": "2026-12-04",
+ "rule": "v2",
+ "sources": {
+  "A": "没有找到马来西亚本国的评选名单，A 空着",
+  "B": "马来西亚课本书目 12-04 没有去读，B 空着",
+  "C": "没有计入的奖项（曼亚洲文学奖、沃尔特·司各特奖不在 C 的名单里；布克奖长名单不算）",
+  "D": "thegreatestbooks.org“以马来西亚为背景”条目（/the-greatest/malaysia/books，12-04 现场读，总排名看各书页面标题，网站限流只读到第 1 本）；前 500 → 2，前 2000 → 1",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-04）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。马来西亚第一次评（12-04 用户定：剩下的国家都尽量补上，每国 2–3 本也可以）。没有找到本国评选名单，背景在马来西亚的书也没有一本有两项证据。按 12-02 的规则破例收 3 部：马来古典史诗《杭·杜阿传奇》（马六甲）、陈团英《夕雾花园》（金马伦高原）和《雨之赐》（槟城）。邱阳珊《夜虎》Goodreads 6.9 万但只有一项，也算不上经典；加德姆《老污点》只有童年一段在马来亚",
+ "rows": [
+  {
+   "title": "Hikayat Hang Tuah",
+   "author": "佚名",
+   "kind": "本国（古典马来语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "联合国教科文组织《世界记忆名录》2001；马六甲"
+  },
+  {
+   "title": "The Garden of Evening Mists",
+   "author": "Tan Twan Eng",
+   "kind": "本国（英语）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "曼亚洲文学奖、沃尔特·司各特奖、布克奖短名单；Goodreads 32,080；金马伦高原"
+  },
+  {
+   "title": "The Gift of Rain",
+   "author": "Tan Twan Eng",
+   "kind": "本国（英语）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "布克奖长名单；Goodreads 19,843；槟城"
+  },
+  {
+   "title": "The Night Tiger",
+   "author": "Yangsze Choo",
+   "kind": "本国（英语）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 68,981；只有一项"
+  },
+  {
+   "title": "Old Filth",
+   "author": "Jane Gardam",
+   "kind": "英国作家",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 2493；Goodreads 21,100；只有童年一段在马来亚"
+  },
+  {
+   "title": "The Rice Mother",
+   "author": "Rani Manicka",
+   "kind": "本国（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 8,351"
+  },
+  {
+   "title": "No Harvest but a Thorn",
+   "author": "Shahnon Ahmad",
+   "kind": "本国（马来语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 842；可以以后补"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{
+ "my-malacca": {"lat": 2.19444444, "lon": 102.24861111, "st": "Malacca City (Wikipedia coordinates; Wikidata Q61089)", "su": "https://en.wikipedia.org/wiki/Malacca_City"},
+ "my-cameron-highlands": {"lat": 4.46666667, "lon": 101.38333333, "st": "Tanah Rata, Cameron Highlands (Wikipedia coordinates; Wikidata Q2678458)", "su": "https://en.wikipedia.org/wiki/Tanah_Rata"},
+ "my-george-town": {"lat": 5.41444444, "lon": 100.32916667, "st": "George Town, Penang (Wikipedia coordinates; Wikidata Q61092)", "su": "https://en.wikipedia.org/wiki/George_Town,_Penang"}
+}

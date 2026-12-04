@@ -15590,6 +15590,130 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "my",
+      "iso": "MYS",
+      "name": "Malaysia",
+      "name_zh": "马来西亚",
+      "short": "Malaysia",
+      "short_zh": "马来西亚",
+      "region_term": {
+        "en": "state",
+        "zh": "州"
+      },
+      "bounds": [
+        99.25,
+        0.45,
+        119.68,
+        7.76
+      ],
+      "step": 0.01,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "MY-12": "MY-12",
+              "MY-09": "MY-09",
+              "MY-02": "MY-02",
+              "MY-03": "MY-03",
+              "MY-08": "MY-08",
+              "MY-13": "MY-13",
+              "MY-07": "MY-07",
+              "MY-10": "MY-10",
+              "MY-05": "MY-05",
+              "MY-04": "MY-04",
+              "MY-01": "MY-01",
+              "MY-06": "MY-06",
+              "MY-11": "MY-11",
+              "MY-15": "MY-15",
+              "MY-14": "MY-14",
+              "MY-16": "MY-16"
+            }
+          }
+        ],
+        "names": {
+          "MY-12": [
+            "Sabah",
+            "沙巴州"
+          ],
+          "MY-09": [
+            "Perlis",
+            "玻璃市州"
+          ],
+          "MY-02": [
+            "Kedah",
+            "吉打州"
+          ],
+          "MY-03": [
+            "Kelantan",
+            "吉兰丹州"
+          ],
+          "MY-08": [
+            "Perak",
+            "霹雳州"
+          ],
+          "MY-13": [
+            "Sarawak",
+            "砂拉越州"
+          ],
+          "MY-07": [
+            "Penang",
+            "槟城州"
+          ],
+          "MY-10": [
+            "Selangor",
+            "雪兰莪州"
+          ],
+          "MY-05": [
+            "Negeri Sembilan",
+            "森美兰州"
+          ],
+          "MY-04": [
+            "Malacca",
+            "马六甲州"
+          ],
+          "MY-01": [
+            "Johor",
+            "柔佛州"
+          ],
+          "MY-06": [
+            "Pahang",
+            "彭亨州"
+          ],
+          "MY-11": [
+            "Terengganu",
+            "登嘉楼州"
+          ],
+          "MY-15": [
+            "Labuan",
+            "纳闽"
+          ],
+          "MY-14": [
+            "Kuala Lumpur",
+            "吉隆坡"
+          ],
+          "MY-16": [
+            "Putrajaya",
+            "布城"
+          ]
+        }
+      },
+      "data": [
+        "data/my/geo.js",
+        "data/my/books.js",
+        "data/my/places.js",
+        "data/my/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "MY-14",
+        "MY-16",
+        "MY-15"
+      ],
+      "wash": {}
     }
   ]
 }

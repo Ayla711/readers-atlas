@@ -2191,3 +2191,6 @@
 | Annapurna | Dmitry A. Mottl | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAnnapurna_Massif_Panorama.jpg) |
 | Kathmandu | Bijay Chaurasia | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHistoric_Pagoda_Style_Architecture_in_Kathmandu_Durbar_Square-IMG_4069.jpg) |
 | Villa La Guillette, Étretat | Olaf Meister | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AFalaise_d_Aval_in_Etretat.jpg) |
+| Malacca | Bjørn Christian Tørrissen | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMalacca_River_Walk_2012.JPG) |
+| Cameron Highlands | Jakub Hałun | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACameron_Bharat_Tea_Plantation%2C_Cameron_Highlands%2C_Malaysia%2C_20250829_1535_4121.jpg) |
+| George Town, Penang | Vnonymous | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APenang_shophouses%2C_Magazine_Road%2C_George_Town.jpg) |
