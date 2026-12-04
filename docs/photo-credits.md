@@ -2194,3 +2194,6 @@
 | Malacca | Bjørn Christian Tørrissen | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMalacca_River_Walk_2012.JPG) |
 | Cameron Highlands | Jakub Hałun | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACameron_Bharat_Tea_Plantation%2C_Cameron_Highlands%2C_Malaysia%2C_20250829_1535_4121.jpg) |
 | George Town, Penang | Vnonymous | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APenang_shophouses%2C_Magazine_Road%2C_George_Town.jpg) |
+| Phnom Penh | Christophe95 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ARiverside_Park%2C_Phnom_Penh_2.jpg) |
+| Banteay Srei | Mig Gilbert from Brighton | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABanteay_Srei_Temple_%2840272240652%29.jpg) |
+| Prey Nob | Dmitry Makeev | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ANature_of_Cambodia._Ream.jpg) |

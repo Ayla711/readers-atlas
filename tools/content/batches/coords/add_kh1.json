@@ -1,0 +1,5 @@
+{
+ "kh-phnom-penh": {"lat": 11.56944444, "lon": 104.92111111, "st": "Phnom Penh (Wikipedia coordinates; Wikidata Q1850)", "su": "https://en.wikipedia.org/wiki/Phnom_Penh"},
+ "kh-banteay-srei": {"lat": 13.59888889, "lon": 103.96277778, "st": "Banteay Srei (Wikipedia coordinates; Wikidata Q790099)", "su": "https://en.wikipedia.org/wiki/Banteay_Srei"},
+ "kh-prey-nob": {"lat": 10.6282, "lon": 103.7755, "st": "Prey Nob District (Wikipedia coordinates; Wikidata Q4930264)", "su": "https://en.wikipedia.org/wiki/Prey_Nob_District"}
+}
