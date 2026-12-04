@@ -14357,6 +14357,156 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "ly",
+      "iso": "LBY",
+      "name": "Libya",
+      "name_zh": "利比亚",
+      "short": "Libya",
+      "short_zh": "利比亚",
+      "region_term": {
+        "en": "district",
+        "zh": "省"
+      },
+      "bounds": [
+        8.89,
+        19.1,
+        25.56,
+        33.58
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "LY-GD": "LY-GD",
+              "LY-NQ": "LY-NQ",
+              "LY-KF": "LY-KF",
+              "LY-MQ": "LY-MQ",
+              "LY-BU": "LY-BU",
+              "LY-AJ": "LY-AJ",
+              "LY-WS": "LY-WS",
+              "LY-GT": "LY-GT",
+              "LY-SR": "LY-SR",
+              "LY-MI": "LY-MI",
+              "LY-MB": "LY-MB",
+              "LY-TN": "LY-TN",
+              "LY-ZA": "LY-ZA",
+              "LY-QB": "LY-QB",
+              "LY-JA": "LY-JA",
+              "LY-MJ": "LY-MJ",
+              "LY-BA": "LY-BA",
+              "LY-JI": "LY-JI",
+              "LY-MZ": "LY-MZ",
+              "LY-JU": "LY-JU",
+              "LY-SB": "LY-SB",
+              "LY-WD": "LY-WD"
+            }
+          }
+        ],
+        "names": {
+          "LY-GD": [
+            "Ghadames",
+            "古达米斯省"
+          ],
+          "LY-NQ": [
+            "An Nuqat al Khams",
+            "努加特海姆斯省"
+          ],
+          "LY-KF": [
+            "Al Kufrah",
+            "库夫拉省"
+          ],
+          "LY-MQ": [
+            "Murzuq",
+            "迈尔祖格省"
+          ],
+          "LY-BU": [
+            "Al Butnan",
+            "布特南省"
+          ],
+          "LY-AJ": [
+            "Ajdabiya",
+            "艾季达比亚省"
+          ],
+          "LY-WS": [
+            "Ash Shati",
+            "沙提省"
+          ],
+          "LY-GT": [
+            "Ghat",
+            "加特省"
+          ],
+          "LY-SR": [
+            "Surt",
+            "苏尔特省"
+          ],
+          "LY-MI": [
+            "Misratah",
+            "米苏拉塔省"
+          ],
+          "LY-MB": [
+            "Al Marqab",
+            "迈尔盖卜省"
+          ],
+          "LY-TN": [
+            "Tajura wa an Nawahi al Arba",
+            "塔朱拉-四郊省"
+          ],
+          "LY-ZA": [
+            "Az Zawiyah",
+            "扎维耶省"
+          ],
+          "LY-QB": [
+            "Al Qubbah",
+            "古拜省"
+          ],
+          "LY-JA": [
+            "Al Jabal al Akhdar",
+            "绿山省"
+          ],
+          "LY-MJ": [
+            "Al Marj",
+            "迈尔季省"
+          ],
+          "LY-BA": [
+            "Benghazi",
+            "班加西省"
+          ],
+          "LY-JI": [
+            "Al Jifarah",
+            "吉法拉省"
+          ],
+          "LY-MZ": [
+            "Mizdah",
+            "米兹达省"
+          ],
+          "LY-JU": [
+            "Al Jufrah",
+            "朱夫拉省"
+          ],
+          "LY-SB": [
+            "Sabha",
+            "塞卜哈省"
+          ],
+          "LY-WD": [
+            "Wadi al Hayaa",
+            "瓦迪哈耶特省"
+          ]
+        }
+      },
+      "data": [
+        "data/ly/geo.js",
+        "data/ly/books.js",
+        "data/ly/places.js",
+        "data/ly/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }

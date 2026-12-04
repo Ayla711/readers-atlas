@@ -1,0 +1,170 @@
+{
+ "cc": "ly",
+ "name": "利比亚",
+ "date": "2026-12-03",
+ "rule": "v2",
+ "sources": {
+  "A1": "阿拉伯作家联合会「20 世纪最佳阿拉伯语小说 105 部」（2001），arablit.org/top-105 全表（同其他阿拉伯国家表）；在名单上记 3，前 10 记 4",
+  "A2": "Banipal 杂志「100 部最佳阿拉伯语小说」（2018），arablit.org 2018-11-19 介绍文；文中没有点到利比亚的书",
+  "A3": "《国民报》（The National）「20 世纪最重要的 50 部阿拉伯语小说」和「21 世纪最重要的 50 部阿拉伯语小说」（按国家列，不排名）；记 3",
+  "B": "利比亚课本书目 12-03 没有去读，B 空着",
+  "C": "阿拉伯小说国际奖（照其他阿拉伯国家表计入）、普利策奖。入围不算",
+  "D": "thegreatestbooks.org“以利比亚为背景”条目（/the-greatest/libya/books，12-03 现场读）；前 500 → 2，前 2000 → 1",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-03）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。利比亚第一次评（12-01 用户定：先做文学大国，每国 5–10 本；12-03 用户补充：实在没有够格的，少几本也可以）。没有找到利比亚本国的评选名单；照其他阿拉伯国家表的办法，泛阿拉伯名单各算一项 A。够格的 2 本全部收下：纳斯《米拉德舅舅桌上的面包》（《国民报》＋2022 年阿拉伯小说国际奖）、马塔尔的回忆录《归来》（2017 年普利策传记奖＋Goodreads）。没有本国名单，按 12-02 的规则破例收公认的经典：库尼《石头在流血》（《国民报》20 世纪），共 3 本。库尼《拜物教徒》（作家联合会第 11）、法基赫三部曲（第 16）都只有一项；马塔尔《男人的国度》入围布克奖不算，只有 Goodreads 8,189",
+ "rows": [
+  {
+   "title": "Bread on Uncle Milad's Table (خبز على طاولة الخال ميلاد)",
+   "author": "Mohammed Alnaas",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "C": 2
+   },
+   "score": 5,
+   "cats": [
+    "A3",
+    "C"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "《国民报》21 世纪 · 阿拉伯小说国际奖 2022 · Goodreads 3,423；塔朱拉（作者出生地，书里的村子比尔侯赛因不在地图上）"
+  },
+  {
+   "title": "The Return",
+   "author": "Hisham Matar",
+   "kind": "本国（英语写作，回忆录）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "普利策传记奖 2017 · D 2890 · Goodreads 17,337；班加西"
+  },
+  {
+   "title": "The Bleeding of the Stone (نزيف الحجر)",
+   "author": "Ibrahim al-Koni",
+   "kind": "本国",
+   "points": {
+    "A3": 3
+   },
+   "score": 3,
+   "cats": [
+    "A3"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）",
+   "note": "《国民报》20 世纪 · Goodreads 1,713；古达米斯（作者出生地）"
+  },
+  {
+   "title": "The Animists (المجوس)",
+   "author": "Ibrahim al-Koni",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "作家联合会第 11 · Goodreads 497；只有一项"
+  },
+  {
+   "title": "Gardens of the Night (trilogy)",
+   "author": "Ahmad Ibrahim al-Faqih",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "作家联合会第 16；只有一项"
+  },
+  {
+   "title": "Eye of the Sun",
+   "author": "Khalifa Hussein Mustapha",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "作家联合会第 88；只有一项"
+  },
+  {
+   "title": "Call of What Was Far",
+   "author": "Ibrahim al-Koni",
+   "kind": "本国",
+   "points": {
+    "A3": 3
+   },
+   "score": 3,
+   "cats": [
+    "A3"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "《国民报》21 世纪；只有一项"
+  },
+  {
+   "title": "In the Country of Men",
+   "author": "Hisham Matar",
+   "kind": "本国（英语写作）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "布克奖入围（不算）· D 8158 · Goodreads 8,189"
+  },
+  {
+   "title": "Anatomy of a Disappearance",
+   "author": "Hisham Matar",
+   "kind": "本国（英语写作）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 4,342"
+  },
+  {
+   "title": "Gold Dust",
+   "author": "Ibrahim al-Koni",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 2,309"
+  }
+ ]
+}

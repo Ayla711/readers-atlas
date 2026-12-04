@@ -1,0 +1,20 @@
+Libya (app code ly), selection sources (read 2026-12-03; see tools/selection/ly.md)
+
+No Libyan national list was found; as in the other Arab tables, the pan-Arab lists count as A lists.
+
+A1  Arab Writers Union, 105 best Arabic novels of the 20th century (2001), https://arablit.org/top-105 . Libyan entries:
+    11 The Animists (Ibrahim al-Koni) · 16 the trilogy of Ahmad Ibrahim al-Faqih (Gardens of the Night) ·
+    88 Eye of the Sun (Khalifa Hussein Mustapha)
+A2  Banipal, 100 best Arabic novels (2018), https://arablit.org/2018/11/19/on-banipals-100-best-arabic-novels :
+    no Libyan book named in the article.
+A3  The National, the most important Arabic novels of the 20th century, Libya: The Bleeding of the Stone (1990).
+    The National, the most important Arabic novels of the 21st century, Libya: Call of What Was Far (2006) ·
+    Bread on Uncle Milad's Table (2021).
+C   International Prize for Arabic Fiction: Bread on Uncle Milad's Table 2022.
+    Pulitzer Prize for Biography or Autobiography: The Return 2017 (https://en.wikipedia.org/wiki/Hisham_Matar).
+D   thegreatestbooks.org, books set in Libya (https://thegreatestbooks.org/the-greatest/libya/books, read live 12-03):
+    The History of Rome 1995 · The Return 2890 · Africa 5425 · Hymns and Epigrams 5706 · My Friends 7660 ·
+    In the Country of Men 8158 · A History of Bombing 11382 · ...
+E   Goodreads ratings count (book/auto_complete, 12-03): The Return 17,337 · In the Country of Men 8,189 ·
+    Anatomy of a Disappearance 4,342 · Bread on Uncle Milad's Table 3,423 · Gold Dust 2,309 ·
+    The Bleeding of the Stone 1,713 · The Animists 497

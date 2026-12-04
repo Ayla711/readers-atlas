@@ -1,0 +1,5 @@
+{
+ "ly-tajoura": {"lat": 32.881944444444, "lon": 13.34, "st": "Tajura (Wikidata Q2271093, coordinate location)", "su": "https://www.wikidata.org/wiki/Q2271093"},
+ "ly-benghazi": {"lat": 32.116666666667, "lon": 20.066666666667, "st": "Benghazi (Wikidata Q40816, coordinate location)", "su": "https://www.wikidata.org/wiki/Q40816"},
+ "ly-ghadames": {"lat": 30.133333333333, "lon": 9.5, "st": "Ghadames (Wikidata Q192237, coordinate location)", "su": "https://www.wikidata.org/wiki/Q192237"}
+}
