@@ -15878,6 +15878,133 @@
         "KH-24"
       ],
       "wash": {}
+    },
+    {
+      "code": "la",
+      "iso": "LAO",
+      "name": "Laos",
+      "name_zh": "老挝",
+      "short": "Laos",
+      "short_zh": "老挝",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        99.8,
+        13.62,
+        107.96,
+        22.8
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "adm1_code",
+            "map": {
+              "LAO-3291": "LA-PH",
+              "LAO-3290": "LA-OU",
+              "LAO-3272": "LA-LM",
+              "LAO-3271": "LA-BK",
+              "LAO-3278": "LA-XA",
+              "LAO-3292": "LA-BL",
+              "LAO-3293": "LA-KH",
+              "LAO-3282": "LA-SV",
+              "LAO-3281": "LA-SL",
+              "LAO-3283": "LA-VT",
+              "LAO-3284": "LA-VI",
+              "LAO-3280": "LA-CH",
+              "LAO-3289": "LA-LP",
+              "LAO-3288": "LA-HO",
+              "LAO-3286": "LA-XI",
+              "LAO-3295": "LA-XE",
+              "LAO-3294": "LA-AT"
+            }
+          }
+        ],
+        "names": {
+          "LA-PH": [
+            "Phongsaly",
+            "丰沙里省"
+          ],
+          "LA-OU": [
+            "Oudomxay",
+            "乌多姆赛省"
+          ],
+          "LA-LM": [
+            "Luang Namtha",
+            "琅南塔省"
+          ],
+          "LA-BK": [
+            "Bokeo",
+            "博胶省"
+          ],
+          "LA-XA": [
+            "Sainyabuli",
+            "沙耶武里省"
+          ],
+          "LA-BL": [
+            "Bolikhamsai",
+            "波里坎赛省"
+          ],
+          "LA-KH": [
+            "Khammouane",
+            "甘蒙省"
+          ],
+          "LA-SV": [
+            "Savannakhet",
+            "沙湾拿吉省"
+          ],
+          "LA-SL": [
+            "Salavan",
+            "沙拉湾省"
+          ],
+          "LA-VT": [
+            "Vientiane Prefecture",
+            "万象市"
+          ],
+          "LA-VI": [
+            "Vientiane Province",
+            "万象省"
+          ],
+          "LA-CH": [
+            "Champasak",
+            "占巴塞省"
+          ],
+          "LA-LP": [
+            "Luang Prabang",
+            "琅勃拉邦省"
+          ],
+          "LA-HO": [
+            "Houaphanh",
+            "华潘省"
+          ],
+          "LA-XI": [
+            "Xiangkhouang",
+            "川圹省"
+          ],
+          "LA-XE": [
+            "Sekong",
+            "色贡省"
+          ],
+          "LA-AT": [
+            "Attapeu",
+            "阿速坡省"
+          ]
+        }
+      },
+      "data": [
+        "data/la/geo.js",
+        "data/la/books.js",
+        "data/la/places.js",
+        "data/la/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "LA-VT"
+      ],
+      "wash": {}
     }
   ]
 }

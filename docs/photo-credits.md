@@ -2197,3 +2197,5 @@
 | Phnom Penh | Christophe95 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ARiverside_Park%2C_Phnom_Penh_2.jpg) |
 | Banteay Srei | Mig Gilbert from Brighton | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABanteay_Srei_Temple_%2840272240652%29.jpg) |
 | Prey Nob | Dmitry Makeev | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ANature_of_Cambodia._Ream.jpg) |
+| Mahosot Hospital, Vientiane | Torbenbrinker | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AVientianeHospital.jpg) |
+| Wat Haysoke, Vientiane | Stefan Fussan from Cottbus, Germany | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AWat_Haysoke_%2814596577399%29.jpg) |
