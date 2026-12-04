@@ -14873,6 +14873,118 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "uz",
+      "iso": "UZB",
+      "name": "Uzbekistan",
+      "name_zh": "乌兹别克斯坦",
+      "short": "Uzbekistan",
+      "short_zh": "乌兹别克斯坦",
+      "region_term": {
+        "en": "region",
+        "zh": "州"
+      },
+      "bounds": [
+        55.58,
+        36.79,
+        73.55,
+        45.96
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "UZ-FA": "UZ-FA",
+              "UZ-TO": "UZ-TO",
+              "UZ-NG": "UZ-NG",
+              "UZ-AN": "UZ-AN",
+              "UZ-SI": "UZ-SI",
+              "UZ-JI": "UZ-JI",
+              "UZ-SA": "UZ-SA",
+              "UZ-QA": "UZ-QA",
+              "UZ-SU": "UZ-SU",
+              "UZ-QR": "UZ-QR",
+              "UZ-NW": "UZ-NW",
+              "UZ-XO": "UZ-XO",
+              "UZ-BU": "UZ-BU",
+              "UZ-TK": "UZ-TK"
+            }
+          }
+        ],
+        "names": {
+          "UZ-FA": [
+            "Ferghana",
+            "费尔干纳州"
+          ],
+          "UZ-TO": [
+            "Tashkent Region",
+            "塔什干州"
+          ],
+          "UZ-NG": [
+            "Namangan",
+            "纳曼干州"
+          ],
+          "UZ-AN": [
+            "Andijan",
+            "安集延州"
+          ],
+          "UZ-SI": [
+            "Sirdaryo",
+            "锡尔河州"
+          ],
+          "UZ-JI": [
+            "Jizzakh",
+            "吉扎克州"
+          ],
+          "UZ-SA": [
+            "Samarkand",
+            "撒马尔罕州"
+          ],
+          "UZ-QA": [
+            "Kashkadarya",
+            "卡什卡达里亚州"
+          ],
+          "UZ-SU": [
+            "Surkhandarya",
+            "苏尔汉河州"
+          ],
+          "UZ-QR": [
+            "Karakalpakstan",
+            "卡拉卡尔帕克斯坦自治共和国"
+          ],
+          "UZ-NW": [
+            "Navoi",
+            "纳沃伊州"
+          ],
+          "UZ-XO": [
+            "Khorezm",
+            "花拉子模州"
+          ],
+          "UZ-BU": [
+            "Bukhara",
+            "布哈拉州"
+          ],
+          "UZ-TK": [
+            "Tashkent City",
+            "塔什干市"
+          ]
+        }
+      },
+      "data": [
+        "data/uz/geo.js",
+        "data/uz/books.js",
+        "data/uz/places.js",
+        "data/uz/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "UZ-TK"
+      ],
+      "wash": {}
     }
   ]
 }

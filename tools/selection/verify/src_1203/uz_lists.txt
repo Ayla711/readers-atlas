@@ -1,0 +1,12 @@
+Uzbekistan (app code uz), selection sources (read 2026-12-03; see tools/selection/uz.md)
+
+No Uzbek national list was found.
+
+D   thegreatestbooks.org, books set in Uzbekistan (https://thegreatestbooks.org/the-greatest/uzbekistan/books, read live 12-03):
+    Cancer Ward 1487 · A Naughty Boy (Shum Bola) 4454 · The Persian Boy 5588 · The Vanishing Generation 9015 ·
+    Of Strangers and Bees 9015 · The Silk Road (Hedin) 9564 · Chasing the Sea 10302 · ...
+E   Goodreads ratings count (book/auto_complete, 12-03): Samarkand 33,466 · Cancer Ward 18,144 · The Persian Boy 11,931 ·
+    Eastern Approaches 2,073 · The Lost Heart of Asia 1,685 · A Carpet Ride to Khiva 936 · Chasing the Sea 733 ·
+    The Devils' Dance 340 · Bygone Days 333 · The Railway 285 · Of Strangers and Bees 121 · Shum Bola 117
+Classics taken by the 12-02 rule: Bygone Days (first Uzbek novel, https://en.wikipedia.org/wiki/Abdulla_Qodiriy); Samarkand.
+Book already in the atlas that gets a place here: Baburnama (data/af).

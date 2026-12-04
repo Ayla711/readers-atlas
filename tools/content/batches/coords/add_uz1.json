@@ -1,0 +1,20 @@
+{
+ "uz-tashkent": {
+  "lat": 41.31111111,
+  "lon": 69.27972222,
+  "st": "Tashkent (Wikipedia coordinates; Wikidata Q269)",
+  "su": "https://en.wikipedia.org/wiki/Tashkent"
+ },
+ "uz-margilan": {
+  "lat": 40.47111111,
+  "lon": 71.72472222,
+  "st": "Margilan (Wikipedia coordinates; Wikidata Q261076)",
+  "su": "https://en.wikipedia.org/wiki/Margilan"
+ },
+ "uz-samarkand": {
+  "lat": 39.65472222,
+  "lon": 66.97583333,
+  "st": "Samarkand (Wikipedia coordinates; Wikidata Q5753)",
+  "su": "https://en.wikipedia.org/wiki/Samarkand"
+ }
+}

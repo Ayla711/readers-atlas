@@ -2170,3 +2170,6 @@
 | Pairaband: Begum Rokeya's birthplace | Kritzolina | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APaddy_fields_in_Dinajpur_District_01.jpg) |
 | Shilaidaha Kuthibari: Tagore's estate house | Shahnoor Habib Munmun | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AShilaidaha_Kuthibari_Bangladesh.JPG) |
 | The Sundarbans | Shahid BDWiki | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKaramjal_Point%2C_SUNDARBAN.jpg) |
+| Tashkent | Guidecity | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATashkent_skyline_2019.jpg) |
+| Margilan | Bgag | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3ASilk_factory_in_Margilan.jpg) |
+| Samarkand | Bernard Gagnon | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3ARegistan_01.jpg) |
