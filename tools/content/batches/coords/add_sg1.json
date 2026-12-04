@@ -1,0 +1,5 @@
+{
+ "sg-padang": {"lat": 1.29055556, "lon": 103.85305556, "st": "Padang, Singapore (Wikipedia coordinates; Wikidata Q7123224)", "su": "https://en.wikipedia.org/wiki/Padang,_Singapore"},
+ "sg-great-world": {"lat": 1.29361111, "lon": 103.83194444, "st": "Great World Amusement Park (Wikipedia coordinates; Wikidata Q5600265)", "su": "https://en.wikipedia.org/wiki/Great_World_Amusement_Park"},
+ "sg-tiong-bahru": {"lat": 1.2861, "lon": 103.8294, "st": "Tiong Bahru (Wikidata Q7808727 coordinates)", "su": "https://www.wikidata.org/wiki/Q7808727"}
+}

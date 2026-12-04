@@ -1,0 +1,159 @@
+{
+ "cc": "sg",
+ "name": "新加坡",
+ "date": "2026-12-04",
+ "rule": "v2",
+ "sources": {
+  "A1": "《海峡时报》2015 年十部新加坡经典小说（Akshita Nanda，转载于 Dawn 2015-01-28），不排名次，在名单上计 3 分",
+  "A2": "《海峡时报》2021 年新加坡文学 50 部最伟大作品（Olivia Ho；国家图书馆局引用，内容按 Goodreads 用户整理的“SingLit 50 Best Works”读取，49 本），不排名次，在名单上计 3 分",
+  "B": "新加坡课本书目 12-04 没有去读，B 空着",
+  "C": "新加坡文学奖（国家最高文学奖，按 C 计 2 分）；国家书籍发展理事会小说奖按 C 计",
+  "D": "thegreatestbooks.org“以新加坡为背景”条目（/the-greatest/singapore/books，12-04 读）；前 500 → 2，前 2000 → 1",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-04）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。新加坡第一次评（12-04）。有两份本国名单（《海峡时报》2015、2021），够格的三部背景在新加坡的小说都收：吴宝星《如果我们梦得太久》（A1+A2，政府大厦大草场）、林宝音《一把颜色》（A1+A2+首届新加坡文学奖，大世界游艺场）、程异《紧急状态》（A2+2018 新加坡文学奖，中峇鲁）。刘敬贤《陈福财的艺术》也够格（A2+2016 新加坡文学奖），但书里没有能核实的具体地点，这次不收。关凯文《疯狂的亚洲富豪》Goodreads 56.7 万，但只有一项；克拉维尔《鼠王》（樟宜战俘营）、法雷尔《新加坡之握》也都只有一项，按规则不收——新加坡有本国名单，不适用破例收经典",
+ "rows": [
+  {
+   "title": "If We Dream Too Long",
+   "author": "Goh Poh Seng",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3,
+    "A2": 3,
+    "C": 2
+   },
+   "score": 8,
+   "cats": [
+    "A1",
+    "A2",
+    "C"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "够格",
+   "note": "A1、A2；1976 国家书籍发展理事会小说奖；Goodreads 529；政府大厦大草场"
+  },
+  {
+   "title": "Fistful of Colours",
+   "author": "Suchen Christine Lim",
+   "kind": "本国（英语）",
+   "points": {
+    "A1": 3,
+    "A2": 3,
+    "C": 2
+   },
+   "score": 8,
+   "cats": [
+    "A1",
+    "A2",
+    "C"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "够格",
+   "note": "A1、A2；1992 首届新加坡文学奖；Goodreads 118；大世界游艺场"
+  },
+  {
+   "title": "State of Emergency",
+   "author": "Jeremy Tiang",
+   "kind": "本国（英语）",
+   "points": {
+    "A2": 3,
+    "C": 2
+   },
+   "score": 5,
+   "cats": [
+    "A2",
+    "C"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "够格",
+   "note": "A2；2018 新加坡文学奖；Goodreads 761；中峇鲁"
+  },
+  {
+   "title": "The Art of Charlie Chan Hock Chye",
+   "author": "Sonny Liew",
+   "kind": "本国（图像小说）",
+   "points": {
+    "A2": 3,
+    "C": 2
+   },
+   "score": 5,
+   "cats": [
+    "A2",
+    "C"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "够格但这次不收：没有能核实的具体地点",
+   "note": "A2；2016 新加坡文学奖；Goodreads 3,706"
+  },
+  {
+   "title": "Crazy Rich Asians",
+   "author": "Kevin Kwan",
+   "kind": "新加坡裔美国作家",
+   "points": {
+    "E": 2
+   },
+   "score": 2,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 4370；Goodreads 566,762；只有一项"
+  },
+  {
+   "title": "King Rat",
+   "author": "James Clavell",
+   "kind": "英国作家",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 3398；Goodreads 46,258；只有一项"
+  },
+  {
+   "title": "The Singapore Grip",
+   "author": "J. G. Farrell",
+   "kind": "英国作家",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "A1；D 5016；Goodreads 2,572；只有一项"
+  },
+  {
+   "title": "Little Ironies",
+   "author": "Catherine Lim",
+   "kind": "本国（短篇集）",
+   "points": {
+    "A1": 3,
+    "A2": 3
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "A2"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "够格但这次不收：短篇集，没有集中的地点",
+   "note": "A1、A2；Goodreads 301"
+  }
+ ]
+}

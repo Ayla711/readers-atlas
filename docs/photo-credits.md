@@ -2199,3 +2199,6 @@
 | Prey Nob | Dmitry Makeev | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ANature_of_Cambodia._Ream.jpg) |
 | Mahosot Hospital, Vientiane | Torbenbrinker | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AVientianeHospital.jpg) |
 | Wat Haysoke, Vientiane | Stefan Fussan from Cottbus, Germany | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AWat_Haysoke_%2814596577399%29.jpg) |
+| The Padang | Dayou_X | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AOld_Supreme_Court_Building_and_City_Hall_from_the_Padang%2C_Singapore_-_20110205.jpg) |
+| Great World Amusement Park (now Great World City) | National Archives of Singapore | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AGreat_World_Amusement_Park.jpg) |
+| Tiong Bahru | Wzhkevin | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A19_Tiong_Bahru_Road_-_2022-08-14.jpg) |

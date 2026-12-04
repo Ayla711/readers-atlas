@@ -16005,6 +16005,71 @@
         "LA-VT"
       ],
       "wash": {}
+    },
+    {
+      "code": "sg",
+      "iso": "SGP",
+      "name": "Singapore",
+      "name_zh": "新加坡",
+      "short": "Singapore",
+      "short_zh": "新加坡",
+      "region_term": {
+        "en": "district",
+        "zh": "区"
+      },
+      "bounds": [
+        103.55,
+        1.17,
+        104.12,
+        1.52
+      ],
+      "step": 0.0008,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "SG-05": "SG-05",
+              "SG-01": "SG-01",
+              "SG-04": "SG-04",
+              "SG-02": "SG-02",
+              "SG-03": "SG-03"
+            }
+          }
+        ],
+        "names": {
+          "SG-05": [
+            "South West",
+            "西南区"
+          ],
+          "SG-01": [
+            "Central",
+            "中区"
+          ],
+          "SG-04": [
+            "South East",
+            "东南区"
+          ],
+          "SG-02": [
+            "North East",
+            "东北区"
+          ],
+          "SG-03": [
+            "North West",
+            "西北区"
+          ]
+        }
+      },
+      "data": [
+        "data/sg/geo.js",
+        "data/sg/books.js",
+        "data/sg/places.js",
+        "data/sg/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }
