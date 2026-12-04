@@ -16818,6 +16818,93 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "ml",
+      "iso": "MLI",
+      "name": "Mali",
+      "name_zh": "马里",
+      "short": "Mali",
+      "short_zh": "马里",
+      "region_term": {
+        "en": "region",
+        "zh": "区"
+      },
+      "bounds": [
+        -12.66,
+        9.74,
+        4.64,
+        25.4
+      ],
+      "step": 0.008,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "ML-1": "ML-1",
+              "ML-6": "ML-6",
+              "ML-7": "ML-7",
+              "ML-5": "ML-5",
+              "ML-4": "ML-4",
+              "ML-3": "ML-3",
+              "ML-2": "ML-2",
+              "ML-8": "ML-8",
+              "ML-BKO": "ML-BKO"
+            }
+          }
+        ],
+        "names": {
+          "ML-1": [
+            "Kayes",
+            "卡伊区"
+          ],
+          "ML-6": [
+            "Timbuktu",
+            "通布图区"
+          ],
+          "ML-7": [
+            "Gao",
+            "加奥区"
+          ],
+          "ML-5": [
+            "Mopti",
+            "莫普提区"
+          ],
+          "ML-4": [
+            "Ségou",
+            "塞古区"
+          ],
+          "ML-3": [
+            "Sikasso",
+            "锡卡索区"
+          ],
+          "ML-2": [
+            "Koulikoro",
+            "库利科罗区"
+          ],
+          "ML-8": [
+            "Kidal",
+            "基达尔区"
+          ],
+          "ML-BKO": [
+            "Bamako (capital district)",
+            "巴马科首都区"
+          ]
+        }
+      },
+      "data": [
+        "data/ml/geo.js",
+        "data/ml/books.js",
+        "data/ml/places.js",
+        "data/ml/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "ML-BKO"
+      ],
+      "wash": {}
     }
   ]
 }

@@ -2220,3 +2220,6 @@
 | Grand-Bassam | Unknown author | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Grand-Bassam-Vue_prise_de_la_plage,_c%C3%B4t%C3%A9_Est.jpg) |
 | Boundiali, Ahmadou Kourouma's birthplace | Bound8 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Boundiali-montagnes1.jpg) |
 | Yopougon (Yop City) | Gmpapa | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AQuartier_Yopougon_BAE.jpg) |
+| Bamako | GMason | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AViewFromTheSouthernShoreOfCiteDuNiger.jpg) |
+| Ségou | GMason | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATreeInSegouOnTheNiger.jpg) |
+| Bandiagara, Amadou Hampâté Bâ's birthplace | Dr. Ondřej Havelka (cestovatel) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABandiagara%2C_Mali.jpg) |

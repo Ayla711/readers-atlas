@@ -1,0 +1,5 @@
+{
+ "ml-bamako": {"lat": 12.63916667, "lon": -8.00277778, "st": "Bamako (Wikipedia coordinates; Wikidata Q3703)", "su": "https://en.wikipedia.org/wiki/Bamako"},
+ "ml-segou": {"lat": 13.45, "lon": -6.26666667, "st": "Ségou (Wikipedia coordinates; Wikidata Q333476)", "su": "https://en.wikipedia.org/wiki/S%C3%A9gou"},
+ "ml-bandiagara": {"lat": 14.35, "lon": -3.61111111, "st": "Bandiagara (Wikipedia coordinates; Wikidata Q538753)", "su": "https://en.wikipedia.org/wiki/Bandiagara"}
+}
