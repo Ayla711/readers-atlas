@@ -14202,6 +14202,161 @@
         "CD-KN"
       ],
       "wash": {}
+    },
+    {
+      "code": "tn",
+      "iso": "TUN",
+      "name": "Tunisia",
+      "name_zh": "突尼斯",
+      "short": "Tunisia",
+      "short_zh": "突尼斯",
+      "region_term": {
+        "en": "governorate",
+        "zh": "省"
+      },
+      "bounds": [
+        7.08,
+        29.83,
+        11.96,
+        37.75
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "TN-83": "TN-83",
+              "TN-82": "TN-82",
+              "TN-32": "TN-32",
+              "TN-73": "TN-73",
+              "TN-72": "TN-72",
+              "TN-71": "TN-71",
+              "TN-42": "TN-42",
+              "TN-33": "TN-33",
+              "TN-81": "TN-81",
+              "TN-61": "TN-61",
+              "TN-53": "TN-53",
+              "TN-52": "TN-52",
+              "TN-51": "TN-51",
+              "TN-21": "TN-21",
+              "TN-13": "TN-13",
+              "TN-11": "TN-11",
+              "TN-14": "TN-14",
+              "TN-23": "TN-23",
+              "TN-31": "TN-31",
+              "TN-34": "TN-34",
+              "TN-43": "TN-43",
+              "TN-41": "TN-41",
+              "TN-22": "TN-22"
+            }
+          }
+        ],
+        "names": {
+          "TN-83": [
+            "Tataouine",
+            "泰塔温省"
+          ],
+          "TN-82": [
+            "Médenine",
+            "梅德宁省"
+          ],
+          "TN-32": [
+            "Jendouba",
+            "坚杜拜省"
+          ],
+          "TN-73": [
+            "Kebili",
+            "吉比利省"
+          ],
+          "TN-72": [
+            "Tozeur",
+            "托泽尔省"
+          ],
+          "TN-71": [
+            "Gafsa",
+            "加夫萨省"
+          ],
+          "TN-42": [
+            "Kassérine",
+            "卡塞林省"
+          ],
+          "TN-33": [
+            "Le Kef",
+            "卡夫省"
+          ],
+          "TN-81": [
+            "Gabès",
+            "加贝斯省"
+          ],
+          "TN-61": [
+            "Sfax",
+            "斯法克斯省"
+          ],
+          "TN-53": [
+            "Mahdia",
+            "马赫迪耶省"
+          ],
+          "TN-52": [
+            "Monastir",
+            "莫纳斯提尔省"
+          ],
+          "TN-51": [
+            "Sousse",
+            "苏塞省"
+          ],
+          "TN-21": [
+            "Nabeul",
+            "纳布勒省"
+          ],
+          "TN-13": [
+            "Ben Arous",
+            "本阿鲁斯省"
+          ],
+          "TN-11": [
+            "Tunis",
+            "突尼斯省"
+          ],
+          "TN-14": [
+            "Manouba",
+            "马努巴省"
+          ],
+          "TN-23": [
+            "Bizerte",
+            "比塞大省"
+          ],
+          "TN-31": [
+            "Béja",
+            "巴杰省"
+          ],
+          "TN-34": [
+            "Siliana",
+            "锡勒亚奈省"
+          ],
+          "TN-43": [
+            "Sidi Bou Zid",
+            "西迪布济德省"
+          ],
+          "TN-41": [
+            "Kairouan",
+            "凯鲁万省"
+          ],
+          "TN-22": [
+            "Zaghouan",
+            "宰格万省"
+          ]
+        }
+      },
+      "data": [
+        "data/tn/geo.js",
+        "data/tn/books.js",
+        "data/tn/places.js",
+        "data/tn/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }

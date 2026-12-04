@@ -1,0 +1,22 @@
+Tunisia (app code tn), selection sources (read 2026-12-03; see tools/selection/tn.md)
+
+No Tunisian national list was found; as in the other Arab tables, the pan-Arab lists count as A lists.
+
+A1  Arab Writers Union, 105 best Arabic novels of the 20th century (2001), as listed at https://arablit.org/top-105 .
+    Tunisian entries: 9 Thus Spoke Abu Huraira (Mahmoud Messadi) · 23 The Night of Ten Years (Muhammad Salih al-Jabri) ·
+    39 Contact (Aroussia Nalouti) · 48 Return to Dar al-Basha (Hassan Nasr) · 66 Aisha (al-Bashir bin Salamah) ·
+    68 Golden Dates in Bunches Hanging (al-Bashir Khrayyif) · 69 The Slaver (Salah al-Din Bujah) ·
+    82 And My Share of the Horizon (Abdel Qader Ben Shaikh) · 94 The Conspiracy (Faraj al-Huwar) ·
+    102 Bitter Berries (Mohamed al-Aroussi al-Matuie)
+A2  Banipal, 100 best Arabic novels (2018), https://arablit.org/2018/11/19/on-banipals-100-best-arabic-novels :
+    no Tunisian book named in the article.
+A3  The National, the most important novels of the 20th century, Tunisia: The Pillar of Salt (1955), Albert Memmi.
+    The National, the most important Arabic novels of the 21st century, Tunisia: The Italian (2015), Shukri Mabkhout.
+C   International Prize for Arabic Fiction: The Italian 2015.
+D   thegreatestbooks.org, books set in Tunisia (https://thegreatestbooks.org/the-greatest/tunisia/books, read live 12-03):
+    The History of Rome 1995 · The Great Captains 3845 · The Colonizer and the Colonized 4108 (essay) · Salammbô 4294 ·
+    The Letters of Gustave Flaubert 4384 · ... · Thus Spoke Abu Huraira 17336 (its own page: 17124th)
+E   Goodreads ratings count (book/auto_complete, 12-03): Salammbô 7,055 · The Italian 2,820 · Thus Spoke Abu Huraira 684 ·
+    The Pillar of Salt 505 · Golden Dates in Bunches Hanging 160 · Return to Dar al-Basha 95 · The Night of Ten Years 52
+Settings: Abu Huraira's Mecca, https://leila-arabicliterature.com/?p=2702 ; The Italian in Tunis,
+https://www.marefa.org/%D8%A7%D9%84%D8%B7%D9%84%D9%8A%D8%A7%D9%86%D9%8A

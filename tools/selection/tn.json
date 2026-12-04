@@ -1,0 +1,224 @@
+{
+ "cc": "tn",
+ "name": "突尼斯",
+ "date": "2026-12-03",
+ "rule": "v2",
+ "sources": {
+  "A1": "阿拉伯作家联合会「20 世纪最佳阿拉伯语小说 105 部」（2001），arablit.org/top-105 全表（同其他阿拉伯国家表）；在名单上记 3，前 10 记 4",
+  "A2": "Banipal 杂志「100 部最佳阿拉伯语小说」（2018），arablit.org 2018-11-19 介绍文；文中没有点到突尼斯的书",
+  "A3": "《国民报》（The National）「20 世纪最重要的 50 部阿拉伯语小说」和「21 世纪最重要的 50 部阿拉伯语小说」（按国家列，不排名）；记 3",
+  "B": "突尼斯课本书目 12-03 没有去读，B 空着",
+  "C": "阿拉伯小说国际奖（照其他阿拉伯国家表计入）。入围不算",
+  "D": "thegreatestbooks.org“以突尼斯为背景”条目（/the-greatest/tunisia/books，12-03 现场读）；前 500 → 2，前 2000 → 1",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-03）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。突尼斯第一次评（12-01 用户定：先做文学大国，每国 5–10 本；12-03 用户补充：实在没有够格的，少几本也可以）。没有找到突尼斯本国的评选名单；照其他阿拉伯国家表的办法，泛阿拉伯名单各算一项 A。够格的 2 本全部收下：米萨迪《阿布·胡莱赖如是说》（作家联合会第 9）、马布胡特《意大利人》（《国民报》＋2015 年阿拉伯小说国际奖）。没有本国名单，按 12-02 的规则破例收公认的经典：梅米《盐柱》（《国民报》20 世纪，加缪作序），共 3 本。作家联合会名单上另有 8 本突尼斯小说，都只有这一项",
+ "rows": [
+  {
+   "title": "Thus Spoke Abu Huraira (حدث أبو هريرة قال)",
+   "author": "Mahmoud Messadi",
+   "kind": "本国",
+   "points": {
+    "A1": 4
+   },
+   "score": 4,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "作家联合会第 9 · D 17124 · Goodreads 684；塔扎尔卡（作者出生地，书里只有想象中的麦加）"
+  },
+  {
+   "title": "The Italian (الطلياني)",
+   "author": "Shukri Mabkhout",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "C": 2
+   },
+   "score": 5,
+   "cats": [
+    "A3",
+    "C"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "《国民报》21 世纪 · 阿拉伯小说国际奖 2015 · Goodreads 2,820；突尼斯城"
+  },
+  {
+   "title": "The Pillar of Salt (La Statue de sel)",
+   "author": "Albert Memmi",
+   "kind": "本国（法语写作）",
+   "points": {
+    "A3": 3
+   },
+   "score": 3,
+   "cats": [
+    "A3"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）",
+   "note": "《国民报》20 世纪 · Goodreads 505；突尼斯城"
+  },
+  {
+   "title": "The Night of Ten Years (ليلة السنوات العشر)",
+   "author": "Muhammad Salih al-Jabri",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "作家联合会第 23 · Goodreads 52；只有一项"
+  },
+  {
+   "title": "Contact",
+   "author": "Aroussia Nalouti",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "作家联合会第 39；只有一项"
+  },
+  {
+   "title": "Return to Dar al-Basha",
+   "author": "Hassan Nasr",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "作家联合会第 48 · Goodreads 95；只有一项"
+  },
+  {
+   "title": "Aisha",
+   "author": "Al-Bashir bin Salamah",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "作家联合会第 66；只有一项"
+  },
+  {
+   "title": "Golden Dates in Bunches Hanging (الدقلة في عراجينها)",
+   "author": "Al-Bashir Khrayyif",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "作家联合会第 68 · Goodreads 160；只有一项"
+  },
+  {
+   "title": "The Slaver",
+   "author": "Salah al-Din Bujah",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "作家联合会第 69；只有一项"
+  },
+  {
+   "title": "And My Share of the Horizon",
+   "author": "Abdel Qader Ben Shaikh",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "作家联合会第 82；只有一项"
+  },
+  {
+   "title": "The Conspiracy",
+   "author": "Faraj Al-Huwar",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "作家联合会第 94；只有一项"
+  },
+  {
+   "title": "Bitter Berries",
+   "author": "Mohamed Al Aroussi Al Matuie",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "作家联合会第 102；只有一项"
+  },
+  {
+   "title": "Salammbô",
+   "author": "Gustave Flaubert",
+   "kind": "外国（法国作家，写迦太基）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 4294 · Goodreads 7,055"
+  }
+ ]
+}
