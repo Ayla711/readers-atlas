@@ -14507,6 +14507,88 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "kg",
+      "iso": "KGZ",
+      "name": "Kyrgyzstan",
+      "name_zh": "吉尔吉斯斯坦",
+      "short": "Kyrgyzstan",
+      "short_zh": "吉尔吉斯斯坦",
+      "region_term": {
+        "en": "region",
+        "zh": "州"
+      },
+      "bounds": [
+        68.83,
+        38.79,
+        80.66,
+        43.66
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "KG-Y": "KG-Y",
+              "KG-N": "KG-N",
+              "KG-O": "KG-O",
+              "KG-C": "KG-C",
+              "KG-T": "KG-T",
+              "KG-J": "KG-J",
+              "KG-B": "KG-B",
+              "KG-GB": "KG-GB"
+            }
+          }
+        ],
+        "names": {
+          "KG-Y": [
+            "Issyk-Kul",
+            "伊塞克湖州"
+          ],
+          "KG-N": [
+            "Naryn",
+            "纳伦州"
+          ],
+          "KG-O": [
+            "Osh",
+            "奥什州"
+          ],
+          "KG-C": [
+            "Chuy",
+            "楚河州"
+          ],
+          "KG-T": [
+            "Talas",
+            "塔拉斯州"
+          ],
+          "KG-J": [
+            "Jalal-Abad",
+            "贾拉拉巴德州"
+          ],
+          "KG-B": [
+            "Batken",
+            "巴特肯州"
+          ],
+          "KG-GB": [
+            "Bishkek",
+            "比什凯克市"
+          ]
+        }
+      },
+      "data": [
+        "data/kg/geo.js",
+        "data/kg/books.js",
+        "data/kg/places.js",
+        "data/kg/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "KG-GB"
+      ],
+      "wash": {}
     }
   ]
 }

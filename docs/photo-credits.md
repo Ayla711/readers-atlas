@@ -2153,3 +2153,6 @@
 | Tajoura: Mohammed Alnaas's birthplace | Bashirforlibya | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%B1%D8%A7%D8%AF_%D8%A2%D8%BA%D8%A7.jpg) |
 | Benghazi | Dennixo | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AThe_Old_Town%2C_Benghazi%2C_Libya.jpg) |
 | Ghadames: Ibrahim al-Koni's birthplace | David Stanley from Nanaimo, Canada | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AOld_Ghadames_%285282815851%29.jpg) |
+| Sheker: Chingiz Aitmatov's birthplace | Aktan Sovetbekov | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAytmatov_and_Manas_Peaks_at_Sunset.jpg) |
+| Issyk-Kul | Mzximvs VdB from Brussels, belgium | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AIssyk-Kul_lake_sunset_%2815126048685%29.jpg) |
+| Manas Ordo: the tomb of Manas | Mheidegger | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AManas_Mausoleum_2024.jpg) |

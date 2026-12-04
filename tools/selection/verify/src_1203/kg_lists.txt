@@ -1,0 +1,13 @@
+Kyrgyzstan (app code kg), selection sources (read 2026-12-03; see tools/selection/kg.md)
+
+No Kyrgyz national list was found.
+
+C   Lenin Prize 1963: Chingiz Aitmatov, Tales of the Mountains and Steppes (Jamilia, To Have and to Lose,
+    Camel's Eye, The First Teacher), https://en.wikipedia.org/wiki/Chingiz_Aitmatov
+D   thegreatestbooks.org, books set in Kyrgyzstan (https://thegreatestbooks.org/the-greatest/kyrgyzstan/books, read live
+    12-03): Jamila 2824 · The White Ship 9564; the other entries are non-fiction.
+E   Goodreads ratings count (book/auto_complete, 12-03): Jamilia 11,439 · The Day Lasts More Than a Hundred Years 9,159 ·
+    The White Steamship 8,116 · Mother Earth 5,624 · The First Teacher 2,850 · Plakha 2,474 ·
+    Farewell, Gulsary! 2,016 · Cranes Fly Early 569
+Classics taken by the 12-02 rule: The White Steamship; The Epic of Manas (oral epic,
+    https://en.wikipedia.org/wiki/Epic_of_Manas).

@@ -1,0 +1,5 @@
+{
+ "kg-sheker": {"lat": 42.53, "lon": 71.15, "st": "Sheker (Wikidata Q2600970, coordinate location)", "su": "https://www.wikidata.org/wiki/Q2600970"},
+ "kg-issyk-kul": {"lat": 42.416666666667, "lon": 77.25, "st": "Issyk-Kul (Wikidata Q42191, coordinate location)", "su": "https://www.wikidata.org/wiki/Q42191"},
+ "kg-manas-ordo": {"lat": 42.525, "lon": 72.3824, "st": "Manas Ordo (Wikidata Q2498907, coordinate location)", "su": "https://www.wikidata.org/wiki/Q2498907"}
+}
