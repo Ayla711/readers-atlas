@@ -2183,3 +2183,8 @@
 | Evighedsfjord (Kangerlussuatsiaq Fjord) | David Stanley from Nanaimo, Canada | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AEvighed_Fjord_%2852684136591%29.jpg) |
 | Nuuk | Quintin Soloviev | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ANuuk%2C_Greenland_skyline.jpg) |
 | Tasiilaq | Filip Gielda | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3ATasiilaq%2C_Greenland_02.jpg) |
+| Zhidebay | Yakov Fedorov | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAbai_and_Shakarim_Mausoleums.jpg) |
+| Dostoevsky Museum, Semey | Yakov Fedorov | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ADostoevsky_House_in_Semey.JPG) |
+| Ekibastuz | Druschba 4 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AEkibastuz_GRES-1_Power_Station.jpg) |
+| Töretam | Nikolai Bulykin | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A%D0%A2%D0%BE%D1%80%D0%B5%D1%82%D0%B0%D0%BC%2C_%D0%B1%D0%B0%D0%B3%D0%B0%D0%B6%D0%BD%D0%BE%D0%B5_%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BD%D0%B0_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B8.jpg) |
+| Almaty (Alma-Ata) | Stomac | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAscension_Cathedral%2C_Almaty_KZ.JPG) |

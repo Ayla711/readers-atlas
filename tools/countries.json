@@ -15353,6 +15353,133 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "kz",
+      "iso": "KAZ",
+      "name": "Kazakhstan",
+      "name_zh": "哈萨克斯坦",
+      "short": "Kazakhstan",
+      "short_zh": "哈萨克斯坦",
+      "region_term": {
+        "en": "region",
+        "zh": "州"
+      },
+      "bounds": [
+        46.08,
+        40.18,
+        87.72,
+        55.83
+      ],
+      "step": 0.01,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "adm1_code",
+            "map": {
+              "KAZ-3206": "KZ-VOS",
+              "KAZ-3207": "KZ-ALM",
+              "KAZ-3252": "KZ-ZHA",
+              "KAZ-3251": "KZ-YUZ",
+              "KAZ-3236": "KZ-MAN",
+              "KAZ-3197": "KZ-KZY",
+              "KAZ-3195": "KZ-AKT",
+              "KAZ-3204": "KZ-SEV",
+              "KAZ-3196": "KZ-KUS",
+              "KAZ-3205": "KZ-PAV",
+              "KAZ-3201": "KZ-ZAP",
+              "KAZ-3198": "KZ-ATY",
+              "KAZ-3202": "KZ-AKM",
+              "KAZ-3203": "KZ-KAR",
+              "KAZ-4829": "KZ-ALA",
+              "KAZ-4830": "KZ-AST",
+              "KAB+00?": "KZ-KZY"
+            }
+          }
+        ],
+        "names": {
+          "KZ-VOS": [
+            "East Kazakhstan",
+            "东哈萨克斯坦州"
+          ],
+          "KZ-ALM": [
+            "Almaty Region",
+            "阿拉木图州"
+          ],
+          "KZ-ZHA": [
+            "Zhambyl",
+            "江布尔州"
+          ],
+          "KZ-YUZ": [
+            "Turkistan",
+            "突厥斯坦州"
+          ],
+          "KZ-MAN": [
+            "Mangystau",
+            "曼格斯套州"
+          ],
+          "KZ-KZY": [
+            "Kyzylorda",
+            "克孜勒奥尔达州"
+          ],
+          "KZ-AKT": [
+            "Aktobe",
+            "阿克托别州"
+          ],
+          "KZ-SEV": [
+            "North Kazakhstan",
+            "北哈萨克斯坦州"
+          ],
+          "KZ-KUS": [
+            "Kostanay",
+            "科斯塔奈州"
+          ],
+          "KZ-PAV": [
+            "Pavlodar",
+            "巴甫洛达尔州"
+          ],
+          "KZ-ZAP": [
+            "West Kazakhstan",
+            "西哈萨克斯坦州"
+          ],
+          "KZ-ATY": [
+            "Atyrau",
+            "阿特劳州"
+          ],
+          "KZ-AKM": [
+            "Akmola",
+            "阿克莫拉州"
+          ],
+          "KZ-KAR": [
+            "Karaganda",
+            "卡拉干达州"
+          ],
+          "KZ-ALA": [
+            "Almaty",
+            "阿拉木图市"
+          ],
+          "KZ-AST": [
+            "Astana",
+            "阿斯塔纳市"
+          ]
+        }
+      },
+      "data": [
+        "data/kz/geo.js",
+        "data/kz/books.js",
+        "data/kz/places.js",
+        "data/kz/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "KZ-ALA",
+        "KZ-AST"
+      ],
+      "wash": {},
+      "pov_units": [
+        "-99-X05~"
+      ]
     }
   ]
 }

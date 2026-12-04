@@ -1,0 +1,7 @@
+{
+ "kz-zhidebay": {"lat": 49.1221741, "lon": 79.3062277, "st": "Zhidebay, Abai Region (Russian Wikipedia coordinates; Wikidata Q12544850)", "su": "https://ru.wikipedia.org/wiki/%D0%96%D0%B8%D0%B4%D0%B5%D0%B1%D0%B0%D0%B9_(%D0%90%D0%B1%D0%B0%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C)"},
+ "kz-semey-dostoevsky": {"lat": 50.43333333, "lon": 80.26666667, "st": "Semey (Wikipedia coordinates; Wikidata Q61944)", "su": "https://en.wikipedia.org/wiki/Semey"},
+ "kz-ekibastuz": {"lat": 51.66666667, "lon": 75.36666667, "st": "Ekibastuz (Wikipedia coordinates; Wikidata Q496442)", "su": "https://en.wikipedia.org/wiki/Ekibastuz"},
+ "kz-toretam": {"lat": 45.65, "lon": 63.31388889, "st": "Töretam (Wikipedia coordinates; Wikidata Q2622157)", "su": "https://en.wikipedia.org/wiki/T%C3%B6retam"},
+ "kz-almaty": {"lat": 43.23333333, "lon": 76.95, "st": "Almaty (Wikipedia coordinates; Wikidata Q35493)", "su": "https://en.wikipedia.org/wiki/Almaty"}
+}
