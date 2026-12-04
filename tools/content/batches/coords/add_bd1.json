@@ -1,0 +1,38 @@
+{
+ "bd-dhaka": {
+  "lat": 23.72888888888889,
+  "lon": 90.39444444444445,
+  "st": "Dhaka (Wikidata Q1354, coordinate location)",
+  "su": "https://www.wikidata.org/wiki/Q1354"
+ },
+ "bd-padma": {
+  "lat": 23.261666666667,
+  "lon": 90.594722222222,
+  "st": "Padma River (Wikidata Q930773, coordinate location)",
+  "su": "https://www.wikidata.org/wiki/Q930773"
+ },
+ "bd-mymensingh": {
+  "lat": 24.75,
+  "lon": 90.41666666666667,
+  "st": "Mymensingh (Wikidata Q1006303, coordinate location)",
+  "su": "https://www.wikidata.org/wiki/Q1006303"
+ },
+ "bd-pairaband": {
+  "lat": 25.5417,
+  "lon": 89.2833,
+  "st": "Mithapukur Upazila (Wikidata Q6881592, coordinate location); Pairaband itself has no published coordinates",
+  "su": "https://www.wikidata.org/wiki/Q6881592"
+ },
+ "bd-shilaidaha": {
+  "lat": 23.9156919,
+  "lon": 89.2136692,
+  "st": "Shilaidaha (Wikidata Q3350475, coordinate location)",
+  "su": "https://www.wikidata.org/wiki/Q3350475"
+ },
+ "bd-sundarbans": {
+  "lat": 21.946,
+  "lon": 89.79,
+  "st": "Sundarbans East Wildlife Sanctuary (Wikidata Q7639255, coordinate location)",
+  "su": "https://www.wikidata.org/wiki/Q7639255"
+ }
+}

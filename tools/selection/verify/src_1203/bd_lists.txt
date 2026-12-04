@@ -1,0 +1,14 @@
+Bangladesh (app code bd), selection sources (read 2026-12-03; see tools/selection/bd.md)
+
+No Bangladeshi national list was found.
+
+D   thegreatestbooks.org, books set in Bangladesh (https://thegreatestbooks.org/the-greatest/bangladesh/books, read live 12-03):
+    The Shadow Lines 3337 · Lajja 6970 · The Hungry Tide 7518 · Khwabnama 8207 · ... Hellfire 10975 · ...
+    In the Light of What We Know 17337 · A Golden Age 17337 · ...
+E   Goodreads ratings count (book/auto_complete, English and Bengali titles, 12-03): Midnight's Children 137,615 ·
+    Gitanjali 12,388 · The Shadow Lines 9,322 · A Golden Age 6,222 · Lajja 5,796 · Shonkhonil Karagar 5,787 ·
+    Nondito Noroke 5,171 · Jochona O Jononir Golpo 5,023 · In the Light of What We Know 4,785 · Padma Nadir Majhi 4,595 ·
+    Hajar Bochor Dhore 4,389 · Lalsalu / Tree Without Roots 3,601 · Of Blood and Fire 3,041 · Sultana's Dream 2,705 ·
+    Chilekothar Sepai 1,429 · Khwabnama 673 · Hellfire 492 · Sanchita (Nazrul) 466
+Classics taken by the 12-02 rule: Lajja; Padma Nadir Majhi; Lalsalu; Sultana's Dream.
+Books already in the atlas that get places here: The Shadow Lines (data/in); Midnight's Children (data/uk); Gitanjali (data/in).

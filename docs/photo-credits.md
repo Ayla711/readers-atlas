@@ -2164,3 +2164,9 @@
 | Addis Ababa | Simfan34 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAddis_Ababa_skyline.jpg) |
 | Amba Geshen: the mountain of the princes | Asrade | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ADessie_TosssaView.JPG) |
 | Debre Markos: Haddis Alemayehu's birthplace | O.Mustafin | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3ADebreMarkos1.jpg) |
+| Dhaka | Tarunno | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASkyline_View_of_the_City_of_Dhaka_on_a_Cloudy_Day.jpg) |
+| The Padma River | Smartmsh | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APadma_River_Sunset.jpg) |
+| Mymensingh: the shrine behind Lalsalu | SuSanA Secretariat | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMymensingh_photo_by_Mona_Mijthab_-_02.jpg) |
+| Pairaband: Begum Rokeya's birthplace | Kritzolina | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APaddy_fields_in_Dinajpur_District_01.jpg) |
+| Shilaidaha Kuthibari: Tagore's estate house | Shahnoor Habib Munmun | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AShilaidaha_Kuthibari_Bangladesh.JPG) |
+| The Sundarbans | Shahid BDWiki | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKaramjal_Point%2C_SUNDARBAN.jpg) |

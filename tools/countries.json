@@ -14798,6 +14798,81 @@
         "ET-DD"
       ],
       "wash": {}
+    },
+    {
+      "code": "bd",
+      "iso": "BGD",
+      "name": "Bangladesh",
+      "name_zh": "孟加拉国",
+      "short": "Bangladesh",
+      "short_zh": "孟加拉国",
+      "region_term": {
+        "en": "division",
+        "zh": "专区"
+      },
+      "bounds": [
+        87.62,
+        20.34,
+        93.04,
+        27.02
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "BD-B": "BD-B",
+              "BD-G": "BD-G",
+              "BD-C": "BD-C",
+              "BD-F": "BD-F",
+              "BD-E": "BD-E",
+              "BD-D": "BD-D",
+              "BD-A": "BD-A"
+            }
+          }
+        ],
+        "names": {
+          "BD-B": [
+            "Chittagong",
+            "吉大港专区"
+          ],
+          "BD-G": [
+            "Sylhet",
+            "锡尔赫特专区"
+          ],
+          "BD-C": [
+            "Dhaka",
+            "达卡专区"
+          ],
+          "BD-F": [
+            "Rangpur",
+            "朗布尔专区"
+          ],
+          "BD-E": [
+            "Rajshahi",
+            "拉杰沙希专区"
+          ],
+          "BD-D": [
+            "Khulna",
+            "库尔纳专区"
+          ],
+          "BD-A": [
+            "Barisal",
+            "巴里萨尔专区"
+          ]
+        }
+      },
+      "data": [
+        "data/bd/geo.js",
+        "data/bd/books.js",
+        "data/bd/places.js",
+        "data/bd/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }

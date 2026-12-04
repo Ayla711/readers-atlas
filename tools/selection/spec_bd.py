@@ -1,0 +1,26 @@
+EX='破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）'
+SPEC=dict(cc="bd",
+name="孟加拉国",date="2026-12-03",
+sources={
+'A':'没有找到孟加拉国本国的评选名单，A 空着',
+'B':'孟加拉国课本书目 12-03 没有去读，B 空着',
+'C':'印度文学院奖（《阴影线》）、布克奖（《午夜之子》）、诺贝尔奖（《吉檀迦利》，这三本已在库里）',
+'D':'thegreatestbooks.org“以孟加拉国为背景”条目（/the-greatest/bangladesh/books，12-03 现场读）；前 500 → 2，前 2000 → 1',
+'E':'Goodreads 评分人数（自动补全接口，按英文和孟加拉文书名各查一次，取作者相符的最大一条，12-03）',
+},
+size_note='规则 v2：两项证据或进 A 名单前 10 就够格。孟加拉国第一次评（12-01 用户定：先做文学大国，每国 5–10 本；12-03 用户补充：实在没有够格的，少几本也可以）。没有找到本国评选名单，背景在孟加拉国的书也没有一本有两项证据。按 12-02 的规则破例收公认的经典 4 部：纳斯林《羞耻》（达卡）、马尼克·邦多巴泰《帕德玛河上的船夫》（帕德玛河）、瓦利乌拉《红布》（迈门辛的红布圣墓）、罗基娅《苏尔塔娜之梦》（作者出生地派拉班德）。库里已有的 3 本在这里加地点：高希《阴影线》（达卡）、鲁西迪《午夜之子》（孙德尔本斯）、泰戈尔《吉檀迦利》（希莱达哈）。高希《饥饿的潮汐》写的是印度一侧的孙德尔本斯，不放在这里；胡马云·艾哈迈德的小说 Goodreads 都在 6 千以下，不收',
+rows=[
+('Lajja (লজ্জা)','Taslima Nasrin',"本国",{},EX,'D 6970 · Goodreads 5,796；1993 年被查禁；达卡'),
+('Padma Nadir Majhi (পদ্মা নদীর মাঝি)','Manik Bandopadhyay',"孟加拉语作家",{},EX,'Goodreads 4,595；帕德玛河'),
+('Lalsalu (লালসালু)','Syed Waliullah',"本国",{},EX,'Goodreads 3,601；迈门辛（原型圣墓）'),
+("Sultana's Dream",'Rokeya Sakhawat Hossain',"本国",{},EX,'Goodreads 2,705；派拉班德（作者出生地）'),
+('The Shadow Lines','Amitav Ghosh',"印度作家（库里已有）",{'C': 2},'不算新书：已在 data/in，这次加达卡地点','印度文学院奖 · D 3337 · Goodreads 9,322'),
+("Midnight's Children",'Salman Rushdie',"英国作家（库里已有）",{'C': 2, 'E': 2},'不算新书：已在 data/uk，这次加孙德尔本斯地点','布克奖 1981 · Goodreads 137,615'),
+('Gitanjali','Rabindranath Tagore',"孟加拉语诗人（库里已有）",{'C': 2, 'E': 1},'不算新书：已在 data/in，这次加希莱达哈地点','诺贝尔奖 1913 · Goodreads 12,388'),
+('The Hungry Tide','Amitav Ghosh',"印度作家",{},'','D 7518；孙德尔本斯的印度一侧，不放在这里'),
+('Khwabnama (খোয়াবনামা)','Akhtaruzzaman Elias',"本国",{},'','D 8207 · Goodreads 673'),
+('A Golden Age','Tahmima Anam',"本国",{},'','D 17337 · Goodreads 6,222'),
+('Shonkhonil Karagar','Humayun Ahmed',"本国",{},'','Goodreads 5,787'),
+('Of Blood and Fire (একাত্তরের দিনগুলি)','Jahanara Imam',"本国（日记）",{},'','Goodreads 3,041'),
+('Hajar Bochor Dhore (হাজার বছর ধরে)','Zahir Raihan',"本国",{},'','Goodreads 4,389'),
+])
