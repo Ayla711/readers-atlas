@@ -17074,6 +17074,164 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "az",
+      "iso": "AZE",
+      "name": "Azerbaijan",
+      "name_zh": "阿塞拜疆",
+      "short": "Azerbaijan",
+      "short_zh": "阿塞拜疆",
+      "region_term": {
+        "en": "economic region",
+        "zh": "经济区"
+      },
+      "bounds": [
+        44.37,
+        37.99,
+        51.03,
+        42.29
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "adm1_code",
+            "map": {
+              "AZE-1684": "AZ-GGZ",
+              "AZE-1676": "AZ-GGZ",
+              "AZE-1687": "AZ-GGZ",
+              "AZE-1678": "AZ-GGZ",
+              "AZE-1677": "AZ-GGZ",
+              "AZE-1682": "AZ-KLC",
+              "AZE-1735": "AZ-KLC",
+              "AZE-1736": "AZ-KLC",
+              "AZE-1740": "AZ-KLC",
+              "AZE-2419": "AZ-NX",
+              "AZE-2415": "AZ-NX",
+              "AZE-5567": "AZ-NX",
+              "AZE-2420": "AZ-NX",
+              "AZE-2423": "AZ-NX",
+              "AZE-2421": "AZ-NX",
+              "AZE-2418": "AZ-NX",
+              "AZE-1723": "AZ-SZQ",
+              "AZE-1731": "AZ-SZQ",
+              "AZE-1730": "AZ-GKH",
+              "AZE-1729": "AZ-GKH",
+              "AZE-1725": "AZ-SZQ",
+              "AZE-1727": "AZ-SZQ",
+              "AZE-1726": "AZ-SZQ",
+              "AZE-1724": "AZ-SZQ",
+              "AZE-1686": "AZ-GGZ",
+              "AZE-1704": "AZ-ARN",
+              "AZE-1698": "AZ-ARN",
+              "AZE-1700": "AZ-LNK",
+              "AZE-1720": "AZ-LNK",
+              "AZE-1709": "AZ-LNK",
+              "AZE-1699": "AZ-YGR",
+              "AZE-1702": "AZ-YGR",
+              "AZE-1697": "AZ-ARN",
+              "AZE-1695": "AZ-LNK",
+              "AZE-1701": "AZ-GKH",
+              "AZE-1712": "AZ-GKH",
+              "AZE-1719": "AZ-ABS",
+              "AZE-1717": "AZ-ABS",
+              "AZE-1689": "AZ-ABS",
+              "AZE-1715": "AZ-ARN",
+              "AZE-1710": "AZ-ARN",
+              "AZE-1707": "AZ-LNK",
+              "AZE-1708": "AZ-LNK",
+              "AZE-5562": "AZ-LNK",
+              "AZE-2422": "AZ-NX",
+              "AZE-1737": "AZ-YGR",
+              "AZE-1739": "AZ-YGR",
+              "AZE-5565": "AZ-YGR",
+              "AZE-1691": "AZ-YGR",
+              "AZE-1738": "AZ-YGR",
+              "AZE-1681": "AZ-GGZ",
+              "AZE-1734": "AZ-YGR",
+              "AZE-1694": "AZ-ARN",
+              "AZE-1690": "AZ-ABS",
+              "AZE-1680": "AZ-GGZ",
+              "AZE-1706": "AZ-ARN",
+              "AZE-1721": "AZ-ARN",
+              "AZE-1714": "AZ-ARN",
+              "AZE-5563": "AZ-ARN",
+              "AZE-1713": "AZ-ARN",
+              "AZE-1696": "AZ-ARN",
+              "AZE-1685": "AZ-GGZ",
+              "AZE-1693": "AZ-DSH",
+              "AZE-1716": "AZ-DSH",
+              "AZE-1728": "AZ-GKH",
+              "AZE-1718": "AZ-ARN",
+              "AZE-1711": "AZ-DSH",
+              "AZE-1705": "AZ-DSH",
+              "AZE-1688": "AZ-ARN",
+              "AZE-1679": "AZ-GGZ",
+              "AZE-1683": "AZ-ARN",
+              "AZE-1703": "AZ-ARN",
+              "AZE-1692": "AZ-ARN",
+              "AZE-1722": "AZ-ARN",
+              "AZE-4838": "AZ-YGR",
+              "AZE-5566": "AZ-ARN",
+              "AZE-5561": "AZ-GGZ",
+              "AZE-5564": "AZ-SZQ"
+            }
+          }
+        ],
+        "names": {
+          "AZ-GGZ": [
+            "Ganja-Gazakh",
+            "占贾-加扎赫经济区"
+          ],
+          "AZ-KLC": [
+            "Kalbajar-Lachin",
+            "克尔巴贾尔-拉钦经济区"
+          ],
+          "AZ-NX": [
+            "Nakhchivan Autonomous Republic",
+            "纳希切万自治共和国"
+          ],
+          "AZ-SZQ": [
+            "Shaki-Zaqatala",
+            "舍基-扎卡塔拉经济区"
+          ],
+          "AZ-GKH": [
+            "Guba-Khachmaz",
+            "古巴-哈奇马斯经济区"
+          ],
+          "AZ-ARN": [
+            "Aran",
+            "阿兰经济区"
+          ],
+          "AZ-LNK": [
+            "Lankaran",
+            "连科兰经济区"
+          ],
+          "AZ-YGR": [
+            "Yukhari Garabakh",
+            "上卡拉巴赫经济区"
+          ],
+          "AZ-ABS": [
+            "Absheron",
+            "阿布歇隆经济区"
+          ],
+          "AZ-DSH": [
+            "Daghlig Shirvan",
+            "山地希尔万经济区"
+          ]
+        }
+      },
+      "data": [
+        "data/az/geo.js",
+        "data/az/books.js",
+        "data/az/places.js",
+        "data/az/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }
