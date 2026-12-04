@@ -2219,3 +2219,4 @@
 | Mbalmayo, Mongo Beti's home country | Jean-Louis Heckly | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APaysage_%C3%A0_Mbalmayo_en_novembre_1972_%281%29.jpg) |
 | Grand-Bassam | Unknown author | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Grand-Bassam-Vue_prise_de_la_plage,_c%C3%B4t%C3%A9_Est.jpg) |
 | Boundiali, Ahmadou Kourouma's birthplace | Bound8 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Boundiali-montagnes1.jpg) |
+| Yopougon (Yop City) | Gmpapa | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AQuartier_Yopougon_BAE.jpg) |
