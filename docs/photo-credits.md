@@ -2129,3 +2129,9 @@
 | Aqaba | watchsmart | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAqaba-fort-flickr01.jpg) |
 | Wadi Rum | Peter Chisholm | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3AWadi_rum_desert.jpg) |
 | Nasiriyah | مرتضى سرحان | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ANasiriyah_Bahoo_1.jpg) |
+| Old City of Nablus | Mohammad Hijjawi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ANablus_old_city_4.jpg) |
+| Ramallah | أمين | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ARamallah_2024.jpg) |
+| Deir Ghassana (Bani Zeid) | KafrAdDeek | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3ABani_Zeid.JPG) |
+| Bethlehem Psychiatric Hospital | أمين | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABethlehem_Psychiatric_Hospital_007.jpg) |
+| Church of the Nativity, Bethlehem | Neil Ward | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AChurch_of_the_Nativity_%287703592746%29.jpg) |
+| Ramallah: Mahmoud Darwish's tomb | Soman | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APS-Mahmoud_Darwish_memorial%2C_Ramallah_%2810%29.JPG) |

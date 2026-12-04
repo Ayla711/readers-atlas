@@ -1,0 +1,38 @@
+Palestine (app code ps), selection sources (read 2026-12-03; see tools/selection/ps.md)
+
+No Palestinian national list was found; as in the Egyptian, Lebanese, Iraqi, Syrian, Jordanian and Saudi tables, the
+pan-Arab lists count as A lists.
+
+A1  Arab Writers Union, 105 best Arabic novels of the 20th century (2001), as listed at https://arablit.org/top-105 .
+    Entries by Palestinian authors used in this table: 2 In Search of Walid Masoud (Jabra Ibrahim Jabra) ·
+    6 The Pessoptimist (Emile Habiby) · 32 Lovers (Rashad Abu Shawar) · 70 Bab al-Saha (Sahar Khalifeh) ·
+    98 Jisr Banat Yacoub (Hassan Hamid)
+
+A2  Banipal, 100 best Arabic novels (2018), as reported at https://arablit.org/2018/11/19/on-banipals-100-best-arabic-novels
+    and https://arablit.org/2019/08/25/classics-revisited-pre-release-excerpt-of-sahar-khalifehs-bab-al-saha/
+    Top ten: 4 The Pessoptimist. Also: 91 Bab al-Saha.
+
+A3  The National, the most important Arabic novels of the 20th century
+    (https://thenational.shorthandstories.com/best-arabic-books-literature-20th-century-influential-novels/), Palestine:
+    Men in the Sun (1963) · In Search of Walid Masoud (1978).
+    The National, the most important Arabic novels of the 21st century
+    (https://thenational.shorthandstories.com/top-best-arabic-books-literature-fiction), Palestine:
+    The Fools of Bethlehem (2015) · Destinies: Concerto of the Holocaust and the Nakba (2016) ·
+    The Second War of the Dog (2016) · Velvet (2016, already in the Jordanian pack) · A Mask, the Colour of the Sky (2024).
+
+C   Naguib Mahfouz Medal for Literature: I Saw Ramallah 1997.
+    International Prize for Arabic Fiction: Destinies 2016 · The Second War of the Dog 2018 ·
+    A Mask, the Colour of the Sky 2024.
+    Sheikh Zayed Book Award, literature: The Madmen of Bethlehem 2015.
+D   thegreatestbooks.org, books set in Palestine (https://thegreatestbooks.org/the-greatest/palestine/books):
+    The Bible 19 (scripture, not taken) · Barabbas 603 · Der Judenstaat 848 (non-fiction, not taken) ·
+    In the Heart of the Seas 1032 · Nathan the Wise 1178 · Ben-Hur 1998 · The History of Rome 2031 · Life of Christ 2527 ·
+    Gospels 2562 (scripture, not taken) · Jerusalem (Lagerlöf) 2741 · Minor Detail 3182 · Eothen 3185 ·
+    The Bible as History 3638 · The Life of Jesus 4079 · Dawn 5145 · In the Presence of Absence 5729 · Apeirogon 6851 ·
+    The Hundred Years' War on Palestine 6926 · Clarel 7215 · Enter Ghost 7563 · King Jesus 7655 · Arab and Jew 7903 ·
+    Palestine (Haddad) 8057 · Against the Loveless World 9039 · Arabs and Israelis 9249
+E   Goodreads ratings count (book/auto_complete): Mornings in Jenin 60,054 · Minor Detail 50,138 · Ben-Hur 38,851 ·
+    Against the Loveless World 35,169 · Apeirogon 28,535 · Men in the Sun 26,508 · Dawn 24,169 · Nathan the Wise 20,570 ·
+    I Saw Ramallah 19,438 · Enter Ghost 14,339 · Barabbas 6,647 · In the Presence of Absence 4,583 ·
+    The Pessoptimist 2,954 · A Mask, the Colour of the Sky 2,552 · In Search of Walid Masoud 1,438 · Leaves of Olives 793 ·
+    Passage to the Plaza 288 · The Madmen of Bethlehem 277

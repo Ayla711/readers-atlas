@@ -1,0 +1,384 @@
+{
+ "cc": "ps",
+ "name": "巴勒斯坦",
+ "date": "2026-12-03",
+ "rule": "v2",
+ "sources": {
+  "A1": "阿拉伯作家联合会「20 世纪最佳阿拉伯语小说 105 部」（2001），arablit.org/top-105 全表（同埃及、黎巴嫩、伊拉克、叙利亚、约旦、沙特表）；在名单上记 3，前 10 记 4",
+  "A2": "Banipal 杂志「100 部最佳阿拉伯语小说」（2018），arablit.org 2018-11-19 介绍文和 arablit.org 2019-08-25 文（前 10 名和文中点到的名次）；同上计分",
+  "A3": "《国民报》（The National）「20 世纪最重要的 50 部阿拉伯语小说」和「21 世纪最重要的 50 部阿拉伯语小说」（按国家列，不排名）；记 3",
+  "B": "巴勒斯坦课本书目 12-03 没有去读，B 空着",
+  "C": "阿拉伯小说国际奖、纳吉布·马哈福兹文学奖章、谢赫·扎耶德图书奖（照前几张阿拉伯国家表计入）。入围不算",
+  "D": "thegreatestbooks.org“以巴勒斯坦为背景”条目（/the-greatest/palestine/books，12-03）；前 500 → 2，前 2000 → 1",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-03）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。巴勒斯坦第一次评（12-01 用户定：先做文学大国，每国 5–10 本；12-03 用户补充：实在没有够格的，少几本也可以）。没有找到巴勒斯坦本国的评选名单；照前几张阿拉伯国家表的办法，泛阿拉伯名单各算一项 A。够格而且故事在约旦河西岸的 5 本收下：《广场之门》（作家联合会＋Banipal）、《我看见了拉姆安拉》（马哈福兹奖章＋Goodreads）、《天空色的面具》（《国民报》＋阿拉伯小说国际奖）、《伯利恒的疯子们》（《国民报》＋扎耶德奖）、《宾虚》（D 1998＋Goodreads）。没有本国名单，按 12-02 的规则破例收公认的经典：达尔维什的诗集《橄榄叶》（收《身份证》），共 6 本。《悲观的乐观主义者》《命运》够格，但故事在今天的以色列（海法、阿卡），《拿单智者》够格但在耶路撒冷（地图上属以色列耶路撒冷区，书已在德国包），都留给以色列补充包。《狗的第二次战争》够格但没有可以定位的地方。加沙地带这一轮没有够格的书",
+ "rows": [
+  {
+   "title": "Passage to the Plaza (باب الساحة)",
+   "author": "Sahar Khalifeh",
+   "kind": "本国",
+   "points": {
+    "A1": 3,
+    "A2": 3
+   },
+   "score": 6,
+   "cats": [
+    "A1",
+    "A2"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "作家联合会第 70 · Banipal 第 91 · Goodreads 288；纳布卢斯老城"
+  },
+  {
+   "title": "I Saw Ramallah (رأيت رام الله)",
+   "author": "Mourid Barghouti",
+   "kind": "本国",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "马哈福兹奖章 1997 · Goodreads 19,438；拉姆安拉、代尔加萨奈"
+  },
+  {
+   "title": "A Mask, the Colour of the Sky (قناع بلون السماء)",
+   "author": "Basim Khandaqji",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "C": 2
+   },
+   "score": 5,
+   "cats": [
+    "A3",
+    "C"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "《国民报》21 世纪 · 阿拉伯小说国际奖 2024 · Goodreads 2,552；拉姆安拉"
+  },
+  {
+   "title": "The Madmen of Bethlehem (مجانين بيت لحم)",
+   "author": "Osama Alaysa",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "C": 2
+   },
+   "score": 5,
+   "cats": [
+    "A3",
+    "C"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "《国民报》21 世纪（The Fools of Bethlehem）· 扎耶德奖 2015 · Goodreads 277；伯利恒精神病院"
+  },
+  {
+   "title": "Ben-Hur: A Tale of the Christ",
+   "author": "Lew Wallace",
+   "kind": "外国（美国作家）",
+   "points": {
+    "D": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "D 1998 · Goodreads 38,851；伯利恒圣诞教堂"
+  },
+  {
+   "title": "Leaves of Olives (أوراق الزيتون)",
+   "author": "Mahmoud Darwish",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）",
+   "note": "收《身份证》· Goodreads 793；没有本国名单，按 12-02 规则破例；达尔维什墓"
+  },
+  {
+   "title": "The Secret Life of Saeed the Pessoptimist (المتشائل)",
+   "author": "Emile Habiby",
+   "kind": "本国",
+   "points": {
+    "A1": 4,
+    "A2": 4
+   },
+   "score": 8,
+   "cats": [
+    "A1",
+    "A2"
+   ],
+   "in_app": null,
+   "decision": "不算巴勒斯坦：故事在海法，留给以色列补充包",
+   "first_draft": "不算巴勒斯坦：故事在海法，留给以色列补充包",
+   "note": "作家联合会第 6 · Banipal 第 4 · Goodreads 2,954；故事在海法，留给以色列补充包"
+  },
+  {
+   "title": "Destinies: Concerto of the Holocaust and the Nakba (مصائر)",
+   "author": "Rabai al-Madhoun",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "C": 2
+   },
+   "score": 5,
+   "cats": [
+    "A3",
+    "C"
+   ],
+   "in_app": null,
+   "decision": "不算巴勒斯坦：故事在阿卡等地，留给以色列补充包",
+   "first_draft": "不算巴勒斯坦：故事在阿卡等地，留给以色列补充包",
+   "note": "《国民报》21 世纪 · 阿拉伯小说国际奖 2016；故事在阿卡等地，留给以色列补充包"
+  },
+  {
+   "title": "Nathan the Wise",
+   "author": "Gotthold Ephraim Lessing",
+   "kind": "外国（德国，已在德国包）",
+   "points": {
+    "D": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算巴勒斯坦：耶路撒冷在地图上属以色列，留给以色列补充包",
+   "first_draft": "不算巴勒斯坦：耶路撒冷在地图上属以色列，留给以色列补充包",
+   "note": "D 1178 · Goodreads 20,570；故事在耶路撒冷，留给以色列补充包"
+  },
+  {
+   "title": "The Second War of the Dog (حرب الكلب الثانية)",
+   "author": "Ibrahim Nasrallah",
+   "kind": "本国",
+   "points": {
+    "A3": 3,
+    "C": 2
+   },
+   "score": 5,
+   "cats": [
+    "A3",
+    "C"
+   ],
+   "in_app": null,
+   "decision": "不收：没有真实地点（未来的无名国度）",
+   "first_draft": "不收：没有真实地点（未来的无名国度）",
+   "note": "《国民报》21 世纪 · 阿拉伯小说国际奖 2018；未来的无名国度，没有可定位的地方"
+  },
+  {
+   "title": "Men in the Sun (رجال في الشمس)",
+   "author": "Ghassan Kanafani",
+   "kind": "本国（已在伊拉克包）",
+   "points": {
+    "A3": 3,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "A3",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不算巴勒斯坦：故事在巴士拉和科威特边境，已在伊拉克包",
+   "first_draft": "不算巴勒斯坦：故事在巴士拉和科威特边境，已在伊拉克包",
+   "note": "《国民报》20 世纪 · Goodreads 26,508；故事在巴士拉和科威特边境，已在伊拉克包"
+  },
+  {
+   "title": "In Search of Walid Masoud (البحث عن وليد مسعود)",
+   "author": "Jabra Ibrahim Jabra",
+   "kind": "本国（已在伊拉克包）",
+   "points": {
+    "A1": 4,
+    "A3": 3
+   },
+   "score": 7,
+   "cats": [
+    "A1",
+    "A3"
+   ],
+   "in_app": null,
+   "decision": "不算巴勒斯坦：故事在巴格达，已在伊拉克包",
+   "first_draft": "不算巴勒斯坦：故事在巴格达，已在伊拉克包",
+   "note": "作家联合会第 2 ·《国民报》20 世纪 · Goodreads 1,438；故事在巴格达，已在伊拉克包"
+  },
+  {
+   "title": "Lovers (العشاق)",
+   "author": "Rashad Abu Shawar",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "作家联合会第 32；只有一项"
+  },
+  {
+   "title": "Jisr Banat Yacoub (جسر بنات يعقوب)",
+   "author": "Hassan Hamid",
+   "kind": "本国",
+   "points": {
+    "A1": 3
+   },
+   "score": 3,
+   "cats": [
+    "A1"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "作家联合会第 98；只有一项"
+  },
+  {
+   "title": "Mornings in Jenin",
+   "author": "Susan Abulhawa",
+   "kind": "本国（英语写作）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 60,054；只有一项"
+  },
+  {
+   "title": "Minor Detail (تفصيل ثانوي)",
+   "author": "Adania Shibli",
+   "kind": "本国",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 3182 · Goodreads 50,138；只有一项"
+  },
+  {
+   "title": "Against the Loveless World",
+   "author": "Susan Abulhawa",
+   "kind": "本国（英语写作）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 9039 · Goodreads 35,169；只有一项"
+  },
+  {
+   "title": "Apeirogon",
+   "author": "Colum McCann",
+   "kind": "外国（爱尔兰作家）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 6851 · Goodreads 28,535；只有一项"
+  },
+  {
+   "title": "Dawn",
+   "author": "Elie Wiesel",
+   "kind": "外国",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 5145 · Goodreads 24,169；只有一项"
+  },
+  {
+   "title": "Enter Ghost",
+   "author": "Isabella Hammad",
+   "kind": "外国（英国作家）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 7563 · Goodreads 14,339；只有一项"
+  },
+  {
+   "title": "Barabbas",
+   "author": "Pär Lagerkvist",
+   "kind": "外国（瑞典作家）",
+   "points": {
+    "D": 1
+   },
+   "score": 1,
+   "cats": [
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 603 · Goodreads 6,647；只有一项"
+  },
+  {
+   "title": "In the Presence of Absence",
+   "author": "Mahmoud Darwish",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 5729 · Goodreads 4,583"
+  }
+ ]
+}

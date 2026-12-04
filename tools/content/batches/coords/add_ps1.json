@@ -1,0 +1,8 @@
+{
+ "ps-nablus-old-city": {"lat": 32.21888889, "lon": 35.26138889, "st": "Old City of Nablus (Wikidata Q12206814, coordinate location)", "su": "https://www.wikidata.org/wiki/Q12206814"},
+ "ps-ramallah": {"lat": 31.896944444444, "lon": 35.201666666667, "st": "Ramallah (Wikidata Q158119, coordinate location)", "su": "https://www.wikidata.org/wiki/Q158119"},
+ "ps-deir-ghassana": {"lat": 32.04111111, "lon": 35.10166667, "st": "Bani Zeid al-Gharbia (English Wikipedia, article coordinates; the municipality formed in 1966 from Deir Ghassana and Beit Rima, Deir Ghassana itself has no coordinates there)", "su": "https://en.wikipedia.org/wiki/Bani_Zeid_al-Gharbia"},
+ "ps-bethlehem-psychiatric-hospital": {"lat": 31.6990374, "lon": 35.192234, "st": "Bethlehem Psychiatric Hospital (Wikidata Q63122379, coordinate location)", "su": "https://www.wikidata.org/wiki/Q63122379"},
+ "ps-church-of-the-nativity": {"lat": 31.70430556, "lon": 35.20758333, "st": "Church of the Nativity (Wikidata Q194504, coordinate location)", "su": "https://www.wikidata.org/wiki/Q194504"},
+ "ps-darwish-museum": {"lat": 31.890659, "lon": 35.191287, "st": "Mahmoud Darwish Museum (Wikidata Q61434689, coordinate location)", "su": "https://www.wikidata.org/wiki/Q61434689"}
+}
