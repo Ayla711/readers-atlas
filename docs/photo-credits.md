@@ -2203,3 +2203,6 @@
 | Great World Amusement Park (now Great World City) | National Archives of Singapore | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AGreat_World_Amusement_Park.jpg) |
 | Tiong Bahru | Wzhkevin | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A19_Tiong_Bahru_Road_-_2022-08-14.jpg) |
 | Ipoh | Travelpleb | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AIpoh_Bridge.JPG) |
+| Gulu | Alemeneghini | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGulu_Town_Skyline_01.jpg) |
+| Bwaise, Kampala | Emma Oruk | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AWater_flowing_through_Lubigi_swamp_in_Namongona_Catchment_along_Kampala_Northern_Bypass.jpg) |
+| Kampala | Todd Huffman from Phoenix, AZ | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKampala_skyline.jpg) |
