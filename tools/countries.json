@@ -16621,6 +16621,96 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "cm",
+      "iso": "CMR",
+      "name": "Cameroon",
+      "name_zh": "喀麦隆",
+      "short": "Cameroon",
+      "short_zh": "喀麦隆",
+      "region_term": {
+        "en": "region",
+        "zh": "区"
+      },
+      "bounds": [
+        8.11,
+        1.25,
+        16.61,
+        13.48
+      ],
+      "step": 0.006,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "CM-SU": "CM-SU",
+              "CM-EN": "CM-EN",
+              "CM-NO": "CM-NO",
+              "CM-AD": "CM-AD",
+              "CM-NW": "CM-NW",
+              "CM-SW": "CM-SW",
+              "CM-ES": "CM-ES",
+              "CM-LT": "CM-LT",
+              "CM-OU": "CM-OU",
+              "CM-CE": "CM-CE"
+            }
+          }
+        ],
+        "names": {
+          "CM-SU": [
+            "South",
+            "南部区"
+          ],
+          "CM-EN": [
+            "Far North",
+            "极北区"
+          ],
+          "CM-NO": [
+            "North",
+            "北部区"
+          ],
+          "CM-AD": [
+            "Adamawa",
+            "阿达马瓦区"
+          ],
+          "CM-NW": [
+            "Northwest",
+            "西北区"
+          ],
+          "CM-SW": [
+            "Southwest",
+            "西南区"
+          ],
+          "CM-ES": [
+            "East",
+            "东部区"
+          ],
+          "CM-LT": [
+            "Littoral",
+            "滨海区"
+          ],
+          "CM-OU": [
+            "West",
+            "西部区"
+          ],
+          "CM-CE": [
+            "Centre",
+            "中部区"
+          ]
+        }
+      },
+      "data": [
+        "data/cm/geo.js",
+        "data/cm/books.js",
+        "data/cm/places.js",
+        "data/cm/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }
