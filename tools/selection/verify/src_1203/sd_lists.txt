@@ -1,0 +1,21 @@
+Sudan (app code sd), selection sources (read 2026-12-03; see tools/selection/sd.md)
+
+No Sudanese national list was found; as in the other Arab tables, the pan-Arab lists count as A lists.
+
+A1  Arab Writers Union, 105 best Arabic novels of the 20th century (2001), as listed at https://arablit.org/top-105 .
+    Sudanese entry: 24 Season of Migration to the North (Tayeb Salih)
+A2  Banipal, 100 best Arabic novels (2018), as reported at https://arablit.org/2018/11/19/on-banipals-100-best-arabic-novels
+    Top ten: 1 Season of Migration to the North (61 nominations). Also named in the article: The Longing of the Dervish
+    (Hammour Ziada).
+A3  The National, the most important Arabic novels of the 20th century, Sudan: Season of Migration to the North (1964) ·
+    The Wedding of Zein (1966). The most important Arabic novels of the 21st century, Sudan: The Grub Hunter (2011) ·
+    The Longing of the Dervish (2016).
+C   Naguib Mahfouz Medal for Literature: The Longing of the Dervish 2014.
+D   thegreatestbooks.org, books set in Sudan (https://thegreatestbooks.org/the-greatest/sudan/books, read live 12-03):
+    Season of Migration to the North 550 · The Looming Tower 1850 (non-fiction) · What Is the What 2812 ·
+    My Early Life 3140 (memoir) · The River War 4810 (history) · Africa (Hanzelka and Zikmund) 5425 · The White Nile 7965 ·
+    Dark Star Safari 8628 · The Translator 8921 · Malcolm X (Marable) 9161 · ... · River Spirit 15704
+E   Goodreads ratings count (book/auto_complete): What Is the What 88,595 · Season of Migration to the North 36,064 ·
+    The Longing of the Dervish 5,958 · The Four Feathers 5,368 · The Wedding of Zein 4,259 · Minaret 3,221 ·
+    The Translator 2,474 · River Spirit 1,635 · The Grub Hunter 1,621 · Lyrics Alley 1,602 · The Messiah of Darfur 1,381 ·
+    The Jungo 1,269 · The River War 884 · Bandarshah 27

@@ -1,0 +1,27 @@
+EX='破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）'
+SPEC=dict(cc="sd",
+name="苏丹",date="2026-12-03",
+sources={
+'A1':'阿拉伯作家联合会「20 世纪最佳阿拉伯语小说 105 部」（2001），arablit.org/top-105 全表（同其他阿拉伯国家表）；在名单上记 3，前 10 记 4',
+'A2':'Banipal 杂志「100 部最佳阿拉伯语小说」（2018），arablit.org 2018-11-19 介绍文（前 10 名和文中点到的书）；同上计分',
+'A3':'《国民报》（The National）「20 世纪最重要的 50 部阿拉伯语小说」和「21 世纪最重要的 50 部阿拉伯语小说」（按国家列，不排名）；记 3',
+'B':'苏丹课本书目 12-03 没有去读，B 空着',
+'C':'纳吉布·马哈福兹文学奖章、阿拉伯小说国际奖（照其他阿拉伯国家表计入）。入围不算',
+'D':'thegreatestbooks.org“以苏丹为背景”条目（/the-greatest/sudan/books，12-03）；前 500 → 2，前 2000 → 1',
+'E':'Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-03）',
+},
+size_note='规则 v2：两项证据或进 A 名单前 10 就够格。苏丹第一次评（12-01 用户定：先做文学大国，每国 5–10 本；12-03 用户补充：实在没有够格的，少几本也可以）。没有找到苏丹本国的评选名单；照其他阿拉伯国家表的办法，泛阿拉伯名单各算一项 A。够格的 2 本全部收下：《移居北方的时节》（Banipal 第 1，另有作家联合会、《国民报》、D、Goodreads）、《苦修者的思念》（Banipal＋《国民报》＋马哈福兹奖章）。没有本国名单，按 12-02 的规则破例收公认的经典：萨利赫的《宰因的婚礼》（《国民报》20 世纪），共 3 本。《是什么，是什么》写的是今天的南苏丹，而且只有 Goodreads 一项；《巨塔杀机》是纪实报道，照沙特表不收',
+rows=[
+('Season of Migration to the North (موسم الهجرة إلى الشمال)','Tayeb Salih',"本国",{'A1': 3, 'A2': 4, 'A3': 3, 'D': 1, 'E': 1},'','作家联合会第 24 · Banipal 第 1（61 票）·《国民报》20 世纪 · D 550 · Goodreads 36,064；瓦德哈米德（作者村子卡尔马库勒）'),
+('The Longing of the Dervish (شوق الدرويش)','Hammour Ziada',"本国",{'A2': 3, 'A3': 3, 'C': 2},'','Banipal 名单（arablit.org 文中点到）·《国民报》21 世纪 · 马哈福兹奖章 2014 · Goodreads 5,958；恩图曼'),
+('The Wedding of Zein (عرس الزين)','Tayeb Salih',"本国",{'A3': 3},EX,'《国民报》20 世纪 · Goodreads 4,259；瓦德哈米德'),
+('The Grub Hunter (صائد اليرقات)','Amir Tag Elsir',"本国",{'A3': 3},'','《国民报》21 世纪 · Goodreads 1,621；只有一项'),
+('What Is the What','Dave Eggers',"外国（美国作家，写今天的南苏丹）",{'E': 1},'','D 2812 · Goodreads 88,595；只有一项'),
+('The Looming Tower','Lawrence Wright',"外国",{'D': 1},'不算：纪实报道，不是文学作品（同沙特表）','D 1850'),
+('The Translator','Leila Aboulela',"本国（英语写作）",{},'','D 8921 · Goodreads 2,474'),
+('Minaret','Leila Aboulela',"本国（英语写作）",{},'','Goodreads 3,221'),
+('The Four Feathers','A. E. W. Mason',"外国（英国作家）",{},'','Goodreads 5,368'),
+('The River War','Winston Churchill',"外国（英国，纪实）",{},'','D 4810 · Goodreads 884'),
+('The Messiah of Darfur (مسيح دارفور)','Abdelaziz Baraka Sakin',"本国",{},'','Goodreads 1,381'),
+('The Jungo: Stakes of the Earth (الجنقو مسامير الأرض)','Abdelaziz Baraka Sakin',"本国",{},'','Goodreads 1,269'),
+])

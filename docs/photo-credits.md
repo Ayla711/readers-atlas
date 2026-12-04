@@ -2138,3 +2138,5 @@
 | Haifa | Юкатан | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APanorama_Haifa_%28cropped%29.jpg) |
 | Old City of Acre | American Colony Photo Department (Matson Collection) | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AOld_Akko_walls._between_1934_and_1939._matpc.16546.jpg) |
 | Old City of Jerusalem | Yazan Jwailes | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AOld_City_of_Jerusalem_in_2017s.jpg) |
+| Karmakol, Northern State: Tayeb Salih's village | Hans Birger Nilsen | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAdabbah_%2833824982563%29.jpg) |
+| Omdurman | David Stanley from Nanaimo, Canada | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATomb_of_The_Mahdi_%288626640228%29.jpg) |

@@ -13768,6 +13768,132 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "sd",
+      "iso": "SDN",
+      "name": "Sudan",
+      "name_zh": "苏丹",
+      "short": "Sudan",
+      "short_zh": "苏丹",
+      "region_term": {
+        "en": "state",
+        "zh": "州"
+      },
+      "bounds": [
+        21.41,
+        8.28,
+        39.0,
+        22.63
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "SD-DC": "SD-DC",
+              "SD-DS": "SD-DS",
+              "SD-GD": "SD-GD",
+              "SD-NB": "SD-NB",
+              "SD-SI": "SD-SI",
+              "SD-NO": "SD-NO",
+              "SD-NR": "SD-NR",
+              "SD-DN": "SD-DN",
+              "SD-DW": "SD-DW",
+              "SD-RS": "SD-RS",
+              "SD-KA": "SD-KA",
+              "SD-NW": "SD-NW",
+              "SD-KS": "SD-KS",
+              "SD-DE": "SD-DE",
+              "SD-GZ": "SD-GZ",
+              "SD-KH": "SD-KH",
+              "SD-KN": "SD-KN"
+            }
+          }
+        ],
+        "names": {
+          "SD-DC": [
+            "Central Darfur",
+            "中达尔富尔州"
+          ],
+          "SD-DS": [
+            "South Darfur",
+            "南达尔富尔州"
+          ],
+          "SD-GD": [
+            "Gedarif",
+            "加达里夫州"
+          ],
+          "SD-NB": [
+            "Blue Nile",
+            "青尼罗州"
+          ],
+          "SD-SI": [
+            "Sennar",
+            "森纳尔州"
+          ],
+          "SD-NO": [
+            "Northern State",
+            "北方州"
+          ],
+          "SD-NR": [
+            "River Nile",
+            "尼罗河州"
+          ],
+          "SD-DN": [
+            "North Darfur",
+            "北达尔富尔州"
+          ],
+          "SD-DW": [
+            "West Darfur",
+            "西达尔富尔州"
+          ],
+          "SD-RS": [
+            "Red Sea",
+            "红海州"
+          ],
+          "SD-KA": [
+            "Kassala",
+            "卡萨拉州"
+          ],
+          "SD-NW": [
+            "White Nile",
+            "白尼罗州"
+          ],
+          "SD-KS": [
+            "South Kordofan",
+            "南科尔多凡州"
+          ],
+          "SD-DE": [
+            "East Darfur",
+            "东达尔富尔州"
+          ],
+          "SD-GZ": [
+            "Gezira",
+            "杰济拉州"
+          ],
+          "SD-KH": [
+            "Khartoum",
+            "喀土穆州"
+          ],
+          "SD-KN": [
+            "North Kordofan",
+            "北科尔多凡州"
+          ]
+        }
+      },
+      "data": [
+        "data/sd/geo.js",
+        "data/sd/books.js",
+        "data/sd/places.js",
+        "data/sd/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {},
+      "admin1": "tools/sd_admin1.py output (China view; see that script)"
     }
   ]
 }
