@@ -1,4 +1,4 @@
-The flags in this folder (one SVG per country on the map, named by the atlas's country code; uk.svg is GB) are the
+The flags in this folder (one SVG per country on the map, named by the atlas's country code; uk.svg is GB, ks.svg is SA) are the
 3x2 flags of country-flag-icons 1.6.20, https://gitlab.com/catamphetamine/country-flag-icons, unchanged, under:
 
 (The MIT License)
