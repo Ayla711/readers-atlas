@@ -79,7 +79,7 @@ lines = [
     b.S("pk-bs-1", "basti-intizar-husain", "pk-lahore", "The novel as a whole", "全书",
         "Zakir, a professor of history in Lahore, remembers his happy childhood in Rupnagar, a village in Uttar Pradesh, which his family left for Pakistan at Partition. As the country breaks apart again in 1971, his memories of the old village and its people press on the present.",
         "扎基尔是拉合尔的历史教授，他回忆起在北方邦鲁普纳加村度过的快乐童年，分治时一家人离开那里去了巴基斯坦。1971 年国家再度分裂，他对故乡村子和村里人的记忆，压在了眼前的日子上。",
-        ["Rupnagar"], ["鲁普纳加"], W + "Basti_(novel)"),
+        ["Lahore"], ["拉合尔"], W + "Basti_(novel)"),
     b.S("pk-rg-1", "raja-gidh", "pk-bagh-e-jinnah", "The novel as a whole", "全书",
         "Alongside its main story, the novel tells an allegory of a kingdom of vultures: the vulture, which lives off carrion, stands for people who cross the limits set by society or religion, and the novel suggests that such corruption in any form can lead to madness.",
         "在主线故事之外，小说还讲了一个秃鹫王国的寓言：以腐肉为食的秃鹫，象征越过社会或宗教所设界限的人；小说的看法是，任何形式的腐化都可能让人发疯。",
