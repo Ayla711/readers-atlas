@@ -16471,6 +16471,156 @@
         "MZ-MPM"
       ],
       "wash": {}
+    },
+    {
+      "code": "mg",
+      "iso": "MDG",
+      "name": "Madagascar",
+      "name_zh": "马达加斯加",
+      "short": "Madagascar",
+      "short_zh": "马达加斯加",
+      "region_term": {
+        "en": "region",
+        "zh": "区"
+      },
+      "bounds": [
+        42.82,
+        -26.0,
+        50.9,
+        -11.54
+      ],
+      "step": 0.006,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "adm1_code",
+            "map": {
+              "MDG-5870": "MG-BOENY",
+              "MDG-5880": "MG-SOFIA",
+              "MDG-5872": "MG-DIANA",
+              "MDG-5879": "MG-SAVA",
+              "MDG-5863": "MG-ANALANJIROFO",
+              "MDG-5868": "MG-ATSINANANA",
+              "MDG-5882": "MG-VATOVAVYFITO",
+              "MDG-5867": "MG-ATSIMOATSINA",
+              "MDG-5865": "MG-ANOSY",
+              "MDG-5864": "MG-ANDROY",
+              "MDG-5866": "MG-ATSIMOANDREF",
+              "MDG-5878": "MG-MENABE",
+              "MDG-5876": "MG-MELAKY",
+              "MDG-5862": "MG-ANALAMANGA",
+              "MDG-5869": "MG-BETSIBOKA",
+              "MDG-5871": "MG-BONGOLAVA",
+              "MDG-5881": "MG-VAKINANKARAT",
+              "MDG-5861": "MG-AMORONIMANIA",
+              "MDG-5860": "MG-ALAOTRAMANGO",
+              "MDG-5874": "MG-IHOROMBE",
+              "MDG-5873": "MG-HAUTEMATSIAT",
+              "MDG-5875": "MG-ITASY"
+            }
+          }
+        ],
+        "names": {
+          "MG-BOENY": [
+            "Boeny",
+            "布埃尼区"
+          ],
+          "MG-SOFIA": [
+            "Sofia",
+            "索菲亚区"
+          ],
+          "MG-DIANA": [
+            "Diana",
+            "迪亚纳区"
+          ],
+          "MG-SAVA": [
+            "Sava",
+            "萨瓦区"
+          ],
+          "MG-ANALANJIROFO": [
+            "Analanjirofo",
+            "阿纳兰吉罗富区"
+          ],
+          "MG-ATSINANANA": [
+            "Atsinanana",
+            "阿齐纳纳纳区"
+          ],
+          "MG-VATOVAVYFITO": [
+            "Vatovavy-Fitovinany",
+            "瓦图瓦维-菲图维纳尼区"
+          ],
+          "MG-ATSIMOATSINA": [
+            "Atsimo-Atsinanana",
+            "南阿齐纳纳纳区"
+          ],
+          "MG-ANOSY": [
+            "Anosy",
+            "阿努西区"
+          ],
+          "MG-ANDROY": [
+            "Androy",
+            "安德罗伊区"
+          ],
+          "MG-ATSIMOANDREF": [
+            "Atsimo-Andrefana",
+            "西南区"
+          ],
+          "MG-MENABE": [
+            "Menabe",
+            "梅纳贝区"
+          ],
+          "MG-MELAKY": [
+            "Melaky",
+            "梅拉基区"
+          ],
+          "MG-ANALAMANGA": [
+            "Analamanga",
+            "阿纳拉曼加区"
+          ],
+          "MG-BETSIBOKA": [
+            "Betsiboka",
+            "贝齐博卡区"
+          ],
+          "MG-BONGOLAVA": [
+            "Bongolava",
+            "邦戈拉瓦区"
+          ],
+          "MG-VAKINANKARAT": [
+            "Vakinankaratra",
+            "瓦基南卡拉特拉区"
+          ],
+          "MG-AMORONIMANIA": [
+            "Amoron'i Mania",
+            "阿穆龙伊马尼亚区"
+          ],
+          "MG-ALAOTRAMANGO": [
+            "Alaotra-Mangoro",
+            "阿拉奥特拉-曼古罗区"
+          ],
+          "MG-IHOROMBE": [
+            "Ihorombe",
+            "伊霍罗姆贝区"
+          ],
+          "MG-HAUTEMATSIAT": [
+            "Haute Matsiatra",
+            "上马齐亚特拉区"
+          ],
+          "MG-ITASY": [
+            "Itasy",
+            "伊塔西区"
+          ]
+        }
+      },
+      "data": [
+        "data/mg/geo.js",
+        "data/mg/books.js",
+        "data/mg/places.js",
+        "data/mg/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }
