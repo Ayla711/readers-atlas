@@ -16244,6 +16244,136 @@
         "UG-KLA"
       ],
       "wash": {}
+    },
+    {
+      "code": "ao",
+      "iso": "AGO",
+      "name": "Angola",
+      "name_zh": "安哥拉",
+      "short": "Angola",
+      "short_zh": "安哥拉",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        11.27,
+        -18.43,
+        24.46,
+        -3.99
+      ],
+      "step": 0.006,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "AO-CAB": "AO-CAB",
+              "AO-CCU": "AO-CCU",
+              "AO-MOX": "AO-MOX",
+              "AO-NAM": "AO-NAM",
+              "AO-CNN": "AO-CNN",
+              "AO-ZAI": "AO-ZAI",
+              "AO-UIG": "AO-UIG",
+              "AO-LNO": "AO-LNO",
+              "AO-MAL": "AO-MAL",
+              "AO-LSU": "AO-LSU",
+              "AO-CUS": "AO-CUS",
+              "AO-BGU": "AO-BGU",
+              "AO-BGO": "AO-BGO",
+              "AO-LUA": "AO-LUA",
+              "AO-BIE": "AO-BIE",
+              "AO-CNO": "AO-CNO",
+              "AO-HUI": "AO-HUI",
+              "AO-HUA": "AO-HUA"
+            }
+          }
+        ],
+        "names": {
+          "AO-CAB": [
+            "Cabinda",
+            "卡宾达省"
+          ],
+          "AO-CCU": [
+            "Cuando Cubango",
+            "宽多-库邦戈省"
+          ],
+          "AO-MOX": [
+            "Moxico",
+            "莫希科省"
+          ],
+          "AO-NAM": [
+            "Namibe",
+            "纳米贝省"
+          ],
+          "AO-CNN": [
+            "Cunene",
+            "库内内省"
+          ],
+          "AO-ZAI": [
+            "Zaire",
+            "扎伊尔省"
+          ],
+          "AO-UIG": [
+            "Uíge",
+            "威热省"
+          ],
+          "AO-LNO": [
+            "Lunda Norte",
+            "北隆达省"
+          ],
+          "AO-MAL": [
+            "Malanje",
+            "马兰热省"
+          ],
+          "AO-LSU": [
+            "Lunda Sul",
+            "南隆达省"
+          ],
+          "AO-CUS": [
+            "Cuanza Sul",
+            "南宽扎省"
+          ],
+          "AO-BGU": [
+            "Benguela",
+            "本格拉省"
+          ],
+          "AO-BGO": [
+            "Bengo",
+            "本戈省"
+          ],
+          "AO-LUA": [
+            "Luanda",
+            "罗安达省"
+          ],
+          "AO-BIE": [
+            "Bié",
+            "比耶省"
+          ],
+          "AO-CNO": [
+            "Cuanza Norte",
+            "北宽扎省"
+          ],
+          "AO-HUI": [
+            "Huíla",
+            "威拉省"
+          ],
+          "AO-HUA": [
+            "Huambo",
+            "万博省"
+          ]
+        }
+      },
+      "data": [
+        "data/ao/geo.js",
+        "data/ao/books.js",
+        "data/ao/places.js",
+        "data/ao/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }

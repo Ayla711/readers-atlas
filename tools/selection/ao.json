@@ -1,0 +1,132 @@
+{
+ "cc": "ao",
+ "name": "安哥拉",
+ "date": "2026-12-04",
+ "rule": "v2",
+ "sources": {
+  "A": "没有找到安哥拉本国的评选名单，A 空着",
+  "B": "安哥拉课本书目 12-04 没有去读，B 空着（《马永贝》2016 年进了巴西圣保罗大学入学考试书目，是外国名单，不按 B 计）",
+  "C": "安哥拉国家文学奖（Prémio Nacional de Literatura）按本国最高奖计 2；都柏林国际文学奖、布克国际奖短名单不在 C 的名单里",
+  "D": "thegreatestbooks.org“以安哥拉为背景”条目（/the-greatest/angola/books，12-04 读）；前 500 → 2，前 2000 → 1",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-04）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。安哥拉第一次评（12-04 用户定：剩下的国家都尽量补上，每国 2–3 本也可以）。没有找到本国评选名单，背景在安哥拉的书没有一本有两项证据。按 12-02 的规则破例收 2 部新书：阿瓜卢萨《遗忘通论》（罗安达）、佩佩特拉《马永贝》（C 2，布科扎乌）；葡萄牙包里已有的洛博·安图内斯《世界尽头的土地》（D 1942）加上安哥拉的地点马兰热",
+ "rows": [
+  {
+   "title": "The Land at the End of the World (Os Cus de Judas)",
+   "author": "António Lobo Antunes",
+   "kind": "葡萄牙作家（葡萄牙语）",
+   "points": {
+    "D": 1
+   },
+   "score": 1,
+   "cats": [
+    "I"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "D 1942；Goodreads 3,834；已在葡萄牙包，加马兰热"
+  },
+  {
+   "title": "A General Theory of Oblivion",
+   "author": "José Eduardo Agualusa",
+   "kind": "本国（葡萄牙语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "D 5313；Goodreads 9,733；2016 布克国际奖短名单，2017 都柏林国际文学奖；罗安达"
+  },
+  {
+   "title": "Mayombe",
+   "author": "Pepetela",
+   "kind": "本国（葡萄牙语）",
+   "points": {
+    "C": 2
+   },
+   "score": 2,
+   "cats": [
+    "C"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "1980 安哥拉国家文学奖；Goodreads 2,646；作者 1997 年获卡蒙斯奖；布科扎乌"
+  },
+  {
+   "title": "The Book of Chameleons",
+   "author": "José Eduardo Agualusa",
+   "kind": "本国（葡萄牙语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 12048；Goodreads 5,816；同一作者已收《遗忘通论》"
+  },
+  {
+   "title": "Nós, os do Makulusu",
+   "author": "José Luandino Vieira",
+   "kind": "本国（葡萄牙语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 5518；可以以后补"
+  },
+  {
+   "title": "A Geração da Utopia",
+   "author": "Pepetela",
+   "kind": "本国（葡萄牙语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 6202；同一作者已收《马永贝》"
+  },
+  {
+   "title": "Good Morning Comrades",
+   "author": "Ondjaki",
+   "kind": "本国（葡萄牙语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 1,353"
+  },
+  {
+   "title": "Transparent City",
+   "author": "Ondjaki",
+   "kind": "本国（葡萄牙语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 1,644"
+  },
+  {
+   "title": "Luuanda",
+   "author": "José Luandino Vieira",
+   "kind": "本国（葡萄牙语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 327"
+  }
+ ]
+}

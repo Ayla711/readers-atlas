@@ -2206,3 +2206,6 @@
 | Gulu | Alemeneghini | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGulu_Town_Skyline_01.jpg) |
 | Bwaise, Kampala | Emma Oruk | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AWater_flowing_through_Lubigi_swamp_in_Namongona_Catchment_along_Kampala_Northern_Bypass.jpg) |
 | Kampala | Todd Huffman from Phoenix, AZ | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKampala_skyline.jpg) |
+| Luanda | Paulo César Santos | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3ABay_of_Luanda.jpg) |
+| Buco-Zau, in the Mayombe forest | BOKOBA veroly | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALe_mayombe.jpg) |
+| Malanje | L.Willms | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMalanje_centro_2011-08_IMG1321.jpg) |
