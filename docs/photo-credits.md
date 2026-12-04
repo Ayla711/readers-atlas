@@ -2140,3 +2140,7 @@
 | Old City of Jerusalem | Yazan Jwailes | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AOld_City_of_Jerusalem_in_2017s.jpg) |
 | Karmakol, Northern State: Tayeb Salih's village | Hans Birger Nilsen | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAdabbah_%2833824982563%29.jpg) |
 | Omdurman | David Stanley from Nanaimo, Canada | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATomb_of_The_Mahdi_%288626640228%29.jpg) |
+| Wazir Akbar Khan, Kabul | Nasim Fekrat | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKarte_Sakhi_area_in_Kabul_%2850936742026%29.jpg) |
+| Bala Hissar, Kabul | John Burke | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ASouth_wall%2C_Bala_Hissar_and_Kabul_Residency%2C_1879.jpg) |
+| Maiwand, Kandahar | Abdul Qahar Nuristan… | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMaiwand%2C_Afghanistan_-_panoramio.jpg) |
+| Gardens of Babur, Kabul | Jim Kelly | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABabur_Gardens.jpg) |

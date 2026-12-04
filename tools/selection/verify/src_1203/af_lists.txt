@@ -1,0 +1,18 @@
+Afghanistan (app code af), selection sources (read 2026-12-03; see tools/selection/af.md)
+
+No Afghan national list was found.
+C   Prix Goncourt: The Patience Stone (Atiq Rahimi) 2008.
+D   thegreatestbooks.org, books set in Afghanistan (https://thegreatestbooks.org/the-greatest/afghanistan/books, read
+    live 12-03): The Far Pavilions 764 · The Kite Runner 884 · A Study in Scarlet 959 · The Road to Oxiana 1126 ·
+    The Looming Tower 1850 (non-fiction) · The Way of the World 1894 · The Great Railway Bazaar 1974 ·
+    A Thousand Splendid Suns 2070 · Flashman 2205 · Baburnama 3257 · The Shock Doctrine 3365 (non-fiction) ·
+    The Bookseller of Kabul 3422 · The Forever War 4564 · The Wandering Falcon 4901 · The Horsemen 4991 ·
+    A Short Walk in the Hindu Kush 5217 · Ego Monster 5520 · The Persian Boy 5588 · No Good Men Among the Living 6203 ·
+    My Forbidden Face 6304 · The Places in Between 7051 · Three Cups of Tea 8250 · Ghost Wars 8483 · ...
+E   Goodreads ratings count (book/auto_complete, 12-03): The Kite Runner 3,642,747 · A Thousand Splendid Suns 1,843,862 ·
+    A Study in Scarlet 516,893 · And the Mountains Echoed 420,731 · The Bookseller of Kabul 58,923 ·
+    The Far Pavilions 45,716 · The Great Railway Bazaar 22,139 · The Places in Between 21,933 · Flashman 16,786 ·
+    The Swallows of Kabul 13,527 · The Patience Stone 7,567 · A Short Walk in the Hindu Kush 7,357 ·
+    The Road to Oxiana 3,521 · The Wandering Falcon 3,270 · The Way of the World 2,724 · Earth and Ashes 2,273 ·
+    The Horsemen 1,171 · Baburnama 915
+Theroux's own account of crossing Afghanistan by bus: https://nationalgeographic.com/travel/article/author-paul-theroux-rail-travel

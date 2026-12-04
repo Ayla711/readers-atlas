@@ -13894,6 +13894,217 @@
       "small_regions": [],
       "wash": {},
       "admin1": "tools/sd_admin1.py output (China view; see that script)"
+    },
+    {
+      "code": "af",
+      "iso": "AFG",
+      "name": "Afghanistan",
+      "name_zh": "阿富汗",
+      "short": "Afghanistan",
+      "short_zh": "阿富汗",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        60.09,
+        28.99,
+        75.29,
+        38.87
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "AF-BDS": "AF-BDS",
+              "AF-TAK": "AF-TAK",
+              "AF-KDZ": "AF-KDZ",
+              "AF-BAL": "AF-BAL",
+              "AF-JOW": "AF-JOW",
+              "AF-FYB": "AF-FYB",
+              "AF-BDG": "AF-BDG",
+              "AF-HER": "AF-HER",
+              "AF-NIM": "AF-NIM",
+              "AF-FRA": "AF-FRA",
+              "AF-KNR": "AF-KNR",
+              "AF-NUR": "AF-NUR",
+              "AF-NAN": "AF-NAN",
+              "AF-KHO": "AF-KHO",
+              "AF-PKA": "AF-PKA",
+              "AF-PIA": "AF-PIA",
+              "AF-ZAB": "AF-ZAB",
+              "AF-KAN": "AF-KAN",
+              "AF-HEL": "AF-HEL",
+              "AF-URU": "AF-URU",
+              "AF-GHA": "AF-GHA",
+              "AF-PAN": "AF-PAN",
+              "AF-KAB": "AF-KAB",
+              "AF-LAG": "AF-LAG",
+              "AF-LOG": "AF-LOG",
+              "AF-KAP": "AF-KAP",
+              "AF-WAR": "AF-WAR",
+              "AF-BAM": "AF-BAM",
+              "AF-PAR": "AF-PAR",
+              "AF-SAR": "AF-SAR",
+              "AF-GHO": "AF-GHO",
+              "AF-BGL": "AF-BGL",
+              "AF-SAM": "AF-SAM",
+              "AF-DAY": "AF-DAY"
+            }
+          }
+        ],
+        "names": {
+          "AF-BDS": [
+            "Badakhshan",
+            "巴达赫尚省"
+          ],
+          "AF-TAK": [
+            "Takhar",
+            "塔哈尔省"
+          ],
+          "AF-KDZ": [
+            "Kunduz",
+            "昆都士省"
+          ],
+          "AF-BAL": [
+            "Balkh",
+            "巴尔赫省"
+          ],
+          "AF-JOW": [
+            "Jawzjan",
+            "朱兹詹省"
+          ],
+          "AF-FYB": [
+            "Faryab",
+            "法利亚布省"
+          ],
+          "AF-BDG": [
+            "Badghis",
+            "巴德吉斯省"
+          ],
+          "AF-HER": [
+            "Herat",
+            "赫拉特省"
+          ],
+          "AF-NIM": [
+            "Nimroz",
+            "尼姆鲁兹省"
+          ],
+          "AF-FRA": [
+            "Farah",
+            "法拉省"
+          ],
+          "AF-KNR": [
+            "Kunar",
+            "库纳尔省"
+          ],
+          "AF-NUR": [
+            "Nuristan",
+            "努尔斯坦省"
+          ],
+          "AF-NAN": [
+            "Nangarhar",
+            "楠格哈尔省"
+          ],
+          "AF-KHO": [
+            "Khost",
+            "霍斯特省"
+          ],
+          "AF-PKA": [
+            "Paktia",
+            "帕克蒂亚省"
+          ],
+          "AF-PIA": [
+            "Paktika",
+            "帕克蒂卡省"
+          ],
+          "AF-ZAB": [
+            "Zabul",
+            "扎布尔省"
+          ],
+          "AF-KAN": [
+            "Kandahar",
+            "坎大哈省"
+          ],
+          "AF-HEL": [
+            "Helmand",
+            "赫尔曼德省"
+          ],
+          "AF-URU": [
+            "Uruzgan",
+            "乌鲁兹甘省"
+          ],
+          "AF-GHA": [
+            "Ghazni",
+            "加兹尼省"
+          ],
+          "AF-PAN": [
+            "Panjshir",
+            "潘杰希尔省"
+          ],
+          "AF-KAB": [
+            "Kabul",
+            "喀布尔省"
+          ],
+          "AF-LAG": [
+            "Laghman",
+            "拉格曼省"
+          ],
+          "AF-LOG": [
+            "Logar",
+            "洛加尔省"
+          ],
+          "AF-KAP": [
+            "Kapisa",
+            "卡比萨省"
+          ],
+          "AF-WAR": [
+            "Wardak",
+            "瓦尔达克省"
+          ],
+          "AF-BAM": [
+            "Bamyan",
+            "巴米扬省"
+          ],
+          "AF-PAR": [
+            "Parwan",
+            "帕尔旺省"
+          ],
+          "AF-SAR": [
+            "Sar-e Pol",
+            "萨尔普勒省"
+          ],
+          "AF-GHO": [
+            "Ghor",
+            "古尔省"
+          ],
+          "AF-BGL": [
+            "Baghlan",
+            "巴格兰省"
+          ],
+          "AF-SAM": [
+            "Samangan",
+            "萨曼甘省"
+          ],
+          "AF-DAY": [
+            "Daykundi",
+            "戴孔迪省"
+          ]
+        }
+      },
+      "data": [
+        "data/af/geo.js",
+        "data/af/books.js",
+        "data/af/places.js",
+        "data/af/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {},
+      "admin1": "tools/af_admin1.py output (Panjshir and Daykundi given their own codes; see that script)"
     }
   ]
 }

@@ -1,0 +1,308 @@
+{
+ "cc": "af",
+ "name": "阿富汗",
+ "date": "2026-12-03",
+ "rule": "v2",
+ "sources": {
+  "A": "没有找到阿富汗本国的评选名单（达里语、普什图语文学没有查到公认的“最佳书目”），A 空着",
+  "B": "阿富汗课本书目 12-03 没有去读，B 空着",
+  "C": "只对照了国际大奖：龚古尔奖（拉希米《忍耐之石》2008）。入围不算",
+  "D": "thegreatestbooks.org“以阿富汗为背景”条目（/the-greatest/afghanistan/books，12-03 现场读）；前 500 → 2，前 2000 → 1",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-03）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。阿富汗第一次评（12-01 用户定：先做文学大国，每国 5–10 本；12-03 用户补充：实在没有够格的，少几本也可以）。没有本国名单，只有 D、E 两类证据。够格的 4 本：《追风筝的人》（D 884＋Goodreads）、《远方的阁楼》（D 764＋Goodreads）、《血字的研究》（D 959＋Goodreads，已在英国包，这次补迈万德）、《火车大巴扎》（D 1974＋Goodreads）。《火车大巴扎》里泰鲁只是坐汽车穿过阿富汗，查不到能确认的具体地点，不收。没有本国名单，按 12-02 的规则破例收公认的经典：《巴布尔回忆录》，共 3 本新书＋1 本已有的书。《灿烂千阳》D 排第 2070，差一点进前 2000，只有 Goodreads 一项，没有收",
+ "rows": [
+  {
+   "title": "The Kite Runner",
+   "author": "Khaled Hosseini",
+   "kind": "本国（英语写作）",
+   "points": {
+    "D": 1,
+    "E": 3
+   },
+   "score": 4,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "D 884 · Goodreads 3,642,747；喀布尔瓦齐尔·阿克巴尔汗区"
+  },
+  {
+   "title": "The Far Pavilions",
+   "author": "M. M. Kaye",
+   "kind": "外国（英国作家）",
+   "points": {
+    "D": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "D 764 · Goodreads 45,716；喀布尔巴拉希萨尔（1879 年使馆之围）"
+  },
+  {
+   "title": "A Study in Scarlet",
+   "author": "Arthur Conan Doyle",
+   "kind": "外国（英国，已在英国包）",
+   "points": {
+    "D": 1,
+    "E": 2
+   },
+   "score": 3,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "D 959 · Goodreads 516,893；迈万德（华生负伤）"
+  },
+  {
+   "title": "The Great Railway Bazaar",
+   "author": "Paul Theroux",
+   "kind": "外国（美国作家，游记）",
+   "points": {
+    "D": 1,
+    "E": 1
+   },
+   "score": 2,
+   "cats": [
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不收：没有真实地点（书里只是坐汽车穿过阿富汗，查不到能确认的具体地点）",
+   "first_draft": "不收：没有真实地点（书里只是坐汽车穿过阿富汗，查不到能确认的具体地点）",
+   "note": "D 1974 · Goodreads 22,139"
+  },
+  {
+   "title": "Baburnama (بابرنامه)",
+   "author": "Babur",
+   "kind": "本国（察合台语，写喀布尔）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-03 用户补充：实在没有够格的书，少几本也可以）",
+   "note": "D 3257 · Goodreads 915；喀布尔巴布尔花园"
+  },
+  {
+   "title": "A Thousand Splendid Suns",
+   "author": "Khaled Hosseini",
+   "kind": "本国（英语写作）",
+   "points": {
+    "E": 3
+   },
+   "score": 3,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 2070（差一点进前 2000）· Goodreads 1,843,862；只有一项"
+  },
+  {
+   "title": "And the Mountains Echoed",
+   "author": "Khaled Hosseini",
+   "kind": "本国（英语写作）",
+   "points": {
+    "E": 2
+   },
+   "score": 2,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 420,731；只有一项"
+  },
+  {
+   "title": "The Road to Oxiana",
+   "author": "Robert Byron",
+   "kind": "外国（英国作家，游记）",
+   "points": {
+    "D": 1
+   },
+   "score": 1,
+   "cats": [
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 1126 · Goodreads 3,521；只有一项"
+  },
+  {
+   "title": "The Way of the World (L'Usage du monde)",
+   "author": "Nicolas Bouvier",
+   "kind": "外国（瑞士作家，游记）",
+   "points": {
+    "D": 1
+   },
+   "score": 1,
+   "cats": [
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 1894 · Goodreads 2,724；只有一项"
+  },
+  {
+   "title": "The Looming Tower",
+   "author": "Lawrence Wright",
+   "kind": "外国",
+   "points": {
+    "D": 1
+   },
+   "score": 1,
+   "cats": [
+    "I"
+   ],
+   "in_app": null,
+   "decision": "不算：纪实报道，不是文学作品（同沙特表）",
+   "first_draft": "不算：纪实报道，不是文学作品（同沙特表）",
+   "note": "D 1850"
+  },
+  {
+   "title": "The Bookseller of Kabul",
+   "author": "Åsne Seierstad",
+   "kind": "外国（挪威记者）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 3422 · Goodreads 58,923；只有一项"
+  },
+  {
+   "title": "The Places in Between",
+   "author": "Rory Stewart",
+   "kind": "外国（英国作家，游记）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 7051 · Goodreads 21,933；只有一项"
+  },
+  {
+   "title": "Flashman",
+   "author": "George MacDonald Fraser",
+   "kind": "外国（英国作家）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 2205 · Goodreads 16,786；只有一项"
+  },
+  {
+   "title": "The Swallows of Kabul",
+   "author": "Yasmina Khadra",
+   "kind": "外国（阿尔及利亚作家）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 13,527；只有一项"
+  },
+  {
+   "title": "The Patience Stone (Syngué sabour)",
+   "author": "Atiq Rahimi",
+   "kind": "本国（法语写作）",
+   "points": {
+    "C": 2
+   },
+   "score": 2,
+   "cats": [
+    "C"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "龚古尔奖 2008 · Goodreads 7,567；只有一项"
+  },
+  {
+   "title": "A Short Walk in the Hindu Kush",
+   "author": "Eric Newby",
+   "kind": "外国（英国作家，游记）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 5217 · Goodreads 7,357"
+  },
+  {
+   "title": "The Wandering Falcon",
+   "author": "Jamil Ahmad",
+   "kind": "外国（巴基斯坦作家）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 4901 · Goodreads 3,270"
+  },
+  {
+   "title": "Earth and Ashes",
+   "author": "Atiq Rahimi",
+   "kind": "本国（达里语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 2,273"
+  },
+  {
+   "title": "The Horsemen (Les Cavaliers)",
+   "author": "Joseph Kessel",
+   "kind": "外国（法国作家）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 4991 · Goodreads 1,171"
+  }
+ ]
+}
