@@ -2179,3 +2179,7 @@
 | Burkhan Khaldun | Ganzorig Gavaa | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABurkhan_Khaldun_mount2.jpg) |
 | Ulaanbaatar (Urga) | Chongkian | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGandantegchinlen_Monastery_%282024%29.jpg) |
 | Khalkhin Gol (the Khalkha River) | Unknown Soviet war correspondent | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AKhalkhin_Gol_Soviet_tanks_1939.jpg) |
+| Brattahlíð (Qassiarsuk) | Claire Rowland from London, UK | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AQassiarsuk_%286141365222%29.jpg) |
+| Evighedsfjord (Kangerlussuatsiaq Fjord) | David Stanley from Nanaimo, Canada | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AEvighed_Fjord_%2852684136591%29.jpg) |
+| Nuuk | Quintin Soloviev | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ANuuk%2C_Greenland_skyline.jpg) |
+| Tasiilaq | Filip Gielda | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3ATasiilaq%2C_Greenland_02.jpg) |

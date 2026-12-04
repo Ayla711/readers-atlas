@@ -15288,6 +15288,71 @@
         "MN-064"
       ],
       "wash": {}
+    },
+    {
+      "code": "gl",
+      "iso": "GRL",
+      "name": "Greenland (Denmark)",
+      "name_zh": "格陵兰（丹麦）",
+      "short": "Greenland (Denmark)",
+      "short_zh": "格陵兰（丹麦）",
+      "region_term": {
+        "en": "municipality",
+        "zh": "市"
+      },
+      "bounds": [
+        -73.46,
+        59.39,
+        -10.98,
+        84.03
+      ],
+      "step": 0.03,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "GL-SM": "GL-SM",
+              "GL-UO": "GL-UO",
+              "GL-QA": "GL-QA",
+              "GL-QE": "GL-QE",
+              "GL-KU": "GL-KU"
+            }
+          }
+        ],
+        "names": {
+          "GL-SM": [
+            "Sermersooq",
+            "瑟默索克"
+          ],
+          "GL-UO": [
+            "Unincorporated areas",
+            "未建制地区"
+          ],
+          "GL-QA": [
+            "Qaasuitsup",
+            "卡苏伊特苏普"
+          ],
+          "GL-QE": [
+            "Qeqqata",
+            "凯卡塔"
+          ],
+          "GL-KU": [
+            "Kujalleq",
+            "库亚莱克"
+          ]
+        }
+      },
+      "data": [
+        "data/gl/geo.js",
+        "data/gl/books.js",
+        "data/gl/places.js",
+        "data/gl/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }

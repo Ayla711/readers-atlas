@@ -1,0 +1,6 @@
+{
+ "gl-brattahlid": {"lat": 61.15222222, "lon": -45.515, "st": "Brattahlíð (Wikipedia coordinates; Wikidata Q798672)", "su": "https://en.wikipedia.org/wiki/Brattahl%C3%AD%C3%B0"},
+ "gl-evighedsfjord": {"lat": 65.88333333, "lon": -52.33333333, "st": "Kangerlussuatsiaq Fjord / Evighedsfjord (Wikipedia coordinates; Wikidata Q3812775)", "su": "https://en.wikipedia.org/wiki/Kangerlussuatsiaq_Fjord"},
+ "gl-nuuk": {"lat": 64.17666667, "lon": -51.73611111, "st": "Nuuk (Wikipedia coordinates; Wikidata Q226)", "su": "https://en.wikipedia.org/wiki/Nuuk"},
+ "gl-tasiilaq": {"lat": 65.61361111, "lon": -37.63111111, "st": "Tasiilaq (Wikipedia coordinates; Wikidata Q2139799)", "su": "https://en.wikipedia.org/wiki/Tasiilaq"}
+}
