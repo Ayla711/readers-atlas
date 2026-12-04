@@ -16905,6 +16905,85 @@
         "ML-BKO"
       ],
       "wash": {}
+    },
+    {
+      "code": "mw",
+      "iso": "MWI",
+      "name": "Malawi",
+      "name_zh": "马拉维",
+      "short": "Malawi",
+      "short_zh": "马拉维",
+      "region_term": {
+        "en": "region",
+        "zh": "区"
+      },
+      "bounds": [
+        32.26,
+        -17.54,
+        36.3,
+        -8.98
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "MW-CT": "MW-N",
+              "MW-RU": "MW-N",
+              "MW-NB": "MW-N",
+              "MW-LK": "MW-N",
+              "MW-MZ": "MW-N",
+              "MW-KS": "MW-C",
+              "MW-MC": "MW-C",
+              "MW-NK": "MW-C",
+              "MW-SA": "MW-C",
+              "MW-MG": "MW-S",
+              "MW-MH": "MW-S",
+              "MW-DE": "MW-C",
+              "MW-LI": "MW-C",
+              "MW-NS": "MW-S",
+              "MW-CK": "MW-S",
+              "MW-MW": "MW-S",
+              "MW-NE": "MW-S",
+              "MW-NU": "MW-C",
+              "MW-ZO": "MW-S",
+              "MW-PH": "MW-S",
+              "MW-MU": "MW-S",
+              "MW-TH": "MW-S",
+              "MW-DO": "MW-C",
+              "MW-BA": "MW-S",
+              "MW-CR": "MW-S",
+              "MW-BL": "MW-S",
+              "MW-NI": "MW-C"
+            }
+          }
+        ],
+        "names": {
+          "MW-N": [
+            "Northern Region",
+            "北部区"
+          ],
+          "MW-C": [
+            "Central Region",
+            "中部区"
+          ],
+          "MW-S": [
+            "Southern Region",
+            "南部区"
+          ]
+        }
+      },
+      "data": [
+        "data/mw/geo.js",
+        "data/mw/books.js",
+        "data/mw/places.js",
+        "data/mw/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }
