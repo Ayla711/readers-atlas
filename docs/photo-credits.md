@@ -2226,3 +2226,5 @@
 | Kasungu, near William Kamkwamba's village | Jerman Alexander | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Malawi_acacia.JPG) |
 | Livingstonia | Michael Phoya | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Stone_House,_Livingstonia.jpg) |
 | Zomba, where Jack Mapanje taught and was imprisoned | Kevin.Souza | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Zomba_Plateau,_Chancellor_College,_Malawi_1989.jpg) |
+| Livingstone and the Old Drift | Christoph Strässler | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AZambezi_River_above_Victoria_Falls%2C_Zimbabwe.jpg) |
+| Lusaka | Alex Mukuka | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALusaka%2C_capital_city_of_Zambia.jpg) |
