@@ -2230,3 +2230,5 @@
 | Lusaka | Alex Mukuka | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALusaka%2C_capital_city_of_Zambia.jpg) |
 | Baku | داود مجتهدی | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Baku_Maiden_Tower_2008.jpg) |
 | Nizami's Mausoleum, Ganja | Wertuose | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ANizami_Ganjavi_mausoleum_in_Ganja%2C_Azerbaijan_2.JPG) |
+| Dushanbe | Prince Roy | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ADowntown_Dushanbe_2.jpg) |
+| Rudaki's Mausoleum, Panjrud | Satdeep Gill | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ARudaki%27s_mausoleum_near_Panjrudak.jpg) |

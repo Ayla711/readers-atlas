@@ -17232,6 +17232,73 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "tj",
+      "iso": "TJK",
+      "name": "Tajikistan",
+      "name_zh": "塔吉克斯坦",
+      "short": "Tajikistan",
+      "short_zh": "塔吉克斯坦",
+      "region_term": {
+        "en": "region",
+        "zh": "州"
+      },
+      "bounds": [
+        66.94,
+        36.28,
+        75.56,
+        41.44
+      ],
+      "step": 0.006,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "adm1_code",
+            "map": {
+              "TJK-369": "TJ-SU",
+              "TJK-368": "TJ-RA",
+              "TJK-366": "TJ-GB",
+              "TJK-367": "TJ-KT",
+              "TJK-5491": "TJ-DU"
+            }
+          }
+        ],
+        "names": {
+          "TJ-SU": [
+            "Sughd",
+            "粟特州"
+          ],
+          "TJ-RA": [
+            "Districts of Republican Subordination",
+            "中央直属区"
+          ],
+          "TJ-GB": [
+            "Gorno-Badakhshan",
+            "戈尔诺-巴达赫尚自治州"
+          ],
+          "TJ-KT": [
+            "Khatlon",
+            "哈特隆州"
+          ],
+          "TJ-DU": [
+            "Dushanbe",
+            "杜尚别市"
+          ]
+        }
+      },
+      "data": [
+        "data/tj/geo.js",
+        "data/tj/books.js",
+        "data/tj/places.js",
+        "data/tj/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "TJ-DU"
+      ],
+      "wash": {}
     }
   ]
 }
