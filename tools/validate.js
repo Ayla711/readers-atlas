@@ -26,6 +26,21 @@ let { lines } = sandbox.window.RA_DATA;
 const errors = [], warnings = [];
 const err = (m) => errors.push(m), warn = (m) => warnings.push(m);
 const TYPES = ["original", "prototype", "pilgrimage", "film_location"];
+
+// ---------- flag ----------
+// every open country needs its flag (images/flags/<code>.svg, see images/flags/LICENSE.txt), or the country list and the
+// portrait show a broken image; checked for this country, and every other open country is checked too, as a warning
+function flagProblem(code) {
+  const f = path.join(root, "images/flags", code + ".svg");
+  if (!fs.existsSync(f)) return `images/flags/${code}.svg is missing`;
+  if (!/^\s*<svg[\s>]/.test(fs.readFileSync(f, "utf8").slice(0, 200))) return `images/flags/${code}.svg is not an SVG file`;
+  return null;
+}
+if (COUNTRY.open !== false) { const pr = flagProblem(COUNTRY_CODE); if (pr) err(`flag: ${pr}`); }
+for (const c of sandbox.window.RA_COUNTRIES) {
+  if (c.code === COUNTRY_CODE || c.open === false) continue;
+  const pr = flagProblem(c.code); if (pr) warn(`flag (${c.code}): ${pr}`);
+}
 const LANGS = ["en", "enm", "sco", "zh", "ja", "fr", "de", "it", "ru", "la", "cy", "es", "pt", "cs", "pl", "yi", "qu", "bo", "ca", "eu", "gl", "ga", "el", "grc", "da", "no", "sv", "nl", "ang", "non", "hu", "is", "fi", "tr", "uk", "ro", "fa", "ar", "gu", "af", "st", "bg", "sh", "hr", "sq", "et", "lv", "lt", "be", "sk", "sl", "mk", "mt", "lb", "ko", "he", "vi", "sa", "bn", "hi", "id", "tl", "ur", "ka", "hy", "sw", "quc", "si", "th", "akk", "chg", "ky", "my", "am", "uz"];
 const ID_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
