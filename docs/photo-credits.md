@@ -2267,3 +2267,6 @@
 | Liwa Oasis | Xiaotong Gao | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALiwa_Oasis_-_panoramio_%281%29.jpg) |
 | Abu Dhabi | Wadiia | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAbu_dhabi_skylines_2014.jpg) |
 | Dubai Creek | CT Cooper | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ADubai_Creek_from_an_abra_3.jpg) |
+| Kuwait City | Francisco Anzola | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKuwait_City_skyline_%2839710595225%29.jpg) |
+| Hawalli | Zairon | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHawalli_Imam_Baqir_Mosque_Exterior_01.jpg) |
+| Mutla Ridge, Al Jahra | Mishari Alarfaj | [CC BY-SA 1.0](https://creativecommons.org/licenses/by-sa/1.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMutlaa.jpg) |

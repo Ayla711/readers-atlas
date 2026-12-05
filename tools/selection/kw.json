@@ -1,0 +1,90 @@
+{
+ "cc": "kw",
+ "name": "科威特",
+ "date": "2026-12-04",
+ "rule": "v2",
+ "sources": {
+  "A": "没有找到科威特本国的评选名单，A 空着",
+  "B": "科威特课本书目 12-04 没有去读，B 空着",
+  "C": "阿拉伯小说国际奖（“阿拉伯布克奖”）按顶级奖项计 2，和其他阿拉伯国家的做法一样",
+  "D": "thegreatestbooks.org“以科威特为背景”条目（/the-greatest/kuwait/books，12-04 在浏览器里读）；前 500 → 2，前 2000 → 1",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-04）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。科威特第一次评（12-04 用户定：剩下的国家都尽量补上，每国 2–3 本也可以）。没有找到本国评选名单。萨努西《竹竿》有两项证据（2013 阿拉伯小说国际奖、Goodreads 六万多），正式入选（科威特城）；卡纳法尼《阳光下的人们》已在伊拉克收入，这里按 12-02 的规则加一句（穆特拉岭，D 5697，科威特小说第 1）；按 12-04 的规则收阿布哈瓦《对抗无爱的世界》（E 1；哈瓦利）",
+ "rows": [
+  {
+   "title": "The Bamboo Stalk",
+   "author": "Saud Alsanousi",
+   "kind": "科威特作家（阿拉伯语）",
+   "points": {
+    "C": 2,
+    "E": 1
+   },
+   "score": 3,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "2013 阿拉伯小说国际奖；2012 科威特国家文学奖；Goodreads 61173；科威特城"
+  },
+  {
+   "title": "Men in the Sun",
+   "author": "Ghassan Kanafani",
+   "kind": "巴勒斯坦作家（阿拉伯语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "已在伊拉克收入；D 5697（科威特小说第 1）；Goodreads 4671；穆特拉岭"
+  },
+  {
+   "title": "Against the Loveless World",
+   "author": "Susan Abulhawa",
+   "kind": "巴勒斯坦裔美国作家（英语）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "D 8956；Goodreads 35181；巴勒斯坦图书奖；哈瓦利"
+  },
+  {
+   "title": "Mama Hissa's Mice",
+   "author": "Saud Alsanousi",
+   "kind": "科威特作家（阿拉伯语）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 14642；同一作者已收《竹竿》"
+  },
+  {
+   "title": "Wasmiya Comes Out of the Sea",
+   "author": "Laila al-Othman",
+   "kind": "科威特作家（阿拉伯语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 17339；可补"
+  }
+ ]
+}

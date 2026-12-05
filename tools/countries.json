@@ -18433,6 +18433,81 @@
         "AE-UQ"
       ],
       "wash": {}
+    },
+    {
+      "code": "kw",
+      "iso": "KWT",
+      "name": "Kuwait",
+      "name_zh": "科威特",
+      "short": "Kuwait",
+      "short_zh": "科威特",
+      "region_term": {
+        "en": "governorate",
+        "zh": "省"
+      },
+      "bounds": [
+        46.13,
+        28.13,
+        48.83,
+        30.5
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "KW-JA": "KW-JA",
+              "KW-AH": "KW-AH",
+              "KW-MU": "KW-MU",
+              "KW-HA": "KW-HA",
+              "KW-KU": "KW-KU",
+              "KW-FA": "KW-FA"
+            }
+          }
+        ],
+        "names": {
+          "KW-JA": [
+            "Al Jahra",
+            "贾赫拉省"
+          ],
+          "KW-AH": [
+            "Al Ahmadi",
+            "艾哈迈迪省"
+          ],
+          "KW-MU": [
+            "Mubarak Al-Kabeer",
+            "大穆巴拉克省"
+          ],
+          "KW-HA": [
+            "Hawalli",
+            "哈瓦利省"
+          ],
+          "KW-KU": [
+            "Al Asimah (Capital)",
+            "首都省"
+          ],
+          "KW-FA": [
+            "Al Farwaniyah",
+            "法尔瓦尼亚省"
+          ]
+        }
+      },
+      "data": [
+        "data/kw/geo.js",
+        "data/kw/books.js",
+        "data/kw/places.js",
+        "data/kw/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "KW-MU",
+        "KW-HA",
+        "KW-KU",
+        "KW-FA"
+      ],
+      "wash": {}
     }
   ]
 }
