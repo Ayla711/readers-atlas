@@ -6,6 +6,7 @@ Inputs (Natural Earth, public domain):
 Usage:
   python3 -I build_geo.py <admin1.geojson> <admin0.geojson> <country code> <out.js>   -> window.RA_GEO = {regions, units}
   python3 -I build_geo.py <admin1.geojson> <admin0.geojson> world <out.js>            -> window.RA_WORLD = [...]
+    then python3 -I tools/split_world.py <out.js> (Hawaii as its own outline, Western Sahara named in full)
 """
 import json
 import os
@@ -213,6 +214,11 @@ def clip_south(ring, lat):
     return out
 
 
+def clip_north(ring, lat):
+    """the part of a ring at or south of a parallel (Western Sahara below 27 deg 40 min N, the other side of clip_south)"""
+    return [[x, -y] for x, y in clip_south([[x, -y] for x, y in ring], -lat)]
+
+
 def build_country(cfg):
     step = cfg.get("step", 0.004)
     a1 = json.load(open(ADMIN1))
@@ -258,6 +264,10 @@ def build_country(cfg):
                 # Western Sahara apart from Morocco, the line between them being 27 deg 40 min N
                 if "pov_min_lat" in cfg:
                     ring = clip_south(ring, cfg["pov_min_lat"])
+                    if len(ring) < 3:
+                        continue
+                if "pov_max_lat" in cfg:
+                    ring = clip_north(ring, cfg["pov_max_lat"])
                     if len(ring) < 3:
                         continue
                 r = clean_ring(ring, step)

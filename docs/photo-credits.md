@@ -2353,3 +2353,9 @@
 | Manzini | Entropy1963 | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AEx_Tum%27s_George_Hotel_Manzini_Swaziland.jpg) |
 | Funafuti | Davidarfonjones | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AFunafuti_township.jpg) |
 | Kingstown: the island of Spirits in the Dark | giggel | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASt._Vincent%2C_Karibik_-_Kingstown_City_-_panoramio.jpg) |
+| El Aaiún (Laayoune) | Zakaria Taberkant / Commune of Laayoune | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAerial_photograph_of_Laayoune_03.jpg) |
+| Smara | Bertramz | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASmara%2CrooftopE.jpg) |
+| Lahaina, Maui | en:User:Calbear22 | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AL%C4%81hain%C4%81_oceanfront.JPG) |
+| Kalaupapa, Molokai | Djzanni at English Wikipedia | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AKalaupapa_penninsula.jpg) |
+| Kalalau Valley, Kauai | California Cow from Seattle, USA | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKalalau_Valley_%2832755628675%29.jpg) |
+| Schofield Barracks, Oahu | National Photo Company Collection | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ASchofield_Barracks_Hawaii_1925.JPG) |

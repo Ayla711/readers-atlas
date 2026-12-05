@@ -23,3 +23,8 @@ IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
 CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
 TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Two files are not from country-flag-icons (12-05): hi.svg is the flag of Hawaii (public domain, Wikimedia Commons,
+https://commons.wikimedia.org/wiki/File:Flag_of_Hawaii.svg), its viewBox cut from 48x24 to 36x24 to match the 3x2 flags;
+eh.svg is a plain sand-coloured tile drawn for the atlas: Western Sahara is shown without a flag, since the one in
+country-flag-icons is that of the Sahrawi Arab Democratic Republic, which the atlas's point of view (China's) does not recognise.

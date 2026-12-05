@@ -1,0 +1,26 @@
+{
+ "hi-lahaina": {
+  "lat": 20.87388889,
+  "lon": -156.6775,
+  "st": "Lahaina, Hawaii (Wikipedia coordinates)",
+  "su": "https://en.wikipedia.org/wiki/Lahaina,_Hawaii"
+ },
+ "hi-kalaupapa": {
+  "lat": 21.18944444,
+  "lon": -156.98166667,
+  "st": "Kalaupapa, Hawaii (Wikipedia coordinates)",
+  "su": "https://en.wikipedia.org/wiki/Kalaupapa,_Hawaii"
+ },
+ "hi-kalalau": {
+  "lat": 22.18,
+  "lon": -159.65361111,
+  "st": "Kalalau Valley (Wikipedia coordinates)",
+  "su": "https://en.wikipedia.org/wiki/Kalalau_Valley"
+ },
+ "hi-schofield": {
+  "lat": 21.49777778,
+  "lon": -158.06333333,
+  "st": "Schofield Barracks (Wikipedia coordinates)",
+  "su": "https://en.wikipedia.org/wiki/Schofield_Barracks"
+ }
+}

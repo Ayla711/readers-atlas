@@ -173,7 +173,10 @@
         "DE"
       ],
       "wash": {},
-      "drop_rings_lon_gt": 0
+      "drop_rings_lon_gt": 0,
+      "pov_drop": [
+        "US-HI"
+      ]
     },
     {
       "code": "ca",
@@ -23600,6 +23603,120 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "eh",
+      "iso": "SAH",
+      "name": "Western Sahara",
+      "name_zh": "西撒哈拉",
+      "short": "Western Sahara",
+      "short_zh": "西撒哈拉",
+      "region_term": {
+        "en": "territory",
+        "zh": "地区"
+      },
+      "bounds": [
+        -17.2,
+        20.7,
+        -8.6,
+        27.75
+      ],
+      "step": 0.008,
+      "pov_units": [
+        "MA-14",
+        "MA-15",
+        "MA-16"
+      ],
+      "pov_max_lat": 27.6667,
+      "data": [
+        "data/eh/geo.js",
+        "data/eh/books.js",
+        "data/eh/places.js",
+        "data/eh/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {},
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "EH-X01~": "EH-EH",
+              "MA-14": "EH-EH",
+              "MA-15": "EH-EH",
+              "MA-16": "EH-EH"
+            }
+          }
+        ],
+        "names": {
+          "EH-EH": [
+            "Western Sahara",
+            "西撒哈拉"
+          ]
+        }
+      }
+    },
+    {
+      "code": "hi",
+      "iso": "HAW",
+      "name": "Hawaii (United States)",
+      "name_zh": "夏威夷（美国）",
+      "short": "Hawaii (United States)",
+      "short_zh": "夏威夷（美国）",
+      "region_term": {
+        "en": "county",
+        "zh": "县"
+      },
+      "bounds": [
+        -160.4,
+        18.8,
+        -154.7,
+        22.35
+      ],
+      "step": 0.004,
+      "data": [
+        "data/hi/geo.js",
+        "data/hi/books.js",
+        "data/hi/places.js",
+        "data/hi/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {},
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "US-HI-HAW": "US-HI-HAW",
+              "US-HI-MAU": "US-HI-MAU",
+              "US-HI-HON": "US-HI-HON",
+              "US-HI-KAU": "US-HI-KAU"
+            }
+          }
+        ],
+        "names": {
+          "US-HI-HAW": [
+            "Hawaii County",
+            "夏威夷县"
+          ],
+          "US-HI-MAU": [
+            "Maui County",
+            "茂宜县"
+          ],
+          "US-HI-HON": [
+            "Honolulu",
+            "檀香山市县"
+          ],
+          "US-HI-KAU": [
+            "Kauai County",
+            "考艾县"
+          ]
+        }
+      }
     }
   ]
 }
