@@ -139,6 +139,7 @@ button { cursor: pointer; }
 }
 .attribution a { color: inherit; }
 #map.is-dragging { cursor: grabbing; }
+#map.is-near:not(.is-dragging) { cursor: pointer; } /* next to a country too small to hit (js/app.js nearSmallCountry) */
 
 /* map layers */
 .country { fill: var(--world-land); fill-opacity: var(--land-o, 1); stroke-opacity: var(--land-o, 1); stroke: var(--world-edge); stroke-width: 0.7; vector-effect: non-scaling-stroke; }

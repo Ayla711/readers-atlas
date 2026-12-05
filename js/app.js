@@ -1488,7 +1488,7 @@
     if (wasDrag) return;
     // a click: find what is under the pointer (pointer capture retargets the event to the svg)
     svg.releasePointerCapture(e.pointerId);
-    handleMapClick(document.elementFromPoint(e.clientX, e.clientY));
+    handleMapClick(document.elementFromPoint(e.clientX, e.clientY), e.clientX, e.clientY);
   });
   svg.addEventListener("wheel", (e) => {
     e.preventDefault();
@@ -1502,8 +1502,32 @@
   document.getElementById("zoom-uk").addEventListener("click", () => { forget(); goCountry(cur().code, true); }); // like the country breadcrumb
 
   function countryName(node) { return zh() ? node.dataset.nameZh : node.dataset.name; }
-  function handleMapClick(target) {
+  // An open country only a few pixels across on screen (Hawaii on the world page, 12-05) is hard to hit: a click or
+  // hover on the sea within HIT_NEAR px of it counts as on it. Only countries whose whole outline is that small on
+  // screen; the boxes are measured once per view.
+  const HIT_NEAR = 10, HIT_SMALL = 40;
+  let smallBoxes = null, smallKey = "";
+  function nearSmallCountry(cx, cy) {
+    const key = view.x + "," + view.y + "," + view.k + "," + innerWidth + "," + innerHeight;
+    if (!smallBoxes || smallKey !== key) {
+      smallKey = key; smallBoxes = [];
+      for (const [iso, node] of worldNodes) {
+        if (!OPEN_BY_ISO.has(iso)) continue;
+        const r = node.getBoundingClientRect();
+        if (r.width && r.width * r.height < HIT_SMALL * HIT_SMALL) smallBoxes.push([r, node]);
+      }
+    }
+    let best = null, bd = HIT_NEAR;
+    for (const [r, node] of smallBoxes) {
+      const d = Math.hypot(Math.max(r.left - cx, 0, cx - r.right), Math.max(r.top - cy, 0, cy - r.bottom));
+      if (d <= bd) { bd = d; best = node; }
+    }
+    return best;
+  }
+  const onSomething = (t) => !!(t && t.closest && t.closest(".marker, .region, .country"));
+  function handleMapClick(target, cx, cy) {
     if (!target) return;
+    if (cx !== undefined && !onSomething(target)) target = nearSmallCountry(cx, cy) || target;
     const marker = target.closest(".marker");
     // at world scale the country is a few pixels wide: any click on it opens the country, not one region
     if ((marker || target.closest(".region")) && zCountry(Math.log2((view.k * W) / 512)) < 4) {
@@ -1531,7 +1555,10 @@
     const r = svg.getBoundingClientRect();
     lastPointer = [e.clientX - r.left, e.clientY - r.top];
     if (drag) return hideTip();
-    const t = e.target;
+    let t = e.target;
+    const near = !onSomething(t) && nearSmallCountry(e.clientX, e.clientY);
+    svg.classList.toggle("is-near", !!near);
+    if (near) t = near;
     const marker = t.closest(".marker");
     const region = t.closest(".region");
     for (const g of regionNodes.values()) g.classList.toggle("is-hover", g === region && !marker);
