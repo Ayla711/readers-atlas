@@ -15,14 +15,14 @@
 
   // timeline in ms after loading ends (spec F1)
   const T = {
-    spinEnd: 2000,      // globe scales in and turns to face Europe
-    unfoldStart: 500,   // globe → flat, overlapping the spin
-    unfoldEnd: 2500,
-    handoff: 2500,      // canvas fades out, SVG map and region washes appear
-    handoffLen: 400,
-    title: 2700,        // title, then tagline 400 ms later
-    enter: 4000,        // the world page takes over (same title, same place); the overlay fades
-    enterLen: 400,
+    spinEnd: 3800,      // globe scales in and turns to face Europe (12-05: slowed down about twofold)
+    unfoldStart: 1400,  // globe → flat, overlapping the spin
+    unfoldEnd: 5000,
+    handoff: 5000,      // canvas fades out, SVG map and region washes appear
+    handoffLen: 600,
+    title: 5300,        // title, then tagline 400 ms later
+    enter: 7200,        // the world page takes over (same title, same place); the overlay fades
+    enterLen: 600,
   };
   const LOADING_MAX = 500;
   const SPIN_DEGREES = 200;
@@ -116,7 +116,7 @@
       const lam0 = (lonCentre + SPIN_DEGREES * (1 - spin)) * Math.PI / 180;
       const r = R * (0.8 + 0.2 * grow);
       const cosT = Math.cos(TILT * (1 - u)), sinT = Math.sin(TILT * (1 - u));
-      const appear = clamp01(rel / 300); // the globe fades in as it starts to turn
+      const appear = clamp01(rel / 600); // the globe fades in as it starts to turn
 
       // background: paper, then the sea of the flat map fading in as the globe opens
       ctx.globalAlpha = 1;

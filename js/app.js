@@ -1432,6 +1432,16 @@
   }
   function zoomCountry(cfg, animate, dur) { fitBounds(...cfg.bounds, 30, animate, dur); }
   const WORLD_BOUNDS = [-170, -58, 180, 78];
+  // the world page: Natural Earth cuts Russia (and Fiji) at the 180° line, so the view is centred on 0° and
+  // keeps WORLD_EDGE degrees inside ±180 on both sides; the cut edges stay off screen (12-05). If the window
+  // is so tall that more than 360 - 2 * WORLD_EDGE degrees show, the map is simply centred on 0°.
+  const WORLD_EDGE = 1.5;
+  function worldView() {
+    const v = boundsView(-180 + WORLD_EDGE, WORLD_BOUNDS[1], 180 - WORLD_EDGE, WORLD_BOUNDS[3], { t: 10, b: 10, l: 0, r: 0 });
+    const w = size()[0] - panelOffset();
+    v.x = w / 2 - v.k * project(0, 0)[0];
+    return v;
+  }
   function zoomRegion(rid, animate) {
     const b = regions.get(rid).bbox;
     fitBounds(b[0], b[1], b[2], b[3], 50, animate);
@@ -1583,7 +1593,7 @@
     setPanel(false);
     setCover(true);
     select({ region: null, place: null });
-    fitBounds(...WORLD_BOUNDS, 10, animate);
+    tween(worldView(), animate);
     renderIntro();
   }
   function goCountry(code, animate) {
@@ -3008,7 +3018,7 @@
   // ---------- start ----------
   window.addEventListener("resize", () => {
     if (document.body.classList.contains("intro-running")) return;
-    if (state.world) fitBounds(...WORLD_BOUNDS, 10, false);
+    if (state.world) tween(worldView(), false);
     else if (!state.region && !state.place && !state.book) zoomCountry(cur(), false);
   });
   // panel controls: the tab on the right edge, the close button, and a two-finger sideways swipe
@@ -3103,13 +3113,13 @@
   if (intro && intro.shouldRun()) {
     document.body.classList.add("intro-running");
     gUK.style.opacity = "0";
-    const worldView = boundsView(...WORLD_BOUNDS, 10);
-    Object.assign(view, worldView);
+    const introView = worldView();
+    Object.assign(view, introView);
     applyView();
     state.world = true;
     intro.run({
       project,
-      worldView,
+      worldView: introView,
       t: () => T(),
       revealRegions() { gUK.style.transition = "opacity 600ms ease-out"; gUK.style.opacity = "1"; },
       // the animation ends on the world page: same view, same title in the same place. A refreshed or shared
