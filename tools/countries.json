@@ -18119,6 +18119,78 @@
       "pov_units": [
         "-99-X11~"
       ]
+    },
+    {
+      "code": "er",
+      "iso": "ERI",
+      "name": "Eritrea",
+      "name_zh": "厄立特里亚",
+      "short": "Eritrea",
+      "short_zh": "厄立特里亚",
+      "region_term": {
+        "en": "region",
+        "zh": "区"
+      },
+      "bounds": [
+        36.02,
+        11.96,
+        43.52,
+        18.4
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "ER-DK": "ER-DK",
+              "ER-GB": "ER-GB",
+              "ER-DU": "ER-SK",
+              "ER-SK": "ER-AN",
+              "ER-MA": "ER-DU",
+              "ER-AN": "ER-MA"
+            }
+          }
+        ],
+        "names": {
+          "ER-DK": [
+            "Southern Red Sea",
+            "南红海区"
+          ],
+          "ER-DU": [
+            "Southern",
+            "南部区"
+          ],
+          "ER-SK": [
+            "Northern Red Sea",
+            "北红海区"
+          ],
+          "ER-GB": [
+            "Gash-Barka",
+            "加什-巴尔卡区"
+          ],
+          "ER-MA": [
+            "Central",
+            "中部区"
+          ],
+          "ER-AN": [
+            "Anseba",
+            "安塞巴区"
+          ]
+        }
+      },
+      "data": [
+        "data/er/geo.js",
+        "data/er/books.js",
+        "data/er/places.js",
+        "data/er/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "ER-MA"
+      ],
+      "wash": {}
     }
   ]
 }

@@ -2255,3 +2255,5 @@
 | Serowe | Unknown photographer | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AAerial_of_Serowe_Village_%26_Airstrip_%281920s%29.jpg) |
 | Mogadishu | AMISOM Public Information | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:View_of_Mogadishu_fishing_harbour_from_the_Aruba_Hotel_2012-08-06.jpg) |
 | Hargeisa | Ridwan Bukhari | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Hargeisa_DJI_0226.jpg) |
+| Asmara | Sailko | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Asmara,_harnet_avenue_01.JPG) |
+| Massawa | Reinhard Dietrich | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3AHistoric_Center_Massawa_Panorama.JPG) |
