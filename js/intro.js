@@ -13,17 +13,20 @@
   const params = new URLSearchParams(window.location.search);
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // timeline in ms after loading ends (spec F1)
+  // timeline in ms of animation time (spec F1; 12-05: slower, and the clock never jumps more than
+  // MAX_STEP per frame, so a busy moment on the page slows the globe briefly instead of making it skip)
   const T = {
-    spinEnd: 3800,      // globe scales in and turns to face Europe (12-05: slowed down about twofold)
-    unfoldStart: 1400,  // globe → flat, overlapping the spin
-    unfoldEnd: 5000,
-    handoff: 5000,      // canvas fades out, SVG map and region washes appear
+    spinEnd: 3300,      // globe scales in and turns to face Europe
+    unfoldStart: 1100,  // globe → flat, overlapping the spin
+    unfoldEnd: 4300,
+    reveal: 4300,       // the SVG map's region washes switch on underneath while the canvas still covers them
+    handoff: 4700,      // then only the canvas fades out (cheap for the browser), uncovering the map
     handoffLen: 600,
-    title: 5300,        // title, then tagline 400 ms later
-    enter: 7200,        // the world page takes over (same title, same place); the overlay fades
+    title: 4900,        // title, then tagline 400 ms later
+    enter: 6500,        // the world page takes over (same title, same place); the overlay fades
     enterLen: 600,
   };
+  const MAX_STEP = 34;
   const LOADING_MAX = 500;
   const SPIN_DEGREES = 200;
   const TILT = 22 * Math.PI / 180;
@@ -75,7 +78,7 @@
     const name = overlay.querySelector(".intro-name");
     const tagline = overlay.querySelector(".intro-tagline");
 
-    const vw = window.innerWidth, vh = window.innerHeight, dpr = Math.min(2, window.devicePixelRatio || 1);
+    const vw = window.innerWidth, vh = window.innerHeight, dpr = 1; // 12-05: drawn at 1x even on Retina screens: a quarter of the pixels per frame keeps the motion smooth, and the sharp SVG map takes over at the end
     canvas.width = vw * dpr; canvas.height = vh * dpr;
     canvas.style.width = vw + "px"; canvas.style.height = vh + "px";
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -116,7 +119,7 @@
       const lam0 = (lonCentre + SPIN_DEGREES * (1 - spin)) * Math.PI / 180;
       const r = R * (0.8 + 0.2 * grow);
       const cosT = Math.cos(TILT * (1 - u)), sinT = Math.sin(TILT * (1 - u));
-      const appear = clamp01(rel / 600); // the globe fades in as it starts to turn
+      const appear = clamp01(rel / 500); // the globe fades in as it starts to turn
 
       // background: paper, then the sea of the flat map fading in as the globe opens
       ctx.globalAlpha = 1;
@@ -185,22 +188,37 @@
     }
 
     // ---------- timeline ----------
+    // one animation clock (rel) drives both the drawing and the cues; it advances by the real frame time
+    // but at most MAX_STEP per frame
     const stats = { frames: 0, start: 0, end: 0 };
     window.__introStats = stats;
-    let t0 = 0, rafId = 0, done = false;
+    let rel = 0, last = 0, rafId = 0, done = false, drawn = false;
     const timers = [];
     const later = (ms, fn) => timers.push(setTimeout(fn, ms));
+    const cues = [
+      [T.reveal, () => api.revealRegions()],
+      [T.handoff, () => {
+        canvas.style.transition = `opacity ${T.handoffLen}ms ease-out`;
+        canvas.style.opacity = "0";
+        overlay.classList.add("is-handoff");
+      }],
+      [T.title, () => overlay.classList.add("show-title")],
+      [T.enter, () => enter()],
+    ];
 
     function frame(now) {
-      const rel = now - t0;
-      stats.frames++;
-      draw(rel);
-      if (rel < T.unfoldEnd) rafId = requestAnimationFrame(frame);
-      else {
+      if (done) return;
+      if (last) rel += Math.min(now - last, MAX_STEP);
+      last = now;
+      if (rel < T.unfoldEnd) { stats.frames++; draw(rel); }
+      else if (!drawn) {
+        drawn = true;
         draw(T.unfoldEnd);
         stats.end = performance.now();
         if (params.get("debug") === "1") showFps();
       }
+      while (cues.length && rel >= cues[0][0]) cues.shift()[1]();
+      if (cues.length) rafId = requestAnimationFrame(frame);
     }
 
     // ?debug=1: report the measured frame rate in the corner (spec F1 acceptance: ≥ 50 fps)
@@ -214,17 +232,8 @@
 
     function begin() {
       overlay.classList.add("is-playing");
-      t0 = performance.now();
-      stats.start = t0;
+      stats.start = performance.now();
       rafId = requestAnimationFrame(frame);
-      later(T.handoff, () => {
-        api.revealRegions();
-        canvas.style.transition = `opacity ${T.handoffLen}ms ease-out`;
-        canvas.style.opacity = "0";
-        overlay.classList.add("is-handoff");
-      });
-      later(T.title, () => overlay.classList.add("show-title"));
-      later(T.enter, enter);
     }
 
     // the world page takes over underneath with the same title in the same place, so the
@@ -263,6 +272,9 @@
     ctx.fillStyle = C.paper;
     ctx.fillRect(0, 0, vw, vh);
     const ready = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
-    Promise.race([ready, new Promise((res) => setTimeout(res, LOADING_MAX))]).then(() => { if (!done) begin(); });
+    Promise.race([ready, new Promise((res) => setTimeout(res, LOADING_MAX))]).then(() => {
+      // wait two frames so the page's own start-up work is out of the way before the globe moves
+      requestAnimationFrame(() => requestAnimationFrame(() => { if (!done) begin(); }));
+    });
   }
 })();

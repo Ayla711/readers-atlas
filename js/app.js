@@ -3127,6 +3127,7 @@
       finish() {
         gUK.style.opacity = "1";
         document.body.classList.remove("intro-running");
+        setTimeout(prefetchOthers, 1500);
         routing = true;
         goWorld(false);
         routing = false;
@@ -3143,7 +3144,9 @@
   }
   // no slide-in on first paint; transitions only answer the reader
   requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.remove("is-loading")));
-  setTimeout(prefetchOthers, 1500);
+  // the background loading waits until the opening animation is over: each country it mounts holds the page up
+  // for a moment, which made the globe stutter (12-05); finish() below starts it then
+  if (!document.body.classList.contains("intro-running")) setTimeout(prefetchOthers, 1500);
   } // start()
 
   // the country the page opens on: the one in the URL, else the first open one; it loads before anything is shown,

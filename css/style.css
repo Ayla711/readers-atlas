@@ -679,9 +679,9 @@ body.intro-running .frame,
 body.intro-running .map-controls,
 body.intro-running .legend { opacity: 0; pointer-events: none; }
 
-.intro-overlay { position: fixed; inset: 0; z-index: 50; cursor: pointer; }
+.intro-overlay { position: fixed; inset: 0; z-index: 50; cursor: pointer; will-change: opacity; }
 .intro-overlay.is-entering { pointer-events: none; }
-.intro-canvas { position: absolute; inset: 0; display: block; }
+.intro-canvas { position: absolute; inset: 0; display: block; will-change: opacity; } /* fades on the compositor (12-05) */
 .intro-loading {
   position: absolute; left: 0; right: 0; top: 50%; margin: 0; text-align: center;
   font-family: var(--font-display); font-style: italic; font-size: 20px; color: var(--ink-soft);
