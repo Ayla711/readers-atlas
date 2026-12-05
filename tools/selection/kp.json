@@ -1,0 +1,114 @@
+{
+ "cc": "kp",
+ "name": "朝鲜",
+ "date": "2026-12-04",
+ "rule": "v2",
+ "sources": {
+  "A": "没有找到可用的朝鲜本国评选名单，A 空着",
+  "B": "朝鲜课本书目 12-04 没有去读，B 空着",
+  "C": "普利策小说奖按美国数据的做法计 2",
+  "D": "thegreatestbooks.org“以朝鲜为背景”条目（/the-greatest/north-korea/books，12-04 在浏览器里读）；前 500 → 2，前 2000 → 1",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-04）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。朝鲜第一次评（12-04 用户定：剩下的国家都尽量补上，每国 2–3 本也可以）。没有找到可用的本国评选名单。约翰逊《孤儿院长的儿子》有两项证据（2013 普利策小说奖、Goodreads 十万多），正式入选（平壤）；按 12-02 的规则破例收黄晳暎《客人》（信川）；按 12-04 的规则收李晛瑞回忆录《七个名字的女孩》（E 2；惠山）。榜首《我们最幸福》是纪实报道，不收",
+ "rows": [
+  {
+   "title": "The Orphan Master's Son",
+   "author": "Adam Johnson",
+   "kind": "美国作家（英语）",
+   "points": {
+    "C": 2,
+    "E": 2
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "2013 普利策小说奖；D 8304（朝鲜小说第 1）；Goodreads 106787；平壤"
+  },
+  {
+   "title": "The Guest",
+   "author": "Hwang Sok-yong",
+   "kind": "韩国作家（韩语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "Goodreads 548；作者 2024 国际布克奖短名单；信川"
+  },
+  {
+   "title": "The Girl with Seven Names",
+   "author": "Hyeonseo Lee",
+   "kind": "朝鲜出身的作家（英语）",
+   "points": {
+    "E": 2
+   },
+   "score": 2,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "回忆录；Goodreads 106804；惠山"
+  },
+  {
+   "title": "Nothing to Envy",
+   "author": "Barbara Demick",
+   "kind": "美国记者（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 5280（朝鲜第 1）；纪实报道，不收"
+  },
+  {
+   "title": "The Aquariums of Pyongyang",
+   "author": "Kang Chol-hwan",
+   "kind": "朝鲜出身的作家",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "回忆录；Goodreads 11882；可补（耀德）"
+  },
+  {
+   "title": "The Accusation",
+   "author": "Bandi",
+   "kind": "朝鲜作家（朝鲜语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "短篇集；Goodreads 7656；故事分散在各地，可补"
+  },
+  {
+   "title": "Escape from Camp 14",
+   "author": "Blaine Harden",
+   "kind": "美国记者（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "纪实报道，不收"
+  }
+ ]
+}

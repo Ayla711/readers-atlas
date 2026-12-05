@@ -1,0 +1,5 @@
+{
+ "kp-pyongyang": {"lat": 39.01666667, "lon": 125.7475, "st": "Pyongyang (Wikipedia coordinates; Wikidata Q18808)", "su": "https://en.wikipedia.org/wiki/Pyongyang"},
+ "kp-sinchon": {"lat": 38.3544, "lon": 125.4806, "st": "Sinchon County (Wikipedia coordinates; Wikidata Q704821)", "su": "https://en.wikipedia.org/wiki/Sinchon_County"},
+ "kp-hyesan": {"lat": 41.4, "lon": 128.18333333, "st": "Hyesan (Wikipedia coordinates; Wikidata Q489829)", "su": "https://en.wikipedia.org/wiki/Hyesan"}
+}

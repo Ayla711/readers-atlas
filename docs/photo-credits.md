@@ -2274,3 +2274,6 @@
 | Sherubtse College, Kanglung | Sonam Chezom | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Sherubtse_College,_Bhutan_at_2.19.59_PM.jpg) |
 | Tang valley, Bumthang | Wiki surfer bcr | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATangValleyTraditionalHouses.jpg) |
 | Thimphu | Christopher J. Fynn | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AView_of_central_Thimphu_2019-07-21.jpg) |
+| Pyongyang | Jan Engelhardt | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APyongyang_Skyline_-_02.jpg) |
+| Sinchon, South Hwanghae | European Commission DG ECHO | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Maize_harvest_in_South_Hwanghae.jpg) |
+| Hyesan | Xue Siyang | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A%E5%B7%A1%E9%81%93%E5%B7%A5%E5%87%BA%E5%93%81_photo_by_Xundaogong_-_panoramio_%28106%29.jpg) |

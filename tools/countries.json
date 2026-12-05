@@ -18727,6 +18727,103 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "kp",
+      "iso": "PRK",
+      "name": "North Korea",
+      "name_zh": "朝鲜",
+      "short": "North Korea",
+      "short_zh": "朝鲜",
+      "region_term": {
+        "en": "province",
+        "zh": "道"
+      },
+      "bounds": [
+        123.81,
+        37.28,
+        131.1,
+        43.41
+      ],
+      "step": 0.005,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "KP-07": "KP-07",
+              "KP-06": "KP-06",
+              "KP-09": "KP-09",
+              "KP-13": "KP-13",
+              "KP-10": "KP-10",
+              "KP-04": "KP-04",
+              "KP-03": "KP-03",
+              "KP-02": "KP-02",
+              "KP-05": "KP-05",
+              "KP-08": "KP-08",
+              "KP-01": "KP-01"
+            }
+          }
+        ],
+        "names": {
+          "KP-07": [
+            "Kangwon",
+            "江原道"
+          ],
+          "KP-06": [
+            "North Hwanghae",
+            "黄海北道"
+          ],
+          "KP-09": [
+            "North Hamgyong",
+            "咸镜北道"
+          ],
+          "KP-13": [
+            "Rason",
+            "罗先市"
+          ],
+          "KP-10": [
+            "Ryanggang",
+            "两江道"
+          ],
+          "KP-04": [
+            "Chagang",
+            "慈江道"
+          ],
+          "KP-03": [
+            "North Pyongan",
+            "平安北道"
+          ],
+          "KP-02": [
+            "South Pyongan",
+            "平安南道"
+          ],
+          "KP-05": [
+            "South Hwanghae",
+            "黄海南道"
+          ],
+          "KP-08": [
+            "South Hamgyong",
+            "咸镜南道"
+          ],
+          "KP-01": [
+            "Pyongyang",
+            "平壤市"
+          ]
+        }
+      },
+      "data": [
+        "data/kp/geo.js",
+        "data/kp/books.js",
+        "data/kp/places.js",
+        "data/kp/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "KP-13"
+      ],
+      "wash": {}
     }
   ]
 }
