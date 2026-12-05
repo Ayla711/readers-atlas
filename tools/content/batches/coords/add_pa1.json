@@ -1,0 +1,5 @@
+{
+ "pa-panamacity": {"lat": 8.9711, "lon": -79.5347, "st": "Panama City (Wikipedia coordinates; Wikidata Q3306)", "su": "https://en.wikipedia.org/wiki/Panama_City"},
+ "pa-colon": {"lat": 9.35722222, "lon": -79.89861111, "st": "Colón, Panama (Wikipedia coordinates; Wikidata Q12825018)", "su": "https://en.wikipedia.org/wiki/Col%C3%B3n,_Panama"},
+ "pa-culebra": {"lat": 9.07722222, "lon": -79.67527778, "st": "Culebra Cut (Wikipedia coordinates; Wikidata Q2356112)", "su": "https://en.wikipedia.org/wiki/Culebra_Cut"}
+}

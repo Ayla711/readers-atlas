@@ -17439,6 +17439,106 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "pa",
+      "iso": "PAN",
+      "name": "Panama",
+      "name_zh": "巴拿马",
+      "short": "Panama",
+      "short_zh": "巴拿马",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        -83.45,
+        6.81,
+        -76.76,
+        10.03
+      ],
+      "step": 0.006,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "PA-1": "PA-1",
+              "PA-4": "PA-4",
+              "PA-KY": "PA-KY",
+              "PA-EM": "PA-EM",
+              "PA-5": "PA-5",
+              "PA-8": "PA-8",
+              "PA-2": "PA-2",
+              "PA-9": "PA-9",
+              "PA-3": "PA-3",
+              "PA-NB": "PA-NB",
+              "PA-7": "PA-7",
+              "PA-6": "PA-6"
+            }
+          }
+        ],
+        "names": {
+          "PA-1": [
+            "Bocas del Toro",
+            "博卡斯德尔托罗省"
+          ],
+          "PA-4": [
+            "Chiriquí",
+            "奇里基省"
+          ],
+          "PA-KY": [
+            "Guna Yala",
+            "古纳雅拉特区"
+          ],
+          "PA-EM": [
+            "Emberá-Wounaan",
+            "恩贝拉-沃乌南特区"
+          ],
+          "PA-5": [
+            "Darién",
+            "达连省"
+          ],
+          "PA-8": [
+            "Panama",
+            "巴拿马省"
+          ],
+          "PA-2": [
+            "Coclé",
+            "科克莱省"
+          ],
+          "PA-9": [
+            "Veraguas",
+            "贝拉瓜斯省"
+          ],
+          "PA-3": [
+            "Colón",
+            "科隆省"
+          ],
+          "PA-NB": [
+            "Ngäbe-Buglé",
+            "恩戈贝-布格勒特区"
+          ],
+          "PA-7": [
+            "Los Santos",
+            "洛斯桑托斯省"
+          ],
+          "PA-6": [
+            "Herrera",
+            "埃雷拉省"
+          ]
+        }
+      },
+      "data": [
+        "data/pa/geo.js",
+        "data/pa/books.js",
+        "data/pa/places.js",
+        "data/pa/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }

@@ -1,0 +1,124 @@
+{
+ "cc": "pa",
+ "name": "巴拿马",
+ "date": "2026-12-04",
+ "rule": "v2",
+ "sources": {
+  "A": "没有找到巴拿马本国的评选名单，A 空着",
+  "B": "巴拿马课本书目 12-04 没有去读，B 空着",
+  "C": "没有找到给这几本书的本国最高文学奖",
+  "D": "thegreatestbooks.org“以巴拿马为背景”条目（/the-greatest/panama/books，12-04 在浏览器里读）；前 500 → 2，前 2000 → 1",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-04）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。巴拿马第一次评（12-04 用户定：剩下的国家都尽量补上，每国 2–3 本也可以）。没有找到本国评选名单，没有一本书凑齐两项证据。按 12-02 的规则破例收 3 部：勒卡雷《巴拿马裁缝》（E 1；巴拿马城）、鲍尔斯《两个严肃的女人》（D 1；科隆）、恩里克斯《大分界》（E 1；库莱布拉水道）。西科尔回忆录（D 5855）、巴斯克斯《科斯塔瓜纳秘史》（D 10008）、斯坦贝克《金杯》证据更少；巴拿马本国作家（索拉尔特、贝莱尼奥）Goodreads 都只有几百人评分",
+ "rows": [
+  {
+   "title": "The Tailor of Panama",
+   "author": "John le Carré",
+   "kind": "英国作家（英语）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "Goodreads 10568；巴拿马城西班牙大道上的裁缝店"
+  },
+  {
+   "title": "Two Serious Ladies",
+   "author": "Jane Bowles",
+   "kind": "美国作家（英语）",
+   "points": {
+    "D": 1
+   },
+   "score": 1,
+   "cats": [
+    "I"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "D 1257（巴拿马第 1）；Goodreads 4814；科隆"
+  },
+  {
+   "title": "The Great Divide",
+   "author": "Cristina Henríquez",
+   "kind": "美国作家，父亲是巴拿马人（英语）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "Goodreads 32407；D 17337；库莱布拉水道"
+  },
+  {
+   "title": "Wonderful Adventures of Mrs. Seacole in Many Lands",
+   "author": "Mary Seacole",
+   "kind": "牙买加出生的英国护士（回忆录）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 5855；Goodreads 1981；巴拿马只是其中一段"
+  },
+  {
+   "title": "The Secret History of Costaguana",
+   "author": "Juan Gabriel Vásquez",
+   "kind": "哥伦比亚作家（西班牙语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 10008；Goodreads 983"
+  },
+  {
+   "title": "Cup of Gold",
+   "author": "John Steinbeck",
+   "kind": "美国作家（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 16997；Goodreads 5546"
+  },
+  {
+   "title": "El ahogado",
+   "author": "Tristán Solarte",
+   "kind": "本国（西班牙语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 308"
+  },
+  {
+   "title": "Gamboa Road Gang",
+   "author": "Joaquín Beleño",
+   "kind": "本国（西班牙语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 268"
+  }
+ ]
+}
