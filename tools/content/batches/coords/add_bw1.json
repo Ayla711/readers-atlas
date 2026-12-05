@@ -1,0 +1,5 @@
+{
+ "bw-kgale": {"lat": -24.6957, "lon": 25.8678, "st": "Kgale Hill (Wikipedia coordinates; Wikidata Q4352520)", "su": "https://en.wikipedia.org/wiki/Kgale_Hill"},
+ "bw-gaborone": {"lat": -24.65805556, "lon": 25.91222222, "st": "Gaborone (Wikipedia coordinates; Wikidata Q3919)", "su": "https://en.wikipedia.org/wiki/Gaborone"},
+ "bw-serowe": {"lat": -22.38333333, "lon": 26.71666667, "st": "Serowe (Wikipedia coordinates; Wikidata Q855634)", "su": "https://en.wikipedia.org/wiki/Serowe"}
+}

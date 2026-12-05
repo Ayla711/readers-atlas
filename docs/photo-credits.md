@@ -2250,3 +2250,6 @@
 | La Herradura | Daniel Chavez Castro | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APuerto_San_Luis_La_Herradura%2C_La_Paz._-_panoramio.jpg) |
 | Henno Martin Shelter, Kuiseb Canyon | Sänger | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHenno_Martin_Shelter.jpg) |
 | The Owambo north (Ovamboland) | Vision2030 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATypical_landscape_of_Oshana_Region%2C_Namibia.jpg) |
+| Kgale Hill, Gaborone | CNJerem | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKgale_Hill_area_20200329.jpg) |
+| Gaborone | Jota @ BRAZIL | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ABotswana%2C_Gaborone_Central_Business_District.jpg) |
+| Serowe | Unknown photographer | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AAerial_of_Serowe_Village_%26_Airstrip_%281920s%29.jpg) |

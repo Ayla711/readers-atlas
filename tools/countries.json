@@ -17884,6 +17884,121 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "bw",
+      "iso": "BWA",
+      "name": "Botswana",
+      "name_zh": "博茨瓦纳",
+      "short": "Botswana",
+      "short_zh": "博茨瓦纳",
+      "region_term": {
+        "en": "district",
+        "zh": "区"
+      },
+      "bounds": [
+        19.58,
+        -27.29,
+        29.75,
+        -17.38
+      ],
+      "step": 0.006,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "BW-NW": "BW-NW",
+              "BW-CE": "BW-CE",
+              "BW-NE": "BW-NE",
+              "BW-KL": "BW-KL",
+              "BW-SE": "BW-SE",
+              "BW-SO": "BW-SO",
+              "BW-KG": "BW-KG",
+              "BW-GH": "BW-GH",
+              "BW-KW": "BW-KW",
+              "BW-GA": "BW-GA",
+              "BW-JW": "BW-JW",
+              "BW-FR": "BW-FR",
+              "BW-LO": "BW-LO",
+              "BW-SP": "BW-SP",
+              "BW-ST": "BW-ST"
+            }
+          }
+        ],
+        "names": {
+          "BW-NW": [
+            "North-West",
+            "西北区"
+          ],
+          "BW-CE": [
+            "Central",
+            "中部区"
+          ],
+          "BW-NE": [
+            "North-East",
+            "东北区"
+          ],
+          "BW-KL": [
+            "Kgatleng",
+            "卡特伦区"
+          ],
+          "BW-SE": [
+            "South-East",
+            "东南区"
+          ],
+          "BW-SO": [
+            "Southern",
+            "南部区"
+          ],
+          "BW-KG": [
+            "Kgalagadi",
+            "卡拉哈迪区"
+          ],
+          "BW-GH": [
+            "Ghanzi",
+            "杭济区"
+          ],
+          "BW-KW": [
+            "Kweneng",
+            "奎嫩区"
+          ],
+          "BW-GA": [
+            "Gaborone",
+            "哈博罗内市"
+          ],
+          "BW-JW": [
+            "Jwaneng",
+            "朱瓦能镇"
+          ],
+          "BW-FR": [
+            "Francistown",
+            "弗朗西斯敦市"
+          ],
+          "BW-LO": [
+            "Lobatse",
+            "洛巴策镇"
+          ],
+          "BW-SP": [
+            "Selebi-Phikwe",
+            "塞莱比-皮奎镇"
+          ],
+          "BW-ST": [
+            "Sowa",
+            "索瓦镇"
+          ]
+        }
+      },
+      "data": [
+        "data/bw/geo.js",
+        "data/bw/books.js",
+        "data/bw/places.js",
+        "data/bw/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }
