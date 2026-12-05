@@ -2309,3 +2309,25 @@
 | Tiavea | NASA | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AISS012-E-23604_NASA_East_Upolu.jpg) |
 | Mount Vaea: Robert Louis Stevenson's grave | Rickard Törnblad | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGrave_of_Robert_Louis_Stevenson_-_August_2016.jpg) |
 | Bujumbura | Edouard mhg | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3ABUJUMBURA-BURUNDI_BINDOVILLE_02.jpg) |
+| Lougou | iousmanif @ Mapillary | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALougou_Niger_01.jpg) |
+| Dédougou: Nazi Boni monument | Marco Schmidt | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Mouhoun_near_Dedougou_MS_2234.jpg) |
+| N'Djamena (Fort-Lamy) | Ken Doerr from Chester, UK | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AStorm_clouds_over_N%27Djamena_%2815386229016%29.jpg) |
+| Marial Bai | Kai Breker | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Sudan_Aweil_huts_2006.jpg) |
+| Lavié | Etechnopole | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Kpalim%C3%A9_6_(cropped).jpg) |
+| Grimari | Robert Legendre | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AStation_cotonni%C3%A8re_de_Grimari%2C_parcelles_couvertes_et_logement_du_directeur_-_Robert_Legendre_-_btv1b10111165p.jpg) |
+| Bangui | Alllexxxis | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABangui_City_Centre.jpg) |
+| Atar | John Atherton | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAerial_view_of_Atar%2C_Mauritania%2C_1967.jpg) |
+| Lambaréné: Albert Schweitzer Hospital | Galbert pongui | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APont_Isaac_de_Lambaren%C3%A9.JPG) |
+| Ndjolé and Talagouga | Estrella230 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AVille_de_Ndjole.jpg) |
+| Pitseng | Marduk | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3ALeribe_district.jpg) |
+| Bissau | Joehawkins | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAvenida_dos_Combatentes_da_Liberdade_da_P%C3%A1tria%2C_Bissau_%282%29.jpg) |
+| Tree of Life | Zairon | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABahrain_Tree_of_Life_05.jpg) |
+| Annobón | Bioko Islander | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Annobon_Island_Equatorial_Guinea.jpg) |
+| Atauro | Yu Hui | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAtauro.jpg) |
+| Obock | Luc Michel | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AObock%2C_Djibouti.jpg) |
+| Mutsamudu | Peioma | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMutsamudu_port1.jpg) |
+| Mindelo | Manuel de Sousa | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Mindelo_(S_Vicente,_Cabo_Verde).JPG) |
+| Caleijão, São Nicolau | Herbert wie | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:View_Ribeira_Brava_S%C3%A3o_Nicolau,_Cabo_Verde.jpg) |
+| Malé | Shahee Ilyas | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Male-total.jpg) |
+| Bandar Seri Begawan | Yu Chu Chin | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABandar_Seri_Begawan_24_December_2022_20.jpg) |
+| Belize City | Jasmine Halki | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABelize_City_harbour%2C_Belize.jpg) |

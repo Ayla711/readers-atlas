@@ -20127,6 +20127,1740 @@
         "BI-BM"
       ],
       "wash": {}
+    },
+    {
+      "code": "ne",
+      "iso": "NER",
+      "name": "Niger",
+      "name_zh": "尼日尔",
+      "short": "Niger",
+      "short_zh": "尼日尔",
+      "region_term": {
+        "en": "region",
+        "zh": "大区"
+      },
+      "bounds": [
+        -0.25,
+        11.3,
+        16.37,
+        23.92
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "NE-5": "NE-5",
+              "NE-3": "NE-3",
+              "NE-2": "NE-2",
+              "NE-4": "NE-4",
+              "NE-7": "NE-7",
+              "NE-6": "NE-6",
+              "NE-1": "NE-1",
+              "NE-8": "NE-8"
+            }
+          }
+        ],
+        "names": {
+          "NE-5": [
+            "Tahoua",
+            "塔瓦大区"
+          ],
+          "NE-3": [
+            "Dosso",
+            "多索大区"
+          ],
+          "NE-2": [
+            "Diffa",
+            "迪法大区"
+          ],
+          "NE-4": [
+            "Maradi",
+            "马拉迪大区"
+          ],
+          "NE-7": [
+            "Zinder",
+            "津德尔大区"
+          ],
+          "NE-6": [
+            "Tillabéri",
+            "蒂拉贝里大区"
+          ],
+          "NE-1": [
+            "Agadez",
+            "阿加德兹大区"
+          ],
+          "NE-8": [
+            "Niamey",
+            "尼亚美"
+          ]
+        }
+      },
+      "data": [
+        "data/ne/geo.js",
+        "data/ne/books.js",
+        "data/ne/places.js",
+        "data/ne/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "bf",
+      "iso": "BFA",
+      "name": "Burkina Faso",
+      "name_zh": "布基纳法索",
+      "short": "Burkina Faso",
+      "short_zh": "布基纳法索",
+      "region_term": {
+        "en": "region",
+        "zh": "大区"
+      },
+      "bounds": [
+        -5.92,
+        8.99,
+        2.79,
+        15.48
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "region",
+            "map": {
+              "Boucle du Mouhoun": "BF-01",
+              "Cascades": "BF-02",
+              "Centre": "BF-03",
+              "Centre-Est": "BF-04",
+              "Centre-Nord": "BF-05",
+              "Centre-Ouest": "BF-06",
+              "Centre-Sud": "BF-07",
+              "Est": "BF-08",
+              "Hauts-Bassins": "BF-09",
+              "Nord": "BF-10",
+              "Plateau-Central": "BF-11",
+              "Sahel": "BF-12",
+              "Sud-Ouest": "BF-13"
+            }
+          }
+        ],
+        "names": {
+          "BF-01": [
+            "Boucle du Mouhoun",
+            "穆翁河湾大区"
+          ],
+          "BF-02": [
+            "Cascades",
+            "瀑布大区"
+          ],
+          "BF-03": [
+            "Centre",
+            "中部大区"
+          ],
+          "BF-04": [
+            "Centre-Est",
+            "中东部大区"
+          ],
+          "BF-05": [
+            "Centre-Nord",
+            "中北部大区"
+          ],
+          "BF-06": [
+            "Centre-Ouest",
+            "中西部大区"
+          ],
+          "BF-07": [
+            "Centre-Sud",
+            "中南部大区"
+          ],
+          "BF-08": [
+            "Est",
+            "东部大区"
+          ],
+          "BF-09": [
+            "Hauts-Bassins",
+            "上盆地大区"
+          ],
+          "BF-10": [
+            "Nord",
+            "北部大区"
+          ],
+          "BF-11": [
+            "Plateau-Central",
+            "中部高原大区"
+          ],
+          "BF-12": [
+            "Sahel",
+            "萨赫勒大区"
+          ],
+          "BF-13": [
+            "Sud-Ouest",
+            "西南大区"
+          ]
+        }
+      },
+      "data": [
+        "data/bf/geo.js",
+        "data/bf/books.js",
+        "data/bf/places.js",
+        "data/bf/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "td",
+      "iso": "TCD",
+      "name": "Chad",
+      "name_zh": "乍得",
+      "short": "Chad",
+      "short_zh": "乍得",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        13.05,
+        7.06,
+        24.38,
+        23.84
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "TD-LC": "TD-LC",
+              "TD-SI": "TD-SI",
+              "TD-SA": "TD-SA",
+              "TD-MC": "TD-MC",
+              "TD-MA": "TD-MA",
+              "TD-LR": "TD-LR",
+              "TD-HL": "TD-HL",
+              "TD-CB": "TD-CB",
+              "TD-ND": "TD-ND",
+              "TD-ME": "TD-ME",
+              "TD-MO": "TD-MO",
+              "TD-X01~": "TD-EN",
+              "TD-BO": "TD-BO",
+              "TD-TI": "TD-TI",
+              "TD-KA": "TD-KA",
+              "TD-OD": "TD-OD",
+              "TD-WF": "TD-WF",
+              "TD-BG": "TD-BG",
+              "TD-TA": "TD-TA",
+              "TD-LO": "TD-LO",
+              "TD-GR": "TD-GR",
+              "TD-BA": "TD-BA"
+            }
+          }
+        ],
+        "names": {
+          "TD-LC": [
+            "Lac",
+            "湖区"
+          ],
+          "TD-SI": [
+            "Sila",
+            "西拉区"
+          ],
+          "TD-SA": [
+            "Salamat",
+            "萨拉马特区"
+          ],
+          "TD-MC": [
+            "Moyen-Chari",
+            "中沙里区"
+          ],
+          "TD-MA": [
+            "Mandoul",
+            "芒杜尔区"
+          ],
+          "TD-LR": [
+            "Logone Oriental",
+            "东洛贡区"
+          ],
+          "TD-HL": [
+            "Hadjer-Lamis",
+            "哈杰尔-拉密区"
+          ],
+          "TD-CB": [
+            "Chari-Baguirmi",
+            "沙里-巴吉尔米区"
+          ],
+          "TD-ND": [
+            "Ville de N'Djamena",
+            "恩贾梅纳"
+          ],
+          "TD-ME": [
+            "Mayo-Kebbi Est",
+            "东凯比河区"
+          ],
+          "TD-MO": [
+            "Mayo-Kebbi Ouest",
+            "西凯比河区"
+          ],
+          "TD-BO": [
+            "Borkou",
+            "博尔库区"
+          ],
+          "TD-TI": [
+            "Tibesti",
+            "提贝斯提区"
+          ],
+          "TD-KA": [
+            "Kanem",
+            "加奈姆区"
+          ],
+          "TD-OD": [
+            "Ouaddaï",
+            "瓦达伊区"
+          ],
+          "TD-WF": [
+            "Wadi Fira",
+            "瓦迪菲拉区"
+          ],
+          "TD-BG": [
+            "Barh El Gazel",
+            "加扎勒河区"
+          ],
+          "TD-TA": [
+            "Tandjilé",
+            "坦吉莱区"
+          ],
+          "TD-LO": [
+            "Logone Occidental",
+            "西洛贡区"
+          ],
+          "TD-GR": [
+            "Guéra",
+            "盖拉区"
+          ],
+          "TD-BA": [
+            "Batha",
+            "巴塔区"
+          ],
+          "TD-EN": [
+            "Ennedi",
+            "恩内迪区"
+          ]
+        }
+      },
+      "data": [
+        "data/td/geo.js",
+        "data/td/books.js",
+        "data/td/places.js",
+        "data/td/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "ss",
+      "iso": "SDS",
+      "name": "South Sudan",
+      "name_zh": "南苏丹",
+      "short": "South Sudan",
+      "short_zh": "南苏丹",
+      "region_term": {
+        "en": "state",
+        "zh": "州"
+      },
+      "bounds": [
+        23.72,
+        3.09,
+        36.32,
+        12.62
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "SS-EE": "SS-EE",
+              "SS-BW": "SS-BW",
+              "SS-EW": "SS-EW",
+              "SS-EC": "SS-EC",
+              "SS-NU": "SS-NU",
+              "SS-JG": "SS-JG",
+              "SS-UY": "SS-UY",
+              "SS-BN": "SS-BN",
+              "SS-LK": "SS-LK",
+              "SS-WR": "SS-WR"
+            }
+          }
+        ],
+        "names": {
+          "SS-EE": [
+            "Eastern Equatoria",
+            "东赤道州"
+          ],
+          "SS-BW": [
+            "Western Bahr el Ghazal",
+            "西加扎勒河州"
+          ],
+          "SS-EW": [
+            "Western Equatoria",
+            "西赤道州"
+          ],
+          "SS-EC": [
+            "Central Equatoria",
+            "中赤道州"
+          ],
+          "SS-NU": [
+            "Upper Nile",
+            "上尼罗州"
+          ],
+          "SS-JG": [
+            "Jonglei",
+            "琼莱州"
+          ],
+          "SS-UY": [
+            "Unity",
+            "犹尼提州"
+          ],
+          "SS-BN": [
+            "Northern Bahr el Ghazal",
+            "北加扎勒河州"
+          ],
+          "SS-LK": [
+            "Lakes",
+            "湖泊州"
+          ],
+          "SS-WR": [
+            "Warrap",
+            "瓦拉布州"
+          ]
+        }
+      },
+      "data": [
+        "data/ss/geo.js",
+        "data/ss/books.js",
+        "data/ss/places.js",
+        "data/ss/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "tg",
+      "iso": "TGO",
+      "name": "Togo",
+      "name_zh": "多哥",
+      "short": "Togo",
+      "short_zh": "多哥",
+      "region_term": {
+        "en": "region",
+        "zh": "区"
+      },
+      "bounds": [
+        -0.57,
+        5.7,
+        2.18,
+        11.53
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "TG-S": "TG-S",
+              "TG-K": "TG-K",
+              "TG-C": "TG-C",
+              "TG-P": "TG-P",
+              "TG-M": "TG-M"
+            }
+          }
+        ],
+        "names": {
+          "TG-S": [
+            "Savanes",
+            "草原区"
+          ],
+          "TG-K": [
+            "Kara",
+            "卡拉区"
+          ],
+          "TG-C": [
+            "Centre",
+            "中部区"
+          ],
+          "TG-P": [
+            "Plateaux",
+            "高原区"
+          ],
+          "TG-M": [
+            "Maritime",
+            "滨海区"
+          ]
+        }
+      },
+      "data": [
+        "data/tg/geo.js",
+        "data/tg/books.js",
+        "data/tg/places.js",
+        "data/tg/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "cf",
+      "iso": "CAF",
+      "name": "Central African Republic",
+      "name_zh": "中非",
+      "short": "Central African Republic",
+      "short_zh": "中非",
+      "region_term": {
+        "en": "prefecture",
+        "zh": "省"
+      },
+      "bounds": [
+        13.99,
+        1.84,
+        27.84,
+        11.4
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "CF-VK": "CF-VK",
+              "CF-HK": "CF-HK",
+              "CF-HM": "CF-HM",
+              "CF-KG": "CF-KG",
+              "CF-UK": "CF-UK",
+              "CF-BK": "CF-BK",
+              "CF-MB": "CF-MB",
+              "CF-MP": "CF-MP",
+              "CF-BGF": "CF-BGF",
+              "CF-LB": "CF-LB",
+              "CF-BB": "CF-BB",
+              "CF-AC": "CF-AC",
+              "CF-OP": "CF-OP",
+              "CF-SE": "CF-SE",
+              "CF-NM": "CF-NM",
+              "CF-HS": "CF-HS",
+              "CF-KB": "CF-KB"
+            }
+          }
+        ],
+        "names": {
+          "CF-VK": [
+            "Vakaga",
+            "瓦卡加省"
+          ],
+          "CF-HK": [
+            "Haute-Kotto",
+            "上科托省"
+          ],
+          "CF-HM": [
+            "Haut-Mbomou",
+            "上姆博穆省"
+          ],
+          "CF-KG": [
+            "Kémo",
+            "凯莫省"
+          ],
+          "CF-UK": [
+            "Ouaka",
+            "瓦卡省"
+          ],
+          "CF-BK": [
+            "Basse-Kotto",
+            "下科托省"
+          ],
+          "CF-MB": [
+            "Mbomou",
+            "姆博穆省"
+          ],
+          "CF-MP": [
+            "Ombella-M'Poko",
+            "翁贝拉－姆波科省"
+          ],
+          "CF-BGF": [
+            "Bangui",
+            "班吉"
+          ],
+          "CF-LB": [
+            "Lobaye",
+            "洛巴耶省"
+          ],
+          "CF-BB": [
+            "Bamingui-Bangoran",
+            "巴明吉-班戈兰省"
+          ],
+          "CF-AC": [
+            "Ouham",
+            "瓦姆省"
+          ],
+          "CF-OP": [
+            "Ouham-Pendé",
+            "瓦姆-彭代省"
+          ],
+          "CF-SE": [
+            "Sangha-Mbaéré",
+            "桑加-姆巴埃雷省"
+          ],
+          "CF-NM": [
+            "Nana-Mambéré",
+            "纳纳-曼贝雷省"
+          ],
+          "CF-HS": [
+            "Mambéré-Kadéï",
+            "曼贝雷-卡代省"
+          ],
+          "CF-KB": [
+            "Nana-Grébizi",
+            "纳纳-格里比齐省"
+          ]
+        }
+      },
+      "data": [
+        "data/cf/geo.js",
+        "data/cf/books.js",
+        "data/cf/places.js",
+        "data/cf/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "CF-BGF"
+      ],
+      "wash": {}
+    },
+    {
+      "code": "mr",
+      "iso": "MRT",
+      "name": "Mauritania",
+      "name_zh": "毛里塔尼亚",
+      "short": "Mauritania",
+      "short_zh": "毛里塔尼亚",
+      "region_term": {
+        "en": "region",
+        "zh": "省"
+      },
+      "bounds": [
+        -17.48,
+        14.33,
+        -4.42,
+        27.69
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "MR-11": "MR-11",
+              "MR-08": "MR-08",
+              "MR-07": "MR-07",
+              "MR-05": "MR-05",
+              "MR-06": "MR-06",
+              "MR-04": "MR-04",
+              "MR-10": "MR-10",
+              "MR-01": "MR-01",
+              "MR-02": "MR-02",
+              "MR-03": "MR-03",
+              "MR-12": "MR-12",
+              "MR-NKC": "MR-NKC",
+              "MR-09": "MR-09"
+            }
+          }
+        ],
+        "names": {
+          "MR-11": [
+            "Tiris Zemmour",
+            "提里斯-宰穆尔省"
+          ],
+          "MR-08": [
+            "Dakhlet Nouadhibou",
+            "努瓦迪布湾省"
+          ],
+          "MR-07": [
+            "Adrar",
+            "阿德拉尔省"
+          ],
+          "MR-05": [
+            "Brakna",
+            "卜拉克纳省"
+          ],
+          "MR-06": [
+            "Trarza",
+            "特拉扎省"
+          ],
+          "MR-04": [
+            "Gorgol",
+            "戈尔戈勒省"
+          ],
+          "MR-10": [
+            "Guidimaka",
+            "吉迪马卡省"
+          ],
+          "MR-01": [
+            "Hodh ech Chargui",
+            "东胡德省"
+          ],
+          "MR-02": [
+            "Hodh el Gharbi",
+            "西胡德省"
+          ],
+          "MR-03": [
+            "Assaba",
+            "阿萨巴省"
+          ],
+          "MR-12": [
+            "Inchiri",
+            "因希里省"
+          ],
+          "MR-NKC": [
+            "Nouakchott",
+            "努瓦克肖特"
+          ],
+          "MR-09": [
+            "Tagant",
+            "塔甘特省"
+          ]
+        }
+      },
+      "data": [
+        "data/mr/geo.js",
+        "data/mr/books.js",
+        "data/mr/places.js",
+        "data/mr/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "ga",
+      "iso": "GAB",
+      "name": "Gabon",
+      "name_zh": "加蓬",
+      "short": "Gabon",
+      "short_zh": "加蓬",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        8.3,
+        -4.34,
+        14.9,
+        2.72
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "GA-9": "GA-9",
+              "GA-6": "GA-6",
+              "GA-2": "GA-2",
+              "GA-7": "GA-7",
+              "GA-4": "GA-4",
+              "GA-5": "GA-5",
+              "GA-1": "GA-1",
+              "GA-8": "GA-8",
+              "GA-3": "GA-3"
+            }
+          }
+        ],
+        "names": {
+          "GA-9": [
+            "Wouleu-Ntem",
+            "沃勒-恩特姆省"
+          ],
+          "GA-6": [
+            "Ogooué-Ivindo",
+            "奥果韦-伊温多省"
+          ],
+          "GA-2": [
+            "Haut-Ogooué",
+            "上奥果韦省"
+          ],
+          "GA-7": [
+            "Ogooué-Lolo",
+            "奥果韦-洛洛省"
+          ],
+          "GA-4": [
+            "Ngounié",
+            "恩古涅省"
+          ],
+          "GA-5": [
+            "Nyanga",
+            "尼扬加省"
+          ],
+          "GA-1": [
+            "Estuaire",
+            "河口省"
+          ],
+          "GA-8": [
+            "Ogooué-Maritime",
+            "滨海奥果韦省"
+          ],
+          "GA-3": [
+            "Moyen-Ogooué",
+            "中奥果韦省"
+          ]
+        }
+      },
+      "data": [
+        "data/ga/geo.js",
+        "data/ga/books.js",
+        "data/ga/places.js",
+        "data/ga/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "ls",
+      "iso": "LSO",
+      "name": "Lesotho",
+      "name_zh": "莱索托",
+      "short": "Lesotho",
+      "short_zh": "莱索托",
+      "region_term": {
+        "en": "district",
+        "zh": "区"
+      },
+      "bounds": [
+        26.6,
+        -31.06,
+        29.84,
+        -28.17
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "LS-J": "LS-J",
+              "LS-B": "LS-B",
+              "LS-C": "LS-C",
+              "LS-H": "LS-H",
+              "LS-K": "LS-K",
+              "LS-D": "LS-D",
+              "LS-A": "LS-A",
+              "LS-E": "LS-E",
+              "LS-F": "LS-F",
+              "LS-G": "LS-G"
+            }
+          }
+        ],
+        "names": {
+          "LS-J": [
+            "Mokhotlong",
+            "莫霍特隆区"
+          ],
+          "LS-B": [
+            "Butha-Buthe",
+            "布塔-布泰区"
+          ],
+          "LS-C": [
+            "Leribe",
+            "莱里贝区"
+          ],
+          "LS-H": [
+            "Qacha's Nek",
+            "加查斯内克区"
+          ],
+          "LS-K": [
+            "Thaba-Tseka",
+            "塔巴-采卡区"
+          ],
+          "LS-D": [
+            "Berea",
+            "伯里亚区"
+          ],
+          "LS-A": [
+            "Maseru",
+            "马塞卢区"
+          ],
+          "LS-E": [
+            "Mafeteng",
+            "马费滕区"
+          ],
+          "LS-F": [
+            "Mohale's Hoek",
+            "莫哈莱斯胡克区"
+          ],
+          "LS-G": [
+            "Quthing",
+            "古廷区"
+          ]
+        }
+      },
+      "data": [
+        "data/ls/geo.js",
+        "data/ls/books.js",
+        "data/ls/places.js",
+        "data/ls/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "gw",
+      "iso": "GNB",
+      "name": "Guinea-Bissau",
+      "name_zh": "几内亚比绍",
+      "short": "Guinea-Bissau",
+      "short_zh": "几内亚比绍",
+      "region_term": {
+        "en": "region",
+        "zh": "区"
+      },
+      "bounds": [
+        -17.13,
+        10.53,
+        -13.26,
+        13.08
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "GW-GA": "GW-GA",
+              "GW-TO": "GW-TO",
+              "GW-BA": "GW-BA",
+              "GW-OI": "GW-OI",
+              "GW-CA": "GW-CA",
+              "GW-BM": "GW-BM",
+              "GW-BS": "GW-BS",
+              "GW-QU": "GW-QU",
+              "GW-BL": "GW-BL"
+            }
+          }
+        ],
+        "names": {
+          "GW-GA": [
+            "Gabú",
+            "加布区"
+          ],
+          "GW-TO": [
+            "Tombali",
+            "通巴利区"
+          ],
+          "GW-BA": [
+            "Bafatá",
+            "巴法塔区"
+          ],
+          "GW-OI": [
+            "Oio",
+            "奥约区"
+          ],
+          "GW-CA": [
+            "Cacheu",
+            "卡谢乌区"
+          ],
+          "GW-BM": [
+            "Biombo",
+            "比翁博区"
+          ],
+          "GW-BS": [
+            "Bissau",
+            "比绍"
+          ],
+          "GW-QU": [
+            "Quinara",
+            "基纳拉区"
+          ],
+          "GW-BL": [
+            "Bolama",
+            "博拉马区"
+          ]
+        }
+      },
+      "data": [
+        "data/gw/geo.js",
+        "data/gw/books.js",
+        "data/gw/places.js",
+        "data/gw/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "GW-BS"
+      ],
+      "wash": {}
+    },
+    {
+      "code": "bh",
+      "iso": "BHR",
+      "name": "Bahrain",
+      "name_zh": "巴林",
+      "short": "Bahrain",
+      "short_zh": "巴林",
+      "region_term": {
+        "en": "governorate",
+        "zh": "省"
+      },
+      "bounds": [
+        49.98,
+        25.18,
+        51.22,
+        26.69
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "BH-13": "BH-13",
+              "BH-17": "BH-17",
+              "BH-14": "BH-14",
+              "BH-16": "BH-16",
+              "BH-15": "BH-15"
+            }
+          }
+        ],
+        "names": {
+          "BH-13": [
+            "Capital",
+            "首都省"
+          ],
+          "BH-17": [
+            "Northern",
+            "北方省"
+          ],
+          "BH-14": [
+            "Southern",
+            "南方省"
+          ],
+          "BH-16": [
+            "Central",
+            "中央省"
+          ],
+          "BH-15": [
+            "Muharraq",
+            "穆哈拉格省"
+          ]
+        }
+      },
+      "data": [
+        "data/bh/geo.js",
+        "data/bh/books.js",
+        "data/bh/places.js",
+        "data/bh/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "gq",
+      "iso": "GNQ",
+      "name": "Equatorial Guinea",
+      "name_zh": "赤道几内亚",
+      "short": "Equatorial Guinea",
+      "short_zh": "赤道几内亚",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        5.21,
+        -1.88,
+        11.74,
+        4.17
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "GQ-LI": "GQ-LI",
+              "GQ-KN": "GQ-KN",
+              "GQ-CS": "GQ-CS",
+              "GQ-WN": "GQ-WN",
+              "GQ-AN": "GQ-AN",
+              "GQ-BN": "GQ-BN",
+              "GQ-BS": "GQ-BS"
+            }
+          }
+        ],
+        "names": {
+          "GQ-LI": [
+            "Litoral",
+            "海岸省"
+          ],
+          "GQ-KN": [
+            "Kié-Ntem",
+            "基埃恩特姆省"
+          ],
+          "GQ-CS": [
+            "Centro Sur",
+            "中南省"
+          ],
+          "GQ-WN": [
+            "Wele-Nzás",
+            "韦莱恩萨斯省"
+          ],
+          "GQ-AN": [
+            "Annobón",
+            "安诺本省"
+          ],
+          "GQ-BN": [
+            "Bioko Norte",
+            "北比奥科省"
+          ],
+          "GQ-BS": [
+            "Bioko Sur",
+            "南比奥科省"
+          ]
+        }
+      },
+      "data": [
+        "data/gq/geo.js",
+        "data/gq/books.js",
+        "data/gq/places.js",
+        "data/gq/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "tl",
+      "iso": "TLS",
+      "name": "Timor-Leste",
+      "name_zh": "东帝汶",
+      "short": "Timor-Leste",
+      "short_zh": "东帝汶",
+      "region_term": {
+        "en": "municipality",
+        "zh": "县"
+      },
+      "bounds": [
+        123.63,
+        -9.9,
+        127.71,
+        -7.74
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "TL-OE": "TL-OE",
+              "TL-BO": "TL-BO",
+              "TL-CO": "TL-CO",
+              "TL-AN": "TL-AN",
+              "TL-MF": "TL-MF",
+              "TL-MT": "TL-MT",
+              "TL-VI": "TL-VI",
+              "TL-LA": "TL-LA",
+              "TL-BA": "TL-BA",
+              "TL-DI": "TL-DI",
+              "TL-LI": "TL-LI",
+              "TL-ER": "TL-ER",
+              "TL-AL": "TL-AL"
+            }
+          }
+        ],
+        "names": {
+          "TL-OE": [
+            "Oecusse",
+            "欧库西-安贝诺县"
+          ],
+          "TL-BO": [
+            "Bobonaro",
+            "博博纳罗县"
+          ],
+          "TL-CO": [
+            "Cova Lima",
+            "科瓦利马县"
+          ],
+          "TL-AN": [
+            "Ainaro",
+            "阿伊纳罗县"
+          ],
+          "TL-MF": [
+            "Manufahi",
+            "马努法伊县"
+          ],
+          "TL-MT": [
+            "Manatuto",
+            "马纳图托县"
+          ],
+          "TL-VI": [
+            "Viqueque",
+            "维克克县"
+          ],
+          "TL-LA": [
+            "Lautém",
+            "劳滕县"
+          ],
+          "TL-BA": [
+            "Baucau",
+            "包考县"
+          ],
+          "TL-DI": [
+            "Dili",
+            "帝力县"
+          ],
+          "TL-LI": [
+            "Liquica",
+            "利逵萨县"
+          ],
+          "TL-ER": [
+            "Ermera",
+            "埃尔梅拉县"
+          ],
+          "TL-AL": [
+            "Aileu",
+            "阿伊莱乌县"
+          ]
+        }
+      },
+      "data": [
+        "data/tl/geo.js",
+        "data/tl/books.js",
+        "data/tl/places.js",
+        "data/tl/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "dj",
+      "iso": "DJI",
+      "name": "Djibouti",
+      "name_zh": "吉布提",
+      "short": "Djibouti",
+      "short_zh": "吉布提",
+      "region_term": {
+        "en": "region",
+        "zh": "州"
+      },
+      "bounds": [
+        41.35,
+        10.53,
+        43.82,
+        13.11
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "DJ-AS": "DJ-AS",
+              "DJ-AR": "DJ-AR",
+              "DJ-DI": "DJ-DI",
+              "DJ-TA": "DJ-TA",
+              "DJ-OB": "DJ-OB",
+              "DJ-DJ": "DJ-DJ"
+            }
+          }
+        ],
+        "names": {
+          "DJ-AS": [
+            "Ali Sabieh",
+            "阿里萨比州"
+          ],
+          "DJ-AR": [
+            "Arta",
+            "阿尔塔州"
+          ],
+          "DJ-DI": [
+            "Dikhil",
+            "迪基尔州"
+          ],
+          "DJ-TA": [
+            "Tadjourah",
+            "塔朱拉州"
+          ],
+          "DJ-OB": [
+            "Obock",
+            "奥博克州"
+          ],
+          "DJ-DJ": [
+            "Djibouti",
+            "吉布提市"
+          ]
+        }
+      },
+      "data": [
+        "data/dj/geo.js",
+        "data/dj/books.js",
+        "data/dj/places.js",
+        "data/dj/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "km",
+      "iso": "COM",
+      "name": "Comoros",
+      "name_zh": "科摩罗",
+      "short": "Comoros",
+      "short_zh": "科摩罗",
+      "region_term": {
+        "en": "island",
+        "zh": "岛"
+      },
+      "bounds": [
+        42.81,
+        -12.78,
+        44.93,
+        -10.96
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "KM-M": "KM-M",
+              "KM-A": "KM-A",
+              "KM-G": "KM-G"
+            }
+          }
+        ],
+        "names": {
+          "KM-M": [
+            "Mohéli",
+            "莫埃利岛"
+          ],
+          "KM-A": [
+            "Anjouan",
+            "昂儒昂岛"
+          ],
+          "KM-G": [
+            "Grande Comore",
+            "大科摩罗岛"
+          ]
+        }
+      },
+      "data": [
+        "data/km/geo.js",
+        "data/km/books.js",
+        "data/km/places.js",
+        "data/km/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "cv",
+      "iso": "CPV",
+      "name": "Cabo Verde",
+      "name_zh": "佛得角",
+      "short": "Cabo Verde",
+      "short_zh": "佛得角",
+      "region_term": {
+        "en": "island",
+        "zh": "岛"
+      },
+      "bounds": [
+        -25.76,
+        14.4,
+        -22.27,
+        17.6
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "CV-RG": "CV-STA",
+              "CV-PA": "CV-STA",
+              "CV-PN": "CV-STA",
+              "CV-SV": "CV-SV",
+              "CV-RB": "CV-SN",
+              "CV-TS": "CV-SN",
+              "CV-SL": "CV-SL",
+              "CV-BV": "CV-BV",
+              "CV-MA": "CV-MA",
+              "CV-TA": "CV-ST",
+              "CV-CA": "CV-ST",
+              "CV-RS": "CV-ST",
+              "CV-PR": "CV-ST",
+              "CV-SD": "CV-ST",
+              "CV-CR": "CV-ST",
+              "CV-SM": "CV-ST",
+              "CV-SS": "CV-ST",
+              "CV-SO": "CV-ST",
+              "CV-CF": "CV-FO",
+              "CV-MO": "CV-FO",
+              "CV-SF": "CV-FO",
+              "CV-BR": "CV-BR"
+            }
+          }
+        ],
+        "names": {
+          "CV-STA": [
+            "Santo Antão",
+            "圣安唐岛"
+          ],
+          "CV-SV": [
+            "São Vicente",
+            "圣维森特岛"
+          ],
+          "CV-SN": [
+            "São Nicolau",
+            "圣尼古劳岛"
+          ],
+          "CV-SL": [
+            "Sal",
+            "萨尔岛"
+          ],
+          "CV-BV": [
+            "Boa Vista",
+            "博阿维斯塔岛"
+          ],
+          "CV-MA": [
+            "Maio",
+            "马尤岛"
+          ],
+          "CV-ST": [
+            "Santiago",
+            "圣地亚哥岛"
+          ],
+          "CV-FO": [
+            "Fogo",
+            "福古岛"
+          ],
+          "CV-BR": [
+            "Brava",
+            "布拉瓦岛"
+          ]
+        }
+      },
+      "data": [
+        "data/cv/geo.js",
+        "data/cv/books.js",
+        "data/cv/places.js",
+        "data/cv/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "mv",
+      "iso": "MDV",
+      "name": "Maldives",
+      "name_zh": "马尔代夫",
+      "short": "Maldives",
+      "short_zh": "马尔代夫",
+      "region_term": {
+        "en": "atoll",
+        "zh": "环礁"
+      },
+      "bounds": [
+        72.28,
+        -1.09,
+        74.15,
+        7.51
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "name",
+            "map": {
+              "Malé": "MV-MLE"
+            }
+          },
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "MV-01": "MV-01",
+              "MV-29": "MV-29",
+              "MV-28": "MV-28",
+              "MV-27": "MV-27",
+              "MV-00": "MV-00",
+              "MV-26": "MV-26",
+              "MV-02": "MV-02",
+              "MV-20": "MV-20",
+              "MV-03": "MV-03",
+              "MV-13": "MV-13",
+              "MV-24": "MV-24",
+              "MV-05": "MV-05",
+              "MV-08": "MV-08",
+              "MV-17": "MV-17",
+              "MV-12": "MV-12",
+              "MV-14": "MV-14",
+              "MV-04": "MV-04",
+              "MV-25": "MV-25",
+              "MV-23": "MV-23",
+              "MV-07": "MV-07"
+            }
+          }
+        ],
+        "names": {
+          "MV-01": [
+            "Addu",
+            "阿杜环礁"
+          ],
+          "MV-29": [
+            "Gnaviyani",
+            "加纳维雅尼环礁"
+          ],
+          "MV-28": [
+            "Gaafu Dhaalu",
+            "南苏瓦迪瓦环礁"
+          ],
+          "MV-27": [
+            "Gaafu Alifu",
+            "加福亚里夫环礁"
+          ],
+          "MV-00": [
+            "Alifu Dhaalu",
+            "阿里夫达鲁环礁"
+          ],
+          "MV-26": [
+            "Kaafu",
+            "卡夫环礁"
+          ],
+          "MV-02": [
+            "Alifu Alifu",
+            "阿利夫阿利夫环礁"
+          ],
+          "MV-20": [
+            "Baa",
+            "巴阿环礁"
+          ],
+          "MV-03": [
+            "Lhaviyani",
+            "拉维亚尼环礁"
+          ],
+          "MV-13": [
+            "Raa",
+            "拉环礁"
+          ],
+          "MV-24": [
+            "Shaviyani",
+            "沙维亚尼环礁"
+          ],
+          "MV-05": [
+            "Laamu",
+            "拉姆环礁"
+          ],
+          "MV-08": [
+            "Thaa",
+            "塔环礁"
+          ],
+          "MV-17": [
+            "Dhaalu",
+            "达鲁环礁"
+          ],
+          "MV-12": [
+            "Meemu",
+            "米姆环礁"
+          ],
+          "MV-14": [
+            "Faafu",
+            "法夫环礁"
+          ],
+          "MV-04": [
+            "Vaavu",
+            "瓦夫环礁"
+          ],
+          "MV-25": [
+            "Noonu",
+            "诺努环礁"
+          ],
+          "MV-23": [
+            "Haa Dhaalu",
+            "哈达卢环礁"
+          ],
+          "MV-07": [
+            "Haa Alifu",
+            "哈阿里夫环礁"
+          ],
+          "MV-MLE": [
+            "Malé",
+            "马累"
+          ]
+        }
+      },
+      "data": [
+        "data/mv/geo.js",
+        "data/mv/books.js",
+        "data/mv/places.js",
+        "data/mv/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "MV-MLE"
+      ],
+      "wash": {}
+    },
+    {
+      "code": "bn",
+      "iso": "BRN",
+      "name": "Brunei",
+      "name_zh": "文莱",
+      "short": "Brunei",
+      "short_zh": "文莱",
+      "region_term": {
+        "en": "district",
+        "zh": "区"
+      },
+      "bounds": [
+        113.6,
+        3.62,
+        115.76,
+        5.46
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "BN-TE": "BN-TE",
+              "BN-BM": "BN-BM",
+              "BN-TU": "BN-TU",
+              "BN-BE": "BN-BE"
+            }
+          }
+        ],
+        "names": {
+          "BN-TE": [
+            "Temburong",
+            "淡布隆区"
+          ],
+          "BN-BM": [
+            "Brunei and Muara",
+            "文莱-摩拉区"
+          ],
+          "BN-TU": [
+            "Tutong",
+            "都东区"
+          ],
+          "BN-BE": [
+            "Belait",
+            "马来奕区"
+          ]
+        }
+      },
+      "data": [
+        "data/bn/geo.js",
+        "data/bn/books.js",
+        "data/bn/places.js",
+        "data/bn/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "bz",
+      "iso": "BLZ",
+      "name": "Belize",
+      "name_zh": "伯利兹",
+      "short": "Belize",
+      "short_zh": "伯利兹",
+      "region_term": {
+        "en": "district",
+        "zh": "区"
+      },
+      "bounds": [
+        -89.64,
+        15.48,
+        -87.38,
+        18.89
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "BZ-CY": "BZ-CY",
+              "BZ-OW": "BZ-OW",
+              "BZ-CZL": "BZ-CZL",
+              "BZ-TOL": "BZ-TOL",
+              "BZ-SC": "BZ-SC",
+              "BZ-BZ": "BZ-BZ"
+            }
+          }
+        ],
+        "names": {
+          "BZ-CY": [
+            "Cayo",
+            "卡约区"
+          ],
+          "BZ-OW": [
+            "Orange Walk",
+            "橘园区"
+          ],
+          "BZ-CZL": [
+            "Corozal",
+            "科罗萨尔区"
+          ],
+          "BZ-TOL": [
+            "Toledo",
+            "托莱多区"
+          ],
+          "BZ-SC": [
+            "Stann Creek",
+            "斯坦克里克区"
+          ],
+          "BZ-BZ": [
+            "Belize",
+            "伯利兹区"
+          ]
+        }
+      },
+      "data": [
+        "data/bz/geo.js",
+        "data/bz/books.js",
+        "data/bz/places.js",
+        "data/bz/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }
