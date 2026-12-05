@@ -2242,3 +2242,6 @@
 | Panama City | Danelet | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AV%C3%ADa_Espa%C3%B1a%2C_ciudad_de_Panam%C3%A1._.jpg) |
 | Colón | Astrid Ríos | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASanta_Isabel_calle_9_Colon.JPG) |
 | Culebra Cut | Jean-Philippe Boulet | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGold_Hill_and_Centennial_Bridge.JPG) |
+| Trujillo | David M. | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATrujillo_bay%2C_view_from_the_mountain%2C_2006_-_panoramio.jpg) |
+| La Ceiba | Oscaroking83 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALa_Ceiba_City_Hall.jpg) |
+| Olanchito, Ramón Amaya Amador's town | Luis Bustillo | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AOLANCHITO_ESTADIO_MUNICIPAL_SAN_JORGE.jpg) |

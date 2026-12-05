@@ -1,0 +1,5 @@
+{
+ "hn-trujillo": {"lat": 15.91666667, "lon": -86.0, "st": "Trujillo, Honduras (Wikipedia coordinates; Wikidata Q992173)", "su": "https://en.wikipedia.org/wiki/Trujillo,_Honduras"},
+ "hn-laceiba": {"lat": 15.77916667, "lon": -86.79305556, "st": "La Ceiba (Wikipedia coordinates; Wikidata Q916536)", "su": "https://en.wikipedia.org/wiki/La_Ceiba"},
+ "hn-olanchito": {"lat": 15.48333333, "lon": -86.58333333, "st": "Olanchito (Wikipedia coordinates; Wikidata Q2720977)", "su": "https://en.wikipedia.org/wiki/Olanchito"}
+}

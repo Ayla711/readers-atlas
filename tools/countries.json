@@ -17539,6 +17539,136 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "hn",
+      "iso": "HND",
+      "name": "Honduras",
+      "name_zh": "洪都拉斯",
+      "short": "Honduras",
+      "short_zh": "洪都拉斯",
+      "region_term": {
+        "en": "department",
+        "zh": "省"
+      },
+      "bounds": [
+        -89.76,
+        12.58,
+        -82.73,
+        17.82
+      ],
+      "step": 0.006,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "HN-OC": "HN-OC",
+              "HN-LE": "HN-LE",
+              "HN-IN": "HN-IN",
+              "HN-LP": "HN-LP",
+              "HN-VA": "HN-VA",
+              "HN-OL": "HN-OL",
+              "HN-GD": "HN-GD",
+              "HN-EP": "HN-EP",
+              "HN-CH": "HN-CH",
+              "HN-CR": "HN-CR",
+              "HN-SB": "HN-SB",
+              "HN-CP": "HN-CP",
+              "HN-CL": "HN-CL",
+              "HN-AT": "HN-AT",
+              "HN-IB": "HN-IB",
+              "HN-CM": "HN-CM",
+              "HN-YO": "HN-YO",
+              "HN-FM": "HN-FM"
+            }
+          }
+        ],
+        "names": {
+          "HN-OC": [
+            "Ocotepeque",
+            "奥科特佩克省"
+          ],
+          "HN-LE": [
+            "Lempira",
+            "伦皮拉省"
+          ],
+          "HN-IN": [
+            "Intibucá",
+            "因蒂布卡省"
+          ],
+          "HN-LP": [
+            "La Paz",
+            "拉巴斯省"
+          ],
+          "HN-VA": [
+            "Valle",
+            "巴耶省"
+          ],
+          "HN-OL": [
+            "Olancho",
+            "奥兰乔省"
+          ],
+          "HN-GD": [
+            "Gracias a Dios",
+            "格拉西亚斯-阿迪奥斯省"
+          ],
+          "HN-EP": [
+            "El Paraíso",
+            "埃尔帕拉伊索省"
+          ],
+          "HN-CH": [
+            "Choluteca",
+            "乔卢特卡省"
+          ],
+          "HN-CR": [
+            "Cortés",
+            "科尔特斯省"
+          ],
+          "HN-SB": [
+            "Santa Bárbara",
+            "圣巴巴拉省"
+          ],
+          "HN-CP": [
+            "Copán",
+            "科潘省"
+          ],
+          "HN-CL": [
+            "Colón",
+            "科隆省"
+          ],
+          "HN-AT": [
+            "Atlántida",
+            "阿特兰蒂达省"
+          ],
+          "HN-IB": [
+            "Islas de la Bahía",
+            "海湾群岛省"
+          ],
+          "HN-CM": [
+            "Comayagua",
+            "科马亚瓜省"
+          ],
+          "HN-YO": [
+            "Yoro",
+            "约罗省"
+          ],
+          "HN-FM": [
+            "Francisco Morazán",
+            "弗朗西斯科-莫拉桑省"
+          ]
+        }
+      },
+      "data": [
+        "data/hn/geo.js",
+        "data/hn/books.js",
+        "data/hn/places.js",
+        "data/hn/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }
