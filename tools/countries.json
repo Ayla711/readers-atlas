@@ -18508,6 +18508,85 @@
         "KW-FA"
       ],
       "wash": {}
+    },
+    {
+      "code": "qa",
+      "iso": "QAT",
+      "name": "Qatar",
+      "name_zh": "卡塔尔",
+      "short": "Qatar",
+      "short_zh": "卡塔尔",
+      "region_term": {
+        "en": "municipality",
+        "zh": "市"
+      },
+      "bounds": [
+        50.35,
+        24.16,
+        52.02,
+        26.56
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "QA-RA": "QA-RA",
+              "QA-WA": "QA-WA",
+              "QA-DA": "QA-DA",
+              "QA-ZA": "QA-ZA",
+              "QA-KH": "QA-KH",
+              "QA-MS": "QA-MS",
+              "QA-US": "QA-US"
+            }
+          }
+        ],
+        "names": {
+          "QA-RA": [
+            "Al Rayyan",
+            "赖扬市"
+          ],
+          "QA-WA": [
+            "Al Wakrah",
+            "沃克拉市"
+          ],
+          "QA-DA": [
+            "Doha",
+            "多哈市"
+          ],
+          "QA-ZA": [
+            "Al Daayen",
+            "达因市"
+          ],
+          "QA-KH": [
+            "Al Khor",
+            "豪尔市"
+          ],
+          "QA-MS": [
+            "Al Shamal",
+            "北部市"
+          ],
+          "QA-US": [
+            "Umm Salal",
+            "乌姆锡拉勒市"
+          ]
+        }
+      },
+      "data": [
+        "data/qa/geo.js",
+        "data/qa/books.js",
+        "data/qa/places.js",
+        "data/qa/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "QA-DA",
+        "QA-ZA",
+        "QA-US"
+      ],
+      "wash": {}
     }
   ]
 }

@@ -2270,3 +2270,4 @@
 | Kuwait City | Francisco Anzola | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKuwait_City_skyline_%2839710595225%29.jpg) |
 | Hawalli | Zairon | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHawalli_Imam_Baqir_Mosque_Exterior_01.jpg) |
 | Mutla Ridge, Al Jahra | Mishari Alarfaj | [CC BY-SA 1.0](https://creativecommons.org/licenses/by-sa/1.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMutlaa.jpg) |
+| Doha | Krissubh | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ADoha_Corniche_by_KS.jpg) |
