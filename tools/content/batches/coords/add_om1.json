@@ -1,0 +1,5 @@
+{
+ "om-muscat": {"lat": 23.58888889, "lon": 58.40833333, "st": "Muscat (Wikipedia coordinates; Wikidata Q3826)", "su": "https://en.wikipedia.org/wiki/Muscat"},
+ "om-salalah": {"lat": 17.01972222, "lon": 54.08972222, "st": "Salalah (Wikipedia coordinates; Wikidata Q1294439)", "su": "https://en.wikipedia.org/wiki/Salalah"},
+ "om-shisr": {"lat": 18.255, "lon": 53.64888889, "st": "Archaeological site of Shisr (Wikipedia coordinates; Wikidata Q14912328)", "su": "https://en.wikipedia.org/wiki/Archaeological_site_of_Shisr"}
+}

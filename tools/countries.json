@@ -18258,6 +18258,101 @@
         "RW-01"
       ],
       "wash": {}
+    },
+    {
+      "code": "om",
+      "iso": "OMN",
+      "name": "Oman",
+      "name_zh": "阿曼",
+      "short": "Oman",
+      "short_zh": "阿曼",
+      "region_term": {
+        "en": "governorate",
+        "zh": "省"
+      },
+      "bounds": [
+        51.58,
+        16.24,
+        60.24,
+        26.79
+      ],
+      "step": 0.006,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "OM-MU": "OM-MU",
+              "OM-BA": "OM-BA",
+              "OM-BU": "OM-BU",
+              "OM-ZA": "OM-ZA",
+              "OM-ZU": "OM-ZU",
+              "OM-WU": "OM-WU",
+              "OM-SH": "OM-SH",
+              "OM-SS": "OM-SS",
+              "OM-MA": "OM-MA",
+              "OM-BJ": "OM-BJ",
+              "OM-DA": "OM-DA"
+            }
+          }
+        ],
+        "names": {
+          "OM-MU": [
+            "Musandam",
+            "穆桑代姆省"
+          ],
+          "OM-BA": [
+            "Al Batinah North",
+            "北巴提奈省"
+          ],
+          "OM-BU": [
+            "Al Buraimi",
+            "布赖米省"
+          ],
+          "OM-ZA": [
+            "Ad Dhahirah",
+            "扎希拉省"
+          ],
+          "OM-ZU": [
+            "Dhofar",
+            "佐法尔省"
+          ],
+          "OM-WU": [
+            "Al Wusta",
+            "中部省"
+          ],
+          "OM-SH": [
+            "Ash Sharqiyah South",
+            "南沙尔基亚省"
+          ],
+          "OM-SS": [
+            "Ash Sharqiyah North",
+            "北沙尔基亚省"
+          ],
+          "OM-MA": [
+            "Muscat",
+            "马斯喀特省"
+          ],
+          "OM-BJ": [
+            "Al Batinah South",
+            "南巴提奈省"
+          ],
+          "OM-DA": [
+            "Ad Dakhiliyah",
+            "内地省"
+          ]
+        }
+      },
+      "data": [
+        "data/om/geo.js",
+        "data/om/books.js",
+        "data/om/places.js",
+        "data/om/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }
