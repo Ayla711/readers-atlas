@@ -18824,6 +18824,148 @@
         "KP-13"
       ],
       "wash": {}
+    },
+    {
+      "code": "pg",
+      "iso": "PNG",
+      "name": "Papua New Guinea",
+      "name_zh": "巴布亚新几内亚",
+      "short": "PNG",
+      "short_zh": "巴新",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        140.45,
+        -12.04,
+        156.37,
+        -0.95
+      ],
+      "step": 0.006,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "PG-SAN": "PG-SAN",
+              "PG-WPD": "PG-WPD",
+              "PG-ESW": "PG-ESW",
+              "PG-MPM": "PG-MPM",
+              "PG-MPL": "PG-MPL",
+              "PG-NPP": "PG-NPP",
+              "PG-MBA": "PG-MBA",
+              "PG-CPM": "PG-CPM",
+              "PG-NCD": "PG-NCD",
+              "PG-GPK": "PG-GPK",
+              "PG-NSB": "PG-NSB",
+              "PG-WBK": "PG-WBK",
+              "PG-EBR": "PG-EBR",
+              "PG-NIK": "PG-NIK",
+              "PG-MRL": "PG-MRL",
+              "PG-CPK": "PG-CPK",
+              "PG-EPW": "PG-EPW",
+              "PG-WHM": "PG-WHM",
+              "PG-SHM": "PG-SHM",
+              "PG-EHG": "PG-EHG"
+            }
+          }
+        ],
+        "names": {
+          "PG-SAN": [
+            "Sandaun",
+            "桑道恩省"
+          ],
+          "PG-WPD": [
+            "Western",
+            "西部省"
+          ],
+          "PG-ESW": [
+            "East Sepik",
+            "东塞皮克省"
+          ],
+          "PG-MPM": [
+            "Madang",
+            "马当省"
+          ],
+          "PG-MPL": [
+            "Morobe",
+            "莫罗贝省"
+          ],
+          "PG-NPP": [
+            "Northern",
+            "北部省"
+          ],
+          "PG-MBA": [
+            "Milne Bay",
+            "米尔恩湾省"
+          ],
+          "PG-CPM": [
+            "Central",
+            "中央省"
+          ],
+          "PG-NCD": [
+            "National Capital District",
+            "国家首都区"
+          ],
+          "PG-GPK": [
+            "Gulf",
+            "海湾省"
+          ],
+          "PG-NSB": [
+            "Bougainville",
+            "布干维尔自治区"
+          ],
+          "PG-WBK": [
+            "West New Britain",
+            "西新不列颠省"
+          ],
+          "PG-EBR": [
+            "East New Britain",
+            "东新不列颠省"
+          ],
+          "PG-NIK": [
+            "New Ireland",
+            "新爱尔兰省"
+          ],
+          "PG-MRL": [
+            "Manus",
+            "马努斯省"
+          ],
+          "PG-CPK": [
+            "Chimbu",
+            "钦布省"
+          ],
+          "PG-EPW": [
+            "Enga",
+            "恩加省"
+          ],
+          "PG-WHM": [
+            "Western Highlands",
+            "西高地省"
+          ],
+          "PG-SHM": [
+            "Southern Highlands",
+            "南高地省"
+          ],
+          "PG-EHG": [
+            "Eastern Highlands",
+            "东高地省"
+          ]
+        }
+      },
+      "data": [
+        "data/pg/geo.js",
+        "data/pg/books.js",
+        "data/pg/places.js",
+        "data/pg/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "PG-NCD"
+      ],
+      "wash": {}
     }
   ]
 }

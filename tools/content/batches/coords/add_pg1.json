@@ -1,0 +1,5 @@
+{
+ "pg-bougainville": {"lat": -6.24444444, "lon": 155.38388889, "st": "Bougainville Island (Wikipedia coordinates; Wikidata Q201766)", "su": "https://en.wikipedia.org/wiki/Bougainville_Island"},
+ "pg-sepik": {"lat": -3.84166667, "lon": 144.54166667, "st": "Sepik (Wikipedia coordinates; Wikidata Q848308)", "su": "https://en.wikipedia.org/wiki/Sepik"},
+ "pg-moveave": {"lat": -7.81, "lon": 146.32, "st": "Moveave Primary School, Moveave (Wikidata Q126511671 coordinates)", "su": "https://www.wikidata.org/wiki/Q126511671"}
+}

@@ -2277,3 +2277,6 @@
 | Pyongyang | Jan Engelhardt | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APyongyang_Skyline_-_02.jpg) |
 | Sinchon, South Hwanghae | European Commission DG ECHO | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Maize_harvest_in_South_Hwanghae.jpg) |
 | Hyesan | Xue Siyang | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A%E5%B7%A1%E9%81%93%E5%B7%A5%E5%87%BA%E5%93%81_photo_by_Xundaogong_-_panoramio_%28106%29.jpg) |
+| Bougainville Island | Biogeograph | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Bagana.jpg) |
+| Sepik River | David Bacon | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASepik_River_IMG_2197.jpg) |
+| Moveave | Dan Joseph (Mapillary) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Pangu_Highway_near_Silaura,_Gulf_Province,_Papua_New_Guinea_(2022).jpg) |
