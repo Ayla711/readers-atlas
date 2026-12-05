@@ -17999,6 +17999,126 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "so",
+      "iso": "SOM",
+      "name": "Somalia",
+      "name_zh": "索马里",
+      "short": "Somalia",
+      "short_zh": "索马里",
+      "region_term": {
+        "en": "region",
+        "zh": "州"
+      },
+      "bounds": [
+        40.57,
+        -2.1,
+        51.82,
+        12.39
+      ],
+      "step": 0.006,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "SO-NU": "SO-NU",
+              "SO-MU": "SO-MU",
+              "SO-GA": "SO-GA",
+              "SO-HI": "SO-HI",
+              "SO-BK": "SO-BK",
+              "SO-GE": "SO-GE",
+              "SO-BR": "SO-BR",
+              "SO-JH": "SO-JH",
+              "SO-JD": "SO-JD",
+              "SO-SH": "SO-SH",
+              "SO-BN": "SO-BN",
+              "SO-SD": "SO-SD",
+              "SO-BY": "SO-BY"
+            }
+          },
+          {
+            "field": "adm1_code",
+            "map": {
+              "SOL+00?": "SO-WO"
+            }
+          }
+        ],
+        "names": {
+          "SO-NU": [
+            "Nugaal",
+            "努加尔州"
+          ],
+          "SO-MU": [
+            "Mudug",
+            "穆杜格州"
+          ],
+          "SO-GA": [
+            "Galguduud",
+            "加勒古杜德州"
+          ],
+          "SO-HI": [
+            "Hiiraan",
+            "希兰州"
+          ],
+          "SO-BK": [
+            "Bakool",
+            "巴科勒州"
+          ],
+          "SO-GE": [
+            "Gedo",
+            "盖多州"
+          ],
+          "SO-BR": [
+            "Bari",
+            "巴里州"
+          ],
+          "SO-JH": [
+            "Lower Juba",
+            "下朱巴州"
+          ],
+          "SO-JD": [
+            "Middle Juba",
+            "中朱巴州"
+          ],
+          "SO-SH": [
+            "Lower Shabelle",
+            "下谢贝利州"
+          ],
+          "SO-BN": [
+            "Banadir",
+            "巴纳迪尔州"
+          ],
+          "SO-SD": [
+            "Middle Shabelle",
+            "中谢贝利州"
+          ],
+          "SO-BY": [
+            "Bay",
+            "拜州"
+          ],
+          "SO-WO": [
+            "Northwestern regions",
+            "西北部各州"
+          ]
+        }
+      },
+      "data": [
+        "data/so/geo.js",
+        "data/so/books.js",
+        "data/so/places.js",
+        "data/so/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "SO-BN"
+      ],
+      "wash": {},
+      "pov_units": [
+        "-99-X11~"
+      ]
     }
   ]
 }

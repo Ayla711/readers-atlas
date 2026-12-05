@@ -1,0 +1,124 @@
+{
+ "cc": "so",
+ "name": "索马里",
+ "date": "2026-12-04",
+ "rule": "v2",
+ "sources": {
+  "A": "没有找到索马里本国的评选名单，A 空着",
+  "B": "索马里课本书目 12-04 没有去读，B 空着",
+  "C": "没有顶级奖项的证据（法拉赫 1998 年获纽斯塔特奖是作家奖，不计入单本书）",
+  "D": "thegreatestbooks.org“以索马里为背景”条目（/the-greatest/somalia/books，12-04 在浏览器里读）；前 500 → 2，前 2000 → 1",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-04）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。索马里第一次评（12-04 用户定：剩下的国家都尽量补上，每国 2–3 本也可以）。按中国视角，自然地球数据里的“索马里兰”算作索马里的一部分（地图上合成“西北部各州”一个区）。没有找到本国评选名单，没有一本书够格；按 12-02、12-04 的规则破例收 3 部：法拉赫《地图》（D 3253，索马里第 1；摩加迪沙）、希尔西·阿里回忆录《异教徒》（E 1；摩加迪沙）、纳迪法·穆罕默德《失落灵魂的果园》（哈尔格萨）。法拉赫其他书同一作者只收一部",
+ "rows": [
+  {
+   "title": "Maps",
+   "author": "Nuruddin Farah",
+   "kind": "索马里作家（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "D 3253（索马里第 1）；Goodreads 1030；摩加迪沙"
+  },
+  {
+   "title": "Infidel",
+   "author": "Ayaan Hirsi Ali",
+   "kind": "索马里出生的荷兰作家（荷兰语首版）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "回忆录；D 7635（索马里第 3）；Goodreads 94004；摩加迪沙"
+  },
+  {
+   "title": "The Orchard of Lost Souls",
+   "author": "Nadifa Mohamed",
+   "kind": "哈尔格萨出生的英国作家（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "Goodreads 1934；哈尔格萨"
+  },
+  {
+   "title": "Secrets",
+   "author": "Nuruddin Farah",
+   "kind": "索马里作家（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 8032；同一作者已收《地图》"
+  },
+  {
+   "title": "From a Crooked Rib",
+   "author": "Nuruddin Farah",
+   "kind": "索马里作家（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 682；同一作者已收《地图》"
+  },
+  {
+   "title": "Desert Flower",
+   "author": "Waris Dirie",
+   "kind": "索马里出生的模特、作家（英语）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "回忆录；D 8941；Goodreads 44704；索马里部分写沙漠游牧生活，没有能核实的具体地点，未收"
+  },
+  {
+   "title": "A House in the Sky",
+   "author": "Amanda Lindhout",
+   "kind": "加拿大记者（英语）",
+   "points": {
+    "E": 1
+   },
+   "score": 1,
+   "cats": [
+    "E"
+   ],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "回忆录；Goodreads 76370；记者被绑架的纪实，按纪实报道未收"
+  },
+  {
+   "title": "Black Mamba Boy",
+   "author": "Nadifa Mohamed",
+   "kind": "哈尔格萨出生的英国作家（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "Goodreads 2455；主要写也门、吉布提等地；同一作者已收《失落灵魂的果园》"
+  }
+ ]
+}
