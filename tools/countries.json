@@ -17364,6 +17364,81 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "cr",
+      "iso": "CRI",
+      "name": "Costa Rica",
+      "name_zh": "哥斯达黎加",
+      "short": "Costa Rica",
+      "short_zh": "哥斯达黎加",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        -87.52,
+        5.12,
+        -82.16,
+        11.61
+      ],
+      "step": 0.006,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "CR-A": "CR-A",
+              "CR-G": "CR-G",
+              "CR-L": "CR-L",
+              "CR-P": "CR-P",
+              "CR-H": "CR-H",
+              "CR-SJ": "CR-SJ",
+              "CR-C": "CR-C"
+            }
+          }
+        ],
+        "names": {
+          "CR-A": [
+            "Alajuela",
+            "阿拉胡埃拉省"
+          ],
+          "CR-G": [
+            "Guanacaste",
+            "瓜纳卡斯特省"
+          ],
+          "CR-L": [
+            "Limón",
+            "利蒙省"
+          ],
+          "CR-P": [
+            "Puntarenas",
+            "蓬塔雷纳斯省"
+          ],
+          "CR-H": [
+            "Heredia",
+            "埃雷迪亚省"
+          ],
+          "CR-SJ": [
+            "San José",
+            "圣何塞省"
+          ],
+          "CR-C": [
+            "Cartago",
+            "卡塔戈省"
+          ]
+        }
+      },
+      "data": [
+        "data/cr/geo.js",
+        "data/cr/books.js",
+        "data/cr/places.js",
+        "data/cr/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }

@@ -2235,3 +2235,7 @@
 | Türkmenbaşy, on the Caspian | Doron | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATurkmenbashiSea.jpg) |
 | Sarygamysh Lake | Chainbreaker | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASarykamysh02.jpg) |
 | Karakum Desert | David Stanley | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKarakum_Desert%2C_Turkmenistan.jpg) |
+| Cabo Blanco Absolute Natural Reserve | Hans Hillewaert | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACabo_Blanco_Strict_Nature_Reserve.jpg) |
+| Río Azul, La Unión | Gustavogv | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AFoco_Mayor_-_panoramio.jpg) |
+| San Lucas Island | Rodtico21 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMuelle_Isla_San_Lucas_Puntarenas_Costa_Rica.jpg) |
+| Talamanca | dave massie | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AR%C3%ADo_Sixaola.jpg) |
