@@ -2271,3 +2271,6 @@
 | Hawalli | Zairon | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHawalli_Imam_Baqir_Mosque_Exterior_01.jpg) |
 | Mutla Ridge, Al Jahra | Mishari Alarfaj | [CC BY-SA 1.0](https://creativecommons.org/licenses/by-sa/1.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMutlaa.jpg) |
 | Doha | Krissubh | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ADoha_Corniche_by_KS.jpg) |
+| Sherubtse College, Kanglung | Sonam Chezom | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Sherubtse_College,_Bhutan_at_2.19.59_PM.jpg) |
+| Tang valley, Bumthang | Wiki surfer bcr | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATangValleyTraditionalHouses.jpg) |
+| Thimphu | Christopher J. Fynn | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AView_of_central_Thimphu_2019-07-21.jpg) |
