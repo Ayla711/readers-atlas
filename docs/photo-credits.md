@@ -2331,3 +2331,18 @@
 | Malé | Shahee Ilyas | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Male-total.jpg) |
 | Bandar Seri Begawan | Yu Chu Chin | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABandar_Seri_Begawan_24_December_2022_20.jpg) |
 | Belize City | Jasmine Halki | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABelize_City_harbour%2C_Belize.jpg) |
+| Bimini | Pietro | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAlice_Town_Bimini_Bahamas_02.jpg) |
+| Bridgetown: Creighton's Village and its model | David Stanley from Nanaimo, Canada | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Bridgetown_Careenage_(47582514241).jpg) |
+| São Tomé | wsrolim | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AOrg_4cd8129a56d8fa1d_1582100284000.jpg) |
+| Gros Islet | Lii | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AAt_the_top_of_Pigeon_Island.jpg) |
+| Carriacou | Vlad Podvorny | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACarriacou_%2827593339068%29.jpg) |
+| St. John's | José Anjo | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AAntigua_-_St._John%27s_from_Rat_Island_01.jpg) |
+| Massacre | Niko Lipsanen | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Crossroads_in_Canefield,_Dominica.jpg) |
+| Roseau: Jean Rhys's birthplace | Tournasol7 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ARoseau_River_in_Roseau_%282%29.jpg) |
+| Monte Carlo Casino | Fruitpunchline | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALe_casino_de_Monte-Carlo.JPG) |
+| Vaduz | AnonymousGuyFawkes | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AVaduz_Castle_1.jpg) |
+| Peleliu | Doricono | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Orange_Beach_in_Peleliu_Island.jpg) |
+| Basseterre: the island of A State of Independence | Gertjan R. | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABasseterre_from_sea_2.JPG) |
+| Santa Coloma | Diego Delso | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AIglesia_de_Santa_Coloma_de_Andorra%2C_Santa_Coloma%2C_Andorra%2C_2013-12-30%2C_DD_04.JPG) |
+| Pohnpei | Patrick Nunn | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AView_of_Pohnpei_Island_from_Ant_Atoll_%28Federated_States_of_Micronesia%29.jpg) |
+| Ebeye | NASA | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AEbeye_Island.jpg) |

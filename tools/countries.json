@@ -21592,10 +21592,10 @@
         "zh": "环礁"
       },
       "bounds": [
-        72.28,
-        -1.09,
-        74.15,
-        7.51
+        73.0,
+        3.7,
+        74.0,
+        4.75
       ],
       "step": 0.002,
       "regions": {
@@ -21857,6 +21857,1236 @@
         "data/bz/books.js",
         "data/bz/places.js",
         "data/bz/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "bs",
+      "iso": "BHS",
+      "name": "Bahamas",
+      "name_zh": "巴哈马",
+      "short": "Bahamas",
+      "short_zh": "巴哈马",
+      "region_term": {
+        "en": "district",
+        "zh": "区"
+      },
+      "bounds": [
+        -79.99,
+        20.51,
+        -72.35,
+        27.33
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "BS-IN": "BS-IN",
+              "BS-MG": "BS-MG",
+              "BS-AK": "BS-AK",
+              "BS-CK": "BS-CK",
+              "BS-EX": "BS-EX",
+              "BS-LI": "BS-LI",
+              "BS-RC": "BS-RC",
+              "BS-BP": "BS-BP",
+              "BS-SS": "BS-SS",
+              "BS-CS": "BS-CS",
+              "BS-MC": "BS-MC",
+              "BS-SA": "BS-SA",
+              "BS-CI": "BS-CI",
+              "BS-X01~": "BS-NP",
+              "BS-NS": "BS-NS",
+              "BS-CE": "BS-CE",
+              "BS-NE": "BS-NE",
+              "BS-SE": "BS-SE",
+              "BS-BY": "BS-BY",
+              "BS-MI": "BS-MI",
+              "BS-FP": "BS-FP",
+              "BS-WG": "BS-WG",
+              "BS-EG": "BS-EG",
+              "BS-CO": "BS-CO",
+              "BS-SO": "BS-SO",
+              "BS-NO": "BS-NO",
+              "BS-BI": "BS-BI",
+              "BS-RI": "BS-RI",
+              "BS-HI": "BS-HI",
+              "BS-SW": "BS-SW"
+            }
+          }
+        ],
+        "names": {
+          "BS-IN": [
+            "Inagua",
+            "伊纳瓜岛"
+          ],
+          "BS-MG": [
+            "Mayaguana",
+            "马亚瓜纳岛"
+          ],
+          "BS-AK": [
+            "Acklins",
+            "阿克林岛"
+          ],
+          "BS-CK": [
+            "Crooked Island and Long Cay",
+            "克鲁克德岛和朗岛"
+          ],
+          "BS-EX": [
+            "Exuma",
+            "埃克苏马区"
+          ],
+          "BS-LI": [
+            "Long Island",
+            "长岛"
+          ],
+          "BS-RC": [
+            "Rum Cay",
+            "拉姆岛"
+          ],
+          "BS-BP": [
+            "Black Point",
+            "布莱克角区"
+          ],
+          "BS-SS": [
+            "San Salvador",
+            "圣萨尔瓦多岛"
+          ],
+          "BS-CS": [
+            "Central Andros",
+            "中安德罗斯区"
+          ],
+          "BS-MC": [
+            "Mangrove Cay",
+            "曼格罗夫岛区"
+          ],
+          "BS-SA": [
+            "South Andros",
+            "南安德罗斯区"
+          ],
+          "BS-CI": [
+            "Cat Island",
+            "卡特岛"
+          ],
+          "BS-NS": [
+            "North Andros",
+            "北安德罗斯区"
+          ],
+          "BS-CE": [
+            "Central Eleuthera",
+            "中伊柳塞拉区"
+          ],
+          "BS-NE": [
+            "North Eleuthera",
+            "北伊柳塞拉区"
+          ],
+          "BS-SE": [
+            "South Eleuthera",
+            "南伊柳塞拉区"
+          ],
+          "BS-BY": [
+            "Berry Islands",
+            "贝里群岛"
+          ],
+          "BS-MI": [
+            "Moore's Island",
+            "摩尔岛"
+          ],
+          "BS-FP": [
+            "City of Freeport",
+            "自由港市"
+          ],
+          "BS-WG": [
+            "West Grand Bahama",
+            "西大巴哈马区"
+          ],
+          "BS-EG": [
+            "East Grand Bahama",
+            "东大巴哈马区"
+          ],
+          "BS-CO": [
+            "Central Abaco",
+            "中阿巴科区"
+          ],
+          "BS-SO": [
+            "South Abaco",
+            "南阿巴科区"
+          ],
+          "BS-NO": [
+            "North Abaco",
+            "北阿巴科区"
+          ],
+          "BS-BI": [
+            "Bimini",
+            "比米尼群岛"
+          ],
+          "BS-RI": [
+            "Ragged Island",
+            "拉吉德岛"
+          ],
+          "BS-HI": [
+            "Harbour Island",
+            "哈勃岛区"
+          ],
+          "BS-SW": [
+            "Spanish Wells",
+            "西班牙韦尔斯区"
+          ],
+          "BS-NP": [
+            "New Providence",
+            "新普罗维登斯岛"
+          ]
+        }
+      },
+      "data": [
+        "data/bs/geo.js",
+        "data/bs/books.js",
+        "data/bs/places.js",
+        "data/bs/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "bb",
+      "iso": "BRB",
+      "name": "Barbados",
+      "name_zh": "巴巴多斯",
+      "short": "Barbados",
+      "short_zh": "巴巴多斯",
+      "region_term": {
+        "en": "parish",
+        "zh": "区"
+      },
+      "bounds": [
+        -60.05,
+        12.65,
+        -59.03,
+        13.74
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "BB-06": "BB-06",
+              "BB-02": "BB-02",
+              "BB-09": "BB-09",
+              "BB-07": "BB-07",
+              "BB-04": "BB-04",
+              "BB-08": "BB-08",
+              "BB-01": "BB-01",
+              "BB-10": "BB-10",
+              "BB-05": "BB-05",
+              "BB-03": "BB-03",
+              "BB-11": "BB-11"
+            }
+          }
+        ],
+        "names": {
+          "BB-06": [
+            "Saint Joseph",
+            "圣约瑟夫区"
+          ],
+          "BB-02": [
+            "Saint Andrew",
+            "圣安德鲁区"
+          ],
+          "BB-09": [
+            "Saint Peter",
+            "圣彼得区"
+          ],
+          "BB-07": [
+            "Saint Lucy",
+            "圣露西区"
+          ],
+          "BB-04": [
+            "Saint James",
+            "圣詹姆斯区"
+          ],
+          "BB-08": [
+            "Saint Michael",
+            "圣迈克尔区"
+          ],
+          "BB-01": [
+            "Christ Church",
+            "基督城区"
+          ],
+          "BB-10": [
+            "Saint Philip",
+            "圣菲利普区"
+          ],
+          "BB-05": [
+            "Saint John",
+            "圣约翰区"
+          ],
+          "BB-03": [
+            "Saint George",
+            "圣乔治区"
+          ],
+          "BB-11": [
+            "Saint Thomas",
+            "圣托马斯区"
+          ]
+        }
+      },
+      "data": [
+        "data/bb/geo.js",
+        "data/bb/books.js",
+        "data/bb/places.js",
+        "data/bb/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "st",
+      "iso": "STP",
+      "name": "São Tomé and Príncipe",
+      "name_zh": "圣多美和普林西比",
+      "short": "São Tomé and Príncipe",
+      "short_zh": "圣多美和普林西比",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        6.06,
+        -0.38,
+        7.86,
+        2.1
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "ST-S": "ST-S",
+              "ST-P": "ST-P"
+            }
+          }
+        ],
+        "names": {
+          "ST-S": [
+            "São Tomé",
+            "圣多美省"
+          ],
+          "ST-P": [
+            "Príncipe",
+            "普林西比省"
+          ]
+        }
+      },
+      "data": [
+        "data/st/geo.js",
+        "data/st/books.js",
+        "data/st/places.js",
+        "data/st/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "lc",
+      "iso": "LCA",
+      "name": "Saint Lucia",
+      "name_zh": "圣卢西亚",
+      "short": "Saint Lucia",
+      "short_zh": "圣卢西亚",
+      "region_term": {
+        "en": "quarter",
+        "zh": "区"
+      },
+      "bounds": [
+        -61.48,
+        13.31,
+        -60.48,
+        14.51
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "LC-06": "LC-06",
+              "LC-02": "LC-02",
+              "LC-01": "LC-01",
+              "LC-10": "LC-10",
+              "LC-03": "LC-03",
+              "LC-07": "LC-07",
+              "LC-11": "LC-11",
+              "LC-08": "LC-08",
+              "LC-09": "LC-09",
+              "LC-05": "LC-05",
+              "LC-04": "LC-04"
+            }
+          }
+        ],
+        "names": {
+          "LC-06": [
+            "Gros Islet",
+            "格罗斯伊斯勒区"
+          ],
+          "LC-02": [
+            "Castries",
+            "卡斯特里区"
+          ],
+          "LC-01": [
+            "Anse-la-Raye",
+            "昂斯拉雷区"
+          ],
+          "LC-10": [
+            "Soufrière",
+            "苏弗里耶尔区"
+          ],
+          "LC-03": [
+            "Choiseul",
+            "舒瓦瑟尔区"
+          ],
+          "LC-07": [
+            "Laborie",
+            "拉博列区"
+          ],
+          "LC-11": [
+            "Vieux Fort",
+            "维约堡区"
+          ],
+          "LC-08": [
+            "Micoud",
+            "米库区"
+          ],
+          "LC-09": [
+            "Praslin",
+            "普拉兰区"
+          ],
+          "LC-05": [
+            "Dennery",
+            "登内里区"
+          ],
+          "LC-04": [
+            "Dauphin",
+            "多芬区"
+          ]
+        }
+      },
+      "data": [
+        "data/lc/geo.js",
+        "data/lc/books.js",
+        "data/lc/places.js",
+        "data/lc/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "fm",
+      "iso": "FSM",
+      "name": "Micronesia",
+      "name_zh": "密克罗尼西亚联邦",
+      "short": "Micronesia",
+      "short_zh": "密克罗尼西亚联邦",
+      "region_term": {
+        "en": "state",
+        "zh": "州"
+      },
+      "bounds": [
+        157.85,
+        6.6,
+        158.6,
+        7.2
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "FM-KSA": "FM-KSA",
+              "FM-PNI": "FM-PNI",
+              "FM-TRK": "FM-TRK",
+              "FM-YAP": "FM-YAP"
+            }
+          }
+        ],
+        "names": {
+          "FM-KSA": [
+            "Kosrae",
+            "科斯雷州"
+          ],
+          "FM-PNI": [
+            "Pohnpei",
+            "波纳佩州"
+          ],
+          "FM-TRK": [
+            "Chuuk",
+            "丘克州"
+          ],
+          "FM-YAP": [
+            "Yap",
+            "雅浦州"
+          ]
+        }
+      },
+      "data": [
+        "data/fm/geo.js",
+        "data/fm/books.js",
+        "data/fm/places.js",
+        "data/fm/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "gd",
+      "iso": "GRD",
+      "name": "Grenada",
+      "name_zh": "格林纳达",
+      "short": "Grenada",
+      "short_zh": "格林纳达",
+      "region_term": {
+        "en": "parish",
+        "zh": "区"
+      },
+      "bounds": [
+        -62.19,
+        11.6,
+        -61.02,
+        12.93
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "GD-03": "GD-03",
+              "GD-02": "GD-02",
+              "GD-01": "GD-01",
+              "GD-06": "GD-06",
+              "GD-05": "GD-05",
+              "GD-04": "GD-04",
+              "GD-10": "GD-10"
+            }
+          }
+        ],
+        "names": {
+          "GD-03": [
+            "Saint George",
+            "圣乔治区"
+          ],
+          "GD-02": [
+            "Saint David",
+            "圣戴维区"
+          ],
+          "GD-01": [
+            "Saint Andrew",
+            "圣安德鲁区"
+          ],
+          "GD-06": [
+            "Saint Patrick",
+            "圣帕特里克区"
+          ],
+          "GD-05": [
+            "Saint Mark",
+            "圣马克区"
+          ],
+          "GD-04": [
+            "Saint John",
+            "圣约翰区"
+          ],
+          "GD-10": [
+            "Carriacou and Petite Martinique",
+            "卡里亚库和小马提尼克"
+          ]
+        }
+      },
+      "data": [
+        "data/gd/geo.js",
+        "data/gd/books.js",
+        "data/gd/places.js",
+        "data/gd/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "ag",
+      "iso": "ATG",
+      "name": "Antigua and Barbuda",
+      "name_zh": "安提瓜和巴布达",
+      "short": "Antigua and Barbuda",
+      "short_zh": "安提瓜和巴布达",
+      "region_term": {
+        "en": "parish",
+        "zh": "区"
+      },
+      "bounds": [
+        -62.75,
+        16.53,
+        -61.27,
+        18.13
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "AG-06": "AG-06",
+              "AG-08": "AG-08",
+              "AG-07": "AG-07",
+              "AG-03": "AG-03",
+              "AG-04": "AG-04",
+              "AG-05": "AG-05",
+              "AG-10": "AG-10",
+              "AG-11": "AG-11"
+            }
+          }
+        ],
+        "names": {
+          "AG-06": [
+            "Saint Paul",
+            "圣保罗区"
+          ],
+          "AG-08": [
+            "Saint Philip",
+            "圣菲利普区"
+          ],
+          "AG-07": [
+            "Saint Peter",
+            "圣彼得区"
+          ],
+          "AG-03": [
+            "Saint George",
+            "圣乔治区"
+          ],
+          "AG-04": [
+            "Saint John",
+            "圣约翰区"
+          ],
+          "AG-05": [
+            "Saint Mary",
+            "圣玛丽区"
+          ],
+          "AG-10": [
+            "Barbuda",
+            "巴布达岛"
+          ],
+          "AG-11": [
+            "Redonda",
+            "雷东达岛"
+          ]
+        }
+      },
+      "data": [
+        "data/ag/geo.js",
+        "data/ag/books.js",
+        "data/ag/places.js",
+        "data/ag/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "dm",
+      "iso": "DMA",
+      "name": "Dominica",
+      "name_zh": "多米尼克",
+      "short": "Dominica",
+      "short_zh": "多米尼克",
+      "region_term": {
+        "en": "parish",
+        "zh": "堂区"
+      },
+      "bounds": [
+        -61.89,
+        14.8,
+        -60.85,
+        16.03
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "DM-09": "DM-09",
+              "DM-03": "DM-03",
+              "DM-02": "DM-02",
+              "DM-05": "DM-05",
+              "DM-11": "DM-11",
+              "DM-06": "DM-06",
+              "DM-10": "DM-10",
+              "DM-04": "DM-04",
+              "DM-07": "DM-07",
+              "DM-08": "DM-08"
+            }
+          }
+        ],
+        "names": {
+          "DM-09": [
+            "Saint Patrick",
+            "圣帕特里克堂区"
+          ],
+          "DM-03": [
+            "Saint David",
+            "圣戴维堂区"
+          ],
+          "DM-02": [
+            "Saint Andrew",
+            "圣安德鲁堂区"
+          ],
+          "DM-05": [
+            "Saint John",
+            "圣约翰堂区"
+          ],
+          "DM-11": [
+            "Saint Peter",
+            "圣彼得堂区"
+          ],
+          "DM-06": [
+            "Saint Joseph",
+            "圣约瑟夫堂区"
+          ],
+          "DM-10": [
+            "Saint Paul",
+            "圣保罗堂区"
+          ],
+          "DM-04": [
+            "Saint George",
+            "圣乔治堂区"
+          ],
+          "DM-07": [
+            "Saint Luke",
+            "圣卢克堂区"
+          ],
+          "DM-08": [
+            "Saint Mark",
+            "圣马克堂区"
+          ]
+        }
+      },
+      "data": [
+        "data/dm/geo.js",
+        "data/dm/books.js",
+        "data/dm/places.js",
+        "data/dm/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "mc",
+      "iso": "MCO",
+      "name": "Monaco",
+      "name_zh": "摩纳哥",
+      "short": "Monaco",
+      "short_zh": "摩纳哥",
+      "region_term": {
+        "en": "principality",
+        "zh": "公国"
+      },
+      "bounds": [
+        6.97,
+        43.32,
+        7.84,
+        44.16
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "MC-X01~": "MC-MC"
+            }
+          }
+        ],
+        "names": {
+          "MC-MC": [
+            "Monaco",
+            "摩纳哥"
+          ]
+        }
+      },
+      "data": [
+        "data/mc/geo.js",
+        "data/mc/books.js",
+        "data/mc/places.js",
+        "data/mc/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "li",
+      "iso": "LIE",
+      "name": "Liechtenstein",
+      "name_zh": "列支敦士登",
+      "short": "Liechtenstein",
+      "short_zh": "列支敦士登",
+      "region_term": {
+        "en": "municipality",
+        "zh": "市镇"
+      },
+      "bounds": [
+        9.08,
+        46.65,
+        10.02,
+        47.66
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "LI-09": "LI-09",
+              "LI-07": "LI-07",
+              "LI-10": "LI-10",
+              "LI-01": "LI-01",
+              "LI-05": "LI-05",
+              "LI-02": "LI-02",
+              "LI-04": "LI-04",
+              "LI-08": "LI-08",
+              "LI-06": "LI-06",
+              "LI-11": "LI-11",
+              "LI-03": "LI-03"
+            }
+          }
+        ],
+        "names": {
+          "LI-09": [
+            "Triesen",
+            "特里森"
+          ],
+          "LI-07": [
+            "Schaan",
+            "沙恩"
+          ],
+          "LI-10": [
+            "Triesenberg",
+            "特里森贝格"
+          ],
+          "LI-01": [
+            "Balzers",
+            "巴尔采斯"
+          ],
+          "LI-05": [
+            "Planken",
+            "普兰肯"
+          ],
+          "LI-02": [
+            "Eschen",
+            "埃申"
+          ],
+          "LI-04": [
+            "Mauren",
+            "毛伦"
+          ],
+          "LI-08": [
+            "Schellenberg",
+            "施伦贝格"
+          ],
+          "LI-06": [
+            "Ruggell",
+            "鲁格尔"
+          ],
+          "LI-11": [
+            "Vaduz",
+            "瓦杜兹"
+          ],
+          "LI-03": [
+            "Gamprin",
+            "甘普林"
+          ]
+        }
+      },
+      "data": [
+        "data/li/geo.js",
+        "data/li/books.js",
+        "data/li/places.js",
+        "data/li/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "mh",
+      "iso": "MHL",
+      "name": "Marshall Islands",
+      "name_zh": "马绍尔群岛",
+      "short": "Marshall Islands",
+      "short_zh": "马绍尔群岛",
+      "region_term": {
+        "en": "chain",
+        "zh": "列岛"
+      },
+      "bounds": [
+        166.4,
+        7.9,
+        168.4,
+        9.6
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "MH-L": "MH-L",
+              "MH-T": "MH-T"
+            }
+          }
+        ],
+        "names": {
+          "MH-L": [
+            "Ralik Chain",
+            "拉利克列岛"
+          ],
+          "MH-T": [
+            "Ratak Chain",
+            "拉塔克列岛"
+          ]
+        }
+      },
+      "data": [
+        "data/mh/geo.js",
+        "data/mh/books.js",
+        "data/mh/places.js",
+        "data/mh/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "pw",
+      "iso": "PLW",
+      "name": "Palau",
+      "name_zh": "帕劳",
+      "short": "Palau",
+      "short_zh": "帕劳",
+      "region_term": {
+        "en": "state",
+        "zh": "州"
+      },
+      "bounds": [
+        133.9,
+        6.75,
+        134.8,
+        7.85
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "PW-350": "PW-350",
+              "PW-150": "PW-150",
+              "PW-227": "PW-227",
+              "PW-224": "PW-224",
+              "PW-002": "PW-002",
+              "PW-004": "PW-004",
+              "PW-226": "PW-226",
+              "PW-212": "PW-212",
+              "PW-228": "PW-228",
+              "PW-214": "PW-214",
+              "PW-218": "PW-218",
+              "PW-222": "PW-222",
+              "PW-050": "PW-050",
+              "PW-370": "PW-370",
+              "PW-010": "PW-010",
+              "PW-100": "PW-100"
+            }
+          }
+        ],
+        "names": {
+          "PW-350": [
+            "Peleliu",
+            "佩莱利乌州"
+          ],
+          "PW-150": [
+            "Koror",
+            "科罗尔州"
+          ],
+          "PW-227": [
+            "Ngeremlengui",
+            "埃雷姆伦维州"
+          ],
+          "PW-224": [
+            "Ngatpang",
+            "雅庞州"
+          ],
+          "PW-002": [
+            "Aimeliik",
+            "艾梅利克州"
+          ],
+          "PW-004": [
+            "Airai",
+            "艾拉伊州"
+          ],
+          "PW-226": [
+            "Ngchesar",
+            "恩切萨尔州"
+          ],
+          "PW-212": [
+            "Melekeok",
+            "梅莱凯奥克州"
+          ],
+          "PW-228": [
+            "Ngiwal",
+            "宜瓦尔州"
+          ],
+          "PW-214": [
+            "Ngaraard",
+            "雅拉尔德州"
+          ],
+          "PW-218": [
+            "Ngarchelong",
+            "雅切隆州"
+          ],
+          "PW-222": [
+            "Ngardmau",
+            "雅德马乌州"
+          ],
+          "PW-050": [
+            "Hatobohei",
+            "哈托博海伊州"
+          ],
+          "PW-370": [
+            "Sonsorol",
+            "松索罗尔州"
+          ],
+          "PW-010": [
+            "Angaur",
+            "安加尔州"
+          ],
+          "PW-100": [
+            "Kayangel",
+            "卡扬埃尔州"
+          ]
+        }
+      },
+      "data": [
+        "data/pw/geo.js",
+        "data/pw/books.js",
+        "data/pw/places.js",
+        "data/pw/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "kn",
+      "iso": "KNA",
+      "name": "Saint Kitts and Nevis",
+      "name_zh": "圣基茨和尼维斯",
+      "short": "Saint Kitts and Nevis",
+      "short_zh": "圣基茨和尼维斯",
+      "region_term": {
+        "en": "parish",
+        "zh": "区"
+      },
+      "bounds": [
+        -63.26,
+        16.7,
+        -62.14,
+        17.82
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "KN-10": "KN-10",
+              "KN-07": "KN-07",
+              "KN-04": "KN-04",
+              "KN-05": "KN-05",
+              "KN-12": "KN-12",
+              "KN-09": "KN-09",
+              "KN-02": "KN-02",
+              "KN-13": "KN-13",
+              "KN-14": "KN-14",
+              "KN-03": "KN-03",
+              "KN-11": "KN-11",
+              "KN-08": "KN-08",
+              "KN-01": "KN-01",
+              "KN-06": "KN-06"
+            }
+          }
+        ],
+        "names": {
+          "KN-10": [
+            "Saint Paul Charlestown",
+            "圣保罗查尔斯敦区"
+          ],
+          "KN-07": [
+            "Saint John Figtree",
+            "圣约翰费格特里区"
+          ],
+          "KN-04": [
+            "Saint George Gingerland",
+            "圣乔治金哲兰区"
+          ],
+          "KN-05": [
+            "Saint James Windward",
+            "圣詹姆斯温沃德区"
+          ],
+          "KN-12": [
+            "Saint Thomas Lowland",
+            "圣托马斯低地区"
+          ],
+          "KN-09": [
+            "Saint Paul Capesterre",
+            "圣保罗卡皮斯特莱区"
+          ],
+          "KN-02": [
+            "Saint Anne Sandy Point",
+            "圣安娜沙角区"
+          ],
+          "KN-13": [
+            "Saint Thomas Middle Island",
+            "圣托马斯米德艾兰区"
+          ],
+          "KN-14": [
+            "Trinity Palmetto Point",
+            "特立尼提帕美托角区"
+          ],
+          "KN-03": [
+            "Saint George Basseterre",
+            "圣乔治巴塞特莱区"
+          ],
+          "KN-11": [
+            "Saint Peter Basseterre",
+            "圣彼得巴塞特莱区"
+          ],
+          "KN-08": [
+            "Saint Mary Cayon",
+            "圣玛丽卡永区"
+          ],
+          "KN-01": [
+            "Christ Church Nichola Town",
+            "基督教会尼古拉镇区"
+          ],
+          "KN-06": [
+            "Saint John Capesterre",
+            "圣约翰卡皮斯特莱区"
+          ]
+        }
+      },
+      "data": [
+        "data/kn/geo.js",
+        "data/kn/books.js",
+        "data/kn/places.js",
+        "data/kn/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "ad",
+      "iso": "AND",
+      "name": "Andorra",
+      "name_zh": "安道尔",
+      "short": "Andorra",
+      "short_zh": "安道尔",
+      "region_term": {
+        "en": "parish",
+        "zh": "堂区"
+      },
+      "bounds": [
+        1.01,
+        42.03,
+        2.17,
+        43.05
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "AD-05": "AD-05",
+              "AD-02": "AD-02",
+              "AD-03": "AD-03",
+              "AD-04": "AD-04",
+              "AD-06": "AD-06",
+              "AD-08": "AD-08",
+              "AD-07": "AD-07"
+            }
+          }
+        ],
+        "names": {
+          "AD-05": [
+            "Ordino",
+            "奥尔迪诺"
+          ],
+          "AD-02": [
+            "Canillo",
+            "卡尼略"
+          ],
+          "AD-03": [
+            "Encamp",
+            "恩坎普"
+          ],
+          "AD-04": [
+            "La Massana",
+            "马萨纳"
+          ],
+          "AD-06": [
+            "Sant Julià de Lòria",
+            "圣胡利娅-德洛里亚"
+          ],
+          "AD-08": [
+            "Escaldes-Engordany",
+            "莱塞斯卡尔德-恩戈尔达尼"
+          ],
+          "AD-07": [
+            "Andorra la Vella",
+            "安道尔城"
+          ]
+        }
+      },
+      "data": [
+        "data/ad/geo.js",
+        "data/ad/books.js",
+        "data/ad/places.js",
+        "data/ad/lines.js"
       ],
       "open": true,
       "small_regions": [],

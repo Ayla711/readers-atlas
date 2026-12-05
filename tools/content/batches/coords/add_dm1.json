@@ -1,0 +1,14 @@
+{
+ "dm-massacre": {
+  "lat": 15.35,
+  "lon": -61.4,
+  "st": "Massacre, Dominica (Wikipedia coordinates)",
+  "su": "https://en.wikipedia.org/wiki/Massacre,_Dominica"
+ },
+ "dm-roseau": {
+  "lat": 15.30138889,
+  "lon": -61.38833333,
+  "st": "Roseau (Wikipedia coordinates)",
+  "su": "https://en.wikipedia.org/wiki/Roseau"
+ }
+}
