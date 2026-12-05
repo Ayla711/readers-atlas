@@ -17779,6 +17779,111 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "na",
+      "iso": "NAM",
+      "name": "Namibia",
+      "name_zh": "纳米比亚",
+      "short": "Namibia",
+      "short_zh": "纳米比亚",
+      "region_term": {
+        "en": "region",
+        "zh": "区"
+      },
+      "bounds": [
+        11.32,
+        -29.36,
+        25.66,
+        -16.55
+      ],
+      "step": 0.006,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "NA-KA": "NA-KA",
+              "NA-KU": "NA-KU",
+              "NA-OS": "NA-OS",
+              "NA-OW": "NA-OW",
+              "NA-OK": "NA-OK",
+              "NA-CA": "NA-CA",
+              "NA-HA": "NA-HA",
+              "NA-OD": "NA-OD",
+              "NA-OH": "NA-OH",
+              "NA-ER": "NA-ER",
+              "NA-KH": "NA-KH",
+              "NA-ON": "NA-ON",
+              "NA-OT": "NA-OT"
+            }
+          }
+        ],
+        "names": {
+          "NA-KA": [
+            "Karas",
+            "卡拉斯区"
+          ],
+          "NA-KU": [
+            "Kunene",
+            "库内内区"
+          ],
+          "NA-OS": [
+            "Omusati",
+            "奥穆萨蒂区"
+          ],
+          "NA-OW": [
+            "Ohangwena",
+            "奥汉圭纳区"
+          ],
+          "NA-OK": [
+            "Kavango East and West",
+            "东、西卡万戈区"
+          ],
+          "NA-CA": [
+            "Zambezi",
+            "赞比西区"
+          ],
+          "NA-HA": [
+            "Hardap",
+            "哈达普区"
+          ],
+          "NA-OD": [
+            "Otjozondjupa",
+            "奥乔宗朱帕区"
+          ],
+          "NA-OH": [
+            "Omaheke",
+            "奥马海凯区"
+          ],
+          "NA-ER": [
+            "Erongo",
+            "埃龙戈区"
+          ],
+          "NA-KH": [
+            "Khomas",
+            "霍马斯区"
+          ],
+          "NA-ON": [
+            "Oshana",
+            "奥沙纳区"
+          ],
+          "NA-OT": [
+            "Oshikoto",
+            "奥希科托区"
+          ]
+        }
+      },
+      "data": [
+        "data/na/geo.js",
+        "data/na/books.js",
+        "data/na/places.js",
+        "data/na/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }

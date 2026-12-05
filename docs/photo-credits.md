@@ -2248,3 +2248,5 @@
 | San Salvador | Spartacous Cacao | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACentro_Hist%C3%B3rico_de_San_Salvador_6.jpg) |
 | Chalatenango | Marvin Solis | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALos_zapotes%2C_chalatenango_-_panoramio.jpg) |
 | La Herradura | Daniel Chavez Castro | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APuerto_San_Luis_La_Herradura%2C_La_Paz._-_panoramio.jpg) |
+| Henno Martin Shelter, Kuiseb Canyon | Sänger | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHenno_Martin_Shelter.jpg) |
+| The Owambo north (Ovamboland) | Vision2030 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATypical_landscape_of_Oshana_Region%2C_Namibia.jpg) |
