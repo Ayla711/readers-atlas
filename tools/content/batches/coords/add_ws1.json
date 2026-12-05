@@ -1,0 +1,5 @@
+{
+ "ws-apia": {"lat": -13.83333333, "lon": -171.75, "st": "Apia (Wikipedia coordinates; Wikidata Q36260)", "su": "https://en.wikipedia.org/wiki/Apia"},
+ "ws-tiavea": {"lat": -13.97305556, "lon": -171.46305556, "st": "Tiavea Bay (Wikidata Q32033272 coordinates)", "su": "https://www.wikidata.org/wiki/Q32033272"},
+ "ws-vaea": {"lat": -13.86361111, "lon": -171.77361111, "st": "Mount Vaea (Wikipedia coordinates; Wikidata Q3322165)", "su": "https://en.wikipedia.org/wiki/Mount_Vaea"}
+}

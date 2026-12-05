@@ -19201,6 +19201,932 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "mu",
+      "iso": "MUS",
+      "name": "Mauritius",
+      "name_zh": "毛里求斯",
+      "short": "Mauritius",
+      "short_zh": "毛里求斯",
+      "region_term": {
+        "en": "district",
+        "zh": "区"
+      },
+      "bounds": [
+        56.9,
+        -20.95,
+        58.2,
+        -19.6
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "MU-RR": "MU-RR",
+              "MU-PA": "MU-PA",
+              "MU-PL": "MU-PL",
+              "MU-BL": "MU-BL",
+              "MU-SA": "MU-SA",
+              "MU-GP": "MU-GP",
+              "MU-FL": "MU-FL",
+              "MU-AG": "MU-AG",
+              "MU-RO": "MU-RO",
+              "MU-MO": "MU-MO",
+              "MU-PW": "MU-PW",
+              "MU-BR": "MU-PW",
+              "MU-QB": "MU-PW",
+              "MU-VP": "MU-PW",
+              "MU-CU": "MU-PW"
+            }
+          }
+        ],
+        "names": {
+          "MU-RR": [
+            "Rivière du Rempart",
+            "朗帕河区"
+          ],
+          "MU-PA": [
+            "Pamplemousses",
+            "庞普勒穆斯区"
+          ],
+          "MU-PL": [
+            "Port Louis",
+            "路易港"
+          ],
+          "MU-BL": [
+            "Black River",
+            "黑河区"
+          ],
+          "MU-SA": [
+            "Savanne",
+            "萨凡纳区"
+          ],
+          "MU-GP": [
+            "Grand Port",
+            "大港区"
+          ],
+          "MU-FL": [
+            "Flacq",
+            "弗拉克区"
+          ],
+          "MU-AG": [
+            "Agaléga",
+            "阿加莱加群岛"
+          ],
+          "MU-RO": [
+            "Rodrigues",
+            "罗德里格斯岛"
+          ],
+          "MU-MO": [
+            "Moka",
+            "莫卡区"
+          ],
+          "MU-PW": [
+            "Plaines Wilhems",
+            "威廉平原区"
+          ]
+        }
+      },
+      "data": [
+        "data/mu/geo.js",
+        "data/mu/books.js",
+        "data/mu/places.js",
+        "data/mu/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "MU-AG",
+        "MU-RO"
+      ],
+      "wash": {}
+    },
+    {
+      "code": "sl",
+      "iso": "SLE",
+      "name": "Sierra Leone",
+      "name_zh": "塞拉利昂",
+      "short": "Sierra Leone",
+      "short_zh": "塞拉利昂",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        -13.7,
+        6.52,
+        -9.88,
+        10.4
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "SL-N": "SL-N",
+              "SL-E": "SL-E",
+              "SL-S": "SL-S",
+              "SL-W": "SL-W"
+            }
+          }
+        ],
+        "names": {
+          "SL-N": [
+            "Northern",
+            "北方省"
+          ],
+          "SL-E": [
+            "Eastern",
+            "东方省"
+          ],
+          "SL-S": [
+            "Southern",
+            "南方省"
+          ],
+          "SL-W": [
+            "Western Area",
+            "西部区"
+          ]
+        }
+      },
+      "data": [
+        "data/sl/geo.js",
+        "data/sl/books.js",
+        "data/sl/places.js",
+        "data/sl/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "lr",
+      "iso": "LBR",
+      "name": "Liberia",
+      "name_zh": "利比里亚",
+      "short": "Liberia",
+      "short_zh": "利比里亚",
+      "region_term": {
+        "en": "county",
+        "zh": "县"
+      },
+      "bounds": [
+        -11.88,
+        3.95,
+        -6.98,
+        8.97
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "LR-CM": "LR-CM",
+              "LR-X1~": "LR-GP",
+              "LR-LO": "LR-LO",
+              "LR-NI": "LR-NI",
+              "LR-GG": "LR-GG",
+              "LR-X2~": "LR-RG",
+              "LR-MY": "LR-MY",
+              "LR-BG": "LR-BG",
+              "LR-BM": "LR-BM",
+              "LR-MO": "LR-MO",
+              "LR-MG": "LR-MG",
+              "LR-GB": "LR-GB",
+              "LR-RI": "LR-RI",
+              "LR-SI": "LR-SI",
+              "LR-GK": "LR-GK"
+            }
+          }
+        ],
+        "names": {
+          "LR-CM": [
+            "Grand Cape Mount",
+            "大角山县"
+          ],
+          "LR-LO": [
+            "Lofa",
+            "洛法县"
+          ],
+          "LR-NI": [
+            "Nimba",
+            "宁巴县"
+          ],
+          "LR-GG": [
+            "Grand Gedeh",
+            "大各德县"
+          ],
+          "LR-MY": [
+            "Maryland",
+            "马里兰县"
+          ],
+          "LR-BG": [
+            "Bong",
+            "邦县"
+          ],
+          "LR-BM": [
+            "Bomi",
+            "伯米县"
+          ],
+          "LR-MO": [
+            "Montserrado",
+            "蒙特塞拉多县"
+          ],
+          "LR-MG": [
+            "Margibi",
+            "马及比县"
+          ],
+          "LR-GB": [
+            "Grand Bassa",
+            "大巴萨县"
+          ],
+          "LR-RI": [
+            "River Cess",
+            "里弗塞斯县"
+          ],
+          "LR-SI": [
+            "Sinoe",
+            "锡诺县"
+          ],
+          "LR-GK": [
+            "Grand Kru",
+            "大克鲁县"
+          ],
+          "LR-GP": [
+            "Gbarpolu",
+            "巴波卢县"
+          ],
+          "LR-RG": [
+            "River Gee",
+            "吉河县"
+          ]
+        }
+      },
+      "data": [
+        "data/lr/geo.js",
+        "data/lr/books.js",
+        "data/lr/places.js",
+        "data/lr/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "gm",
+      "iso": "GMB",
+      "name": "The Gambia",
+      "name_zh": "冈比亚",
+      "short": "The Gambia",
+      "short_zh": "冈比亚",
+      "region_term": {
+        "en": "division",
+        "zh": "区"
+      },
+      "bounds": [
+        -17.23,
+        12.67,
+        -13.42,
+        14.22
+      ],
+      "step": 0.003,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "GM-M": "GM-M",
+              "GM-N": "GM-N",
+              "GM-U": "GM-U",
+              "GM-L": "GM-L",
+              "GM-W": "GM-W",
+              "GM-B": "GM-B"
+            }
+          }
+        ],
+        "names": {
+          "GM-M": [
+            "Central River",
+            "中河区"
+          ],
+          "GM-N": [
+            "North Bank",
+            "北岸区"
+          ],
+          "GM-U": [
+            "Upper River",
+            "上河区"
+          ],
+          "GM-L": [
+            "Lower River",
+            "下河区"
+          ],
+          "GM-W": [
+            "West Coast",
+            "西海岸区"
+          ],
+          "GM-B": [
+            "Banjul",
+            "班竹"
+          ]
+        }
+      },
+      "data": [
+        "data/gm/geo.js",
+        "data/gm/books.js",
+        "data/gm/places.js",
+        "data/gm/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "GM-B"
+      ],
+      "wash": {}
+    },
+    {
+      "code": "cg",
+      "iso": "COG",
+      "name": "Republic of the Congo",
+      "name_zh": "刚果（布）",
+      "short": "Congo",
+      "short_zh": "刚果（布）",
+      "region_term": {
+        "en": "department",
+        "zh": "省"
+      },
+      "bounds": [
+        10.71,
+        -5.42,
+        19.04,
+        4.11
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "CG-7": "CG-7",
+              "CG-8": "CG-8",
+              "CG-14": "CG-14",
+              "CG-12": "CG-12",
+              "CG-BZV": "CG-BZV",
+              "CG-11": "CG-11",
+              "CG-9": "CG-9",
+              "CG-5": "CG-5",
+              "CG-13": "CG-13",
+              "CG-15": "CG-15",
+              "CG-2": "CG-2",
+              "CG-16": "CG-16"
+            }
+          }
+        ],
+        "names": {
+          "CG-7": [
+            "Likouala",
+            "利夸拉省"
+          ],
+          "CG-8": [
+            "Cuvette",
+            "盆地省"
+          ],
+          "CG-14": [
+            "Plateaux",
+            "高原省"
+          ],
+          "CG-12": [
+            "Pool",
+            "普尔省"
+          ],
+          "CG-BZV": [
+            "Brazzaville",
+            "布拉柴维尔"
+          ],
+          "CG-11": [
+            "Bouenza",
+            "布恩扎省"
+          ],
+          "CG-9": [
+            "Niari",
+            "尼阿里省"
+          ],
+          "CG-5": [
+            "Kouilou",
+            "奎卢省"
+          ],
+          "CG-13": [
+            "Sangha",
+            "桑加省"
+          ],
+          "CG-15": [
+            "Cuvette-Ouest",
+            "西盆地省"
+          ],
+          "CG-2": [
+            "Lékoumou",
+            "莱库穆省"
+          ],
+          "CG-16": [
+            "Pointe-Noire",
+            "黑角"
+          ]
+        }
+      },
+      "data": [
+        "data/cg/geo.js",
+        "data/cg/books.js",
+        "data/cg/places.js",
+        "data/cg/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "CG-BZV",
+        "CG-16"
+      ],
+      "wash": {}
+    },
+    {
+      "code": "gn",
+      "iso": "GIN",
+      "name": "Guinea",
+      "name_zh": "几内亚",
+      "short": "Guinea",
+      "short_zh": "几内亚",
+      "region_term": {
+        "en": "region",
+        "zh": "大区"
+      },
+      "bounds": [
+        -15.48,
+        6.79,
+        -7.26,
+        13.07
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "region",
+            "map": {
+              "Boke": "GN-B",
+              "Conakry": "GN-C",
+              "Kindia": "GN-D",
+              "Faranah": "GN-F",
+              "Kankan": "GN-K",
+              "Labé": "GN-L",
+              "Mamou": "GN-M",
+              "Nzérékoré": "GN-N"
+            }
+          }
+        ],
+        "names": {
+          "GN-B": [
+            "Boké",
+            "博凯大区"
+          ],
+          "GN-C": [
+            "Conakry",
+            "科纳克里"
+          ],
+          "GN-D": [
+            "Kindia",
+            "金迪亚大区"
+          ],
+          "GN-F": [
+            "Faranah",
+            "法拉纳大区"
+          ],
+          "GN-K": [
+            "Kankan",
+            "康康大区"
+          ],
+          "GN-L": [
+            "Labé",
+            "拉贝大区"
+          ],
+          "GN-M": [
+            "Mamou",
+            "马木大区"
+          ],
+          "GN-N": [
+            "Nzérékoré",
+            "恩泽雷科雷大区"
+          ]
+        }
+      },
+      "data": [
+        "data/gn/geo.js",
+        "data/gn/books.js",
+        "data/gn/places.js",
+        "data/gn/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "GN-C"
+      ],
+      "wash": {}
+    },
+    {
+      "code": "bj",
+      "iso": "BEN",
+      "name": "Benin",
+      "name_zh": "贝宁",
+      "short": "Benin",
+      "short_zh": "贝宁",
+      "region_term": {
+        "en": "department",
+        "zh": "省"
+      },
+      "bounds": [
+        0.36,
+        5.81,
+        4.24,
+        12.8
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "BJ-AL": "BJ-AL",
+              "BJ-BO": "BJ-BO",
+              "BJ-PL": "BJ-PL",
+              "BJ-CO": "BJ-CO",
+              "BJ-OU": "BJ-OU",
+              "BJ-AK": "BJ-AK",
+              "BJ-DO": "BJ-DO",
+              "BJ-ZO": "BJ-ZO",
+              "BJ-KO": "BJ-KO",
+              "BJ-MO": "BJ-MO",
+              "BJ-AQ": "BJ-AQ",
+              "BJ-LI": "BJ-LI"
+            }
+          }
+        ],
+        "names": {
+          "BJ-AL": [
+            "Alibori",
+            "阿黎博里省"
+          ],
+          "BJ-BO": [
+            "Borgou",
+            "博尔古省"
+          ],
+          "BJ-PL": [
+            "Plateau",
+            "高原省"
+          ],
+          "BJ-CO": [
+            "Collines",
+            "丘陵省"
+          ],
+          "BJ-OU": [
+            "Ouémé",
+            "韦梅省"
+          ],
+          "BJ-AK": [
+            "Atakora",
+            "阿塔科拉省"
+          ],
+          "BJ-DO": [
+            "Donga",
+            "东加省"
+          ],
+          "BJ-ZO": [
+            "Zou",
+            "祖省"
+          ],
+          "BJ-KO": [
+            "Kouffo",
+            "库福省"
+          ],
+          "BJ-MO": [
+            "Mono",
+            "莫诺省"
+          ],
+          "BJ-AQ": [
+            "Atlantique",
+            "大西洋省"
+          ],
+          "BJ-LI": [
+            "Littoral",
+            "滨海省"
+          ]
+        }
+      },
+      "data": [
+        "data/bj/geo.js",
+        "data/bj/books.js",
+        "data/bj/places.js",
+        "data/bj/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "BJ-LI"
+      ],
+      "wash": {}
+    },
+    {
+      "code": "to",
+      "iso": "TON",
+      "name": "Tonga",
+      "name_zh": "汤加",
+      "short": "Tonga",
+      "short_zh": "汤加",
+      "region_term": {
+        "en": "division",
+        "zh": "大区"
+      },
+      "bounds": [
+        -176.62,
+        -22.74,
+        -173.32,
+        -15.16
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "TO-05": "TO-05",
+              "TO-01": "TO-01",
+              "TO-04": "TO-04",
+              "TO-02": "TO-02",
+              "TO-03": "TO-03"
+            }
+          }
+        ],
+        "names": {
+          "TO-05": [
+            "Vavaʻu",
+            "瓦瓦乌群岛"
+          ],
+          "TO-01": [
+            "ʻEua",
+            "埃瓦岛"
+          ],
+          "TO-04": [
+            "Tongatapu",
+            "汤加塔布岛"
+          ],
+          "TO-02": [
+            "Haʻapai",
+            "哈派群岛"
+          ],
+          "TO-03": [
+            "Ongo Niua",
+            "纽阿斯群岛"
+          ]
+        }
+      },
+      "data": [
+        "data/to/geo.js",
+        "data/to/books.js",
+        "data/to/places.js",
+        "data/to/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "TO-01",
+        "TO-03"
+      ],
+      "wash": {}
+    },
+    {
+      "code": "ws",
+      "iso": "WSM",
+      "name": "Samoa",
+      "name_zh": "萨摩亚",
+      "short": "Samoa",
+      "short_zh": "萨摩亚",
+      "region_term": {
+        "en": "district",
+        "zh": "区"
+      },
+      "bounds": [
+        -173.18,
+        -14.45,
+        -171.04,
+        -13.06
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "WS-GE": "WS-GE",
+              "WS-GI": "WS-GI",
+              "WS-VS": "WS-VS",
+              "WS-SA": "WS-SA",
+              "WS-PA": "WS-PA",
+              "WS-FA": "WS-FA",
+              "WS-AT": "WS-AT",
+              "WS-VF": "WS-VF",
+              "WS-TU": "WS-TU",
+              "WS-AA": "WS-AA",
+              "WS-AL": "WS-AL"
+            }
+          }
+        ],
+        "names": {
+          "WS-GE": [
+            "Gagaʻemauga",
+            "加加埃毛加"
+          ],
+          "WS-GI": [
+            "Gagaʻifomauga",
+            "加盖福毛加"
+          ],
+          "WS-VS": [
+            "Vaisigano",
+            "韦西加诺"
+          ],
+          "WS-SA": [
+            "Satupaʻitea",
+            "萨图帕伊泰阿"
+          ],
+          "WS-PA": [
+            "Palauli",
+            "帕劳利"
+          ],
+          "WS-FA": [
+            "Faʻasaleleaga",
+            "法塞莱莱阿加"
+          ],
+          "WS-AT": [
+            "Atua",
+            "阿图阿"
+          ],
+          "WS-VF": [
+            "Vaʻa-o-Fonoti",
+            "瓦奥福诺蒂"
+          ],
+          "WS-TU": [
+            "Tuamasaga",
+            "图阿马萨加"
+          ],
+          "WS-AA": [
+            "Aʻana",
+            "阿纳"
+          ],
+          "WS-AL": [
+            "Aiga-i-le-Tai",
+            "艾加伊勒泰"
+          ]
+        }
+      },
+      "data": [
+        "data/ws/geo.js",
+        "data/ws/books.js",
+        "data/ws/places.js",
+        "data/ws/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "bi",
+      "iso": "BDI",
+      "name": "Burundi",
+      "name_zh": "布隆迪",
+      "short": "Burundi",
+      "short_zh": "布隆迪",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        28.59,
+        -4.86,
+        31.23,
+        -1.9
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "BI-MY": "BI-MY",
+              "BI-KI": "BI-KI",
+              "BI-NG": "BI-NG",
+              "BI-CI": "BI-CI",
+              "BI-KY": "BI-KY",
+              "BI-CA": "BI-CA",
+              "BI-RY": "BI-RY",
+              "BI-RT": "BI-RT",
+              "BI-MA": "BI-MA",
+              "BI-BB": "BI-BB",
+              "BI-BL": "BI-BL",
+              "BI-BM": "BI-BM",
+              "BI-BR": "BI-BR",
+              "BI-GI": "BI-GI",
+              "BI-MU": "BI-MU",
+              "BI-MW": "BI-MW",
+              "BI-KR": "BI-KR"
+            }
+          }
+        ],
+        "names": {
+          "BI-MY": [
+            "Muyinga",
+            "穆因加省"
+          ],
+          "BI-KI": [
+            "Kirundo",
+            "基龙多省"
+          ],
+          "BI-NG": [
+            "Ngozi",
+            "恩戈齐省"
+          ],
+          "BI-CI": [
+            "Cibitoke",
+            "锡比托凯省"
+          ],
+          "BI-KY": [
+            "Kayanza",
+            "卡扬扎省"
+          ],
+          "BI-CA": [
+            "Cankuzo",
+            "坎库佐省"
+          ],
+          "BI-RY": [
+            "Ruyigi",
+            "鲁伊吉省"
+          ],
+          "BI-RT": [
+            "Rutana",
+            "鲁塔纳省"
+          ],
+          "BI-MA": [
+            "Makamba",
+            "马坎巴省"
+          ],
+          "BI-BB": [
+            "Bubanza",
+            "布班扎省"
+          ],
+          "BI-BL": [
+            "Bujumbura Rural",
+            "布琼布拉农村省"
+          ],
+          "BI-BM": [
+            "Bujumbura Mairie",
+            "布琼布拉市"
+          ],
+          "BI-BR": [
+            "Bururi",
+            "布鲁里省"
+          ],
+          "BI-GI": [
+            "Gitega",
+            "基特加省"
+          ],
+          "BI-MU": [
+            "Muramvya",
+            "穆拉姆维亚省"
+          ],
+          "BI-MW": [
+            "Mwaro",
+            "姆瓦罗省"
+          ],
+          "BI-KR": [
+            "Karuzi",
+            "卡鲁济省"
+          ]
+        }
+      },
+      "data": [
+        "data/bi/geo.js",
+        "data/bi/books.js",
+        "data/bi/places.js",
+        "data/bi/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "BI-BM"
+      ],
+      "wash": {}
     }
   ]
 }

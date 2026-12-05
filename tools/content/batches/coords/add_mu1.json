@@ -1,0 +1,5 @@
+{
+ "mu-port-louis": {"lat": -20.16444444, "lon": 57.50416667, "st": "Port Louis (Wikipedia coordinates; Wikidata Q3929)", "su": "https://en.wikipedia.org/wiki/Port_Louis"},
+ "mu-beau-bassin": {"lat": -20.23980556, "lon": 57.47169444, "st": "Beau Bassin-Rose Hill (Wikipedia coordinates; Wikidata Q813337)", "su": "https://en.wikipedia.org/wiki/Beau_Bassin-Rose_Hill"},
+ "mu-anse-aux-anglais": {"lat": -19.66666667, "lon": 63.43333333, "st": "Anse aux Anglais (Wikipedia coordinates; Wikidata Q2852449)", "su": "https://en.wikipedia.org/wiki/Anse_aux_Anglais"}
+}

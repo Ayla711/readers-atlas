@@ -2288,3 +2288,24 @@
 | Honiara | Xploredive | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHoniara_aerial.jpg) |
 | Espiritu Santo | Simon_sees | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AEspiritu_Santo_%2829281946255%29.jpg) |
 | Port Vila | Phillip Capper | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APort_Vila_aerial.jpg) |
+| Port Louis | Arne Müseler | [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3AMauritius_port_louis.jpg) |
+| Beau-Bassin | Naomi Lubrich | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AThe_Beau_Bassin_Jewish_Detainees_Memorial_%26_Information_Centre.jpg) |
+| Anse aux Anglais, Rodrigues | Dunog | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AAnse_aux_Anglais.jpg) |
+| Freetown | David Hond | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AFreetown-aerialview.jpg) |
+| Mattru Jong | tormentor4555 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Sherbro_Island_-_panoramio_(2).jpg) |
+| Monrovia | blk24ga | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMonrovia%2C_Liberia_-_panoramio_%2828%29.jpg) |
+| Ganta | blk24ga | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGanta%2C_Liberia_-_panoramio.jpg) |
+| Jufureh | Leonora (Ellie) Enking | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AJames_Island_near_Juffureh_%284129325186%29.jpg) |
+| Karantaba Tenda (Pisania) | Wmtribe2015 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ARiver_Ferry_Bansang_Central_River_Division_Gambia.jpg) |
+| Pointe-Noire | ArnoBOUJIKA | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Wikim%C3%A9dia_R%C3%A9publique_du_Congo_-_Pointe_Noire._01.jpg) |
+| Brazzaville | Prével EPOTA | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AQuartier_OCH.jpg) |
+| Kouroussa | François-Edmond Fortier | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ALe_Niger_%C3%A0_Kouroussa_%28Guin%C3%A9e%29_%282%29.jpg) |
+| Timbo | Maarten van der Bent | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Fouta_Djallon_(14582291826).jpg) |
+| Ouidah | DEGAN Gabin | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AThe_city_of_Ouidah.jpg) |
+| Abomey | Joachim Huber | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAbomey_2006_1.jpg) |
+| Nukuʻalofa | Uhooep | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ARoyal_Palace%2C_Nuku%27alofa%2C_Nov_18.jpg) |
+| ʻEua | Boris Johnson | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AEua_Island.jpg) |
+| Apia: Albert Wendt's birthplace | Simon_sees | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AApia_Street_%287078971145%29.jpg) |
+| Tiavea | NASA | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AISS012-E-23604_NASA_East_Upolu.jpg) |
+| Mount Vaea: Robert Louis Stevenson's grave | Rickard Törnblad | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGrave_of_Robert_Louis_Stevenson_-_August_2016.jpg) |
+| Bujumbura | Edouard mhg | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3ABUJUMBURA-BURUNDI_BINDOVILLE_02.jpg) |
