@@ -2283,3 +2283,6 @@
 | Tavarua | Tavyland | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATavarua_Island%2C_Fiji.JPG) |
 | Nadi | Rickard Törnblad | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Nadi_River_as_seen_from_Queens_Road_bridge,_Nadi,_Viti_Levu,_Fiji_(2)_-_August_2016.jpg) |
 | Rewa River | 2Cola | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ARewa_River_in_the_Morning.jpg) |
+| Mount Austen | Stefan Krasowski | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Solomons_Peace_Memorial_Park.jpg) |
+| Malaita | Pierre Maranda | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APaysage_de_Malaita_19-d.lau-F0364.D0325.jpg) |
+| Honiara | Xploredive | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHoniara_aerial.jpg) |

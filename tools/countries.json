@@ -19034,6 +19034,103 @@
         "FJ-R"
       ],
       "wash": {}
+    },
+    {
+      "code": "sb",
+      "iso": "SLB",
+      "name": "Solomon Islands",
+      "name_zh": "所罗门群岛",
+      "short": "Solomon Islands",
+      "short_zh": "所罗门群岛",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        155.11,
+        -12.69,
+        169.23,
+        -6.2
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "name",
+            "map": {
+              "Western": "SB-WE",
+              "Choiseul": "SB-CH"
+            }
+          },
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "SB-RB": "SB-RB",
+              "SB-MK": "SB-MK",
+              "SB-TE": "SB-TE",
+              "SB-ML": "SB-ML",
+              "SB-CT": "SB-CT",
+              "SB-GU": "SB-GU",
+              "SB-CE": "SB-CE",
+              "SB-IS": "SB-IS"
+            }
+          }
+        ],
+        "names": {
+          "SB-RB": [
+            "Rennell and Bellona",
+            "伦内尔和贝罗纳省"
+          ],
+          "SB-MK": [
+            "Makira",
+            "马基拉-乌拉瓦省"
+          ],
+          "SB-TE": [
+            "Temotu",
+            "泰莫图省"
+          ],
+          "SB-ML": [
+            "Malaita",
+            "马莱塔省"
+          ],
+          "SB-CT": [
+            "Honiara",
+            "霍尼亚拉"
+          ],
+          "SB-GU": [
+            "Guadalcanal",
+            "瓜达尔卡纳尔省"
+          ],
+          "SB-CE": [
+            "Central",
+            "中部群岛省"
+          ],
+          "SB-CH": [
+            "Choiseul",
+            "舒瓦瑟尔省"
+          ],
+          "SB-IS": [
+            "Isabel",
+            "伊莎贝尔省"
+          ],
+          "SB-WE": [
+            "Western",
+            "西部省"
+          ]
+        }
+      },
+      "data": [
+        "data/sb/geo.js",
+        "data/sb/books.js",
+        "data/sb/places.js",
+        "data/sb/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "SB-CT"
+      ],
+      "wash": {}
     }
   ]
 }

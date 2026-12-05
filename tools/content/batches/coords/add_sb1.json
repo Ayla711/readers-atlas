@@ -1,0 +1,20 @@
+{
+ "sb-mount-austen": {
+  "lat": -9.46416667,
+  "lon": 159.95777778,
+  "st": "Battle of Mount Austen, the Galloping Horse, and the Sea Horse (Wikipedia coordinates; Wikidata Q2394315)",
+  "su": "https://en.wikipedia.org/wiki/Battle_of_Mount_Austen,_the_Galloping_Horse,_and_the_Sea_Horse"
+ },
+ "sb-honiara": {
+  "lat": -9.43194444,
+  "lon": 159.95555556,
+  "st": "Honiara (Wikipedia coordinates; Wikidata Q40921)",
+  "su": "https://en.wikipedia.org/wiki/Honiara"
+ },
+ "sb-malaita": {
+  "lat": -9.0175,
+  "lon": 160.95388889,
+  "st": "Malaita (Wikipedia coordinates; Wikidata Q641568)",
+  "su": "https://en.wikipedia.org/wiki/Malaita"
+ }
+}
