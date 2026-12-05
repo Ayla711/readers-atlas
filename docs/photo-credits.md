@@ -2264,3 +2264,6 @@
 | Muscat | Albinfo | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMuttrah_Corniche_2018.jpg) |
 | Salalah | Francesco Bini | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASalalah%2C_spiaggia_al_tramonto_%28presso_hotel_al-mansur%29_06.jpg) |
 | Shisr (Ubar), Dhofar | Armatus1995 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AUbar.jpg) |
+| Liwa Oasis | Xiaotong Gao | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALiwa_Oasis_-_panoramio_%281%29.jpg) |
+| Abu Dhabi | Wadiia | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AAbu_dhabi_skylines_2014.jpg) |
+| Dubai Creek | CT Cooper | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ADubai_Creek_from_an_abra_3.jpg) |

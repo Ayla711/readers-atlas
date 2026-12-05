@@ -1,0 +1,5 @@
+{
+ "ae-liwa": {"lat": 23.13231, "lon": 53.79662, "st": "Liwa Oasis (Wikipedia coordinates; Wikidata Q615949)", "su": "https://en.wikipedia.org/wiki/Liwa_Oasis"},
+ "ae-abu-dhabi": {"lat": 24.46666667, "lon": 54.36666667, "st": "Abu Dhabi (Wikipedia coordinates; Wikidata Q1519)", "su": "https://en.wikipedia.org/wiki/Abu_Dhabi"},
+ "ae-dubai-creek": {"lat": 25.25583333, "lon": 55.31666667, "st": "Dubai Creek (Wikipedia coordinates; Wikidata Q1262853)", "su": "https://en.wikipedia.org/wiki/Dubai_Creek"}
+}

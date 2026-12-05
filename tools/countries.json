@@ -18353,6 +18353,86 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "ae",
+      "iso": "ARE",
+      "name": "United Arab Emirates",
+      "name_zh": "阿拉伯联合酋长国",
+      "short": "UAE",
+      "short_zh": "阿联酋",
+      "region_term": {
+        "en": "emirate",
+        "zh": "酋长国"
+      },
+      "bounds": [
+        51.17,
+        22.22,
+        56.78,
+        26.47
+      ],
+      "step": 0.003,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "AE-FU": "AE-FU",
+              "AE-SH": "AE-SH",
+              "AE-RK": "AE-RK",
+              "AE-DU": "AE-DU",
+              "AE-X01~": "AE-SH",
+              "AE-X02~": "AE-RK",
+              "AE-AZ": "AE-AZ",
+              "AE-UQ": "AE-UQ",
+              "AE-AJ": "AE-AJ"
+            }
+          }
+        ],
+        "names": {
+          "AE-FU": [
+            "Fujairah",
+            "富查伊拉酋长国"
+          ],
+          "AE-SH": [
+            "Sharjah",
+            "沙迦酋长国"
+          ],
+          "AE-RK": [
+            "Ras Al Khaimah",
+            "哈伊马角酋长国"
+          ],
+          "AE-DU": [
+            "Dubai",
+            "迪拜酋长国"
+          ],
+          "AE-AZ": [
+            "Abu Dhabi",
+            "阿布扎比酋长国"
+          ],
+          "AE-UQ": [
+            "Umm Al Quwain",
+            "乌姆盖万酋长国"
+          ],
+          "AE-AJ": [
+            "Ajman",
+            "阿治曼酋长国"
+          ]
+        }
+      },
+      "data": [
+        "data/ae/geo.js",
+        "data/ae/books.js",
+        "data/ae/places.js",
+        "data/ae/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "AE-AJ",
+        "AE-UQ"
+      ],
+      "wash": {}
     }
   ]
 }
