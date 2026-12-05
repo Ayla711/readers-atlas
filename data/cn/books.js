@@ -96,5 +96,7 @@ window.RA_DATA.books = [
   { id: "mencius", title: "Mencius", title_zh: "孟子", title_orig: "孟子", author: "Mencius", author_zh: "孟子", author_orig: "孟子", year: "c. 300 BC", orig_lang: "zh", public_domain: true, source_url: null, aliases: ["Mengzi", "Meng Ke", "孟轲"] },
   { id: "shijing", title: "The Book of Songs", title_zh: "诗经", title_orig: "詩經", author: "Anonymous", author_zh: "佚名", author_orig: "Anonymous", year: "11th–7th century BC", orig_lang: "zh", public_domain: true, source_url: null, aliases: ["Shijing", "Classic of Poetry", "Book of Odes", "关雎"] },
   { id: "balzac-seamstress", title: "Balzac and the Little Chinese Seamstress", title_zh: "巴尔扎克与小裁缝", title_orig: "Balzac et la Petite Tailleuse chinoise", author: "Dai Sijie", author_zh: "戴思杰", author_orig: "Dai Sijie", year: "2000", orig_lang: "fr", public_domain: false, source_url: null, aliases: ["Luo", "Four-Eyes", "Phoenix of the Sky", "小裁缝"] },
-  { id: "soul-mountain", title: "Soul Mountain", title_zh: "灵山", title_orig: "靈山", author: "Gao Xingjian", author_zh: "高行健", author_orig: "高行健", year: "1990", orig_lang: "zh", public_domain: false, source_url: null, aliases: ["Lingshan"] }
+  { id: "soul-mountain", title: "Soul Mountain", title_zh: "灵山", title_orig: "靈山", author: "Gao Xingjian", author_zh: "高行健", author_orig: "高行健", year: "1990", orig_lang: "zh", public_domain: false, source_url: null, aliases: ["Lingshan"] },
+  // —— 12-05: Sanmao in Taipei (tools/content/batches/add_cn_sanmao.py) ——
+  { id: "gone-rainy-season", title: "Gone with the Rainy Season", title_zh: "雨季不再来", title_orig: "雨季不再來", author: "Sanmao", author_zh: "三毛", year: "1976", orig_lang: "zh", public_domain: false, source_url: null, aliases: ["Rainy Season No More", "雨季不再來", "San Mao", "Echo Chen"] }
 ];
