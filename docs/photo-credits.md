@@ -2346,3 +2346,10 @@
 | Santa Coloma | Diego Delso | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AIglesia_de_Santa_Coloma_de_Andorra%2C_Santa_Coloma%2C_Andorra%2C_2013-12-30%2C_DD_04.JPG) |
 | Pohnpei | Patrick Nunn | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AView_of_Pohnpei_Island_from_Ant_Atoll_%28Federated_States_of_Micronesia%29.jpg) |
 | Ebeye | NASA | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AEbeye_Island.jpg) |
+| Tarawa | Photo taken by Government of Kiribati employee in the course of their work | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASouth_Tarawa_from_the_air.jpg) |
+| Nauru Regional Processing Centre | U.S. Department of Energy's Atmospheric Radiation Measurement Program | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Nauru.jpg) |
+| Mahé | Diego Delso | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ABeau_Vallon%2C_Mah%C3%A9%2C_Seychelles%2C_2025-09-07%2C_DD_06.jpg) |
+| Monte Titano | Terragio67 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AGuaita_Fortress_-_San_Marino_-_2024_02_13_-_GT_01_ver2.jpg) |
+| Manzini | Entropy1963 | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AEx_Tum%27s_George_Hotel_Manzini_Swaziland.jpg) |
+| Funafuti | Davidarfonjones | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AFunafuti_township.jpg) |
+| Kingstown: the island of Spirits in the Dark | giggel | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASt._Vincent%2C_Karibik_-_Kingstown_City_-_panoramio.jpg) |

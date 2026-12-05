@@ -23091,6 +23091,515 @@
       "open": true,
       "small_regions": [],
       "wash": {}
+    },
+    {
+      "code": "ki",
+      "iso": "KIR",
+      "name": "Kiribati",
+      "name_zh": "基里巴斯",
+      "short": "Kiribati",
+      "short_zh": "基里巴斯",
+      "region_term": {
+        "en": "island group",
+        "zh": "群岛"
+      },
+      "bounds": [
+        172.4,
+        0.2,
+        173.7,
+        2.2
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "name",
+            "map": {
+              "Kiribati": "KI-GP"
+            }
+          },
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "KI-X02~": "KI-L",
+              "KI-X01~": "KI-GP"
+            }
+          }
+        ],
+        "names": {
+          "KI-GP": [
+            "Gilbert and Phoenix Islands",
+            "吉尔伯特和菲尼克斯群岛"
+          ],
+          "KI-L": [
+            "Line Islands",
+            "莱恩群岛"
+          ]
+        }
+      },
+      "data": [
+        "data/ki/geo.js",
+        "data/ki/books.js",
+        "data/ki/places.js",
+        "data/ki/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {},
+      "shift_lon_lt": 0
+    },
+    {
+      "code": "nr",
+      "iso": "NRU",
+      "name": "Nauru",
+      "name_zh": "瑙鲁",
+      "short": "Nauru",
+      "short_zh": "瑙鲁",
+      "region_term": {
+        "en": "district",
+        "zh": "区"
+      },
+      "bounds": [
+        166.86,
+        -0.6,
+        167.01,
+        -0.45
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "NR-03": "NR-03",
+              "NR-09": "NR-09",
+              "NR-05": "NR-05",
+              "NR-13": "NR-13",
+              "NR-12": "NR-12",
+              "NR-08": "NR-08",
+              "NR-01": "NR-01",
+              "NR-06": "NR-06",
+              "NR-14": "NR-14",
+              "NR-11": "NR-11",
+              "NR-04": "NR-04",
+              "NR-10": "NR-10",
+              "NR-02": "NR-02",
+              "NR-07": "NR-07"
+            }
+          }
+        ],
+        "names": {
+          "NR-03": [
+            "Anetan",
+            "阿内坦区"
+          ],
+          "NR-09": [
+            "Ewa",
+            "埃瓦区"
+          ],
+          "NR-05": [
+            "Baiti",
+            "拜蒂区"
+          ],
+          "NR-13": [
+            "Uaboe",
+            "乌阿博埃区"
+          ],
+          "NR-12": [
+            "Nibok",
+            "尼博克区"
+          ],
+          "NR-08": [
+            "Denigomodu",
+            "代尼戈莫杜区"
+          ],
+          "NR-01": [
+            "Aiwo",
+            "艾沃区"
+          ],
+          "NR-06": [
+            "Boe",
+            "博埃区"
+          ],
+          "NR-14": [
+            "Yaren",
+            "亚伦区"
+          ],
+          "NR-11": [
+            "Meneng",
+            "梅嫩区"
+          ],
+          "NR-04": [
+            "Anibare",
+            "阿尼巴雷区"
+          ],
+          "NR-10": [
+            "Ijuw",
+            "伊朱区"
+          ],
+          "NR-02": [
+            "Anabar",
+            "阿纳巴尔区"
+          ],
+          "NR-07": [
+            "Buada",
+            "布阿达区"
+          ]
+        }
+      },
+      "data": [
+        "data/nr/geo.js",
+        "data/nr/books.js",
+        "data/nr/places.js",
+        "data/nr/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "sc",
+      "iso": "SYC",
+      "name": "Seychelles",
+      "name_zh": "塞舌尔",
+      "short": "Seychelles",
+      "short_zh": "塞舌尔",
+      "region_term": {
+        "en": "island group",
+        "zh": "岛群"
+      },
+      "bounds": [
+        55.15,
+        -4.9,
+        56.0,
+        -4.15
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "SC-13": "SC-MA",
+              "SC-02": "SC-MA",
+              "SC-06": "SC-MA",
+              "SC-23": "SC-MA",
+              "SC-05": "SC-MA",
+              "SC-04": "SC-MA",
+              "SC-01": "SC-MA",
+              "SC-20": "SC-MA",
+              "SC-11": "SC-MA",
+              "SC-25": "SC-MA",
+              "SC-19": "SC-MA",
+              "SC-18": "SC-MA",
+              "SC-09": "SC-MA",
+              "SC-16": "SC-MA",
+              "SC-03": "SC-MA",
+              "SC-12": "SC-MA",
+              "SC-08": "SC-MA",
+              "SC-10": "SC-MA",
+              "SC-21": "SC-MA",
+              "SC-17": "SC-MA",
+              "SC-22": "SC-MA",
+              "SC-24": "SC-MA",
+              "SC-07": "SC-PR",
+              "SC-14": "SC-PR",
+              "SC-15": "SC-LD",
+              "SC-X02~": "SC-OI"
+            }
+          }
+        ],
+        "names": {
+          "SC-MA": [
+            "Mahé",
+            "马埃岛"
+          ],
+          "SC-PR": [
+            "Praslin",
+            "普拉兰岛"
+          ],
+          "SC-LD": [
+            "La Digue and Inner Islands",
+            "拉迪格岛和内岛群"
+          ],
+          "SC-OI": [
+            "Outer Islands",
+            "外岛群"
+          ]
+        }
+      },
+      "data": [
+        "data/sc/geo.js",
+        "data/sc/books.js",
+        "data/sc/places.js",
+        "data/sc/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "sm",
+      "iso": "SMR",
+      "name": "San Marino",
+      "name_zh": "圣马力诺",
+      "short": "San Marino",
+      "short_zh": "圣马力诺",
+      "region_term": {
+        "en": "castello",
+        "zh": "堡"
+      },
+      "bounds": [
+        12.33,
+        43.86,
+        12.56,
+        44.02
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "SM-09": "SM-09",
+              "SM-03": "SM-03",
+              "SM-04": "SM-04",
+              "SM-08": "SM-08",
+              "SM-05": "SM-05",
+              "SM-02": "SM-02",
+              "SM-07": "SM-07",
+              "SM-01": "SM-01",
+              "SM-06": "SM-06"
+            }
+          }
+        ],
+        "names": {
+          "SM-09": [
+            "Serravalle",
+            "塞拉瓦莱"
+          ],
+          "SM-03": [
+            "Domagnano",
+            "多马尼亚诺"
+          ],
+          "SM-04": [
+            "Faetano",
+            "法埃塔诺"
+          ],
+          "SM-08": [
+            "Montegiardino",
+            "蒙泰贾尔迪诺"
+          ],
+          "SM-05": [
+            "Fiorentino",
+            "菲奥伦蒂诺"
+          ],
+          "SM-02": [
+            "Chiesanuova",
+            "基耶萨努奥瓦"
+          ],
+          "SM-07": [
+            "City of San Marino",
+            "圣马力诺市"
+          ],
+          "SM-01": [
+            "Acquaviva",
+            "阿夸维瓦"
+          ],
+          "SM-06": [
+            "Borgo Maggiore",
+            "博尔戈马焦雷"
+          ]
+        }
+      },
+      "data": [
+        "data/sm/geo.js",
+        "data/sm/books.js",
+        "data/sm/places.js",
+        "data/sm/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "sz",
+      "iso": "SWZ",
+      "name": "Eswatini",
+      "name_zh": "斯威士兰",
+      "short": "Eswatini",
+      "short_zh": "斯威士兰",
+      "region_term": {
+        "en": "region",
+        "zh": "区"
+      },
+      "bounds": [
+        30.38,
+        -27.72,
+        32.52,
+        -25.34
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "SZ-LU": "SZ-LU",
+              "SZ-HH": "SZ-HH",
+              "SZ-MA": "SZ-MA",
+              "SZ-SH": "SZ-SH"
+            }
+          }
+        ],
+        "names": {
+          "SZ-LU": [
+            "Lubombo",
+            "卢邦博区"
+          ],
+          "SZ-HH": [
+            "Hhohho",
+            "霍霍区"
+          ],
+          "SZ-MA": [
+            "Manzini",
+            "曼齐尼区"
+          ],
+          "SZ-SH": [
+            "Shiselweni",
+            "希塞卢韦尼区"
+          ]
+        }
+      },
+      "data": [
+        "data/sz/geo.js",
+        "data/sz/books.js",
+        "data/sz/places.js",
+        "data/sz/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "tv",
+      "iso": "TUV",
+      "name": "Tuvalu",
+      "name_zh": "图瓦卢",
+      "short": "Tuvalu",
+      "short_zh": "图瓦卢",
+      "region_term": {
+        "en": "country",
+        "zh": "国"
+      },
+      "bounds": [
+        178.95,
+        -8.72,
+        179.4,
+        -8.35
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "TV-X01~": "TV-TV"
+            }
+          }
+        ],
+        "names": {
+          "TV-TV": [
+            "Tuvalu",
+            "图瓦卢"
+          ]
+        }
+      },
+      "data": [
+        "data/tv/geo.js",
+        "data/tv/books.js",
+        "data/tv/places.js",
+        "data/tv/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
+    },
+    {
+      "code": "vc",
+      "iso": "VCT",
+      "name": "Saint Vincent and the Grenadines",
+      "name_zh": "圣文森特和格林纳丁斯",
+      "short": "Saint Vincent and the Grenadines",
+      "short_zh": "圣文森特和格林纳丁斯",
+      "region_term": {
+        "en": "parish",
+        "zh": "区"
+      },
+      "bounds": [
+        -61.86,
+        12.19,
+        -60.72,
+        13.78
+      ],
+      "step": 0.002,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "VC-06": "VC-06",
+              "VC-02": "VC-02",
+              "VC-04": "VC-04",
+              "VC-01": "VC-01",
+              "VC-03": "VC-03",
+              "VC-05": "VC-05"
+            }
+          }
+        ],
+        "names": {
+          "VC-06": [
+            "Grenadines",
+            "格林纳丁斯区"
+          ],
+          "VC-02": [
+            "Saint Andrew",
+            "圣安德鲁区"
+          ],
+          "VC-04": [
+            "Saint George",
+            "圣乔治区"
+          ],
+          "VC-01": [
+            "Charlotte",
+            "夏洛特区"
+          ],
+          "VC-03": [
+            "Saint David",
+            "圣戴维区"
+          ],
+          "VC-05": [
+            "Saint Patrick",
+            "圣帕特里克区"
+          ]
+        }
+      },
+      "data": [
+        "data/vc/geo.js",
+        "data/vc/books.js",
+        "data/vc/places.js",
+        "data/vc/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }
