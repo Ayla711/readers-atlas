@@ -921,7 +921,8 @@
       }
     }
   }
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { labelSizes.clear(); regionLayoutDone = false; scheduleRegionLayout(); });
+  // with the fonts in, the title's words take their real width: measure the cover again and re-place the country names
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { labelSizes.clear(); coverCache = null; placeCountryLabels(); regionLayoutDone = false; scheduleRegionLayout(); });
 
   // marker shapes in screen pixels; each marker group is counter-scaled on zoom
   function shape(type) {
@@ -3115,8 +3116,12 @@
     gUK.style.opacity = "0";
     const introView = worldView();
     Object.assign(view, introView);
-    applyView();
+    // the animation ends on the world page with its title in the middle: country names keep clear of the title from
+    // the first frame, not only once the page takes over (12-05: names showed under the title, then vanished). The
+    // page's own title stays hidden (no is-cover) until then; its place is measured all the same.
     state.world = true;
+    coverOn = true; coverCache = null;
+    applyView();
     intro.run({
       project,
       worldView: introView,
