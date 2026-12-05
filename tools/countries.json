@@ -18966,6 +18966,74 @@
         "PG-NCD"
       ],
       "wash": {}
+    },
+    {
+      "code": "fj",
+      "iso": "FJI",
+      "name": "Fiji",
+      "name_zh": "斐济",
+      "short": "Fiji",
+      "short_zh": "斐济",
+      "region_term": {
+        "en": "division",
+        "zh": "大区"
+      },
+      "bounds": [
+        174.5,
+        -21.8,
+        181.9,
+        -12.4
+      ],
+      "step": 0.004,
+      "shift_lon_lt": 0,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "FJ-E": "FJ-E",
+              "FJ-W": "FJ-W",
+              "FJ-C": "FJ-C",
+              "FJ-N": "FJ-N",
+              "FJ-R": "FJ-R"
+            }
+          }
+        ],
+        "names": {
+          "FJ-E": [
+            "Eastern",
+            "东部大区"
+          ],
+          "FJ-W": [
+            "Western",
+            "西部大区"
+          ],
+          "FJ-C": [
+            "Central",
+            "中部大区"
+          ],
+          "FJ-N": [
+            "Northern",
+            "北部大区"
+          ],
+          "FJ-R": [
+            "Rotuma",
+            "罗图马"
+          ]
+        }
+      },
+      "data": [
+        "data/fj/geo.js",
+        "data/fj/books.js",
+        "data/fj/places.js",
+        "data/fj/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "FJ-R"
+      ],
+      "wash": {}
     }
   ]
 }

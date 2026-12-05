@@ -2280,3 +2280,6 @@
 | Bougainville Island | Biogeograph | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Bagana.jpg) |
 | Sepik River | David Bacon | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ASepik_River_IMG_2197.jpg) |
 | Moveave | Dan Joseph (Mapillary) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Pangu_Highway_near_Silaura,_Gulf_Province,_Papua_New_Guinea_(2022).jpg) |
+| Tavarua | Tavyland | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATavarua_Island%2C_Fiji.JPG) |
+| Nadi | Rickard Törnblad | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Nadi_River_as_seen_from_Queens_Road_bridge,_Nadi,_Viti_Levu,_Fiji_(2)_-_August_2016.jpg) |
+| Rewa River | 2Cola | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ARewa_River_in_the_Morning.jpg) |

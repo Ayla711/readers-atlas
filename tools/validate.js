@@ -134,7 +134,9 @@ for (const p of places) {
       const c = Math.cos((p.lat * Math.PI) / 180);
       for (const u of GEO.units) if (u.r === p.region) for (const ring of u.g) for (const [x, y] of ring) best = Math.min(best, Math.hypot((x - p.lon) * c, y - p.lat) * 111.2);
       if (unit && unit.r === p.region) warn(`${label}: region ${p.region} is set but the coordinates already fall there; the field can go`);
-      else if (best > 5) err(`${label}: region ${p.region} is set but the point is ${best.toFixed(1)} km from it`);
+      // 5 km for a point the map puts in another region; 10 km for a point at sea, an island too small for Natural Earth
+      // (Tavarua, off Viti Levu, is 6.6 km from the nearest drawn coast)
+      else if (best > (unit ? 5 : 10)) err(`${label}: region ${p.region} is set but the point is ${best.toFixed(1)} km from it`);
       placeRegion[p.id] = p.region;
     }
   }

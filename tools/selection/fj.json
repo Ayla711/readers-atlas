@@ -1,0 +1,96 @@
+{
+ "cc": "fj",
+ "name": "斐济",
+ "date": "2026-12-04",
+ "rule": "v2",
+ "sources": {
+  "A": "没有找到可用的斐济本国评选名单，A 空着",
+  "B": "斐济课本书目 12-04 没有去读，B 空着",
+  "C": "普利策传记奖按美国数据的做法计 2",
+  "D": "thegreatestbooks.org“以斐济为背景”条目（/the-greatest/fiji/books，12-04 在浏览器里读）；前 500 → 2，前 2000 → 1",
+  "E": "Goodreads 评分人数（自动补全接口，作者相符的最大一条，12-04）"
+ },
+ "size_note": "规则 v2：两项证据或进 A 名单前 10 就够格。斐济第一次评（12-04 用户定：剩下的国家都尽量补上，每国 2–3 本也可以）。没有找到可用的本国评选名单。芬尼根的冲浪回忆录《野蛮人的日子》有三项证据（2016 普利策传记奖、D 1967、Goodreads 四万多），正式入选；这本书已在美国数据里，这里加一条塔瓦鲁阿岛的新摘录。按 12-02 的规则破例收南丹《受伤的海》（楠迪）和杰克·伦敦《南海故事》里的《鲸齿》（雷瓦河）。榜上其余几本是航海纪实、宗教史和诗选，不收",
+ "rows": [
+  {
+   "title": "Barbarian Days",
+   "author": "William Finnegan",
+   "kind": "美国作家（英语）",
+   "points": {
+    "C": 2,
+    "D": 1,
+    "E": 1
+   },
+   "score": 4,
+   "cats": [
+    "C",
+    "E",
+    "I"
+   ],
+   "in_app": null,
+   "decision": "新增",
+   "first_draft": "",
+   "note": "回忆录；2016 普利策传记奖；D 1967（斐济第 1）；Goodreads 43852；已在美国数据里，加塔瓦鲁阿岛的新摘录"
+  },
+  {
+   "title": "The Wounded Sea",
+   "author": "Satendra Nandan",
+   "kind": "斐济作家（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "带自传色彩的小说；Goodreads 14；楠迪"
+  },
+  {
+   "title": "South Sea Tales",
+   "author": "Jack London",
+   "kind": "美国作家（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "first_draft": "破例收（12-02 用户定：没有本国名单的国家统一破例收公认的经典，不再逐国问；12-04 用户补充：剩下的国家都尽量补上，没有合适的书选 2–3 本也可以）",
+   "note": "短篇集，《鲸齿》写斐济；Goodreads 2715；雷瓦河"
+  },
+  {
+   "title": "Sailing Alone Around the World",
+   "author": "Joshua Slocum",
+   "kind": "加拿大裔美国航海家（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 2636；航海纪实，不收"
+  },
+  {
+   "title": "The Cruise of the Snark",
+   "author": "Jack London",
+   "kind": "美国作家（英语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "D 16001；航海纪实，不收（同一作者已收《南海故事》）"
+  },
+  {
+   "title": "Dauka Puraan",
+   "author": "Subramani",
+   "kind": "斐济作家（斐济印地语）",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": null,
+   "decision": "不收",
+   "first_draft": "",
+   "note": "斐济印地语小说；Goodreads 查不到；可补"
+  }
+ ]
+}

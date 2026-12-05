@@ -1825,7 +1825,7 @@ window.RA_COUNTRIES = [
    "places": 18,
    "lines": 19
   },
-  "tint": "--wash-sage"
+  "tint": "--wash-ochre"
  },
  {
   "code": "bg",
@@ -2454,7 +2454,7 @@ window.RA_COUNTRIES = [
    "places": 1,
    "lines": 1
   },
-  "tint": "--wash-ochre"
+  "tint": "--wash-aqua"
  },
  {
   "code": "mx",
@@ -5228,7 +5228,45 @@ window.RA_COUNTRIES = [
    "lines": 3
   },
   "tint": "--wash-peach"
+ },
+ {
+  "code": "fj",
+  "iso": "FJI",
+  "name": "Fiji",
+  "name_zh": "斐济",
+  "short": "Fiji",
+  "short_zh": "斐济",
+  "region_term": {
+   "en": "division",
+   "zh": "大区"
+  },
+  "bounds": [
+   174.5,
+   -21.8,
+   181.9,
+   -12.4
+  ],
+  "small_regions": [
+   "FJ-R"
+  ],
+  "wash": {},
+  "data": [
+   "data/fj/geo.js",
+   "data/fj/books.js",
+   "data/fj/places.js",
+   "data/fj/lines.js"
+  ],
+  "open": true,
+  "needs": [
+   "us"
+  ],
+  "stats": {
+   "books": 3,
+   "places": 3,
+   "lines": 3
+  },
+  "tint": "--wash-sage"
  }
 ];
 // Totals over every open country, for the world page.
-window.RA_WORLD_STATS = {"countries": 143, "books": 2443, "lines": 2194, "places": 2464};
+window.RA_WORLD_STATS = {"countries": 144, "books": 2445, "lines": 2197, "places": 2467};

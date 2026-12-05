@@ -249,6 +249,9 @@ def build_country(cfg):
                 continue
             if "drop_rings_lon_lt" in cfg and any(x < cfg["drop_rings_lon_lt"] for x, _ in poly[0]):   # Chile's Easter Island
                 continue
+            # Fiji's Lau islands lie just east of 180 deg: move them to 180-186 so the country stays in one piece
+            if "shift_lon_lt" in cfg:
+                poly = [[(x + 360 if x < cfg["shift_lon_lt"] else x, y) for x, y in ring] for ring in poly]
             for k, ring in enumerate(poly):
                 # China's point of view (decision A-22): "pov_min_lat" cuts the country off at a parallel. Natural Earth
                 # draws the part of Western Sahara that Morocco holds as Moroccan regions; China's standard map shows
