@@ -18191,6 +18191,73 @@
         "ER-MA"
       ],
       "wash": {}
+    },
+    {
+      "code": "rw",
+      "iso": "RWA",
+      "name": "Rwanda",
+      "name_zh": "卢旺达",
+      "short": "Rwanda",
+      "short_zh": "卢旺达",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        28.46,
+        -3.23,
+        31.29,
+        -0.66
+      ],
+      "step": 0.003,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "RW-02": "RW-02",
+              "RW-05": "RW-05",
+              "RW-04": "RW-04",
+              "RW-03": "RW-03",
+              "RW-01": "RW-01"
+            }
+          }
+        ],
+        "names": {
+          "RW-02": [
+            "Eastern",
+            "东部省"
+          ],
+          "RW-05": [
+            "Southern",
+            "南部省"
+          ],
+          "RW-04": [
+            "Western",
+            "西部省"
+          ],
+          "RW-03": [
+            "Northern",
+            "北部省"
+          ],
+          "RW-01": [
+            "Kigali City",
+            "基加利市"
+          ]
+        }
+      },
+      "data": [
+        "data/rw/geo.js",
+        "data/rw/books.js",
+        "data/rw/places.js",
+        "data/rw/lines.js"
+      ],
+      "open": true,
+      "small_regions": [
+        "RW-01"
+      ],
+      "wash": {}
     }
   ]
 }

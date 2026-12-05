@@ -2257,3 +2257,7 @@
 | Hargeisa | Ridwan Bukhari | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Hargeisa_DJI_0226.jpg) |
 | Asmara | Sailko | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Asmara,_harnet_avenue_01.JPG) |
 | Massawa | Reinhard Dietrich | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File%3AHistoric_Center_Massawa_Panorama.JPG) |
+| Hôtel des Mille Collines, Kigali | Elvire Eijkman | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AASC_Leiden_-_Rwanda_2021_-_004_-_A_view_of_Kigali_from_H%C3%B4tel_des_Mille_Collines_-_Kigali.jpg) |
+| Karisoke Research Center, Volcanoes National Park | Nickolayvladim | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AVisoke.jpg) |
+| Murambi Genocide Memorial, Nyamagabe | Score Beethoven | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AMurambi_Genocide_Memorial_146.jpg) |
+| Nyamata, Bugesera | Mugisha Don de Dieu | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ANyamata_District_neibhood.jpg) |
