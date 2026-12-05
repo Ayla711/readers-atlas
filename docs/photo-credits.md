@@ -2286,3 +2286,5 @@
 | Mount Austen | Stefan Krasowski | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Solomons_Peace_Memorial_Park.jpg) |
 | Malaita | Pierre Maranda | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APaysage_de_Malaita_19-d.lau-F0364.D0325.jpg) |
 | Honiara | Xploredive | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AHoniara_aerial.jpg) |
+| Espiritu Santo | Simon_sees | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AEspiritu_Santo_%2829281946255%29.jpg) |
+| Port Vila | Phillip Capper | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APort_Vila_aerial.jpg) |

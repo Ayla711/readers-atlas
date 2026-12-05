@@ -19131,6 +19131,76 @@
         "SB-CT"
       ],
       "wash": {}
+    },
+    {
+      "code": "vu",
+      "iso": "VUT",
+      "name": "Vanuatu",
+      "name_zh": "瓦努阿图",
+      "short": "Vanuatu",
+      "short_zh": "瓦努阿图",
+      "region_term": {
+        "en": "province",
+        "zh": "省"
+      },
+      "bounds": [
+        166.12,
+        -20.65,
+        170.3,
+        -12.66
+      ],
+      "step": 0.004,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "VU-TAE": "VU-TAE",
+              "VU-SEE": "VU-SEE",
+              "VU-MAP": "VU-MAP",
+              "VU-SAM": "VU-SAM",
+              "VU-PAM": "VU-PAM",
+              "VU-TOB": "VU-TOB"
+            }
+          }
+        ],
+        "names": {
+          "VU-TAE": [
+            "Tafea",
+            "塔菲亚省"
+          ],
+          "VU-SEE": [
+            "Shefa",
+            "谢法省"
+          ],
+          "VU-MAP": [
+            "Malampa",
+            "马朗巴省"
+          ],
+          "VU-SAM": [
+            "Sanma",
+            "桑马省"
+          ],
+          "VU-PAM": [
+            "Penama",
+            "彭纳马省"
+          ],
+          "VU-TOB": [
+            "Torba",
+            "托尔巴省"
+          ]
+        }
+      },
+      "data": [
+        "data/vu/geo.js",
+        "data/vu/books.js",
+        "data/vu/places.js",
+        "data/vu/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {}
     }
   ]
 }

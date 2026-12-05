@@ -1825,7 +1825,7 @@ window.RA_COUNTRIES = [
    "places": 18,
    "lines": 19
   },
-  "tint": "--wash-aqua"
+  "tint": "--wash-peach"
  },
  {
   "code": "bg",
@@ -2454,7 +2454,7 @@ window.RA_COUNTRIES = [
    "places": 1,
    "lines": 1
   },
-  "tint": "--wash-peach"
+  "tint": "--wash-rose"
  },
  {
   "code": "mx",
@@ -3031,7 +3031,7 @@ window.RA_COUNTRIES = [
    "places": 6,
    "lines": 6
   },
-  "tint": "--wash-ochre"
+  "tint": "--wash-sage"
  },
  {
   "code": "sn",
@@ -5265,7 +5265,7 @@ window.RA_COUNTRIES = [
    "places": 3,
    "lines": 3
   },
-  "tint": "--wash-sage"
+  "tint": "--wash-ochre"
  },
  {
   "code": "sb",
@@ -5304,7 +5304,40 @@ window.RA_COUNTRIES = [
    "lines": 3
   },
   "tint": "--wash-ochre"
+ },
+ {
+  "code": "vu",
+  "iso": "VUT",
+  "name": "Vanuatu",
+  "name_zh": "瓦努阿图",
+  "short": "Vanuatu",
+  "short_zh": "瓦努阿图",
+  "region_term": {
+   "en": "province",
+   "zh": "省"
+  },
+  "bounds": [
+   166.12,
+   -20.65,
+   170.3,
+   -12.66
+  ],
+  "small_regions": [],
+  "wash": {},
+  "data": [
+   "data/vu/geo.js",
+   "data/vu/books.js",
+   "data/vu/places.js",
+   "data/vu/lines.js"
+  ],
+  "open": true,
+  "stats": {
+   "books": 2,
+   "places": 2,
+   "lines": 2
+  },
+  "tint": "--wash-aqua"
  }
 ];
 // Totals over every open country, for the world page.
-window.RA_WORLD_STATS = {"countries": 145, "books": 2447, "lines": 2200, "places": 2470};
+window.RA_WORLD_STATS = {"countries": 146, "books": 2449, "lines": 2202, "places": 2472};
