@@ -1,0 +1,5 @@
+{
+ "sv-sansalvador": {"lat": 13.69888889, "lon": -89.19138889, "st": "San Salvador (Wikipedia coordinates; Wikidata Q3110)", "su": "https://en.wikipedia.org/wiki/San_Salvador"},
+ "sv-chalatenango": {"lat": 14.03333333, "lon": -88.93333333, "st": "Chalatenango, El Salvador (Wikipedia coordinates; Wikidata Q2290501)", "su": "https://en.wikipedia.org/wiki/Chalatenango,_El_Salvador"},
+ "sv-herradura": {"lat": 13.35022222, "lon": -88.95163333, "st": "San Luis La Herradura (Spanish Wikipedia and Wikidata coordinates, Q609519; the English Wikipedia point lies 33 km inland)", "su": "https://es.wikipedia.org/wiki/San_Luis_La_Herradura"}
+}

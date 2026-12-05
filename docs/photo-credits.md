@@ -2245,3 +2245,6 @@
 | Trujillo | David M. | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ATrujillo_bay%2C_view_from_the_mountain%2C_2006_-_panoramio.jpg) |
 | La Ceiba | Oscaroking83 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALa_Ceiba_City_Hall.jpg) |
 | Olanchito, Ramón Amaya Amador's town | Luis Bustillo | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AOLANCHITO_ESTADIO_MUNICIPAL_SAN_JORGE.jpg) |
+| San Salvador | Spartacous Cacao | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACentro_Hist%C3%B3rico_de_San_Salvador_6.jpg) |
+| Chalatenango | Marvin Solis | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ALos_zapotes%2C_chalatenango_-_panoramio.jpg) |
+| La Herradura | Daniel Chavez Castro | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APuerto_San_Luis_La_Herradura%2C_La_Paz._-_panoramio.jpg) |
