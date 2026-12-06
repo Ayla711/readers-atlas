@@ -228,7 +228,20 @@ window.RA_BOOKOPEN = (() => {
     const root = build(opts, col, L);
     const book = root.querySelector(".ob-book"), cover = root.querySelector(".ob-cover"), right = root.querySelector(".ob-right"), back = root.querySelector(".ob-back");
     const state = cur = { id: opts.id, opts, root, box, L, busy: true, from: document.activeElement };
-    const fill = (l, r) => { back.innerHTML = l; right.innerHTML = r; };
+    // each page's text sits in its own scrolling box inside the page's margins, so a long page scrolls under the top and
+    // bottom margins and is never cut by the edge of the paper; updating a page keeps the place the reader had scrolled to
+    const fill = (l, r) => {
+      // the button just pressed is replaced with the page: find its successor and keep the focus in the book (Esc still closes it)
+      const act = document.activeElement, d = act && root.contains(act) ? act.dataset : null;
+      const again = d && d.shelf ? `[data-shelf="${d.shelf}"]` : d && d.fave ? "[data-fave]" : null;
+      for (const [page, html] of [[back, l], [right, r]]) {
+        const old = page.querySelector(".ob-scroll"), top = old ? old.scrollTop : 0;
+        page.innerHTML = `<div class="ob-scroll">${html}</div>`;
+        page.firstChild.scrollTop = top;
+      }
+      const next = again && root.querySelector(again);
+      if (next) next.focus({ preventScroll: true });
+    };
     fill(opts.left, opts.right);
     const api = { update: fill, close: (fast) => close(fast) };
     state.api = api;

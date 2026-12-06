@@ -980,4 +980,11 @@ img.is-missing { visibility: hidden; }
 .ob-page .note-box:focus { outline: none; background-color: rgba(170, 128, 78, 0.07); }
 .ob-epigraph { position: relative; margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--ob-rule); }
 .ob-epigraph::before { content: ""; position: absolute; left: 50%; top: -4.5px; width: 8px; height: 8px; margin-left: -4px; background: var(--ob-paper); border: 1px solid #a58f68; transform: rotate(45deg); }
+/* a long page scrolls inside the page's margins: the paper keeps a clear head and foot, and the text fades out at them */
+.ob-page { overflow: hidden; padding: 30px 0 30px; }
+.ob-scroll {
+  height: 100%; box-sizing: border-box; overflow: auto; padding: 8px 30px 14px; scrollbar-width: thin; scrollbar-color: var(--ob-rule) transparent;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 12px, #000 calc(100% - 18px), transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 12px, #000 calc(100% - 18px), transparent 100%);
+}
 .shelf-empty-note { margin-top: 8px; }
