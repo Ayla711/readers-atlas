@@ -196,7 +196,7 @@
     window.addEventListener("resize", place);
     // keep the ring on its thing if the page moves under it (a panel sliding, a picture arriving, the page scrolling)
     let seenBox = "";
-    follow = setInterval(() => { if (!target || busy) return; const b = box(target); if (b !== seenBox) { seenBox = b; place(); } }, 200);
+    follow = setInterval(() => { if (!target || busy) return; refind(); const b = box(target); if (b !== seenBox) { seenBox = b; place(); } }, 200);
   }
 
   // the arrow: a curved stroke of ink from the card's edge to the ring, bowed a little to one side, with an open head
@@ -217,8 +217,18 @@
   }
 
   let target = null, step = null;
+  // the page may draw itself again under a step (the reader's records arriving, a sync when the tab regains focus):
+  // the thing ringed is then a new element and the one held has left the page. Look it up again, or the card fell
+  // back to the middle and the ring and arrow went (12-06, the favourite button)
+  function refind() {
+    if (!target || target.isConnected || !step || typeof step.target !== "function") return;
+    if (sample && !sample.wrap.isConnected) { sample = null; putSample(); }   // the sample shelf went with the old page: stand it again
+    const t = step.target();
+    if (t && t.isConnected) target = t;
+  }
   function place() {
     if (!root || !step) return;
+    refind();
     const vw = innerWidth, vh = innerHeight, cw = card.offsetWidth, ch = card.offsetHeight, gap = 54;
     root.classList.toggle("is-docked", !!step.dock);
     if (step.dock) {                                                // beside something the tour has opened: the card keeps to the corner
