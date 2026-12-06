@@ -1026,6 +1026,7 @@ img.is-missing { visibility: hidden; }
 .country-sheet:disabled { opacity: 0.6; cursor: progress; }
 /* the drawing sits towards the middle of the sheet: the text is short, and a drawing in the corner left the sheet lopsided */
 .country-sheet .portrait-emblem { right: 14px; bottom: -4px; width: 100px; height: 115px; opacity: .46; }
+.country-sheet .cs-emblem { position: absolute; right: 4px; bottom: -6.5px; width: 145px; height: 127.5px; opacity: .46; pointer-events: none; }   /* the picture holds a little more than the drawing's own box (thumbs.py BOX): placed so that the box sits where the drawing did */
 .country-sheet > span:not(.portrait-sheet) { position: relative; }
 .country-sheet .cs-flag { position: absolute !important; left: 12px; top: 11px; }
 .country-sheet .flag { margin: 0; }

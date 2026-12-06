@@ -1998,7 +1998,8 @@
   }
   function introPortrait(t) {
     const c = cur(), p = (window.RA_PORTRAITS || {})[c.code];
-    if (!p || !mounted.has(c.code)) return "";
+    if (!mounted.has(c.code)) return "";
+    if (!p) return introPortraitPlain(t, c);
     if (p.emblem) loadEmblem(c.code, p.emblem);
     // each name keeps its dot after it, so a line never starts with a dot
     const ws = (p.writers || []).map((name) => authors.get(slug(name))).filter(Boolean);
@@ -2014,6 +2015,29 @@
             ${writers ? `<div><dt>${t.portraitWriters}<span class="portrait-count">${t.portraitWritersAll(all)}</span></dt><dd>${writers}</dd></div>` : ""}
             ${b ? `<div><dt>${t.portraitBook}</dt><dd><button class="portrait-link portrait-book" data-book="${b.id}">${esc(p.title ? (zh() ? p.title.zh : p.title.en) : bookTitle(b))}</button></dd></div>` : ""}
             <div><dt>${t.portraitStyle}</dt><dd>${esc(zh() ? p.style.zh : p.style.en)}</dd></div>
+          </dl>
+        </section>`;
+  }
+  // A country or territory without a portrait in data/portraits.js (no writers and signature book chosen for it yet)
+  // still gets the sheet on its page, so that every country's page is laid out alike (12-06): the same parchment and
+  // landmark, and what the map itself says: the writers on its map (most excerpts first) and the book most quoted here.
+  function introPortraitPlain(t, c) {
+    const m = mounted.get(c.code), v = (window.RA_SHEET_EMBLEMS || {})[c.code];
+    if (v) loadEmblem(c.code, v);
+    const n = new Map();     // book id -> lines at this country's places
+    for (const l of m.data.lines) n.set(l.book_id, (n.get(l.book_id) || 0) + 1);
+    for (const x of m.data.places) for (const id of x.book_ids || []) if (!n.has(id)) n.set(id, 0);
+    const bs = [...n.keys()].map((id) => books.get(id)).filter(Boolean).sort((a, b) => n.get(b.id) - n.get(a.id) || bookTitle(a).localeCompare(bookTitle(b)));
+    if (!bs.length) return "";
+    const seen = new Set(), ws = [];
+    for (const b of bs) { const a = authors.get(slug(b.author)); if (a && !seen.has(a.id)) { seen.add(a.id); ws.push(a); } }
+    const writers = ws.slice(0, 4).map((a, i, l) => `<span class="portrait-w"><button class="portrait-link" data-author="${a.id}">${esc(authorName(a))}</button>${i < l.length - 1 ? `<span class="portrait-sep" aria-hidden="true">&nbsp;·</span>` : ""}</span>`).join(" ");
+    return `<section class="portrait"${c.tint ? ` style="--portrait-wash: var(${c.tint})"` : ""}>
+          <div class="portrait-sheet">${v ? `<svg class="portrait-emblem" viewBox="0 0 200 230" aria-hidden="true" data-emblem="${c.code}">${(window.RA_EMBLEMS || {})[c.code] || ""}</svg>` : ""}</div>
+          <p class="eyebrow">${flagImg(c.code)}${t.portraitTitle}</p>
+          <dl>
+            <div><dt>${t.portraitVisitors}<span class="portrait-count">${t.portraitWritersAll(ws.length)}</span></dt><dd>${writers}</dd></div>
+            <div><dt>${t.portraitBookHere}</dt><dd><button class="portrait-link portrait-book" data-book="${bs[0].id}">${esc(bookTitle(bs[0]))}</button></dd></div>
           </dl>
         </section>`;
   }
@@ -2047,11 +2071,7 @@
         ${world ? cards : sub + introPortrait(t)}
         ${world ? introCountries(t) : introRegions(t)}
       </div>`));
-    // a country's drawing is fetched when its sheet comes near the screen, not all of them at once
-    if (world && window.IntersectionObserver) {
-      const io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { io.unobserve(e.target); loadEmblem(e.target.dataset.country, e.target.dataset.emblemV); } }, { root: reader, rootMargin: "300px" });
-      reader.querySelectorAll(".country-sheet[data-emblem-v]").forEach((el) => io.observe(el));
-    }
+
   }
   // The list under the intro follows the map. On the world page: the open countries, the ones with most books
   // first (then most places, then most excerpts), counted when the site is built (data/countries.js "stats"), so the list is whole
@@ -2060,17 +2080,24 @@
   function introCountries(t) {
     const list = OPEN.filter((c) => c.stats).sort((a, b) => b.stats.books - a.stats.books || b.stats.places - a.stats.places || b.stats.lines - a.stats.lines || countryLabel(a).localeCompare(countryLabel(b)));
     // each country is a small sheet of parchment in its own wash, two to a row: flag, name, books and places, with the
-    // landmark from its literary portrait drawn behind (data/emblems, fetched as the sheet nears the screen; a country
-    // without a drawing yet has a plain sheet)
+    // landmark from its literary portrait behind it. On these sheets the landmark is a small picture painted once from
+    // the drawing (images/emblems/<code>.webp, tools/emblems/thumbs.py): two hundred filtered drawings on one page were
+    // slow to fetch and slow to paint (12-06). The browser fetches each picture as its sheet nears the screen.
     const P0 = window.RA_PORTRAITS || {}, S0 = window.RA_SHEET_EMBLEMS || {};   // S0: a drawing for the sheet only, where there is no portrait yet (data/sheet-emblems.js)
     return `<h3 class="count-head">${t.introCountries}<span>${list.length}</span></h3>
         <ul class="country-sheets">${list.map((c) => { const v = (P0[c.code] && P0[c.code].emblem) || S0[c.code]; return `<li><button class="country-sheet" data-country="${c.code}"${v ? ` data-emblem-v="${esc(v)}"` : ""}${c.tint ? ` style="--portrait-wash: var(${c.tint})"` : ""}>
-            <span class="portrait-sheet">${v ? `<svg class="portrait-emblem" viewBox="0 0 200 230" aria-hidden="true" data-emblem="${c.code}">${(window.RA_EMBLEMS || {})[c.code] || ""}</svg>` : ""}</span>
+            <span class="portrait-sheet">${v ? `<img class="cs-emblem" src="images/emblems/${c.code}.webp?v=${encodeURIComponent(v)}" alt="" width="145" height="128" loading="lazy" decoding="async">` : ""}</span>
             <span class="cs-flag">${flagImg(c.code)}</span><span class="cs-name">${esc(countryLabel(c))}</span>${t.countryCounts(c.stats.books, c.stats.places).split(" · ").map((x) => `<span class="cs-n">${x}</span>`).join("")}</button></li>`; }).join("")}</ul>`;
   }
   function introRegions(t) {
     const m = mounted.get(cur().code);
     if (!m) return "";
+    // a country that is all one region (Antarctica, Monaco, an island territory) has nothing to choose between: its page
+    // goes straight to the places, as that region's own page would, instead of a list with a single entry (12-06)
+    if (m.geo.regions.length === 1) {
+      const rid = m.geo.regions[0].id;
+      return placeGroups([...places.values()].filter((p) => p.region === rid)) || `<p class="empty-note">${t.regionEmpty}</p>`;
+    }
     return `<h3>${t.introRegions(countryShort(m.cfg), zh() ? m.cfg.region_term.zh : m.cfg.region_term.en, m.geo.regions.length)}</h3>
         <ul class="story-list">${m.geo.regions.map((r) => {
           const ps = [...places.values()].filter((p) => p.region === r.id);
@@ -2096,15 +2123,19 @@
     const t = T();
     const r = regions.get(rid);
     const ps = [...places.values()].filter((p) => p.region === rid);
-    const groups = TYPE_KEYS.map((type) => {
-      const items = ps.filter((p) => p.place_type === type);
-      if (!items.length) return "";
-      return `<h3>${typeLabel(type)}</h3><ul class="place-list">${items.map(placeRow).join("")}</ul>`;
-    }).join("");
+    const groups = placeGroups(ps);
     show(h(`
       <h2>${esc(regionName(r))}</h2>
       <p class="sub">${t.regionSub(esc(r.name), ps.length, uniqueLineCount(ps))}</p>
       ${groups || `<p class="empty-note">${t.regionEmpty}</p>`}`));
+  }
+  // a set of places as a region's page lists them: by kind, each kind under its heading
+  function placeGroups(ps) {
+    return TYPE_KEYS.map((type) => {
+      const items = ps.filter((p) => p.place_type === type);
+      if (!items.length) return "";
+      return `<h3>${typeLabel(type)}</h3><ul class="place-list">${items.map(placeRow).join("")}</ul>`;
+    }).join("");
   }
   function placeRow(p) {
     const n = (linesByPlace.get(p.id) || []).length;
