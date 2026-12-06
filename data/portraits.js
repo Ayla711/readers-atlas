@@ -36,7 +36,12 @@
 //            cr Arenal, do the Alcázar de Colón, et Bete Giyorgis at Lalibela, gl an iceberg off Ilulissat, gt the Arch of
 //            Santa Catalina in Antigua, lb the six columns at Baalbek, my the Sultan Abdul Samad Building, np Boudhanath,
 //            uz the Sher-Dor Madrasa, zw the Conical Tower at Great Zimbabwe, ao the Kalandula Falls, az the Maiden Tower,
-//            ci the Basilica of Our Lady of Peace, cm the peaks at Rhumsiki
+//            ci the Basilica of Our Lady of Peace, cm the peaks at Rhumsiki; batch 9 (2026-12-05): gh Cape Coast Castle,
+//            tz Kilimanjaro, ni the Cathedral of León, lk Sigiriya, sd the pyramids of Meroë, tn the amphitheatre of El Jem,
+//            ly the Arch of Septimius Severus at Leptis Magna, kg the Burana Tower, ye Dar al-Hajar, sg shophouses on the
+//            Singapore River, ug the Kasubi Tombs, mz Maputo railway station, mw Mount Mulanje, sv the Cathedral of Santa
+//            Ana, so the old lighthouse of Mogadishu, mg the Avenue of the Baobabs, zm the Victoria Falls Bridge, gn the
+//            Fouta Djallon, cv the fort over Cidade Velha, tm the Mausoleum of Sultan Sanjar at Merv
 //            (batches 1 and 2 redrawn 2026-12-01 late, larger and in fuller detail, to the standard of uk; the
 //            Matterhorn, the Opera House, Christ the Redeemer and all of batch 3 redrawn again that evening, the reader having
 //            found them flat: buildings modelled as blocks in perspective again, shaded sides and far things back on the
@@ -55,6 +60,7 @@
 // Batch 6 (2026-12-01): al ve py me mk mt, one writer each (src_1201/portraits_batch6_1201.txt).
 // Batch 7 (2026-12-05): il in jm kr mx iq cu id bd ir jo ks pk sn vn ge mm ph ps sy, by the same rule (src_1205/portraits_batch7_1205.txt).
 // Batch 8 (2026-12-05): tt am kz th ws af cr do et gl gt lb my np uz zw ao az ci cm, by the same rule (src_1205/portraits_batch8_1205.txt).
+// Batch 9 (2026-12-05): gh tz ni lk sd tn ly kg ye sg ug mz mw sv so mg zm gn cv tm, by the same rule (src_1205/portraits_batch9_1205.txt).
 // THIRD VERSION, 2026-11-30 night (docs/selection-rubric.md section 13 has the rule in full): the writers are one
 // to an era over four eras, by the site's author list, with the reader's decisions where she made one; the book is
 // chosen apart from the writers, by comparing five lists (tools/selection/verify/src_1130/signature_books_1130.txt).
@@ -799,5 +805,145 @@ window.RA_PORTRAITS = {
     writers: ["Mongo Beti", "Ferdinand Oyono", "Imbolo Mbue"],
     book: "behold-the-dreamers",
     style: { en: "the satire of the mission · the houseboy's diary · the immigrant's New York", zh: "教会讽刺小说 · 仆人的日记 · 移民的纽约" },
+  },
+  gh: {
+    emblem: "5127ec1c7c",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: Aidoo 1450; Armah 1 and Gyasi 2 on the Ghanaian list, one an era. Book: The Beautyful Ones Are Not Yet Born, 1 on the Ghanaian list
+    writers: ["Ayi Kwei Armah", "Ama Ata Aidoo", "Yaa Gyasi"],
+    book: "the-beautyful-ones-are-not-yet-born",
+    style: { en: "the novel of disillusion after independence · women's lives in modern Accra · a family saga from the slave forts", zh: "独立后的幻灭小说 · 现代阿克拉的女性生活 · 从奴隶堡开始的家族传奇" },
+  },
+  tz: {
+    emblem: "337f083f30",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: no Tanzanian writer on the author list; Shaaban Robert 1 on the Tanzanian list, Gurnah 2 (another book). Book: Utenzi wa Vita vya Uhuru, 1 on the Tanzanian list
+    writers: ["Shaaban Robert", "Abdulrazak Gurnah"],
+    book: "utenzi-wa-vita-vya-uhuru",
+    style: { en: "the father of Swahili poetry and prose · the Nobel novelist of the coast and the caravans", zh: "斯瓦希里语诗文之父 · 海岸与商队的诺贝尔奖小说家" },
+  },
+  ni: {
+    emblem: "25997a1f85",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: no Nicaraguan writer on the author list; Darío 1 on the Nicaraguan list (his poems, another book); Cardenal and Ramírez by the table, one an era. Book: Margarita, How Beautiful the Sea, the table's best (2 points; the others 0), as no book on the list is on the map
+    writers: ["Rubén Darío", "Ernesto Cardenal", "Sergio Ramírez"],
+    book: "margarita-esta-linda-la-mar",
+    style: { en: "Darío and modernismo · the poetry of Solentiname · the novel of León and the Somozas", zh: "达里奥与现代主义 · 索伦蒂纳梅的诗 · 莱昂与索摩查家族的小说" },
+  },
+  lk: {
+    emblem: "865ccc61f1",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: no Sri Lankan writer on the author list; Karunatilaka 3 on the Sri Lankan list; Wickramasinghe (in Sinhala) by the table (Ondaatje counts for Canada). Book: The Seven Moons of Maali Almeida, 3 on the Sri Lankan list (1 and 2 are not on the map)
+    writers: ["Martin Wickramasinghe", "Shehan Karunatilaka"],
+    book: "the-seven-moons-of-maali-almeida",
+    style: { en: "the Sinhala village novel of a changing age · a ghost story of the civil war", zh: "时代变迁中的僧伽罗乡村小说 · 内战时期的幽灵故事" },
+  },
+  sd: {
+    emblem: "df534a0d55",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: no Sudanese writer on the author list; Tayeb Salih 1 on the Sudanese list, Ziada by the table. Book: Season of Migration to the North, 1 on the Sudanese list
+    writers: ["Tayeb Salih", "Hammour Ziada"],
+    book: "season-of-migration-to-the-north",
+    style: { en: "the Nile village and the colonial encounter · the Mahdist years", zh: "尼罗河畔的村庄与殖民遭遇 · 马赫迪时代" },
+  },
+  tn: {
+    emblem: "41060f6e75",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: no Tunisian writer on the author list; Messadi 1 on the Tunisian list; Memmi (in French; counted here, as he is on no other portrait) and Mabkhout by the table, one an era. Book: Thus Spoke Abu Huraira, 1 on the Tunisian list
+    writers: ["Mahmoud Messadi", "Albert Memmi", "Shukri Mabkhout"],
+    book: "thus-spoke-abu-huraira",
+    style: { en: "the philosophical Arabic tale · a Jewish boyhood in colonial Tunis · the novel of the Bourguiba years", zh: "阿拉伯语哲理寓言 · 殖民时代突尼斯的犹太童年 · 布尔吉巴时代的小说" },
+  },
+  ly: {
+    emblem: "c842a2f855",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: Matar 1594; al-Koni 2 on the Libyan list (another book), Alnaas by the table, one an era. Book: The Return, 1 on the Libyan list
+    writers: ["Ibrahim al-Koni", "Hisham Matar", "Mohammed Alnaas"],
+    book: "the-return-matar",
+    style: { en: "the desert novel of the Tuareg · the memoir of a son searching for his father · a village kitchen and its shame", zh: "图阿雷格人的沙漠小说 · 儿子寻父的回忆录 · 乡村厨房与羞耻" },
+  },
+  kg: {
+    emblem: "26ed25a85d",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: Aitmatov 974, the one Kyrgyz writer on the map (Manas is anonymous). Book: Jamilia, 1 on the Kyrgyz list
+    writers: ["Chingiz Aitmatov"],
+    book: "jamilia",
+    style: { en: "love and war in the Kyrgyz village", zh: "吉尔吉斯山村里的爱情与战争" },
+  },
+  ye: {
+    emblem: "7ea1df0e1b",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: no Yemeni writer on the author list; Dammaj 1 and Abdul-Wali 2 on the Yemeni list, al-Ahdal by the table, one an era. Book: The Hostage, 1 on the Yemeni list
+    writers: ["Mohammad Abdul-Wali", "Zayd Mutee' Dammaj", "Wajdi al-Ahdal"],
+    book: "the-hostage-dammaj",
+    style: { en: "the novel of migrants and revolution · the imam's palace through a hostage's eyes · the satire of the new Sana'a", zh: "移民与革命的小说 · 人质眼中的伊玛目宫廷 · 新萨那的讽刺小说" },
+  },
+  sg: {
+    emblem: "20e4370661",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: no Singaporean writer on the author list and no book on the Singaporean list is on the map; the three on the map by the table, one an era. Book: If We Dream Too Long, the table's best (8 points, tied with Fistful of Colours; Goodreads 529 to 118)
+    writers: ["Goh Poh Seng", "Suchen Christine Lim", "Jeremy Tiang"],
+    book: "if-we-dream-too-long",
+    style: { en: "a school-leaver of the 1960s · the Great World amusement park · the Emergency years", zh: "1960 年代的中学毕业生 · 大世界游艺场 · 紧急状态年代" },
+  },
+  ug: {
+    emblem: "a2a5caa308",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: Okot p'Bitek 1187; Makumbi 5 on the Ugandan list. Book: Song of Lawino, 1 on the Ugandan list
+    writers: ["Okot p'Bitek", "Jennifer Nansubuga Makumbi"],
+    book: "song-of-lawino",
+    style: { en: "the Acholi song of a wife's lament · a Ganda family curse across the centuries", zh: "阿乔利妻子的哀歌 · 跨越数百年的干达家族诅咒" },
+  },
+  mz: {
+    emblem: "88484d041e",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: no Mozambican writer on the author list; Honwana 1 and Couto 5 on the Mozambican list, Chiziane by the table, one an era. Book: We Killed Mangy-Dog, 1 on the Mozambican list
+    writers: ["Luís Bernardo Honwana", "Mia Couto", "Paulina Chiziane"],
+    book: "we-killed-mangy-dog",
+    style: { en: "the stories of the colonial years · the war novel of dreams and the road · polygamy in Maputo", zh: "殖民年代的短篇 · 梦与路的战争小说 · 马普托的一夫多妻" },
+  },
+  mw: {
+    emblem: "cdec7a70c8",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: no Malawian writer on the author list; Kamkwamba 1 on the Malawian list (his memoir is written with Bryan Mealer, so the name shows both); Kayira and Mapanje by the table, one an era. Book: The Boy Who Harnessed the Wind, 1 on the Malawian list
+    writers: ["Legson Kayira", "Jack Mapanje", "William Kamkwamba and Bryan Mealer"],
+    book: "boy-who-harnessed-the-wind",
+    style: { en: "the long walk north to school · the poetry of the Banda years · the boy who built a windmill", zh: "向北徒步求学的漫长旅程 · 班达时代的诗 · 造风车的少年" },
+  },
+  sv: {
+    emblem: "a4156d673e",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: no Salvadoran writer on the author list and the Salvadoran list's one book (Martínez) is not on the map; the three on the map by the table, one an era (Castellanos Moya grew up in El Salvador). Book: Solito, the table's best (1 point; the others 0)
+    writers: ["Manlio Argueta", "Horacio Castellanos Moya", "Javier Zamora"],
+    book: "solito-zamora",
+    style: { en: "the peasant novel of the civil war · a rant against San Salvador · a child's journey north", zh: "内战时期的农民小说 · 对圣萨尔瓦多的痛骂 · 孩子北上的旅程" },
+  },
+  so: {
+    emblem: "5d88af9100",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: no Somali writer on the author list; Farah 1 on the Somali list; Hirsi Ali (counted here, as she is on no other portrait) and Nadifa Mohamed by the table, one an era. Book: Maps, 1 on the Somali list
+    writers: ["Nuruddin Farah", "Ayaan Hirsi Ali", "Nadifa Mohamed"],
+    book: "maps-farah",
+    style: { en: "the novel of the Ogaden war · a memoir of flight and dissent · Hargeisa on the eve of civil war", zh: "欧加登战争小说 · 出走与异见的回忆录 · 内战前夕的哈尔格萨" },
+  },
+  mg: {
+    emblem: "c155c367c3",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: no Malagasy writer on the author list and the Malagasy list is empty; the two on the map by the table. Book: Beyond the Rice Fields (0 points each; Goodreads 468 to 16)
+    writers: ["Jean-Joseph Rabearivelo", "Naivo"],
+    book: "beyond-the-rice-fields",
+    style: { en: "the national poet's dream verse · the Merina kingdom in the age of the missionaries", zh: "国民诗人的梦之诗 · 传教士时代的梅里纳王国" },
+  },
+  zm: {
+    emblem: "72780e41a7",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: no Zambian writer on the author list; Serpell 1 on the Zambian list, Banda-Aaku by the table. Book: The Old Drift, 1 on the Zambian list
+    writers: ["Ellen Banda-Aaku", "Namwali Serpell"],
+    book: "old-drift-serpell",
+    style: { en: "a girl's Lusaka · the many-generation saga of the Zambezi", zh: "女孩眼中的卢萨卡 · 赞比西河畔的多代传奇" },
+  },
+  gn: {
+    emblem: "bda14c749b",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: no Guinean writer on the author list; Camara Laye 1 on the Guinean list, Monénembo by the table. Book: The African Child, 1 on the Guinean list
+    writers: ["Camara Laye", "Tierno Monénembo"],
+    book: "the-african-child",
+    style: { en: "a childhood among the Malinké · a Frenchman in the Fouta Djallon", zh: "马林克人中的童年 · 富塔贾隆的法国人" },
+  },
+  cv: {
+    emblem: "08780f494b",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: no Cape Verdean writer on the author list; Almeida 1 on the Cape Verdean list, Lopes by the table. Book: The Last Will and Testament of Senhor da Silva Araújo, 1 on the Cape Verdean list
+    writers: ["Baltasar Lopes", "Germano Almeida"],
+    book: "the-last-will-and-testament-of-senhor-da-silva-araujo",
+    style: { en: "the founding novel of Cape Verdean literature · the comic will of a Mindelo merchant", zh: "佛得角文学的奠基小说 · 明德卢商人的滑稽遗嘱" },
+  },
+  tm: {
+    emblem: "19a529bef3",
+    // ranks: batch 9 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch9_1205.txt: no Turkmen writer on the author list and the Turkmen list's one book (Esenov) is not on the map; Magtymguly and Welsapar by the table (Platonov counts for Russia). Book: The Tale of Aypi (0 points each; Goodreads 248 to 7)
+    writers: ["Magtymguly", "Ak Welsapar"],
+    book: "tale-of-aypi",
+    style: { en: "the poet of the Turkmen tribes · a fishing village on the Caspian", zh: "土库曼诸部落的诗人 · 里海边的渔村" },
   },
 };

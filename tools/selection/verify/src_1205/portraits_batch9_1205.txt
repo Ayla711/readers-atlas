@@ -1,0 +1,37 @@
+Literary portraits, batch 9 (2026-12-05): gh tz ni lk sd tn ly kg ye sg ug mz mw sv so mg zm gn cv tm
+Read 12-05 in the built-in browser on thegreatestbooks.org (the site was slow; several pages needed retries after 504s).
+
+Author list (/authors/view/condensed and /page/2; page-2 ranks are 1000 + the displayed rank):
+  Chinghiz Aitmatov 974 · Okot p'Bitek 1187 · Ama Ata Aidoo 1450 · Hisham Matar 1594
+  Not on it: Armah, Gyasi, Gurnah, Shaaban Robert, Darío, Cardenal, Ramírez, Karunatilaka, Wickramasinghe, Tayeb Salih,
+  Ziada, Messadi, Memmi, Mabkhout, al-Koni, Alnaas, Dammaj, Abdul-Wali, al-Ahdal, Goh Poh Seng, Suchen Christine Lim,
+  Tiang, Makumbi, Couto, Chiziane, Honwana, Kamkwamba, Kayira, Mapanje, Argueta, Castellanos Moya, Zamora, Farah,
+  Hirsi Ali, Nadifa Mohamed, Rabearivelo, Naivo, Serpell, Banda-Aaku, Camara Laye, Monénembo, Germano Almeida,
+  Baltasar Lopes, Magtymguly, Welsapar.
+
+National lists (/the-greatest-books/written-by/<nationality>/authors), with the books on our map:
+  ghanaian: 1 The Beautyful Ones Are Not Yet Born, 2 Homegoing, 11 Changes
+  tanzanian: 1 Utenzi wa Vita vya Uhuru (Shaaban Robert); 2 Desertion (Gurnah) is not on the map
+  nicaraguan: 1 Poems of Rubén Darío (not our Azul...), 2 Family Album (Alegría); none on the map
+  sri-lankan: 3 The Seven Moons of Maali Almeida (1, 2 not on the map)
+  sudanese: 1 Season of Migration to the North
+  tunisian: 1 Thus Spoke Abu Huraira
+  libyan: 1 The Return; 2 The Animists (al-Koni, another book)
+  kyrgyz: 1 Jamilia, 3 The White Steamship
+  yemeni: 1 The Hostage, 2 Sana'a: An Open City
+  singaporean: none on the map (2 is Catherine Lim's Or Else, the Lightning God)
+  ugandan: 1 Song of Lawino, 5 Kintu
+  mozambican: 1 We Killed Mangy-Dog, 5 Sleepwalking Land
+  malawian: 1 The Boy Who Harnessed the Wind
+  salvadoran: only The Beast (Martínez), not on the map; salvadorean falls back to the all-time list
+  somali: 1 Maps
+  malagasy: empty
+  zambian: 1 The Old Drift
+  guinean: 1 The African Child
+  cape-verdean: 1 The Last Will and Testament of Senhor da Silva Araújo
+  turkmen: only The Crowned Wanderer (Esenov), not on the map
+
+Where no book on a national list is on the map, the book is the selection table's best (tools/selection/<cc>.md),
+ties broken by Goodreads ratings: ni Margarita, How Beautiful the Sea (2 points; the others 0), sg If We Dream Too Long
+(8, tied with Fistful of Colours; Goodreads 529 to 118), sv Solito (1; the others 0), mg Beyond the Rice Fields (0 each;
+Goodreads 468 to 16), tm The Tale of Aypi (0 each; Goodreads 248 to 7).
