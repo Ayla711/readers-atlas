@@ -1,0 +1,60 @@
+# Literary portraits, batch 7 (il in jm kr mx iq cu id bd ir jo ks pk sn vn ge mm ph ps sy), 2026-12-05 night, for
+# data/portraits.js (docs/selection-rubric.md section 13). The twenty are the countries without a portrait with the
+# most books on their maps and at least one native writer there (ties at six books broken by code; Trinidad and Tobago
+# is the next). Read 2026-12-05 in the built-in browser on thegreatestbooks.org ("We've analyzed 759 diverse book
+# lists"), the author list from /authors/view/condensed (ranks 1-1000) and /page/2 (1001-2000), the national lists
+# from /the-greatest-books/written-by/<nationality>/authors (first 25 or all there are; all-time rank in brackets).
+# As in batches 3-6: the writers are the country's own (a writer counts for one country, by the language they wrote
+# in; Munif for Saudi Arabia, Tagore and Rushdie for India, Haratischwili, who writes in German, not for Georgia),
+# spread over the eras, the author list first, then the national list, then the country's selection table
+# (tools/selection/<code>.md); the book is the best-placed book on the national list that is on the country's map.
+#
+# Author list, native writers with a book on the map ("-" = not in the first 2000):
+il  Agnon 344 | Oz 480 | Grossman 1015 | Habiby - | Lapid - | Gutfreund -
+in  Rushdie 106 | Tagore 347 | Narayan 458 | Roy 593 | Ghosh 1145 | Vyasa - | Premchand - | Kiran Desai - | Adiga -
+jm  Marlon James 1100 | Salkey - | Palmer - | D'Costa - | Thelwell - | Winkler -   (Jean Rhys 147: foreign, born in Dominica)
+kr  Han Kang 769 | Yi Kwang-su - | Yom Sang-seop - | Yi Sang - | Kim Yu-jeong - | Chae Man-sik - | Choi In-hun - | Kim Seung-ok - | Cho Se-hui - | Pak Kyong-ni -
+mx  Rulfo 267 | Fuentes 426 | Paz 482 | Azuela - | Gorostiza - | Esquivel -
+iq  none (Rubaie, Jabra, Takarli, Saadawi -; Gilgamesh and the Nights are anonymous)
+cu  Carpentier 234 | Cabrera Infante 704 | Martí - | Villaverde - | Lezama Lima - | Padura -
+id  none (Pramoedya, Ayu Utami, Kurniawan, Hirata, Fuadi, Lestari, Chudori -)
+bd  none (Rokeya, Waliullah, Nasrin -)
+ir  Saadi 1446 | Ferdowsi - | Khayyam - | Hafez - | Hedayat - | Daneshvar -
+jo  none (Sboul, Razzaz, Halasa, Barjas -)
+ks  none (Munif, Abdo Khal, Raja Alem, Alwan, Al-Khamis -)
+pk  none (Manto, Shaukat Siddiqui, Abdullah Hussain, Khalid Akhtar, Intizar Husain, Bano Qudsia -)
+sn  Sembène 1049 | Senghor 1956 | Kane - | Bâ - | Sarr - | Diome -
+vn  none (Nguyễn Du, Vũ Trọng Phụng, Nguyên Hồng, Bảo Ninh -)
+ge  none (Rustaveli, Vazha-Pshavela, Gamsakhurdia, Amirejibi -)
+mm  none (Ma Ma Lay -)
+ph  none (Balagtas, Rizal, Bulosan, Bautista, Sionil José, Batacan -)
+ps  Darwish 1905 | Khalifeh - | Barghouti - | Alaysa - | Khandaqji -
+sy  none (Mina, Haidar, al-Rahib, Kilani, Khalifa, Sweileh -)
+#
+# National lists:
+israeli     1 The Book of Job — Unknown [780], 2 Only Yesterday — Shmuel Yosef Agnon [821], 3 A Tale of Love and Darkness — Amos Oz [858], 4 In The Heart Of The Seas — Agnon [1000], 5 Sapiens — Harari [1353], 6 Past Continuous — Yaakov Shabtai [1556], 7 To The End Of The Land — David Grossman [2279], 8 Thinking, Fast and Slow — Kahneman [2354], 9 Love Life — Zeruya Shalev [2871], 10 Dolly City — Orly Castel-Bloom [2900], ... 16 A Horse Walks Into A Bar — David Grossman [4595], 17 My Michael — Amos Oz [4624]
+indian      1 Midnight's Children — Salman Rushdie [58], 2 Mahabharata — Vyasa [312], 3 The God of Small Things — Arundhati Roy [349], 4 Ramayana — Valmiki [409], 5 A Fine Balance — Rohinton Mistry [530], 6 A Suitable Boy — Vikram Seth [711], 7 Upanishads [1047], 8 Home and the World — Tagore [1051], 9 Untouchable — Mulk Raj Anand [1185], 10 The Guide — R. K. Narayan [1265], 11 Gitanjali — Tagore [1321], ... 22 The Inheritance of Loss — Kiran Desai [2923], 23 The White Tiger — Aravind Adiga [2938]
+jamaican    1 A Brief History of Seven Killings — Marlon James [1377], 2 Wonderful Adventures of Mrs. Seacole — Mary Seacole [5855], 3 Mango Walk — Rhona Martin [7082], 4 Black Leopard, Red Wolf — Marlon James [7642], 5 The Book Of Night Women — Marlon James [8444], ... 10 The Hills Were Joyful Together — Roger Mais [16001], 11 Summer Lightning — Olive Senior [17337]
+korean      1 The Vegetarian — Han Kang [784], 2 We Do Not Part — Han Kang [3416], 3 Human Acts — Han Kang [3540], 4 Land — Pak Kyongni [4110], 5 Cursed Bunny — Bora Chung [5053], 6 Kim Jiyoung, Born 1982 — Cho Nam-Joo [6340], ... 20 The Old Garden — Hwang Sok-yong [9256]   (south-korean: 1 Taebaek Sanmaek — Jo Jung-rae [5627], ...)
+mexican     1 Pedro Páramo — Juan Rulfo [144], 2 The Labyrinth of Solitude — Octavio Paz [732], 3 The Burning Plain — Rulfo [947], 4 The Death of Artemio Cruz — Carlos Fuentes [1244], 5 Like Water For Chocolate — Laura Esquivel [1340], 6 The Underdogs — Mariano Azuela [1631], ... 25 Poems Of Octavio Paz [8186]
+iraqi       1 Frankenstein In Baghdad — Ahmed Saadawi [8131], 2 Sololand — Hassan Blasim [11829], 3 The Corpse Washer — Sinan Antoon [13241], 4 Tattoo — al-Rubaie [17337], 5 The Long Way Back — Fouad Al-Takarli [17337], 6 The Palm And El Jabran — Firman [17337], 7 Seventh Day Of Creation — al-Rikabi [17337]
+cuban       1 The Kingdom of This World — Alejo Carpentier [701], 2 Three Trapped Tigers — Guillermo Cabrera Infante [772], 3 The Lost Steps — Carpentier [810], 4 Explosion In A Cathedral — Carpentier [1550], 5 Paradiso — José Lezama Lima [1791], 6 Sóngoro cosongo — Nicolás Guillén [3226], 7 Before Night Falls — Reinaldo Arenas [3238], 8 The Man Who Loved Dogs — Leonardo Padura [4191], ...
+indonesian  1 Beauty Is A Wound — Eka Kurniawan [7012], 2 This Earth Of Mankind — Pramoedya Ananta Toer [7037], 3 Letters Of A Javanese Princess — Kartini [7993], 4 Dial A For Aunties — Sutanto [11472], 5 Buru Quartet — Pramoedya [12093], ... 9 Laut Bercerita — Leila S. Chudori [17337]
+bangladeshi 1 Sultana's Dream — Rokeya Sakhawat Hossain [3504], 2 Lajja — Taslima Nasrin [6970], 3 Khwabnama — Akhtaruzzaman Elias [8207], 4 Hellfire — Leesa Gazi [10975], 5 A Golden Age — Tahmima Anam [17337]
+iranian     1 The Blind Owl — Ṣādiq Hidāyat [580], 2 Shahnameh — Ferdowsi [1055], 3 Reading Lolita in Tehran — Azar Nafisi [3067], 4 Savushun — Simin Daneshvar [3245], 5 The Little Black Fish — Samad Behrangi [4793], ...   (persian: 1 Masnavi — Rumi [1410], 2 The Conference Of The Birds — Attar [2117], 3 Bostan — Saadi [2415], ... 5 Rubaiyat — Omar Khayyam [5010])
+jordanian   1 Sultanah — Ghalib Halasa [17337], 2 Confessions Of A Silencer — Mu'nis al-Razzaz [17337], 3 Essential Pillars — Elias Farkouh [17337]
+saudi       (empty page; saudi-arabian: 1 City Of Veils — Zoë Ferraris [9436], an American writer)
+pakistani   1 Exit West — Mohsin Hamid [2192], 2 The Wandering Falcon — Jamil Ahmed [4901], 3 Toba Tek Singh — Saadat Hasan Manto [5038], 4 Ice-Candy-Man — Bapsi Sidhwa [5199], ... 8 Basti — Intizar Husain [12030], ...
+senegalese  1 God's Bits of Wood — Ousmane Sembène [747], 2 Ambiguous Adventure — Cheikh Hamidou Kane [993], 3 So Long a Letter — Mariama Bâ [1240], 4 The Most Secret Memory Of Men — Mohamed Mbougar Sarr [3450], 5 The Beggars' Strike — Aminata Sow Fall [3502], ... 7 Oeuvre Poétique — Senghor [4658]
+vietnamese  1 The Sorrow Of War — Bao Ninh [2332], 2 Paradise of the Blind — Dương Thu Hương [3047], 3 The Kiss Quotient — Helen Hoang [3272], ...
+georgian    1 The Eighth Life — Nino Haratishvili [3503] (written in German), 2 Flight From The Ussr — Dato Turashvili [7092], 3 The Literature Express — Lasha Bugadze [17337], 4 A Man Was Going Down The Road — Otar Chiladze [17337], 5 Dagny, Or A Love Feast — Zurab Karumidze [17337]
+burmese     (empty page; myanmar: empty)
+filipino    1 Noli Me Tángere — José Rizal [6835], 2 The Reign Of Greed — Rizal [9672], 3 Bata, Bata... Pa'no Ka Ginawa? — Lualhati Bautista [10315], 4 Dekada '70 — Bautista [10412], ... 10 America Is In The Heart — Carlos Bulosan [16001], ... 15 Po On — F. Sionil José [17337]
+palestinian 1 Orientalism — Edward W. Said [1496], 2 Minor Detail — Adania Shibli [3182], 3 In The Presence Of Absence — Mahmoud Darwish [5615], 4 Men In The Sun — Ghassan Kanafani [5697], ... 7 I Was Born There, I Was Born Here — Mourid Barghouti [10203], ... 14 Door To The Courtyard (Passage to the Plaza) — Sahar Khalifeh [17337], ... 17 Journal Of An Ordinary Grief — Darwish [17337]
+syrian      1 Selected Poems — Adunis [12621], 2 The Sail And The Storm — Hanna Mina [16635], 3 The Desolate Time — Haidar Haidar [17337], ... 6 The Epidemic — Hani al-Raheb [17337], ... 12 The Whirlpool — Qamar Kilani [17337], ... 14 No One Prayed Over Their Graves — Khaled Khalifa [17337]
+#
+# Choices (the reasons in each entry's "ranks" comment in data/portraits.js). Points for the reader to decide at the
+# end of the batch, not changed here: iq and ir follow the national list (Frankenstein in Baghdad, The Blind Owl),
+# though The Epic of Gilgamesh (254 overall) and the Shahnameh (1055) are on their maps; vn follows the national list
+# (The Sorrow of War) over The Tale of Kiều, which is on no list; ge has no Georgian-language book on its list, so the
+# national epic is taken; ps's best-placed book on the map is Passage to the Plaza (14); mm has one native writer.

@@ -26,7 +26,12 @@
 //            si Lake Bled, rs the clock tower of Petrovaradin, bo a reed boat on Lake Titicaca, sk Spiš Castle,
 //            cy St Nicholas in Famagusta, lu the cliffs of Luxembourg's old town; batch 6 (2026-12-01 night): al Gjirokastër,
 //            ve Angel Falls, py the Jesuit ruins of Trinidad, me Njegoš's mausoleum on Lovćen, mk St John at Kaneo,
-//            Ohrid, mt Valletta from the Grand Harbour
+//            Ohrid, mt Valletta from the Grand Harbour; batch 7 (2026-12-05): il Masada, in the Taj Mahal, jm the Blue
+//            Mountains, kr Sungnyemun, mx El Castillo at Chichén Itzá, iq the spiral minaret of Samarra, cu El Morro
+//            and its lighthouse, id Borobudur, bd Ahsan Manzil, ir Persepolis, jo the Treasury at Petra, ks the Masmak
+//            fortress, pk the Badshahi Mosque, sn the House of Slaves on Gorée, vn Khuê Văn Các at the Temple of
+//            Literature, ge Gergeti Trinity Church under Kazbek, mm the Shwedagon, ph Mayon, ps the Church of the
+//            Nativity, sy the Citadel of Aleppo
 //            (batches 1 and 2 redrawn 2026-12-01 late, larger and in fuller detail, to the standard of uk; the
 //            Matterhorn, the Opera House, Christ the Redeemer and all of batch 3 redrawn again that evening, the reader having
 //            found them flat: buildings modelled as blocks in perspective again, shaded sides and far things back on the
@@ -43,6 +48,7 @@
 // Batch 4 (2026-12-01): ee ro uy lt is hr dz by ma lv (src_1201/portraits_batch4_1201.txt).
 // Batch 5 (2026-12-01): ke bg ba md si rs bo sk cy lu, on the maps as they are (src_1201/portraits_batch5_1201.txt).
 // Batch 6 (2026-12-01): al ve py me mk mt, one writer each (src_1201/portraits_batch6_1201.txt).
+// Batch 7 (2026-12-05): il in jm kr mx iq cu id bd ir jo ks pk sn vn ge mm ph ps sy, by the same rule (src_1205/portraits_batch7_1205.txt).
 // THIRD VERSION, 2026-11-30 night (docs/selection-rubric.md section 13 has the rule in full): the writers are one
 // to an era over four eras, by the site's author list, with the reader's decisions where she made one; the book is
 // chosen apart from the writers, by comparing five lists (tools/selection/verify/src_1130/signature_books_1130.txt).
@@ -507,5 +513,145 @@ window.RA_PORTRAITS = {
     writers: ["Dun Karm Psaila"],
     book: "dun-karm-poems",
     style: { en: "poetry in Maltese", zh: "马耳他语诗歌" },
+  },
+  il: {
+    emblem: "98ea164abd",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: Agnon 344, Oz 480, Grossman 1015; Habiby (Arabic, Haifa) not on the author list, for 1948-80. Book: Only Yesterday, 2 on the Israeli list (1, the Book of Job, is not on the map)
+    writers: ["S. Y. Agnon", "Emile Habiby", "Amos Oz", "David Grossman"],
+    book: "only-yesterday-agnon",
+    style: { en: "the revival of Hebrew prose · Arabic satire from Haifa · the family novel of Jerusalem and war", zh: "希伯来语散文的复兴 · 海法的阿拉伯语讽刺小说 · 耶路撒冷与战争的家族小说" },
+  },
+  in: {
+    emblem: "b945362c09",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: one writer an era: Vyasa (not on the author list; Mahabharata 2 on the Indian list, 312 overall), Tagore 347, Narayan 458, Rushdie 106 (counts for India, born in Bombay; Roy 593 the same era). Book: Midnight's Children, 1 on the Indian list (58 overall)
+    writers: ["Vyasa", "Rabindranath Tagore", "R. K. Narayan", "Salman Rushdie"],
+    book: "midnights-children",
+    style: { en: "the Sanskrit epics · the Bengal Renaissance · the Indian novel in English", zh: "梵语史诗 · 孟加拉文艺复兴 · 印度英语小说" },
+  },
+  jm: {
+    emblem: "ac0a91f6c9",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: Marlon James 1100; the others not on the author list, by the selection table (the National Library's top-10 vote), one a decade: Salkey (1964), Palmer (1966-74), Thelwell (1980). Book: A Brief History of Seven Killings, 1 on the Jamaican list
+    writers: ["Andrew Salkey", "C. Everard Palmer", "Michael Thelwell", "Marlon James"],
+    book: "a-brief-history-of-seven-killings",
+    style: { en: "children's adventure classics · the Kingston novel of the reggae years · the Booker-winning chronicle of Kingston", zh: "儿童冒险经典 · 雷鬼年代的金斯敦小说 · 获布克奖的金斯敦编年史" },
+  },
+  kr: {
+    emblem: "c6ae9dabcc",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: Han Kang 769; Pak Kyong-ni 4 on the Korean list (Land); the colonial and industrial eras by the selection table's critics' poll: Yi Sang (4th, 1936), Cho Se-hui (1st, 1978). Book: The Vegetarian, 1 on the Korean list
+    writers: ["Yi Sang", "Cho Se-hui", "Pak Kyong-ni", "Han Kang"],
+    book: "the-vegetarian-han-kang",
+    style: { en: "colonial-era modernism · the literature of the industrial age · the epic family saga · the novel of violence and the body", zh: "殖民时期的现代主义 · 工业化时代的文学 · 家族史诗 · 暴力与身体的小说" },
+  },
+  mx: {
+    emblem: "0f49771e35",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: Rulfo 267, Fuentes 426, Paz 482; the Revolution by Azuela (The Underdogs, 6 on the Mexican list; Esquivel, 5, is not on the author list either and her era has Fuentes). Book: Pedro Páramo, 1 on the Mexican list (144 overall)
+    writers: ["Mariano Azuela", "Juan Rulfo", "Octavio Paz", "Carlos Fuentes"],
+    book: "pedro-paramo",
+    style: { en: "the novel of the Revolution · Rulfo's Comala · Paz's poetry and essays · the Boom", zh: "革命小说 · 鲁尔福的科马拉 · 帕斯的诗与随笔 · 文学爆炸" },
+  },
+  iq: {
+    emblem: "1bcbb4df29",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: no Iraqi writer on the author list; by the Iraqi list and the selection table, by era: al-Rubaie (1972), Jabra (1978), al-Takarli (1980), Saadawi (2013). Book: Frankenstein in Baghdad, 1 on the Iraqi list (Gilgamesh, 254 overall, is anonymous and on no national list)
+    writers: ["Abdul Rahman Majeed al-Rubaie", "Jabra Ibrahim Jabra", "Fuad al-Takarli", "Ahmed Saadawi"],
+    book: "frankenstein-in-baghdad",
+    style: { en: "the novel of the south · the Baghdad of exiles and intellectuals · the novel of the war years", zh: "南方小说 · 流亡者与知识分子的巴格达 · 战争年代的小说" },
+  },
+  cu: {
+    emblem: "baac1f230d",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: Carpentier 234, Cabrera Infante 704; Martí for the nineteenth century (the selection table's first list, 2nd and 6th), Padura after 1990 (8 on the Cuban list). Book: Three Trapped Tigers, 2 on the Cuban list (1, The Kingdom of This World, is not on the map)
+    writers: ["José Martí", "Alejo Carpentier", "Guillermo Cabrera Infante", "Leonardo Padura"],
+    book: "tres-tristes-tigres",
+    style: { en: "Martí's verse · the marvellous real · the Havana of the night · the detective novel of Havana", zh: "马蒂的诗 · 神奇的现实 · 哈瓦那之夜 · 哈瓦那侦探小说" },
+  },
+  id: {
+    emblem: "81f108446a",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: no Indonesian writer on the author list; by the Indonesian list: Kurniawan 1, Pramoedya 2, Chudori 9; Ayu Utami by the selection table (Saman, three kinds of evidence). Book: Beauty Is a Wound, 1 on the Indonesian list (This Earth of Mankind 2, 25 places lower)
+    writers: ["Pramoedya Ananta Toer", "Ayu Utami", "Eka Kurniawan", "Leila S. Chudori"],
+    book: "cantik-itu-luka",
+    style: { en: "the Buru Quartet of the colonial Indies · the Reformasi novel · magical realism of Java · the novel of the disappeared", zh: "殖民时代东印度的布鲁四部曲 · 改革时代小说 · 爪哇的魔幻现实主义 · 失踪者的小说" },
+  },
+  bd: {
+    emblem: "dcd8c75d5c",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: no Bangladeshi writer on the author list; the three native writers on the map (Tagore counts for India): Rokeya 1 and Nasrin 2 on the Bangladeshi list, Waliullah by the table. Book: Sultana's Dream, 1 on the Bangladeshi list
+    writers: ["Rokeya Sakhawat Hossain", "Syed Waliullah", "Taslima Nasrin"],
+    book: "sultanas-dream",
+    style: { en: "the feminist utopia · the village novel of faith and power · the novel of communal violence", zh: "女性主义乌托邦 · 信仰与权力的乡村小说 · 教派暴力的小说" },
+  },
+  ir: {
+    emblem: "bd570c9d12",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: Saadi 1446; Ferdowsi (Shahnameh 2 on the Iranian list), Hedayat (The Blind Owl 1), Daneshvar (Savushun 4), one an era. Book: The Blind Owl, 1 on the Iranian list (580 overall; the Shahnameh 1055)
+    writers: ["Ferdowsi", "Saadi", "Sadegh Hedayat", "Simin Daneshvar"],
+    book: "the-blind-owl",
+    style: { en: "the Persian epic · classical lyric and moral verse · the modern Persian novel", zh: "波斯史诗 · 古典抒情诗与箴言诗 · 现代波斯语小说" },
+  },
+  jo: {
+    emblem: "48005d9417",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: no Jordanian writer on the author list; Halasa 1 and Razzaz 2 on the Jordanian list, Sboul (1968) and Barjas (2020) by the table. Book: Sultana, 1 on the Jordanian list
+    writers: ["Tayseer Sboul", "Mu'nis al-Razzaz", "Ghalib Halasa", "Jalal Barjas"],
+    book: "sultana-halasa",
+    style: { en: "the novel after 1967 · the political novel of Amman · village and city in the modern Arabic novel", zh: "1967 年之后的小说 · 安曼的政治小说 · 现代阿拉伯小说里的乡村与城市" },
+  },
+  ks: {
+    emblem: "c7f9ff4f4d",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: no Saudi writer on the author list and no Saudi list (the page is empty); by the selection table: Munif (counts for Saudi Arabia, not Jordan), Abdo Khal, Raja Alem, Alwan. Book: Cities of Salt, the best-placed on the map (9147 overall)
+    writers: ["Abdul Rahman Munif", "Abdo Khal", "Raja Alem", "Mohammed Hasan Alwan"],
+    book: "cities-of-salt",
+    style: { en: "the novel of oil · Jeddah and Mecca in the new Saudi novel · the Sufi life retold", zh: "石油小说 · 新沙特小说里的吉达与麦加 · 重述苏非的一生" },
+  },
+  pk: {
+    emblem: "29ba25f298",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: no Pakistani writer on the author list; Manto 3 and Intizar Husain 8 on the Pakistani list; Abdullah Hussain (Adamjee Prize) and Bano Qudsia by the table, one an era. Book: Toba Tek Singh, 3 on the Pakistani list (1 and 2 are not on the map)
+    writers: ["Saadat Hasan Manto", "Abdullah Hussain", "Intizar Husain", "Bano Qudsia"],
+    book: "toba-tek-singh",
+    style: { en: "the stories of Partition · the epic Urdu novel · the novel of memory and migration", zh: "分治小说 · 乌尔都语史诗长篇 · 记忆与迁徙的小说" },
+  },
+  sn: {
+    emblem: "c137735a7c",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: Sembène 1049, Senghor 1956; Bâ (3 on the Senegalese list) and Sarr (4) for the later eras (Kane, 2, is Sembène's era). Book: God's Bits of Wood, 1 on the Senegalese list (747 overall)
+    writers: ["Léopold Sédar Senghor", "Ousmane Sembène", "Mariama Bâ", "Mohamed Mbougar Sarr"],
+    book: "gods-bits-of-wood",
+    style: { en: "Négritude poetry · the novel of the railway strike · the letter novel of women's lives · the Goncourt-winning literary quest", zh: "黑人性诗歌 · 铁路罢工小说 · 女性生活的书信体小说 · 获龚古尔奖的文学追寻" },
+  },
+  vn: {
+    emblem: "b95fefa1d8",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: no Vietnamese writer on the author list; the four native writers on the map, one an era: Nguyễn Du, Vũ Trọng Phụng, Nguyên Hồng, Bảo Ninh (1 on the Vietnamese list). Book: The Sorrow of War, 1 on the Vietnamese list (The Tale of Kiều is on no list)
+    writers: ["Nguyễn Du", "Vũ Trọng Phụng", "Nguyên Hồng", "Bảo Ninh"],
+    book: "sorrow-of-war",
+    style: { en: "the verse tale of Kiều · Hanoi satire of the 1930s · the realism of the poor · the novel of the American war", zh: "翘传诗体小说 · 1930 年代的河内讽刺小说 · 底层现实主义 · 抗美战争小说" },
+  },
+  ge: {
+    emblem: "18fafe1db2",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: no Georgian writer on the author list; the Georgian list's only book on the map is Haratischwili's (written in German); the four Georgian-language writers on the map, one an era. Book: The Knight in the Panther's Skin, the national epic, as no Georgian-language book on the list is on the map
+    writers: ["Shota Rustaveli", "Vazha-Pshavela", "Konstantine Gamsakhurdia", "Chabua Amirejibi"],
+    book: "knight-in-the-panthers-skin",
+    style: { en: "the medieval epic · mountain poetry · the historical novel · the outlaw saga", zh: "中世纪史诗 · 山地诗歌 · 历史小说 · 绿林传奇" },
+  },
+  mm: {
+    emblem: "995317ef56",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: one native writer on the map (Ma Ma Lay, not on the author list; the site has no Burmese list), so one writer and that writer's book
+    writers: ["Journal Kyaw Ma Ma Lay"],
+    book: "not-out-of-hate",
+    style: { en: "the modern Burmese novel", zh: "缅甸现代小说" },
+  },
+  ph: {
+    emblem: "6502e19af5",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: no Filipino writer on the author list; by the Filipino list and the table, one an era: Balagtas (the school canon), Rizal 1, Bulosan 10, Bautista 3-4. Book: Noli Me Tángere, 1 on the Filipino list
+    writers: ["Francisco Balagtas", "José Rizal", "Carlos Bulosan", "Lualhati Bautista"],
+    book: "noli-me-tangere",
+    style: { en: "the metrical romance in Tagalog · Rizal's novels of reform · the migrant's America · the novel of martial law", zh: "他加禄语韵文传奇 · 黎刹的改革小说 · 移民眼中的美国 · 戒严时期的小说" },
+  },
+  ps: {
+    emblem: "8340d8a411",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: Darwish 1905; Khalifeh (14 on the Palestinian list), Barghouti (7, another book), Khandaqji by the table (Arabic Booker 2024), one an era. Book: Passage to the Plaza, the best-placed on the map (14 on the Palestinian list; Darwish's In the Presence of Absence, 3, is not on the map)
+    writers: ["Mahmoud Darwish", "Sahar Khalifeh", "Mourid Barghouti", "Basim Khandaqji"],
+    book: "passage-to-the-plaza",
+    style: { en: "the poetry of resistance · the novel of the intifada · the memoir of return", zh: "抵抗诗歌 · 起义小说 · 归乡回忆录" },
+  },
+  sy: {
+    emblem: "6b068668b5",
+    // ranks: batch 7 (12-05; the reader asked 12-05 for the countries still without a portrait, made as batches 3-6): author list and national lists read 12-05 in a browser (759 lists), src_1205/portraits_batch7_1205.txt: no Syrian writer on the author list; by the Syrian list, one an era: Mina 2, Haidar 3, al-Rahib 6, Khalifa 14. Book: The Sail and the Storm, 2 on the Syrian list (1, Adunis's poems, is not on the map)
+    writers: ["Hanna Mina", "Haidar Haidar", "Hani al-Rahib", "Khaled Khalifa"],
+    book: "the-sail-and-the-storm",
+    style: { en: "the novel of the sea · the novel of exile · the Aleppo family saga", zh: "海洋小说 · 流亡小说 · 阿勒颇家族史" },
   },
 };
