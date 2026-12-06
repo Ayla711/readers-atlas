@@ -2031,7 +2031,7 @@
         </div>`;
     show(h(`
       <div class="intro">
-        <h2>${t.introTitle}</h2>
+        ${world ? `<h2>${t.introTitle}</h2>` : ""}
         ${world ? sub : cards}
         ${world ? cards : sub + introPortrait(t)}
         ${world ? `<div class="card">
