@@ -1,7 +1,7 @@
 """Download the candidate thumbnails listed in urls.tsv (960 px thumb first, then the original). Usage: python3 -I dl_here.py <work_dir>"""
 import csv, os, re, sys, time, urllib.request, urllib.error
 W = sys.argv[1]; os.makedirs(f"{W}/dl", exist_ok=True)
-UA = "ReadersAtlasPrototype/0.1 (educational, low volume)"
+UA = "ReadersAtlasPrototype/0.1 (https://github.com/Ayla711/readers-atlas; educational, low volume)"  # Wikimedia asks for a way to reach the operator
 def get(u):
     with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=60) as r:
         return r.read()

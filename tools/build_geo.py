@@ -128,9 +128,7 @@ def build_world():
         if p.get("ra_sea_line"):   # the South China Sea dashed line (tools/pov_admin0.py --lines), one feature per dash
             sea_lines.append([[round(x, 3), round(y, 3)] for x, y in f["geometry"]["coordinates"]])
             continue
-        iso = p.get("ADM0_A3")
-        if iso == "ATA":
-            continue
+        iso = p.get("ADM0_A3")   # Antarctica is drawn too (2026-12-06); js/app.js clamps the projection at 85 deg S
         rings_out = []
         for poly in polygons(f["geometry"]):
             r = clean_ring(poly[0], STEP_W)
@@ -296,6 +294,11 @@ def build_country(cfg):
     for rid in order:
         en, zh = names[rid]
         segs = [e for e, c in edges[rid].items() if c == 1]
+        # Antarctica: Natural Earth closes the continent with an edge along the pole and up the 180th meridian;
+        # that edge is not a coast, so it is left out of the outline ("outline_min_lat" in tools/countries.json)
+        if "outline_min_lat" in cfg:
+            lim = cfg["outline_min_lat"]
+            segs = [(a, b) for a, b in segs if not ((a[1] <= lim and b[1] <= lim) or (abs(a[0]) >= 180 and abs(b[0]) >= 180))]
         lines = chain(segs)
         lines = [[list(pt) for pt in l] for l in lines if len(l) >= 2]
         a = area_sum[rid] or 1

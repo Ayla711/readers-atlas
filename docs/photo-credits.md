@@ -2372,3 +2372,12 @@
 | Qiantang River at Yanguan, Haining | 三猎 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:盐官一线潮5.jpg) |
 | Toba Tek Singh railway station | Hwt4321 at English Wikipedia | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Toba_Tek_Singh_Train_Station.jpg) |
 | Manto's grave, Miani Sahib, Lahore | Muhammad Imran Saeed | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Sa'adat_Hasan_Manto_(8325397649).jpg) |
+| Scott's Hut, Cape Evans | Eli Duke | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AScott%27s_hut_at_Cape_Evans.jpg) |
+| Discovery Hut, Hut Point | Emilio floris, member of the english wikipedia | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AScott_hut_mcmurdo.jpg) |
+| Cape Crozier | Michael Scott | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3ACAPE_CROZIER_14.jpg) |
+| Mount Erebus | Hannes Grobe, Alfred Wegener Institute for Polar and Marine Research, Germany | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5) | [Commons](https://commons.wikimedia.org/wiki/File%3AMount_erebus_hg.jpg) |
+| Ross Ice Shelf (the Barrier) | Official US Navy photo, NSF | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AKAINANBAYBARRIER.1.10.57-HR.jpg) |
+| South Pole | NSF/Josh Landis, employee 1999-2001 | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ACeremonial_South_Pole.jpg) |
+| Point Wild, Elephant Island | Carina Gsottbauer | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APoint_Wild_on_Elephant_Island.jpg) |
+| Mawson's Huts, Cape Denison | Frank Hurley | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AMawson_main_base.jpg) |
+| Bay of Whales (Framheim) | Michael Van Woert, NOAA NESDIS, ORA | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AWhalesBayIceShelf.jpg) |

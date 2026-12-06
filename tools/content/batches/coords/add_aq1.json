@@ -1,0 +1,11 @@
+{
+ "aq-cape-evans": {"lat": -77.636051, "lon": 166.417646, "st": "Scott's Hut, Cape Evans (Wikipedia coordinates)", "su": "https://en.wikipedia.org/wiki/Scott%27s_Hut"},
+ "aq-hut-point": {"lat": -77.845825, "lon": 166.641697, "st": "Discovery Hut, Hut Point (Wikipedia coordinates)", "su": "https://en.wikipedia.org/wiki/Discovery_Hut"},
+ "aq-cape-crozier": {"lat": -77.517, "lon": 169.4, "st": "Cape Crozier (Wikipedia coordinates)", "su": "https://en.wikipedia.org/wiki/Cape_Crozier"},
+ "aq-mount-erebus": {"lat": -77.52972, "lon": 167.15333, "st": "Mount Erebus (Wikipedia coordinates)", "su": "https://en.wikipedia.org/wiki/Mount_Erebus"},
+ "aq-ross-ice-shelf": {"lat": -81.5, "lon": -175.0, "st": "Ross Ice Shelf (Wikipedia coordinates)", "su": "https://en.wikipedia.org/wiki/Ross_Ice_Shelf"},
+ "aq-south-pole": {"lat": -90.0, "lon": 0.0, "st": "South Pole (Wikipedia coordinates)", "su": "https://en.wikipedia.org/wiki/South_Pole"},
+ "aq-bay-of-whales": {"lat": -78.5, "lon": -164.0, "st": "Framheim, Bay of Whales (Wikipedia coordinates)", "su": "https://en.wikipedia.org/wiki/Framheim"},
+ "aq-point-wild": {"lat": -61.1, "lon": -54.867, "st": "Point Wild, Elephant Island (Wikipedia coordinates)", "su": "https://en.wikipedia.org/wiki/Point_Wild"},
+ "aq-cape-denison": {"lat": -67.008778, "lon": 142.661028, "st": "Mawson's Huts, Cape Denison (Wikipedia coordinates)", "su": "https://en.wikipedia.org/wiki/Mawson%27s_Huts"}
+}

@@ -1,5 +1,5 @@
 """Build data/intro-geo.js: light world outlines for the opening animation.
-Natural Earth 1:110m countries (public domain), Antarctica dropped, long edges densified
+Natural Earth 1:110m countries (public domain), long edges densified
 so they curve properly on the globe.
 Usage: python3 -I build_intro_geo.py <ne_110m_admin_0_countries.geojson> <out.js>"""
 import json
@@ -16,8 +16,6 @@ points = 0
 for f in d["features"]:
     p = f["properties"]
     iso = p.get("ADM0_A3")
-    if iso == "ATA":
-        continue
     g = f["geometry"]
     polys = [g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"]
     rings = []

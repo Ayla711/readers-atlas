@@ -94,10 +94,14 @@
       W / (2 * Math.PI) * (Math.PI - Math.log(Math.tan(Math.PI / 4 + phi / 2))),
     ];
   }
+  const POLE_Y = W * 4; // far below any view the map can reach
   function ringPath(ring, close) {
     let d = "";
     for (let i = 0; i < ring.length; i++) {
-      const [x, y] = project(ring[i][0], ring[i][1]);
+      const [x, y0] = project(ring[i][0], ring[i][1]);
+      // Antarctica's outline is closed by an edge along the pole, which Mercator cannot reach: that edge is drawn
+      // well below 85 deg S (where project() stops), so the land runs off the bottom of the map and does not end in a line
+      const y = ring[i][1] <= -89.9 ? POLE_Y : y0;
       d += (i ? "L" : "M") + x.toFixed(2) + "," + y.toFixed(2);
     }
     return close ? d + "Z" : d;

@@ -23920,6 +23920,54 @@
           ]
         }
       }
+    },
+    {
+      "code": "aq",
+      "iso": "ATA",
+      "name": "Antarctica",
+      "name_zh": "南极洲",
+      "short": "Antarctica",
+      "short_zh": "南极洲",
+      "region_term": {
+        "en": "continent",
+        "zh": "大陆"
+      },
+      "bounds": [
+        -180,
+        -85,
+        180,
+        -60.5
+      ],
+      "step": 0.015,
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "AQ-X01~": "AQ",
+              "AQ-X02~": "AQ",
+              "AQ-SHELF": "AQ"
+            }
+          }
+        ],
+        "names": {
+          "AQ": [
+            "Antarctica",
+            "南极洲"
+          ]
+        }
+      },
+      "data": [
+        "data/aq/geo.js",
+        "data/aq/books.js",
+        "data/aq/places.js",
+        "data/aq/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {},
+      "outline_min_lat": -85
     }
   ]
 }
