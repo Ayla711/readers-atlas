@@ -557,6 +557,9 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 .solid:hover { background: var(--btn-fill-deep); }
 .ghost { height: 34px; background: var(--paper-raised); border: 1px solid var(--btn-line); border-radius: var(--radius-md); padding: 0 16px; font-weight: 600; color: var(--btn-ink); }
 .ghost:hover { border-color: var(--btn-fill); }
+/* Josefin Sans (and the Chinese fallback set on its line) sits about 2px above the middle of a button; this brings the lettering down to the centre */
+.btn, .solid, .ghost { padding-top: 4px; }
+:lang(zh) .btn, :lang(zh) .solid, :lang(zh) .ghost { padding-top: 3px; }
 /* the dark button: a dialog's standing way out when nothing is being committed (Close, Done). Red (.solid) stays for commitments. */
 .dark { height: 34px; background: var(--sepia); color: var(--paper-raised); border: 0; border-radius: var(--radius-md); padding: 0 16px; font-weight: 600; }
 .dark:hover { background: var(--sepia-deep); }
@@ -895,4 +898,86 @@ img.is-missing { visibility: hidden; }
 .ob-epigraph blockquote { margin: 0; font-family: var(--font-display); font-style: italic; font-size: 13.5px; line-height: 1.55; color: var(--ink-body); }
 .ob-epigraph.is-scene blockquote { font-style: normal; font-family: var(--font-ui); font-size: 12.5px; }
 .ob-epigraph figcaption { margin-top: 8px; font: 400 10.5px/1.4 var(--font-mono); color: var(--ink-soft); }
+/* the opened book, drawn like the shelf (12-06): ink outlines, flat colour with the paper's tooth, printed-page furniture
+   in place of interface cards. Layout and the classes js/bookopen.js and app.js use are unchanged. */
+.ob { --ob-ink: #463024; --ob-paper: #fbf3e2; --ob-rule: #cbb893; --ob-tooth: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='t' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .28 0 0 0 0 .15 .55 0 0 0 -.2'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23t)'/%3E%3C/svg%3E"); --ob-fibre: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .05' numOctaves='3' seed='9' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .62 0 0 0 0 .45 0 0 0 0 .25 .5 0 0 0 -.2'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23f)'/%3E%3C/svg%3E"); }
+.ob-page {
+  padding: 34px 30px 28px; border: 1.4px solid var(--ob-ink); color: #3a3029;
+  background: var(--ob-tooth), var(--ob-fibre), var(--ob-paper);
+}
+.ob-right {
+  background: linear-gradient(to right, rgba(110, 78, 46, 0.26), rgba(110, 78, 46, 0.07) 14px, rgba(110, 78, 46, 0) 38px), var(--ob-tooth), var(--ob-fibre), var(--ob-paper);
+  box-shadow: inset 0 0 46px rgba(170, 128, 78, 0.10), 1.5px 1.5px 0 #f4ead4, 3px 3px 0 var(--ob-rule), 4.5px 4.5px 0 #f4ead4, 6px 6px 0 var(--ob-rule), 7.5px 7.5px 0 #f4ead4, 9px 9px 0 var(--ob-ink), 0 24px 44px rgba(43, 36, 30, 0.32);
+}
+.ob-back {
+  background: linear-gradient(to left, rgba(110, 78, 46, 0.26), rgba(110, 78, 46, 0.07) 14px, rgba(110, 78, 46, 0) 38px), var(--ob-tooth), var(--ob-fibre), var(--ob-paper);
+  box-shadow: inset 0 0 46px rgba(170, 128, 78, 0.10), -1.5px 1.5px 0 #f4ead4, -3px 3px 0 var(--ob-rule), -4.5px 4.5px 0 #f4ead4, -6px 6px 0 var(--ob-rule), -7.5px 7.5px 0 #f4ead4, -9px 9px 0 var(--ob-ink), 0 24px 44px rgba(43, 36, 30, 0.32);
+}
+/* the cover: cloth in the spine's colour, an ink outline, fine rules, a paper label with a double frame */
+.ob-front { border: 1.6px solid var(--ob-ink); border-radius: 2px 5px 5px 2px; background: var(--ob-tooth), var(--c-fill); box-shadow: 0 18px 40px rgba(43, 36, 30, 0.32); }
+.ob-hinge { width: 15px; opacity: 0.6; border-right: 1px solid var(--ob-ink); }
+.ob-band { left: 30px; right: 18px; height: 4px; border-top: 1px solid var(--c-tint); border-bottom: 2px solid var(--c-tint); opacity: .85; }
+.ob-label { background: var(--ob-tooth), #f6ecd6; border: 1.2px solid var(--ob-ink); border-radius: 1px; outline: 1px solid var(--c-dk); outline-offset: -6px; padding: 26px 18px 22px; }
+.ob-cover-title { font-weight: 700; color: #33241a; }
+.ob-cover-rule { width: 34px; border-top: 1px solid var(--ob-ink); position: relative; }
+.ob-cover-rule::after { content: ""; position: absolute; left: 50%; top: -3.5px; width: 6px; height: 6px; margin-left: -3px; background: var(--c-dk); transform: rotate(45deg); }
+.ob-cover-author { font-style: italic; }
+/* the cover follows its spine (js/bookopen.js gives it .ob-bound, a layout .ob-l0–7 and a lettering .ob-f0–4, and the spine's
+   stamping colour --c-stamp, second colour --c-acc and the ink that reads on it --c-on). Without them the paper label above stays. */
+.ob-block, .ob-dev { display: none; position: absolute; }
+.ob-block { left: 0; right: 0; background: var(--ob-tooth), var(--c-acc); }
+.ob-block-top { top: 0; border-bottom: 1.2px solid var(--ob-ink); border-radius: 1px 4px 0 0; }
+.ob-block-bot { bottom: 0; border-top: 1.2px solid var(--ob-ink); border-radius: 0 0 4px 1px; }
+.ob-dev { left: calc(50% + 8px); width: 30px; height: 30px; margin-left: -15px; color: var(--c-stamp); }
+.ob-dev svg { display: block; width: 100%; height: 100%; }
+.ob-bound .ob-band { height: 0; border: 0; border-top: 1.2px solid var(--c-stamp); opacity: .9; }
+/* lettering stamped straight on the cloth, unless the layout has a label */
+.ob-bound .ob-label { background: none; border: 0; outline: 0; }
+.ob-bound .ob-cover-title, .ob-bound .ob-cover-author { color: var(--c-stamp); }
+.ob-bound .ob-cover-rule { border-top-color: var(--c-stamp); }
+.ob-bound .ob-cover-rule::after { background: var(--c-stamp); }
+.ob-f2 .ob-cover-title { font-style: italic; font-weight: 400; font-size: 24px; }
+.ob-f3 .ob-cover-title { font-family: var(--font-ui); font-weight: 600; font-size: 17px; line-height: 1.35; text-transform: uppercase; letter-spacing: .08em; }
+.ob-f4 .ob-cover-title { font-weight: 400; font-size: 18px; line-height: 1.35; text-transform: uppercase; letter-spacing: .11em; }
+.ob-l0 .ob-dev-foot { display: block; bottom: 44px; }
+.ob-l1 .ob-band { border-top-width: 1.6px; }
+.ob-l1 .ob-label { background: var(--ob-tooth), var(--c-acc); border: 1.2px solid var(--ob-ink); }
+.ob-l1 .ob-cover-title, .ob-l1 .ob-cover-author { color: var(--c-on); }
+.ob-l1 .ob-cover-rule { border-top-color: var(--c-on); }
+.ob-l1 .ob-cover-rule::after { background: var(--c-on); }
+.ob-l2 .ob-band-top { height: 4px; border-top-width: 1px; border-bottom: 2.4px solid var(--c-stamp); }
+.ob-l2 .ob-band-bot { height: 46px; border-top-width: 1px; border-bottom: 1px solid var(--c-stamp); }
+.ob-l2 .ob-dev-foot { display: block; bottom: 39px; }
+.ob-l3 .ob-block-bot { display: block; height: 22%; }
+.ob-l3 .ob-band-bot { display: none; }
+.ob-l3 .ob-dev-foot { display: block; bottom: calc(11% - 15px); color: var(--c-on); }
+.ob-l3 .ob-label { top: 24%; }
+.ob-l4 .ob-block { display: block; height: 10%; }
+.ob-l4 .ob-band-top { top: calc(10% + 9px); }
+.ob-l4 .ob-band-bot { bottom: calc(10% + 9px); }
+.ob-l5 .ob-label { background: var(--ob-tooth), #f6ecd6; border: 1.2px solid var(--ob-ink); outline: 1px solid var(--c-dk); outline-offset: -6px; top: 22%; }
+.ob-l5 .ob-cover-title { color: #33241a; }
+.ob-l5 .ob-cover-author { color: #4a3a2e; }
+.ob-l5 .ob-cover-rule { border-top-color: var(--ob-ink); }
+.ob-l5 .ob-cover-rule::after { background: var(--c-dk); }
+.ob-l5 .ob-band { height: 4px; border-top-width: 1px; border-bottom: 2px solid var(--c-stamp); }
+.ob-l5 .ob-dev-foot { display: block; bottom: 14%; }
+.ob-l6 .ob-band { height: 13px; border-top-width: 1px; border-bottom: 1px solid var(--c-stamp); background: linear-gradient(to bottom, transparent 4.5px, var(--c-acc) 4.5px, var(--c-acc) 8.5px, transparent 8.5px); opacity: 1; }
+.ob-l7 .ob-band { display: none; }
+.ob-l7 .ob-dev { display: block; }
+.ob-l7 .ob-dev-head { top: 15%; }
+.ob-l7 .ob-dev-foot { bottom: 15%; }
+/* the pages: a title with a printer's rule under it, small-capital headings between fine rules, places as a printed list */
+.ob-page h2 { font-weight: 700; font-size: 25px; color: #33241a; padding-bottom: 10px; margin-bottom: 8px; border-bottom: 3px double var(--ob-rule); }
+.ob-page h3 { display: flex; align-items: center; gap: 10px; margin: 22px 0 6px; color: #7a6650; letter-spacing: 0.16em; }
+.ob-page h3::after { content: ""; flex: 1; border-top: 1px solid var(--ob-rule); }
+.ob-page .place-list button { margin: 0; padding: 9px 2px; border: 0; border-bottom: 1px dotted #b5a07c; border-radius: 0; background: none; box-shadow: none; }
+.ob-page .place-list button:hover { border-color: var(--ob-ink); box-shadow: none; background: rgba(170, 128, 78, 0.10); }
+.ob-page .place-list li:last-child button { border-bottom: 0; }
+.ob-page .note-box {
+  border: 0; border-radius: 0; padding: 0 2px; background: repeating-linear-gradient(to bottom, transparent 0, transparent 25px, #cdbb97 25px, #cdbb97 26px); line-height: 26px; box-shadow: none; resize: none;
+}
+.ob-page .note-box:focus { outline: none; background-color: rgba(170, 128, 78, 0.07); }
+.ob-epigraph { position: relative; margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--ob-rule); }
+.ob-epigraph::before { content: ""; position: absolute; left: 50%; top: -4.5px; width: 8px; height: 8px; margin-left: -4px; background: var(--ob-paper); border: 1px solid #a58f68; transform: rotate(45deg); }
 .shelf-empty-note { margin-top: 8px; }

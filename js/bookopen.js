@@ -142,14 +142,37 @@ window.RA_BOOKOPEN = (() => {
   }
   function colours(g) {
     const rects = g.querySelectorAll("rect"), line = g.querySelector("line");
-    return { fill: rects[0].getAttribute("fill"), dk: line ? line.getAttribute("stroke") : LINE, tint: rects[rects.length - 1].getAttribute("fill") };
+    const bind = (g.dataset.bind || "").split(",").map(Number);
+    return { fill: rects[0].getAttribute("fill"), dk: line ? line.getAttribute("stroke") : LINE, tint: rects[rects.length - 1].getAttribute("fill"),
+             bind: bind.length === 3 && bind.every((n) => n >= 0) ? bind : null, stamp: g.dataset.stamp, acc: g.dataset.acc };
   }
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  // The front cover carries the spine's own binding (js/shelf.js writes it on the spine as data-bind = layout, device, lettering,
+  // with data-stamp and data-acc for the two colours), so the book that comes off the shelf is the book that was on it:
+  // 0 fine rules and a device at the foot · 1 a title label in the second colour · 2 double rules, a device between rules at the foot
+  // 3 a foot in the second colour with the device on it · 4 head and tail in the second colour · 5 a paper label, device below
+  // 6 three stripes at head and tail · 7 the title alone between two devices. The drawing itself is in css/style.css (.ob-l0 … .ob-l7).
+  const lum = (hex) => { const n = parseInt(String(hex).slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255; };
+  const DEVICES = [
+    `<path d="M0-3.4L2.7 0L0 3.4L-2.7 0Z" fill="currentColor"/>`,
+    `<circle r="2.6" fill="none" stroke="currentColor" stroke-width=".6"/>`,
+    `<circle cx="-3.4" r="1" fill="currentColor"/><circle r="1" fill="currentColor"/><circle cx="3.4" r="1" fill="currentColor"/>`,
+    `<path d="M0-3.1V3.1M-2.7-1.6L2.7 1.6M-2.7 1.6L2.7-1.6" stroke="currentColor" stroke-width=".6" stroke-linecap="round" fill="none"/>`,
+    `<path d="M0-2.8L3 2.4H-3Z" fill="none" stroke="currentColor" stroke-width=".6" stroke-linejoin="round"/>`,
+    `<path d="M-3.3 0H3.3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>`,
+  ];
   function coverHTML(col, cover) {
-    return `<div class="ob-front" style="--c-fill:${col.fill};--c-dk:${col.dk};--c-tint:${col.tint}">
-      <span class="ob-hinge"></span><span class="ob-band ob-band-top"></span><span class="ob-band ob-band-bot"></span>
-      <div class="ob-label"><span class="ob-cover-title">${esc(cover.title)}</span><span class="ob-cover-rule"></span><span class="ob-cover-author">${esc(cover.author)}</span></div>
-    </div>`;
+    const label = `<div class="ob-label"><span class="ob-cover-title">${esc(cover.title)}</span><span class="ob-cover-rule"></span><span class="ob-cover-author">${esc(cover.author)}</span></div>`;
+    if (!col.bind || !col.stamp || !col.acc) {
+      return `<div class="ob-front" style="--c-fill:${col.fill};--c-dk:${col.dk};--c-tint:${col.tint}">
+      <span class="ob-hinge"></span><span class="ob-band ob-band-top"></span><span class="ob-band ob-band-bot"></span>${label}</div>`;
+    }
+    const [layout, device, typ] = col.bind;
+    const face = /[\u3040-\u30ff\u3400-\u9fff]/.test(cover.title) ? 0 : typ;
+    const dev = (where) => `<span class="ob-dev ob-dev-${where}"><svg viewBox="-4 -4 8 8" aria-hidden="true">${DEVICES[device] || DEVICES[0]}</svg></span>`;
+    return `<div class="ob-front ob-bound ob-l${layout} ob-f${face}" style="--c-fill:${col.fill};--c-dk:${col.dk};--c-tint:${col.tint};--c-stamp:${col.stamp};--c-acc:${col.acc};--c-on:${lum(col.acc) > 0.54 ? "#3b2416" : "#f8ecd2"}">
+      <span class="ob-block ob-block-top"></span><span class="ob-block ob-block-bot"></span><span class="ob-hinge"></span>
+      <span class="ob-band ob-band-top"></span><span class="ob-band ob-band-bot"></span>${dev("head")}${dev("foot")}${label}</div>`;
   }
 
   // the outward pull: standing books slide up along their own length, lying books slide sideways out of the stack

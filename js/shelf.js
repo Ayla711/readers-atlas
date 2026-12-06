@@ -258,6 +258,7 @@ window.RA_SHELF = (() => {
     return { svg: s, page, pages: pages.length };
   }
 
+  // (the binding is also written on the group as data-bind / data-stamp / data-acc, so js/bookopen.js can draw the same book's front cover)
   // one book: a flat colour a little off its outline, and a binding put together from the id, so that no two need look
   // alike and a book never changes: layout, stamping colour, accent colour, a small device, and the title's lettering
   const ACCENTS = ["#3a2a22", "#7a2e22", "#2f3f55", "#33483a", "#c9a04a", "#efe3c8", "#8d5a3c"];
@@ -270,7 +271,7 @@ window.RA_SHELF = (() => {
     let acc = ACCENTS[(k >>> 12) % ACCENTS.length];
     for (let t = 1; Math.abs(lum(acc) - lum(fill)) < 0.16 && t < ACCENTS.length; t++) acc = ACCENTS[((k >>> 12) + t) % ACCENTS.length];
     const on = (c) => lum(c) > 0.54 ? "#3b2416" : "#f8ecd2";
-    let g = `<g class="shelf-book" role="listitem" tabindex="0" data-shelf-book="${esc(b.id)}"><title>${title} — ${esc(b.author)}</title>`;
+    let g = `<g class="shelf-book" role="listitem" tabindex="0" data-shelf-book="${esc(b.id)}" data-bind="${layout},${device},${typ}" data-stamp="${stamp}" data-acc="${acc}"><title>${title} — ${esc(b.author)}</title>`;
     g += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx=".6" fill="${fill}" filter="url(#sh-tooth2)" transform="translate(${f1(jit(k % 97, .7))} ${f1(jit(k % 89, .5))})"/>`;
     g += `<line x1="${x}" y1="${y}" x2="${x}" y2="${y}" stroke="${dk}" stroke-width="0"/>`;
     const X = (u, v) => lying ? x + v : x + u, Y = (u, v) => lying ? y + u : y + v;   // u across the spine, v along it
