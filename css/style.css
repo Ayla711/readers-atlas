@@ -823,7 +823,7 @@ img.is-missing { visibility: hidden; }
 .shelf { display: block; width: 100%; height: auto; }
 .shelf-book { cursor: pointer; outline: none; }
 .shelf-book:hover rect:first-of-type, .shelf-book:focus-visible rect:first-of-type { filter: brightness(1.08); }
-.shelf-book:focus-visible > rect:first-of-type { stroke: var(--postage); stroke-width: 1.2; }
+.shelf-book:focus-visible rect:first-of-type { stroke: var(--postage); stroke-width: 1.2; }
 .shelf-title { font-family: var(--font-display); font-weight: 700; fill: #2b1d14; pointer-events: none; }
 .shelf-pager { display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 6px; font-family: var(--font-mono); font-size: 11px; color: var(--ink-soft); }
 .shelf-pg { width: 24px; height: 24px; border-radius: var(--radius-pill); border: 1px solid var(--paper-line); background: var(--paper-raised); color: var(--ink); cursor: pointer; font-size: 14px; line-height: 1; }
