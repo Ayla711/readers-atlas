@@ -31,7 +31,12 @@
 //            and its lighthouse, id Borobudur, bd Ahsan Manzil, ir Persepolis, jo the Treasury at Petra, ks the Masmak
 //            fortress, pk the Badshahi Mosque, sn the House of Slaves on Gorée, vn Khuê Văn Các at the Temple of
 //            Literature, ge Gergeti Trinity Church under Kazbek, mm the Shwedagon, ph Mayon, ps the Church of the
-//            Nativity, sy the Citadel of Aleppo
+//            Nativity, sy the Citadel of Aleppo; batch 8 (2026-12-05): tt Stollmeyer's Castle, am Khor Virap under Ararat,
+//            kz the Mausoleum of Khoja Ahmed Yasawi, th Wat Arun, ws a fale by the lagoon, af the empty niche at Bamiyan,
+//            cr Arenal, do the Alcázar de Colón, et Bete Giyorgis at Lalibela, gl an iceberg off Ilulissat, gt the Arch of
+//            Santa Catalina in Antigua, lb the six columns at Baalbek, my the Sultan Abdul Samad Building, np Boudhanath,
+//            uz the Sher-Dor Madrasa, zw the Conical Tower at Great Zimbabwe, ao the Kalandula Falls, az the Maiden Tower,
+//            ci the Basilica of Our Lady of Peace, cm the peaks at Rhumsiki
 //            (batches 1 and 2 redrawn 2026-12-01 late, larger and in fuller detail, to the standard of uk; the
 //            Matterhorn, the Opera House, Christ the Redeemer and all of batch 3 redrawn again that evening, the reader having
 //            found them flat: buildings modelled as blocks in perspective again, shaded sides and far things back on the
@@ -49,6 +54,7 @@
 // Batch 5 (2026-12-01): ke bg ba md si rs bo sk cy lu, on the maps as they are (src_1201/portraits_batch5_1201.txt).
 // Batch 6 (2026-12-01): al ve py me mk mt, one writer each (src_1201/portraits_batch6_1201.txt).
 // Batch 7 (2026-12-05): il in jm kr mx iq cu id bd ir jo ks pk sn vn ge mm ph ps sy, by the same rule (src_1205/portraits_batch7_1205.txt).
+// Batch 8 (2026-12-05): tt am kz th ws af cr do et gl gt lb my np uz zw ao az ci cm, by the same rule (src_1205/portraits_batch8_1205.txt).
 // THIRD VERSION, 2026-11-30 night (docs/selection-rubric.md section 13 has the rule in full): the writers are one
 // to an era over four eras, by the site's author list, with the reader's decisions where she made one; the book is
 // chosen apart from the writers, by comparing five lists (tools/selection/verify/src_1130/signature_books_1130.txt).
@@ -653,5 +659,145 @@ window.RA_PORTRAITS = {
     writers: ["Hanna Mina", "Haidar Haidar", "Hani al-Rahib", "Khaled Khalifa"],
     book: "the-sail-and-the-storm",
     style: { en: "the novel of the sea · the novel of exile · the Aleppo family saga", zh: "海洋小说 · 流亡小说 · 阿勒颇家族史" },
+  },
+  tt: {
+    emblem: "6d986602ac",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: Naipaul 174; Selvon (The Lonely Londoners 3 on the Trinidadian list), Lovelace (Salt 12, another book), Roffey by the table, one an era. Book: A House for Mr Biswas, 1 on the Trinidadian list (215 overall)
+    writers: ["Sam Selvon", "V. S. Naipaul", "Earl Lovelace", "Monique Roffey"],
+    book: "a-house-for-mr-biswas",
+    style: { en: "the London of the Windrush years · Naipaul's Trinidad · Carnival and the yard · a Caribbean myth retold", zh: "温德拉什一代的伦敦 · 奈保尔的特立尼达 · 狂欢节与大杂院 · 重述加勒比神话" },
+  },
+  am: {
+    emblem: "26f6c43485",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: no Armenian writer on the author list; Abgaryan 2 on the Armenian list (she writes in Russian; counted here, as she is on no other portrait); the earlier eras by the table, one an era: Abovian (1841), Tumanyan (1890), Charents (1926). Book: Three Apples Fell from the Sky, 2 on the Armenian list (1 is not on the map)
+    writers: ["Khachatur Abovian", "Hovhannes Tumanyan", "Yeghishe Charents", "Narine Abgaryan"],
+    book: "three-apples-fell-from-the-sky",
+    style: { en: "the first modern Armenian novel · Tumanyan's village poems · the revolutionary verse of Charents · the mountain village saga", zh: "第一部现代亚美尼亚小说 · 图曼尼扬的乡村诗篇 · 恰连茨的革命诗 · 山村传奇" },
+  },
+  kz: {
+    emblem: "f8c136e04b",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: no Kazakh writer on the author list; the Kazakh list's one book (Shayakhmetov) is not on the map; Auezov is the one Kazakh writer on the map, so one writer and his book
+    writers: ["Mukhtar Auezov"],
+    book: "path-of-abai",
+    style: { en: "the epic novel of the steppe", zh: "草原史诗长篇" },
+  },
+  th: {
+    emblem: "39f4f308cc",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: no Thai writer on the author list and the Thai list is empty; the two Thai writers on the map by the table. Book: A Child of the Northeast, the table's best (5 points; Four Reigns 3)
+    writers: ["Kukrit Pramoj", "Kampoon Boontawee"],
+    book: "luk-isan",
+    style: { en: "the court novel of four reigns · village life in Isan", zh: "四朝宫廷小说 · 伊桑的乡村生活" },
+  },
+  ws: {
+    emblem: "7c44b835c9",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: Wendt, not on the author list, is the one Samoan writer on the map (the site has no Samoan list), so one writer and his book
+    writers: ["Albert Wendt"],
+    book: "leaves-of-the-banyan-tree",
+    style: { en: "the Samoan novel of village and change", zh: "萨摩亚的乡村与变迁小说" },
+  },
+  af: {
+    emblem: "73ce0c9556",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: Hosseini 945, the one Afghan writer on the map (Babur counts for Uzbekistan). Book: The Kite Runner, 1 on the Afghan list (884 overall)
+    writers: ["Khaled Hosseini"],
+    book: "the-kite-runner",
+    style: { en: "the novel of Kabul, exile and return", zh: "喀布尔、流亡与归来的小说" },
+  },
+  cr: {
+    emblem: "83469bdc1d",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: no Costa Rican writer on the author list; the Costa Rican list's one book (Naranjo) is not on the map; the three on the map by the table, one an era: Fallas (1941), León Sánchez (1963), Contreras Castro (1993). Book: Única Looking at the Sea, the table's best (1 point; the others 0)
+    writers: ["Carlos Luis Fallas", "José León Sánchez", "Fernando Contreras Castro"],
+    book: "unica-mirando-al-mar",
+    style: { en: "the banana plantation novel · the prison island · the city dump", zh: "香蕉种植园小说 · 监狱岛 · 城市垃圾场" },
+  },
+  do: {
+    emblem: "098d926073",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: Díaz 724, Alvarez 937, the two Dominican writers on the map. Book: The Brief Wondrous Life of Oscar Wao, 1 on the Dominican list (385 overall)
+    writers: ["Julia Alvarez", "Junot Díaz"],
+    book: "oscar-wao",
+    style: { en: "the sisters of the Trujillo years · the immigrant family · the diaspora epic", zh: "特鲁希略时代的姐妹 · 移民家庭 · 离散史诗" },
+  },
+  et: {
+    emblem: "b603789e1c",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: no Ethiopian writer on the author list; the Ethiopian list's one book (Zera Yacob) is not on the map; Haddis Alemayehu and Mengiste by the table. Book: Love to the Grave, the table's best (2 points; The Shadow King 1)
+    writers: ["Haddis Alemayehu", "Maaza Mengiste"],
+    book: "love-to-the-grave",
+    style: { en: "the Amharic novel of love and class · the war against Italy", zh: "阿姆哈拉语的爱情与阶级小说 · 抗意战争" },
+  },
+  gl: {
+    emblem: "6e96c3f042",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: Korneliussen, not on the author list, is the one Greenlandic writer on the map. Book: Flower Valley, 1 on the Greenlandic list
+    writers: ["Niviaq Korneliussen"],
+    book: "flower-valley",
+    style: { en: "young Nuuk, love and loss", zh: "年轻的努克，爱与失去" },
+  },
+  gt: {
+    emblem: "4115fe606a",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: Asturias 1137; Milla y Vidaurre for the nineteenth century by the table. Book: Mister President, 1 on the Guatemalan list (1225 overall)
+    writers: ["José Milla y Vidaurre", "Miguel Ángel Asturias"],
+    book: "el-senor-presidente",
+    style: { en: "the colonial historical novel · the dictator novel and Maya myth", zh: "殖民时代的历史小说 · 独裁者小说与玛雅神话" },
+  },
+  lb: {
+    emblem: "4ba88ace88",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: Gibran 731; Baalbaki 11, Khoury 14, al-Shaykh 15 on the Lebanese list, one an era. Book: The Prophet, 1 on the Lebanese list (509 overall)
+    writers: ["Kahlil Gibran", "Layla Baalbaki", "Hanan al-Shaykh", "Elias Khoury"],
+    book: "the-prophet-gibran",
+    style: { en: "the prose poetry of the Mahjar · a young woman's revolt · the novels of the civil war", zh: "旅美派散文诗 · 年轻女性的反叛 · 内战小说" },
+  },
+  my: {
+    emblem: "05a074cc38",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: no Malaysian writer on the author list; Tan Twan Eng 7 and 8 on the Malaysian list, Li Zishu (in Chinese) by the table. Book: The Garden of Evening Mists, 7 on the Malaysian list (1-6 are not on the map)
+    writers: ["Tan Twan Eng", "Li Zishu"],
+    book: "garden-of-evening-mists",
+    style: { en: "Penang and the Cameron Highlands after the war · the Ipoh of the Malaysian Chinese", zh: "战后的槟城与金马伦高原 · 马华文学里的怡保" },
+  },
+  np: {
+    emblem: "0d31815fbb",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: no Nepali writer on the author list and the Nepali list is empty; Devkota and Parijat by the table. Book: Blue Mimosa, the table's best (2 points; Muna Madan 0)
+    writers: ["Laxmi Prasad Devkota", "Parijat"],
+    book: "blue-mimosa",
+    style: { en: "the Nepali verse tale of migration · the modern Kathmandu novel", zh: "尼泊尔语迁徙叙事诗 · 现代加德满都小说" },
+  },
+  uz: {
+    emblem: "24769861ad",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: no Uzbek writer on the author list and no book on the Uzbek list is on the map; Babur (counted here, not for Afghanistan, by his Chagatai) and Qodiriy by the table. Book: Bygone Days, the first Uzbek novel (both 0 points on the table; the Baburnama's page is under Afghanistan)
+    writers: ["Babur", "Abdulla Qodiriy"],
+    book: "bygone-days",
+    style: { en: "the memoir of a Timurid prince · the first Uzbek novel", zh: "帖木儿王子的回忆录 · 第一部乌兹别克语长篇" },
+  },
+  zw: {
+    emblem: "77f13037b5",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: Dangarembga 1332; Marechera 2, Hove 3, Vera 5 on the Zimbabwean list, one an era. Book: Nervous Conditions, 1 on the Zimbabwean list (722 overall)
+    writers: ["Dambudzo Marechera", "Tsitsi Dangarembga", "Chenjerai Hove", "Yvonne Vera"],
+    book: "nervous-conditions",
+    style: { en: "the fierce prose of the township · girlhood and colonial schooling · the war of liberation · Bulawayo in the 1940s", zh: "镇区里的激烈文体 · 少女与殖民教育 · 解放战争 · 1940 年代的布拉瓦约" },
+  },
+  ao: {
+    emblem: "384bcdddbf",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: Agualusa 1975; Pepetela by the Angolan list (3, another book; Mayombe is not on it). Book: A General Theory of Oblivion, 1 on the Angolan list
+    writers: ["Pepetela", "José Eduardo Agualusa"],
+    book: "general-theory-of-oblivion",
+    style: { en: "the guerrilla novel of the forest · Luanda behind a wall", zh: "丛林游击小说 · 墙后的罗安达" },
+  },
+  az: {
+    emblem: "a3932ba78d",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: no Azerbaijani writer on the author list; Kurban Said 1 on the Azerbaijani list; Nizami and Banine by the table. None wrote in Azerbaijani (Persian, German, French); counted here, as none is on another portrait. Book: Ali and Nino, 1 on the Azerbaijani list
+    writers: ["Nizami Ganjavi", "Kurban Said", "Banine"],
+    book: "ali-and-nino",
+    style: { en: "the Persian romance of Ganja · Baku between East and West · an oil baron's daughter", zh: "甘贾的波斯语爱情叙事诗 · 东西方之间的巴库 · 石油大亨的女儿" },
+  },
+  ci: {
+    emblem: "216e85bbed",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: Kourouma 1959; Dadié by the table (Climbié, often called the first Ivorian novel); the Ivorian list is empty. Book: The Suns of Independence (5093 overall; Climbié is not ranked)
+    writers: ["Bernard Binlin Dadié", "Ahmadou Kourouma"],
+    book: "suns-of-independence",
+    style: { en: "the colonial schoolboy · the fall of a Malinké prince", zh: "殖民地的学童 · 马林克王族的没落" },
+  },
+  cm: {
+    emblem: "503f2d573b",
+    // ranks: batch 8 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch8_1205.txt: Beti and Oyono (both 1956) not on the author list, by the table; Mbue 2 on the Cameroonian list. Book: Behold the Dreamers, 2 on the Cameroonian list (1 is not on the map)
+    writers: ["Mongo Beti", "Ferdinand Oyono", "Imbolo Mbue"],
+    book: "behold-the-dreamers",
+    style: { en: "the satire of the mission · the houseboy's diary · the immigrant's New York", zh: "教会讽刺小说 · 仆人的日记 · 移民的纽约" },
   },
 };

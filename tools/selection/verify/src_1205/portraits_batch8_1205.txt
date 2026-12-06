@@ -1,0 +1,38 @@
+Literary portraits, batch 8 (2026-12-05): tt am kz th ws af cr do et gl gt lb my np uz zw ao az ci cm
+Read 12-05 in the built-in browser on thegreatestbooks.org.
+
+Author list (/authors/view/condensed and /page/2; page-2 ranks are 1000 + the displayed rank):
+  V. S. Naipaul 174 · Junot Díaz 724 · Kahlil Gibran 731 · Julia Alvarez 937 · Khaled Hosseini 945 · Chinghiz Aitmatov 974
+  Miguel Ángel Asturias 1137 · Tsitsi Dangarembga 1332 · Ahmadou Kourouma 1959 · José Eduardo Agualusa 1975
+  Not on it: Selvon, Lovelace, Michael Anthony, Roffey, Abovian, Tumanyan, Isahakyan, Charents, Abgaryan, Auezov,
+  Kukrit Pramoj, Kampoon Boontawee, Wendt, Babur, Fallas, León Sánchez, Contreras Castro, Haddis Alemayehu, Mengiste,
+  Korneliussen, Milla y Vidaurre, Baalbaki, al-Shaykh, Khoury, Tan Twan Eng, Li Zishu, Devkota, Parijat, Qodiriy,
+  Marechera, Hove, Vera, Pepetela, Nizami, Banine, Dadié, Beti, Oyono, Mbue.
+
+National lists (/the-greatest-books/written-by/<nationality>/authors), books on our map with their place on the list [overall rank]:
+  trinidadian: 1 A House for Mr Biswas [215], 3 The Lonely Londoners [965], 12 Salt (Lovelace), 14 The Wine of Astonishment
+  armenian: 2 Three Apples Fell from the Sky (Abgaryan) [6559]; 1 is not on the map
+  kazakh: only Shayakhmetov (The Silent Steppe), not on the map; kazakhstani: empty
+  thai: empty
+  samoan: falls back to the all-time list (no Samoan list)
+  afghan: 1 The Kite Runner [884]; afghanistani falls back to the all-time list
+  costa-rican: only Naranjo, not on the map
+  dominican: 1 The Brief Wondrous Life of Oscar Wao [385], 2 How the García Girls Lost Their Accents [1463], 3 In the Time of the Butterflies [1881]
+  ethiopian: only Zera Yacob, not on the map
+  greenlandic: 1 Flower Valley [17337]
+  guatemalan: 1 Mister President [1225], 3 Men of Maize [7696]
+  lebanese: 1 The Prophet [509], 11 I Live, 14 Gate of the Sun, 15 The Story of Zahra
+  malaysian: 7 The Garden of Evening Mists, 8 The Gift of Rain; 1-6 are not on the map
+  nepali / nepalese: empty
+  uzbek: no book on the map
+  zimbabwean: 1 Nervous Conditions [722], 2 The House of Hunger, 3 Bones, 5 Butterfly Burning
+  angolan: 1 A General Theory of Oblivion [5401], 3 A Geração da Utopia (Pepetela; Mayombe is not on the list)
+  azerbaijani: 1 Ali and Nino [4193]
+  ivorian: empty
+  cameroonian: 2 Behold the Dreamers [14980]; 1 is not on the map
+
+Where there is no national list with a book on the map, the book is the selection table's best (tools/selection/<cc>.md):
+  th A Child of the Northeast (5 points; Four Reigns 3), cr Única Looking at the Sea (1; the others 0),
+  et Love to the Grave (2; The Shadow King 1), np Blue Mimosa (2; Muna Madan 0), uz Bygone Days (0, the first Uzbek
+  novel; the Baburnama's page is under Afghanistan), ci The Suns of Independence (D list 5093; Climbié not ranked),
+  ws, kz and gl have one writer each.
