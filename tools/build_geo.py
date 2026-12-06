@@ -289,7 +289,7 @@ def build_country(cfg):
                         bb[2], bb[3] = max(bb[2], x), max(bb[3], y)
                 rings_out.append([list(pt) for pt in r])
         rings_out = [r for r in rings_out if len(r) >= 3]
-        units.append({"r": rid, "n": p.get("name"), "g": rings_out})
+        units.append({"r": rid, "n": cfg.get("unit_names", {}).get(p.get("name"), p.get("name")), "g": rings_out})   # unit_names fixes a Natural Earth name (the Faroes come as one unit named "Eysturoyar")
 
     regions = []
     order = list(cfg["regions"]["names"].keys()) if cfg["regions"]["mode"] == "merge" else sorted(names)

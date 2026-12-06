@@ -23717,6 +23717,209 @@
           ]
         }
       }
+    },
+    {
+      "code": "pr",
+      "iso": "PRI",
+      "name": "Puerto Rico (United States)",
+      "name_zh": "波多黎各（美国）",
+      "short": "Puerto Rico (United States)",
+      "short_zh": "波多黎各（美国）",
+      "region_term": {
+        "en": "territory",
+        "zh": "地区"
+      },
+      "bounds": [
+        -67.94,
+        17.92,
+        -65.24,
+        18.52
+      ],
+      "step": 0.003,
+      "data": [
+        "data/pr/geo.js",
+        "data/pr/books.js",
+        "data/pr/places.js",
+        "data/pr/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {},
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "US-PR": "PR-PR"
+            }
+          }
+        ],
+        "names": {
+          "PR-PR": [
+            "Puerto Rico",
+            "波多黎各"
+          ]
+        }
+      }
+    },
+    {
+      "code": "fo",
+      "iso": "FRO",
+      "name": "Faroe Islands (Denmark)",
+      "name_zh": "法罗群岛（丹麦）",
+      "short": "Faroe Islands (Denmark)",
+      "short_zh": "法罗群岛（丹麦）",
+      "region_term": {
+        "en": "territory",
+        "zh": "地区"
+      },
+      "bounds": [
+        -7.64,
+        61.39,
+        -6.28,
+        62.4
+      ],
+      "step": 0.002,
+      "data": [
+        "data/fo/geo.js",
+        "data/fo/books.js",
+        "data/fo/places.js",
+        "data/fo/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {},
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "FO-X00~": "FO-FO"
+            }
+          }
+        ],
+        "names": {
+          "FO-FO": [
+            "Faroe Islands",
+            "法罗群岛"
+          ]
+        }
+      },
+      "unit_names": {
+        "Eysturoyar": "Faroe Islands"
+      }
+    },
+    {
+      "code": "pf",
+      "iso": "PYF",
+      "name": "French Polynesia (France)",
+      "name_zh": "法属波利尼西亚（法国）",
+      "short": "French Polynesia (France)",
+      "short_zh": "法属波利尼西亚（法国）",
+      "region_term": {
+        "en": "archipelago",
+        "zh": "群岛"
+      },
+      "bounds": [
+        -154.54,
+        -27.64,
+        -134.94,
+        -7.95
+      ],
+      "step": 0.003,
+      "data": [
+        "data/pf/geo.js",
+        "data/pf/books.js",
+        "data/pf/places.js",
+        "data/pf/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {},
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "PF-X01~": "PF-WI",
+              "PF-X02~": "PF-LI",
+              "PF-X03~": "PF-TG",
+              "PF-X04~": "PF-AU",
+              "PF-X05~": "PF-MQ"
+            }
+          }
+        ],
+        "names": {
+          "PF-WI": [
+            "Windward Islands",
+            "向风群岛"
+          ],
+          "PF-LI": [
+            "Leeward Islands",
+            "背风群岛"
+          ],
+          "PF-TG": [
+            "Tuamotu-Gambier",
+            "土阿莫土—甘比尔群岛"
+          ],
+          "PF-AU": [
+            "Austral Islands",
+            "南方群岛"
+          ],
+          "PF-MQ": [
+            "Marquesas Islands",
+            "马克萨斯群岛"
+          ]
+        }
+      }
+    },
+    {
+      "code": "im",
+      "iso": "IMN",
+      "name": "Isle of Man (Crown Dependency)",
+      "name_zh": "马恩岛（英国王室属地）",
+      "short": "Isle of Man (Crown Dependency)",
+      "short_zh": "马恩岛（英国王室属地）",
+      "region_term": {
+        "en": "island",
+        "zh": "岛"
+      },
+      "bounds": [
+        -4.83,
+        54.04,
+        -4.31,
+        54.42
+      ],
+      "step": 0.002,
+      "data": [
+        "data/im/geo.js",
+        "data/im/books.js",
+        "data/im/places.js",
+        "data/im/lines.js"
+      ],
+      "open": true,
+      "small_regions": [],
+      "wash": {},
+      "regions": {
+        "mode": "merge",
+        "by": [
+          {
+            "field": "iso_3166_2",
+            "map": {
+              "IM-X01~": "IM-IM"
+            }
+          }
+        ],
+        "names": {
+          "IM-IM": [
+            "Isle of Man",
+            "马恩岛"
+          ]
+        }
+      }
     }
   ]
 }
