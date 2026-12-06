@@ -2062,9 +2062,9 @@
     // each country is a small sheet of parchment in its own wash, two to a row: flag, name, books and places, with the
     // landmark from its literary portrait drawn behind (data/emblems, fetched as the sheet nears the screen; a country
     // without a drawing yet has a plain sheet)
-    const P0 = window.RA_PORTRAITS || {};
+    const P0 = window.RA_PORTRAITS || {}, S0 = window.RA_SHEET_EMBLEMS || {};   // S0: a drawing for the sheet only, where there is no portrait yet (data/sheet-emblems.js)
     return `<h3 class="count-head">${t.introCountries}<span>${list.length}</span></h3>
-        <ul class="country-sheets">${list.map((c) => { const v = P0[c.code] && P0[c.code].emblem; return `<li><button class="country-sheet" data-country="${c.code}"${v ? ` data-emblem-v="${esc(v)}"` : ""}${c.tint ? ` style="--portrait-wash: var(${c.tint})"` : ""}>
+        <ul class="country-sheets">${list.map((c) => { const v = (P0[c.code] && P0[c.code].emblem) || S0[c.code]; return `<li><button class="country-sheet" data-country="${c.code}"${v ? ` data-emblem-v="${esc(v)}"` : ""}${c.tint ? ` style="--portrait-wash: var(${c.tint})"` : ""}>
             <span class="portrait-sheet">${v ? `<svg class="portrait-emblem" viewBox="0 0 200 230" aria-hidden="true" data-emblem="${c.code}">${(window.RA_EMBLEMS || {})[c.code] || ""}</svg>` : ""}</span>
             <span class="cs-flag">${flagImg(c.code)}</span><span class="cs-name">${esc(countryLabel(c))}</span>${t.countryCounts(c.stats.books, c.stats.places).split(" · ").map((x) => `<span class="cs-n">${x}</span>`).join("")}</button></li>`; }).join("")}</ul>`;
   }
