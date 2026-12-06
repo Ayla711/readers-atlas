@@ -220,5 +220,9 @@ window.RA_DATA.books = [
   // —— 12-01: novels, plays and poems found missing against the Czech, Portuguese and Canadian lists on thegreatestbooks.org (tools/content/batches/add_gaps_1201c.py) ——
   { id: "by-grand-central-station", title: "By Grand Central Station I Sat Down and Wept", title_zh: "我坐在大中央车站哭泣", author: "Elizabeth Smart", author_zh: "伊丽莎白·斯马特", author_orig: "Elizabeth Smart", year: "1945", orig_lang: "en", public_domain: false, source_url: null, aliases: ["George Barker"] },
   // —— 12-01: novels, plays and poems found missing against the Argentine and Brazilian lists on thegreatestbooks.org (tools/content/batches/add_gaps_1201e.py) ——
-  { id: "trust-diaz", title: "Trust", title_zh: "信任", author: "Hernan Diaz", author_zh: "埃尔南·迪亚斯", author_orig: "Hernan Diaz", year: "2022", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Andrew Bevel", "Benjamin Rask", "Bonds"] }
+  { id: "trust-diaz", title: "Trust", title_zh: "信任", author: "Hernan Diaz", author_zh: "埃尔南·迪亚斯", author_orig: "Hernan Diaz", year: "2022", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Andrew Bevel", "Benjamin Rask", "Bonds"] },
+  // —— 12-05: Plath, Le Guin and Carter (tools/content/batches/add_authors_1205.py) ——
+  { id: "bell-jar", title: "The Bell Jar", title_zh: "钟形罩", author: "Sylvia Plath", author_zh: "西尔维娅·普拉斯", year: "1963", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Victoria Lucas", "Esther Greenwood"] },
+  { id: "lathe-of-heaven", title: "The Lathe of Heaven", title_zh: "天钧", author: "Ursula K. Le Guin", author_zh: "厄休拉·勒古恩", year: "1971", orig_lang: "en", public_domain: false, source_url: null, aliases: ["George Orr", "Le Guin"] },
+  { id: "always-coming-home", title: "Always Coming Home", title_zh: "总是回家", author: "Ursula K. Le Guin", author_zh: "厄休拉·勒古恩", year: "1985", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Kesh", "Le Guin"] }
 ];

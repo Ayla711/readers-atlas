@@ -240,5 +240,8 @@ window.RA_DATA.books = [
   // —— 12-01: novels, plays and poems found missing against the Irish, Greek and Austrian lists on thegreatestbooks.org (tools/content/batches/add_gaps_1201b.py) ——
   { id: "judith-hearne", title: "The Lonely Passion of Judith Hearne", title_zh: "朱迪斯·赫恩的寂寞激情", author: "Brian Moore", author_zh: "布赖恩·穆尔", author_orig: "Brian Moore", year: "1955", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Judith Hearne"] },
   // —— 12-03: The Lonely Londoners, found missing while Trinidad and Tobago was chosen (tools/content/batches/add_gaps_1203_uk.py) ——
-  { id: "the-lonely-londoners", title: "The Lonely Londoners", title_zh: "孤独的伦敦人", author: "Sam Selvon", author_zh: "萨姆·塞尔文", year: "1956", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Moses Aloetta", "the Water", "the Gate"] }
+  { id: "the-lonely-londoners", title: "The Lonely Londoners", title_zh: "孤独的伦敦人", author: "Sam Selvon", author_zh: "萨姆·塞尔文", year: "1956", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Moses Aloetta", "the Water", "the Gate"] },
+  // —— 12-05: Plath, Le Guin and Carter (tools/content/batches/add_authors_1205.py) ——
+  { id: "wise-children", title: "Wise Children", title_zh: "明智的孩子", author: "Angela Carter", author_zh: "安吉拉·卡特", year: "1991", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Dora Chance", "Nora Chance", "Bard Road"] },
+  { id: "bloody-chamber", title: "The Bloody Chamber", title_zh: "染血之室", author: "Angela Carter", author_zh: "安吉拉·卡特", year: "1979", orig_lang: "en", public_domain: false, source_url: null, aliases: ["The Bloody Chamber and Other Stories"] }
 ];

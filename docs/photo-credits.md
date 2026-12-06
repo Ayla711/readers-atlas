@@ -2361,3 +2361,10 @@
 | Kalaupapa, Molokai | Djzanni at English Wikipedia | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AKalaupapa_penninsula.jpg) |
 | Kalalau Valley, Kauai | California Cow from Seattle, USA | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AKalalau_Valley_%2832755628675%29.jpg) |
 | Schofield Barracks, Oahu | National Photo Company Collection | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3ASchofield_Barracks_Hawaii_1925.JPG) |
+| The Barbizon (Barbizon 63), New York | Dmadeo | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Barbizon-hotel.jpg) |
+| Portland, Oregon (The Lathe of Heaven) | Truflip99 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Portland_and_Mt._Hood_2018_2.jpg) |
+| Napa Valley, California | Brocken Inaglory | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Vineyards_in_Napa_Valley_7.jpg) |
+| Brixton, London (Wise Children) | Chris Wood | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Brixton_-_St_Matthews_Garden_and_Town_Hall_(geograph_7133390).jpg) |
+| 107 The Chase, Clapham (Angela Carter) | Spudgun67 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Angela_Carter_-_107_The_Chase_Clapham_London_SW4_0NR_London_Borough_of_Lambeth.jpg) |
+| Sylvia Plath's grave, Heptonstall | Neil Theasby | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Sylvia_Plath's_grave_in_Heptonstall_-_geograph.org.uk_-_5708769.jpg) |
+| Mont-Saint-Michel | Lynx1211 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Mont_St_Michel_in_the_afternoon.jpg) |
