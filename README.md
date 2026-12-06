@@ -6,6 +6,8 @@ The Reader's Atlas is a literary map of the world. Every marker is a real place 
 
 **Live site:** https://ayla711.github.io/readers-atlas/
 
+![The world page: every coloured country holds books and places](docs/images/screenshot-world.jpg)
+
 | Books | Excerpts | Places | Countries and territories |
 |---:|---:|---:|---:|
 | 2,545 | 2,832 | 2,577 | 203 |
@@ -18,34 +20,21 @@ The Reader's Atlas is a literary map of the world. Every marker is a real place 
 
 You do not need to install anything, run a build, or get an API key.
 
-### Option 1: open the live site
+### Open the live site
 Go to https://ayla711.github.io/readers-atlas/ in a desktop browser.
 
-### Option 2: run it on your computer (recommended for development)
+### Run it locally
+Requirements: a current desktop browser with WebGL (Chrome, Edge, Firefox or Safari), Python 3 (preinstalled on macOS and most Linux systems; on Windows, get it from python.org), and an internet connection for web fonts, the street basemap and accounts.
 
-Requirements:
-- A current desktop browser with WebGL (Chrome, Edge, Firefox or Safari).
-- Python 3. It is already installed on macOS and most Linux systems. On Windows, get it from python.org. Any other static file server also works.
-- An internet connection, for the web fonts, the street basemap and accounts. The map and all book data load from local files.
+From the project folder:
 
 ```bash
-git clone https://github.com/Ayla711/readers-atlas.git
-cd readers-atlas
 python3 -m http.server 8000
 ```
 
-Then open **http://localhost:8000** in your browser. Press `Ctrl+C` in the terminal to stop the server.
+Then open **http://localhost:8000**. Press `Ctrl+C` in the terminal to stop the server. Add `?intro=0` to the address to skip the opening animation.
 
-### Option 3: double-click `index.html`
-This also works, even offline. A page opened as a file cannot use accounts, so everything you save stays in that browser only.
-
-### Useful URL switches
-| Add to the URL | Effect |
-|---|---|
-| `?intro=0` | Skip the opening animation |
-| `?intro=1` | Always play the opening animation |
-| `#/uk`, `#/us`, `#/fr` … | Open a country (two-letter code) |
-| `#/place/<id>`, `#/book/<id>`, `#/author/<id>` | Open a place, book or author directly |
+Opening `index.html` directly by double-clicking also works, but without accounts: anything you save stays in that browser.
 
 ---
 
@@ -60,6 +49,10 @@ Running locally uses the same live database as the website, so an account you cr
 ---
 
 ## What it does
+
+| A country and its literary portrait | A place and the lines written about it | Signed in: travel flags and favourites shelf |
+|---|---|---|
+| ![United Kingdom view with region map, place markers and the country's literary portrait](docs/images/screenshot-uk.jpg) | ![Westminster Bridge on the street basemap, with Wordsworth's sonnet in the side panel](docs/images/screenshot-place.jpg) | ![Signed-in view: a travel flag on Lovecraft's grave in Rhode Island, flag layers in the map legend, and the favourites bookshelf in My books](docs/images/screenshot-signed-in.jpg) |
 
 - **Opening animation.** A turning globe unrolls into a flat world map. Click or press a key to skip it.
 - **World page.** One line sums up what the atlas holds. My travels and My books cards come next, then every country as a small parchment sheet with its flag, counts and a drawn landmark.
@@ -109,29 +102,6 @@ docs/                 specs and rules (mostly in Chinese)
 
 ---
 
-## For developers
-
-These are needed only if you change the data or the map. The app itself needs none of them.
-
-| Task | Command | Needs |
-|---|---|---|
-| Database tables, security policies and board functions | [`docs/cloud-sync.sql`](docs/cloud-sync.sql) | Supabase |
-| Validate data after editing `data/` | `node tools/validate.js [country]` | Node.js 18+ |
-| Count books, places, excerpts | `node tools/world_stats.js "$PWD"` | Node.js |
-| Page checks: label overlap, contrast, accessibility, Chinese UI | `tools/checks/run_all.sh` | `pip install playwright && playwright install chromium` |
-| Rebuild map geometry | see `tools/build_geo.py` and [`docs/map-layers.md`](docs/map-layers.md) | Python 3, `shapely`, Natural Earth files |
-| Redraw landmark drawings | `python3 tools/emblems/build.py "$PWD"`, then `tools/emblems/thumbs.py` | `numpy`, `shapely`, Playwright |
-
-**Cache busting:** after you change a CSS, JS or data file, bump its `?v=` number in `index.html`. For lazily loaded country data, bump `data-v` on the `js/data.js` tag. Otherwise browsers keep serving the old file.
-
-### Content rules
-- Excerpts are cut word for word from downloaded public-domain texts (Project Gutenberg, Wikisource), never typed from memory. Books still in copyright get a short scene note in our own words.
-- Every fact and coordinate is checked against a public source.
-- New content starts as `status: "draft"` and becomes reviewed only after a human signs it off in `review.html`.
-- The full rules are in [`docs/selection-rubric.md`](docs/selection-rubric.md), [`docs/content-pack-spec.md`](docs/content-pack-spec.md) and [`docs/review-rules.md`](docs/review-rules.md).
-
----
-
 ## Status
 
 **In progress**
@@ -156,3 +126,11 @@ These are needed only if you change the data or the map. The app itself needs no
 - Fonts: Bona Nova, Josefin Sans, Cedarville Cursive, IBM Plex Mono and Noto Serif SC, via Google Fonts (SIL Open Font License).
 
 Built with an AI coding partner (Claude).
+
+---
+
+## Copyright
+
+© 2026 The Reader's Atlas. All rights reserved.
+
+This repository is shared for viewing and evaluation only. The code and the original content (book selection, excerpt selection, translations, place notes, landmark drawings and design) may not be copied, modified or redistributed without permission. Third-party data, libraries, texts, photos and fonts remain under their own licenses, listed above.
