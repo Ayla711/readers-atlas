@@ -41,7 +41,13 @@
 //            ly the Arch of Septimius Severus at Leptis Magna, kg the Burana Tower, ye Dar al-Hajar, sg shophouses on the
 //            Singapore River, ug the Kasubi Tombs, mz Maputo railway station, mw Mount Mulanje, sv the Cathedral of Santa
 //            Ana, so the old lighthouse of Mogadishu, mg the Avenue of the Baobabs, zm the Victoria Falls Bridge, gn the
-//            Fouta Djallon, cv the fort over Cidade Velha, tm the Mausoleum of Sultan Sanjar at Merv
+//            Fouta Djallon, cv the fort over Cidade Velha, tm the Mausoleum of Sultan Sanjar at Merv; batch 10 (2026-12-05):
+//            lc the Pitons, bb the Morgan Lewis windmill, ag the boat-house pillars at English Harbour, ht the Citadelle
+//            Laferrière, sl the Cotton Tree in Freetown (as it stood until 2023), om Nizwa Fort, kw the Kuwait Towers, cg the
+//            Basilica of Sainte-Anne in Brazzaville, ml the Great Mosque of Djenné, rw the King's Palace at Nyanza, ls Qiloane
+//            and rondavels, bw a baobab on the Makgadikgadi, mu Le Morne Brabant, dm Scotts Head, kn Brimstone Hill, bz El
+//            Castillo at Xunantunich, kh Angkor Wat, tl a Fataluku sacred house, gq Annobón from the sea, bj the Royal Palaces
+//            of Abomey
 //            (batches 1 and 2 redrawn 2026-12-01 late, larger and in fuller detail, to the standard of uk; the
 //            Matterhorn, the Opera House, Christ the Redeemer and all of batch 3 redrawn again that evening, the reader having
 //            found them flat: buildings modelled as blocks in perspective again, shaded sides and far things back on the
@@ -61,6 +67,7 @@
 // Batch 7 (2026-12-05): il in jm kr mx iq cu id bd ir jo ks pk sn vn ge mm ph ps sy, by the same rule (src_1205/portraits_batch7_1205.txt).
 // Batch 8 (2026-12-05): tt am kz th ws af cr do et gl gt lb my np uz zw ao az ci cm, by the same rule (src_1205/portraits_batch8_1205.txt).
 // Batch 9 (2026-12-05): gh tz ni lk sd tn ly kg ye sg ug mz mw sv so mg zm gn cv tm, by the same rule (src_1205/portraits_batch9_1205.txt).
+// Batch 10 (2026-12-05): lc bb ag ht sl om kw cg ml rw ls bw mu dm kn bz kh tl gq bj, by the same rule (src_1205/portraits_batch10_1205.txt).
 // THIRD VERSION, 2026-11-30 night (docs/selection-rubric.md section 13 has the rule in full): the writers are one
 // to an era over four eras, by the site's author list, with the reader's decisions where she made one; the book is
 // chosen apart from the writers, by comparing five lists (tools/selection/verify/src_1130/signature_books_1130.txt).
@@ -945,5 +952,145 @@ window.RA_PORTRAITS = {
     writers: ["Magtymguly", "Ak Welsapar"],
     book: "tale-of-aypi",
     style: { en: "the poet of the Turkmen tribes · a fishing village on the Caspian", zh: "土库曼诸部落的诗人 · 里海边的渔村" },
+  },
+  lc: {
+    emblem: "154d413bf5",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Walcott 1062, the one writer from the country on the map, so one writer and that writer's book. Omeros is 1 on the Saint Lucian list
+    writers: ["Derek Walcott"],
+    book: "omeros",
+    style: { en: "the Caribbean epic in Homer's wake", zh: "追随荷马的加勒比史诗" },
+  },
+  bb: {
+    emblem: "210f71bc93",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Lamming (not on the author list), the one writer from the country on the map, so one writer and that writer's book. In the Castle of My Skin is 2 on the Barbadian list (1 is not on the map)
+    writers: ["George Lamming"],
+    book: "in-the-castle-of-my-skin",
+    style: { en: "a village boyhood at the end of empire", zh: "帝国落幕时的乡村童年" },
+  },
+  ag: {
+    emblem: "938cc1b4d5",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Kincaid 999, the one writer from the country on the map, so one writer and that writer's book. Annie John is 1 on the Antiguan list
+    writers: ["Jamaica Kincaid"],
+    book: "annie-john",
+    style: { en: "a girl growing up in St John's", zh: "在圣约翰斯长大的女孩" },
+  },
+  ht: {
+    emblem: "4d373872f0",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Danticat 1628, the one writer from the country on the map, so one writer and that writer's book (Carpentier counts for Cuba, Greene for England). Brother, I'm Dying is 1 on the Haitian list
+    writers: ["Edwidge Danticat"],
+    book: "brother-im-dying",
+    style: { en: "the family memoir between Port-au-Prince and Miami", zh: "太子港与迈阿密之间的家族回忆录" },
+  },
+  sl: {
+    emblem: "3e4e6551cc",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: no Sierra Leonean writer on the author list; Beah 1 on the Sierra Leonean list, Forna by the table. Book: A Long Way Gone, 1 on the Sierra Leonean list
+    writers: ["Ishmael Beah", "Aminatta Forna"],
+    book: "a-long-way-gone",
+    style: { en: "the memoir of a child soldier · love and memory after the war in Freetown", zh: "童兵回忆录 · 战后弗里敦的爱与记忆" },
+  },
+  om: {
+    emblem: "b42f6a16fa",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Alharthi (not on the author list), the one writer from the country on the map, so one writer and that writer's book. Celestial Bodies is 1 on the Omani list
+    writers: ["Jokha Alharthi"],
+    book: "celestial-bodies",
+    style: { en: "three sisters and the changing Oman", zh: "三姐妹与变迁中的阿曼" },
+  },
+  kw: {
+    emblem: "2d7412bb78",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Alsanousi (not on the author list), the one writer from the country on the map, so one writer and that writer's book (Kanafani counts for Palestine). No book on the Kuwaiti list is on the map; The Bamboo Stalk is the table's best
+    writers: ["Saud Alsanousi"],
+    book: "bamboo-stalk",
+    style: { en: "a son of two countries in Kuwait City", zh: "科威特城里一个两国之子" },
+  },
+  cg: {
+    emblem: "cd3379d18b",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Mabanckou (not on the author list; 5 on the Congolese list with another book), the one writer from the country on the map, so one writer and that writer's book. Black Moses is the table's best
+    writers: ["Alain Mabanckou"],
+    book: "black-moses",
+    style: { en: "the orphan of Pointe-Noire", zh: "黑角的孤儿" },
+  },
+  ml: {
+    emblem: "4979dc6e02",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Hampâté Bâ (not on the author list), the one writer from the country on the map, so one writer and that writer's book (Sembène counts for Senegal, Condé for Guadeloupe). No book on the Malian list is on the map; The Fortunes of Wangrin is the table's best
+    writers: ["Amadou Hampâté Bâ"],
+    book: "fortunes-of-wangrin",
+    style: { en: "the trickster interpreter of French West Africa", zh: "法属西非的狡黠译员" },
+  },
+  rw: {
+    emblem: "8495180a7b",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Mukasonga (not on the author list; counted here, as she is on no other portrait), the one writer from the country on the map, so one writer and that writer's book. The Rwandan list is empty; Cockroaches is the table's best native book
+    writers: ["Scholastique Mukasonga"],
+    book: "cockroaches-mukasonga",
+    style: { en: "a Tutsi family's memoir before the genocide", zh: "种族灭绝之前一个图西家庭的回忆录" },
+  },
+  ls: {
+    emblem: "53071f6e7d",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Mofolo (not on the author list), the one writer from the country on the map, so one writer and that writer's book (his Chaka is on the South African map). The site has no Basotho list; Pitseng is his book on the Lesotho map
+    writers: ["Thomas Mofolo"],
+    book: "pitseng",
+    style: { en: "the first novels in Sesotho", zh: "最早的塞索托语小说" },
+  },
+  bw: {
+    emblem: "db33950dd2",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Bessie Head 1071 (counted here, as she is on no other portrait), the one writer from the country on the map, so one writer and that writer's book. A Question of Power is 1 on the Botswanan list
+    writers: ["Bessie Head"],
+    book: "question-of-power",
+    style: { en: "the village of Serowe and a mind under siege", zh: "塞罗韦村与被围困的心灵" },
+  },
+  mu: {
+    emblem: "6affb5e78a",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Le Clézio 1190 (French and Mauritian; counted here, as he is on no other portrait), Appanah by the table. No book on the Mauritian list is on the map; The Last Brother is the table's best (0 points each; Goodreads 2007 to 1462)
+    writers: ["J. M. G. Le Clézio", "Nathacha Appanah"],
+    book: "the-last-brother",
+    style: { en: "the treasure hunt on Rodrigues · the Jewish refugees held on Mauritius", zh: "罗德里格斯岛的寻宝 · 被关在毛里求斯的犹太难民" },
+  },
+  dm: {
+    emblem: "b137932506",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Rhys 147 (born in Roseau; counted here, as she is on no other portrait), the one writer from the country on the map, so one writer and that writer's book. The site has no Dominica list (the page falls back to the all-time list); Wide Sargasso Sea has its Massacre scene on the Dominica map
+    writers: ["Jean Rhys"],
+    book: "wide-sargasso-sea",
+    style: { en: "the first Mrs Rochester's Caribbean", zh: "第一位罗切斯特夫人的加勒比" },
+  },
+  kn: {
+    emblem: "adf74b8810",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Caryl Phillips (born in Basseterre; counted here, as he is on no other portrait), the one writer from the country on the map, so one writer and that writer's book. The site has no Kittitian list
+    writers: ["Caryl Phillips"],
+    book: "a-state-of-independence",
+    style: { en: "a homecoming at independence", zh: "独立之时的归乡" },
+  },
+  bz: {
+    emblem: "7aa2611511",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Edgell (not on the author list), the one writer from the country on the map, so one writer and that writer's book. Beka Lamb is 1 on the Belizean list
+    writers: ["Zee Edgell"],
+    book: "beka-lamb",
+    style: { en: "a girl in Belize City on the road to independence", zh: "走向独立时伯利兹城的女孩" },
+  },
+  kh: {
+    emblem: "a9681d0afc",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Loung Ung (not on the author list), the one writer from the country on the map, so one writer and that writer's book (Malraux and Duras count for France). First They Killed My Father is the table's best
+    writers: ["Loung Ung"],
+    book: "first-they-killed-my-father",
+    style: { en: "a childhood under the Khmer Rouge", zh: "红色高棉治下的童年" },
+  },
+  tl: {
+    emblem: "89eaa08965",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Cardoso (not on the author list), the one writer from the country on the map, so one writer and that writer's book. The Crossing is his book on the map
+    writers: ["Luís Cardoso"],
+    book: "the-crossing-cardoso",
+    style: { en: "a memoir of Timor under the Portuguese and after", zh: "葡属时期及其后的帝汶回忆录" },
+  },
+  gq: {
+    emblem: "1fa6eb77ba",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Ávila Laurel (not on the author list), the one writer from the country on the map, so one writer and that writer's book. By Night the Mountain Burns is his book on the map
+    writers: ["Juan Tomás Ávila Laurel"],
+    book: "by-night-the-mountain-burns",
+    style: { en: "a childhood on the island of Annobón", zh: "安诺本岛上的童年" },
+  },
+  bj: {
+    emblem: "8a3d49125f",
+    // ranks: batch 10 (12-05; the reader asked 12-05 to carry on with the countries still without a portrait): author list and national lists read 12-05 in a browser, src_1205/portraits_batch10_1205.txt: Hazoumé (not on the author list), the one writer from the country on the map, so one writer and that writer's book (Chatwin counts for England). Doguicimi is his book on the map
+    writers: ["Paul Hazoumé"],
+    book: "doguicimi",
+    style: { en: "the historical novel of the kingdom of Dahomey", zh: "达荷美王国的历史小说" },
   },
 };

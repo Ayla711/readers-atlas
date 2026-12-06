@@ -1,0 +1,28 @@
+Literary portraits, batch 10 (2026-12-05): lc bb ag ht sl om kw cg ml rw ls bw mu dm kn bz kh tl gq bj
+Read 12-05 in the built-in browser on thegreatestbooks.org.
+
+Author list (/authors/view/condensed and /page/2; page-2 ranks are 1000 + the displayed rank):
+  Jean Rhys 147 · Jamaica Kincaid 999 · Derek Walcott 1062 · Bessie Head 1071 · J. M. G. Le Clézio 1190 · Edwidge Danticat 1628
+  Not on it: Lamming, Beah, Forna, Alharthi, Alsanousi, Mabanckou, Hampâté Bâ, Mukasonga, Mofolo, Appanah, Caryl Phillips,
+  Edgell, Loung Ung, Cardoso, Ávila Laurel, Hazoumé.
+
+National lists, with the books on our map:
+  saint-lucian: 1 Omeros
+  barbadian: 2 In the Castle of My Skin (1, Brathwaite's The Arrivants, is not on the map)
+  antiguan: 1 Annie John
+  haitian: 1 Brother, I'm Dying
+  sierra-leonean: 1 A Long Way Gone
+  omani: 1 Celestial Bodies
+  kuwaiti: Wasmiya, Al Khamasseya, The Book Censor's Library; none on the map
+  congolese: 5 Broken Glass (Mabanckou, another book); none on the map
+  malian: Bound to Violence, Mi'raj al-Su'ud; none on the map
+  rwandan: empty
+  basotho, mosotho, motswana, dominica, kittitian: fall back to the all-time list (no such list)
+  botswanan: 1 A Question of Power
+  mauritian: 1 Eve Out of Her Ruins (Devi); none on the map
+  belizean: 1 Beka Lamb
+  Not read (one writer from the country on the map, so the list cannot change the portrait): cambodian, timorese, equatoguinean, beninese.
+
+Where no book on a national list is on the map, the book is the selection table's best (tools/selection/<cc>.md), ties broken
+by Goodreads ratings: kw The Bamboo Stalk, cg Black Moses, ml The Fortunes of Wangrin, rw Cockroaches, mu The Last Brother
+(0 points each; Goodreads 2007 to The Prospector's 1462), kh First They Killed My Father.
