@@ -2023,6 +2023,10 @@
     const read = shelf.filter((v) => v === "read").length, want = shelf.filter((v) => v === "want").length;
     // the world page: the count line, then the two cards; a country's page: the cards (compact) first, so that the
     // count line sits on top of the country's portrait
+    // the world page (12-06): the "Getting started" card is gone. What the atlas holds is set as a sentence with its
+    // figures picked out; then the reader's two cards; then every country as a small sheet (introCountries)
+    const w0 = window.RA_WORLD_STATS, num = (n) => `<b>${Number(n).toLocaleString("en-US")}</b>`;
+    const colophon = world && w0 ? `<p class="colophon">${t.introColophon(num(w0.books), num(w0.lines), num(w0.places), num(w0.countries))}</p>` : "";
     const sub = `<p class="sub">${(() => { const w = window.RA_WORLD_STATS; if (state.world && w) return t.introWorld(w.countries, w.books, w.lines, w.places); const m = mounted.get(cur().code); return m ? t.introSub(countryShort(), new Set([...m.data.lines.map((l) => l.book_id), ...m.data.places.flatMap((p) => p.book_ids || [])]).size, m.data.lines.length, m.data.places.length) : ""; })()}</p>`;
     const cards = `<div class="play-cards${world ? "" : " is-compact"}">
           <button class="feature-card" data-tab="travel">
@@ -2039,14 +2043,15 @@
     show(h(`
       <div class="intro">
         ${world ? `<h2>${t.introTitle}</h2>` : ""}
-        ${world ? sub : cards}
+        ${world ? (colophon || sub) : cards}
         ${world ? cards : sub + introPortrait(t)}
-        ${world ? `<div class="card">
-          <p class="eyebrow">${t.gettingStarted}</p>
-          ${t.introSteps.map((s, i) => `<p class="hint${i === t.introSteps.length - 1 ? " dim" : ""}">${esc(s)}</p>`).join("")}
-        </div>` : ""}
         ${world ? introCountries(t) : introRegions(t)}
       </div>`));
+    // a country's drawing is fetched when its sheet comes near the screen, not all of them at once
+    if (world && window.IntersectionObserver) {
+      const io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { io.unobserve(e.target); loadEmblem(e.target.dataset.country, e.target.dataset.emblemV); } }, { root: reader, rootMargin: "300px" });
+      reader.querySelectorAll(".country-sheet[data-emblem-v]").forEach((el) => io.observe(el));
+    }
   }
   // The list under the intro follows the map. On the world page: the open countries, the ones with most books
   // first (then most places, then most excerpts), counted when the site is built (data/countries.js "stats"), so the list is whole
@@ -2054,8 +2059,14 @@
   // with none last, then by name), counted from the places loaded for that country.
   function introCountries(t) {
     const list = OPEN.filter((c) => c.stats).sort((a, b) => b.stats.books - a.stats.books || b.stats.places - a.stats.places || b.stats.lines - a.stats.lines || countryLabel(a).localeCompare(countryLabel(b)));
-    return `<h3>${t.introCountries}</h3>
-        <ul class="story-list">${list.map((c) => `<li><button class="story-link" data-country="${c.code}"><span class="sl-title">${esc(countryLabel(c))}${flagImg(c.code)}</span><span class="sl-meta">${t.booksPlacesExcerpts(c.stats.books, c.stats.places, c.stats.lines || 0)}</span></button></li>`).join("")}</ul>`;
+    // each country is a small sheet of parchment in its own wash, two to a row: flag, name, books and places, with the
+    // landmark from its literary portrait drawn behind (data/emblems, fetched as the sheet nears the screen; a country
+    // without a drawing yet has a plain sheet)
+    const P0 = window.RA_PORTRAITS || {};
+    return `<h3 class="count-head">${t.introCountries}<span>${list.length}</span></h3>
+        <ul class="country-sheets">${list.map((c) => { const v = P0[c.code] && P0[c.code].emblem; return `<li><button class="country-sheet" data-country="${c.code}"${v ? ` data-emblem-v="${esc(v)}"` : ""}${c.tint ? ` style="--portrait-wash: var(${c.tint})"` : ""}>
+            <span class="portrait-sheet">${v ? `<svg class="portrait-emblem" viewBox="0 0 200 230" aria-hidden="true" data-emblem="${c.code}">${(window.RA_EMBLEMS || {})[c.code] || ""}</svg>` : ""}</span>
+            <span class="cs-flag">${flagImg(c.code)}</span><span class="cs-name">${esc(countryLabel(c))}</span>${t.countryCounts(c.stats.books, c.stats.places).split(" · ").map((x) => `<span class="cs-n">${x}</span>`).join("")}</button></li>`; }).join("")}</ul>`;
   }
   function introRegions(t) {
     const m = mounted.get(cur().code);
