@@ -1,0 +1,75 @@
+"""12-06: excerpts for the books pinned to Dutch places that had none (all of Europe in one go). Public-domain books
+with a text here: a passage cut from Project Gutenberg, Dutch Wikisource or Latin Wikisource, with our own English and
+Chinese. Books in copyright, and the public-domain books with no usable original text here (Gysbreght van Aemstel, Mary
+of Nijmegen): a scene note in our own words, checked against Wikipedia. All draft.
+Run from the repo root: python3 -I tools/content/batches/add_excerpts_nl_1206.py"""
+import os, sys
+sys.path.insert(0, os.path.join(os.getcwd(), "tools/content")); from excerpt_kit import *
+init("nl")
+WNL = "https://nl.wikipedia.org/wiki/"
+sources({"lucifer-vondel": PGU + "17076", "eline-vere": PGU + "19563", "de-uitvreter": PGU + "29719",
+         "titaantjes": PGU + "29719", "ethics-spinoza": "https://la.wikisource.org/wiki/Ethica",
+         "spaanschen-brabander": "https://nl.wikisource.org/wiki/Bredero/De_Spaanschen_Brabander_Jerolimo",
+         "mariken-van-nieumeghen": PGU + "68434"})
+E = [
+ G("nl-lucifer-x1", "lucifer-vondel", ["nl-vondelpark"], "Act I, opening", "第一幕开头", "Project Gutenberg 17076, Lucifer",
+   V("pg", "17076", "Mijn Belial ging hene", 2), "op lucht en vleugels",
+   "My Belial has gone off, borne up on air and wings,\nto look out for where our Apollion can be.",
+   "on air and wings",
+   "我的彼列已经乘着空气和翅膀飞去，\n去看看我们的亚波伦到了哪里。",
+   "乘着空气和翅膀"),
+ G("nl-ethica-x1", "ethics-spinoza", ["nl-spinozahuis"], "Part IV, Proposition 67", "第四部分，命题 67",
+   "Latin Wikisource, Ethica, Pars quarta",
+   P("wsla", "eth4", "Homo liber de nulla re", "meditatio est."), "vitæ meditatio",
+   "A free man thinks of nothing less than of death, and his wisdom is a meditation not on death but on life.",
+   "a meditation not on death but on life",
+   "自由的人最少想到死；他的智慧不是对死的沉思，而是对生的沉思。",
+   "对生的沉思"),
+ G("nl-eline-x1", "eline-vere", ["nl-archipelbuurt"], "Chapter X", "第十章", "Project Gutenberg 19563, Eline Vere",
+   P("pg", "19563", "Den Haag begon nu al", "criant vervelend!"), "Den Haag begon nu al te vervelen",
+   "The Hague was already beginning to bore him; it was a small town at heart: everyone knew everyone else, by sight at least, and you met the same people everywhere, screamingly dull!",
+   "The Hague was already beginning to bore him",
+   "海牙已经开始让他厌倦了；那儿说到底是个小地方：人人都认识彼此，至少是面熟，走到哪里碰见的都是同一拨人，闷得要命！",
+   "海牙已经开始让他厌倦了"),
+ G("nl-brabander-x1", "spaanschen-brabander", ["nl-amsterdam"], "Part One, Jerolimo's opening lines", "第一部分，热罗利莫的开场白",
+   "Dutch Wikisource, De Spaanschen Brabander Jerolimo",
+   V("wsnl", "brab1", "T'is wel een schoone stadt", 3), "schoone stadt",
+   "It's a fine city all right, but the folk here are too grubby;\nin Brabant people are mostly choice,\nin their clothes and their dress, in the Spanish fashion that is,",
+   "a fine city",
+   "这城倒是座漂亮的城，可这儿的人太邋遢；\n在布拉班特，人大多讲究，\n讲究穿着打扮，也就是西班牙的时髦样子，",
+   "漂亮的城"),
+ G("nl-uitvreter-x1", "de-uitvreter", ["nl-amsterdam"], "Opening", "开头", "Project Gutenberg 29719, De Uitvreter",
+   P("pg", "29719", "Behalve den man", "dan den uitvreter."), "Sarphatistraat",
+   "Apart from the man who thought the Sarphatistraat the most beautiful spot in Europe, I have never known a stranger fellow than the freeloader.",
+   "the Sarphatistraat",
+   "除了那个认为萨尔法蒂街是全欧洲最美的地方的人，我再没见过比这个蹭吃蹭喝的家伙更古怪的人了。",
+   "萨尔法蒂街"),
+ G("nl-titaantjes-x1", "titaantjes", ["nl-amsterdam"], "Opening", "开头", "Project Gutenberg 29719, Titaantjes",
+   P("pg", "29719", "Jongens waren we", "Al zeg ik 't zelf."), "aardige jongens",
+   "Boys we were, but nice boys. Though I say it myself.",
+   "nice boys",
+   "那时我们是一群小伙子——不过是挺不错的小伙子。虽说这话是我自己说的。",
+   "挺不错的小伙子"),
+
+ S("nl-gysbreght-s1", "gijsbrecht", ["nl-vondelpark"],
+   "Christmas Eve, around 1300: Amsterdam has been besieged for a year by men of Waterland and Kennemerland avenging the murder of Count Floris V. The enemy seems to withdraw, but leaves behind a ship, the Zeepaard, loaded with brushwood and hiding soldiers. Written for the opening of Jacob van Campen's new stone theatre, it premiered on 3 January 1638 and was staged in Amsterdam year after year for centuries.",
+   "大约 1300 年的圣诞前夜：为给遇刺的弗洛里斯五世伯爵报仇，瓦特兰和肯内默兰的人马已经把阿姆斯特丹围了一年。敌军像是撤走了，却留下一条满载柴枝的船“海马号”，里面藏着士兵。这出戏是为雅各布·范坎彭设计的新石砌剧院开幕而写，1638 年 1 月 3 日首演，此后几百年间几乎年年在阿姆斯特丹上演。",
+   "Zeepaard", "海马号", WNL + "Gijsbrecht_van_Aemstel"),
+ S("nl-mariken-s1", "mariken-van-nieumeghen", ["nl-nijmegen"],
+   "A Middle Dutch miracle play, its oldest edition printed by Willem Vorsterman in 1515: Mariken spends seven years with the devil and is then miraculously set free. Livelier and earthier in language than the courtly Beatrijs, it was probably written by a poet of an Antwerp chamber of rhetoric.",
+   "一部中古荷兰语的奇迹剧，现存最早的版本由威廉·福斯特曼在 1515 年印行：玛丽肯和魔鬼一起过了七年，后来奇迹般地得到解脱。它的语言比宫廷气的《贝亚特莱斯》更活泼、更接地气，作者大概是安特卫普一个修辞社的诗人。",
+   "seven years with the devil", "和魔鬼一起过了七年", W + "Mariken_van_Nieumeghen"),
+ S("nl-ministry-s1", "ministarstvo-boli", ["nl-amsterdam"],
+   "Ugrešić, who left Croatia in 1993 and lived in Amsterdam from 1996, set this novel in Amsterdam among displaced people from the former Yugoslavia. Published in 2004 as Ministarstvo boli, it came out in English as The Ministry of Pain in Michael Henry Heim's translation.",
+   "乌格雷希奇 1993 年离开克罗地亚，1996 年起定居阿姆斯特丹。这部小说就发生在阿姆斯特丹，写的是一群来自前南斯拉夫、流离失所的人。原书 2004 年以《痛苦部》出版，英译本出自迈克尔·亨利·海姆之手。",
+   "displaced people", "流离失所", W + "Dubravka_Ugre%C5%A1i%C4%87"),
+ S("nl-fox-s1", "lisica-ugresic", ["nl-amsterdam"],
+   "A late novel by Ugrešić, written in her Amsterdam years: Lisica appeared in 2017 and in English as Fox in 2018, translated by Ellen Elias-Bursać and David Williams. It won the tportal literary award for 2018.",
+   "乌格雷希奇晚年在阿姆斯特丹时期写的小说：《狐狸》2017 年出版，2018 年由埃伦·埃利亚斯-布尔萨奇和戴维·威廉斯译成英文。它获得了 2018 年度的 tportal 文学奖。",
+   "tportal", "tportal", "https://hr.wikipedia.org/wiki/Knji%C5%BEevna_nagrada_tportala"),
+ S("nl-oegstgeest-s1", "terug-naar-oegstgeest", ["nl-oegstgeest"],
+   "Wolkers goes back to Oegstgeest, in memory and in the present, to the childhood he spent there: grim and grotesque things he saw, a strict Reformed upbringing he came to throw off, animals he kept and sometimes hurt without meaning to, and a love-hate bond with his brother, who dies of an incurable illness at the end. Theo van Gogh filmed it in 1987.",
+   "沃尔克斯在回忆里、也在当下，回到他度过童年的奥赫斯特海斯特：他目睹过的阴森怪诞的事，他后来抛弃的严格的归正宗家教，他养过、有时又无意间伤害了的动物，还有他和哥哥之间又爱又恨的关系——书的结尾，哥哥死于一种治不好的病。1987 年，提奥·范高赫把它拍成了电影。",
+   "his brother", "哥哥", WNL + "Terug_naar_Oegstgeest_(boek)"),
+]
+append("nl", E, "12-06 excerpts")

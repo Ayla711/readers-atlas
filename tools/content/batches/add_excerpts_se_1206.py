@@ -1,0 +1,75 @@
+"""12-06: excerpts for the books pinned to Swedish places that had none (all of Europe in one go). Public-domain books
+with a text here: a passage cut from Swedish Wikisource, with our own English and Chinese. Books in copyright, and The
+Emperor of Portugallia (no chapter text on Wikisource): a scene note in our own words, checked against Wikipedia. All draft.
+Run from the repo root: python3 -I tools/content/batches/add_excerpts_se_1206.py"""
+import os, sys
+sys.path.insert(0, os.path.join(os.getcwd(), "tools/content")); from excerpt_kit import *
+init("se")
+WSS = "https://sv.wikisource.org/wiki/"
+sources({"miss-julie": WSS + "Fr%C3%B6ken_Julie", "serious-game": WSS + "Den_allvarsamma_leken",
+         "lowenskold-ring": WSS + "L%C3%B6wensk%C3%B6ldska_ringen", "guitar-and-concertina": WSS + "Gitarr_och_dragharmonika_(diktsamling)"})
+E = [
+ G("se-julie-x1", "miss-julie", ["se-strindberg-museum"], "Jean's first line", "让的第一句台词", "Swedish Wikisource, Fröken Julie",
+   PR("wssv", "julie", "I kväll är fröken Julie galen igen", 2, back=1), "fröken Julie galen igen",
+   "JEAN\nTonight Miss Julie is mad again; completely mad!",
+   "Miss Julie is mad again",
+   "让\n今晚朱丽小姐又疯了；彻底疯了！",
+   "朱丽小姐又疯了"),
+ G("se-leken-x1", "serious-game", ["se-klara"], "Part One, Chapter I, opening", "第一部第 1 章开头", "Swedish Wikisource, Den allvarsamma leken/Del 1",
+   PP("wssv", "leken1", ("Lydia brukade bada ensam.", "Lydia brukade bada ensam."), ("Hon tyckte bäst om det så", "obehörig kom för nära.")), "Lydia brukade bada ensam.",
+   "Lydia used to bathe alone.\nShe liked it best that way, and besides, this summer she had no one to bathe with. And she need not be afraid: her father sat up on the rocky knoll a little way off, painting his 'motif from the outer skerries' and keeping an eye out that no one who had no business there came too close.",
+   "Lydia used to bathe alone.",
+   "莉迪娅总是一个人去游泳。\n她最喜欢这样，何况今年夏天她也没有人一起游。她也不必害怕：她父亲就坐在不远处的岩丘上，画他那幅《外海礁岛写生》，顺便盯着，不让闲人走得太近。",
+   "莉迪娅总是一个人去游泳。"),
+ G("se-ring-x1", "lowenskold-ring", ["se-marbacka"], "Chapter 1, opening", "第 1 章开头", "Swedish Wikisource, Löwensköldska ringen/Kap 01",
+   P("wssv", "ring1", "Nog vet jag, att det förr i världen", "efter skenfärdiga hästar."), "rädsla",
+   "I know well enough that in the old days there were plenty of people who did not know what fear was. I have heard of a whole lot of people who liked to walk on ice only a night old, and could think of no greater pleasure than driving runaway horses.",
+   "fear",
+   "我当然知道，从前有不少人不懂得什么叫害怕。我听说过一大批人，喜欢在才冻了一夜的冰上走，觉得世上没有比赶着受惊乱跑的马更痛快的事了。",
+   "害怕"),
+ G("se-gitarr-x1", "guitar-and-concertina", ["se-alster"], "The title poem, lines 1–8", "同名开篇诗第 1—8 行", "Swedish Wikisource, Gitarr och dragharmonika (dikt)",
+   V("wssv", "gitarr", "Två grannar jag har i min boning", 8), "Två grannar jag har",
+   "Two neighbours I have where I live:\nthe one is sentimental,\nI hear him declaiming loudly\nof sorrow and life's torment.\nSometimes he is gloomy and bitter\nand melancholically bizarre,\nsometimes a little dreamily elegiac,\nand sometimes he sings to the guitar.",
+   "Two neighbours",
+   "我住的地方有两个邻居——\n一个多愁善感，\n我听见他高声朗诵\n悲伤和人生的苦楚。\n有时他阴郁又尖刻，\n带着忧郁的古怪，\n有时又有点梦幻般地哀婉，\n有时还弹着吉他唱歌。",
+   "两个邻居"),
+
+ S("se-kejs-s1", "emperor-of-portugallia", ["se-marbacka"],
+   "Värmland in the 1860s or 1870s: the crofter Jan of Skrolycka loves his daughter Klara Gulla more than anything, and when she goes to Stockholm at eighteen and stops writing home, he sinks into a dream in which she has become Empress of 'Portugallia' and he its Emperor. Lagerlöf called it a Swedish King Lear.",
+   "十九世纪六七十年代的韦姆兰：斯克鲁吕卡的佃农扬爱女儿克拉拉·古拉胜过一切。她十八岁去了斯德哥尔摩，再也不往家里写信，他便沉进一个梦里：她成了“葡萄牙利亚”的女皇，他自己也就成了皇帝。拉格洛夫称它为“瑞典的李尔王”。",
+   "Portugallia", "葡萄牙利亚", W + "The_Emperor_of_Portugallia"),
+ S("se-pippi-s1", "pippi-longstocking", ["se-vimmerby"],
+   "Pippi is red-haired, freckled, unconventional and superhumanly strong, able to lift her horse with one hand, and she loves to make fun of unreasonable, pompous grown-ups. Lindgren's daughter Karin named her, asking for a get-well story when she was off school.",
+   "皮皮红头发、满脸雀斑、不守常规，力大无穷，单手就能举起她的马；她最爱捉弄那些不讲理、自以为了不起的大人。这个名字是林格伦的女儿卡琳起的——那时她病了在家，向妈妈要一个故事听。",
+   "superhumanly strong", "力大无穷", W + "Pippi_Longstocking"),
+ S("se-emil-s1", "emil-of-lonneberga", ["se-vimmerby"],
+   "Emil Svensson, a born troublemaker, lives on a farm in the parish of Lönneberga in Småland. Lindgren's books about him began in 1963, came to twelve in all by 1997, and most editions carry Björn Berg's original pictures.",
+   "天生的捣蛋鬼埃米尔·斯文松住在斯莫兰省伦内贝里亚教区的一座农场上。林格伦写他的书从 1963 年开始，到 1997 年一共出了十二本，大多数版本用的是比约恩·贝里的原版插图。",
+   "Lönneberga", "伦内贝里亚", W + "Emil_i_L%C3%B6nneberga"),
+ S("se-ronia-s1", "ronia", ["se-vimmerby"],
+   "Ronia grows up among a clan of robbers in a castle in the forest, the only child of their chief Matt. A lightning bolt splits the castle in two on the day she is born, and later a rival band led by Borka moves into the other half.",
+   "罗妮娅在森林城堡里的一群强盗中间长大，是强盗头子马蒂斯唯一的孩子。她出生那天，一道闪电把城堡劈成两半；后来，波尔卡带着一伙对头强盗搬进了另一半。",
+   "lightning bolt", "闪电", W + "Ronja,_the_Robber%27s_Daughter"),
+ S("se-karlson-s1", "karlson-on-the-roof", ["se-vimmerby"],
+   "Karlsson, a very short, plump and very sure of himself man, lives in a little house hidden behind a chimney on the roof of an ordinary apartment building in Vasastan, Stockholm; press the button on his tummy and a propeller on his back lets him fly. He makes friends with seven-year-old Svante Svantesson.",
+   "卡尔松是个矮矮胖胖、极其自信的小男人，住在斯德哥尔摩瓦萨区一栋普通公寓楼屋顶上、藏在烟囱后面的小房子里；按一下他肚子上的按钮，背上的螺旋桨一转，他就能飞起来。他和七岁的斯万特·斯万特松交上了朋友。",
+   "Vasastan", "瓦萨区", W + "Karlsson-on-the-Roof"),
+ S("se-lion-s1", "brothers-lionheart", ["se-vimmerby"],
+   "Ten-year-old Karl Lejon knows he is going to die of a lung disease, and his adored big brother Jonatan comforts him with tales of Nangijala, the land where everyone goes afterwards. Then a fire breaks out at home, and Jonatan saves Karl by jumping from the window with him on his back, but dies himself.",
+   "十岁的卡尔·莱翁知道自己快要死于肺病，他崇拜的哥哥约拿单安慰他：人死后都会去一个叫南极亚拉的地方。后来家里失火，约拿单背着卡尔从窗口跳下救了他，自己却死了。",
+   "Nangijala", "南极亚拉", W + "The_Brothers_Lionheart"),
+ S("se-klock-s1", "road-to-klockrike", ["se-jamshog"],
+   "Martinson's novel follows Bolle, once a cigar-maker, forced onto the tramp's life on the roads of Scandinavia around the turn of the twentieth century, up against prejudice and the contempt shown to vagrants; mostly realistic, with detailed descriptions of nature, it turns more surreal towards the end.",
+   "马丁松的这部小说写曾经的雪茄工人博勒，十九世纪末二十世纪初被迫在北欧的大路上流浪，处处碰上偏见和人们对流浪汉的鄙视；全书大多写得写实，自然描写十分细致，临近结尾才有一段带了超现实色彩。",
+   "Bolle", "博勒", "https://sv.wikipedia.org/wiki/V%C3%A4gen_till_Klockrike"),
+ S("se-dwarf-s1", "the-dwarf", ["se-vaxjo"],
+   "The narrator is a dwarf, 66 centimetres tall, at the court of an Italian city-state in the Renaissance; a character called Bernardo is plainly modelled on Leonardo da Vinci, which suggests a fictional Milan in Ludovico Sforza's time. It is counted Lagerkvist's most important novel.",
+   "叙述者是文艺复兴时代意大利一个城邦宫廷里的侏儒，身高只有 66 厘米；书里一个叫贝尔纳多的人物显然以达·芬奇为原型，暗示故事发生在卢多维科·斯福尔扎时代一个虚构的米兰。这被视为拉格奎斯特最重要的小说。",
+   "a dwarf", "侏儒", W + "The_Dwarf_(Lagerkvist_novel)"),
+ S("se-barab-s1", "barabbas", ["se-vaxjo"],
+   "Barabbas, the brigand released in place of Jesus, stands at the edge of the crowd at Golgotha. Sceptical of Jesus's holiness yet fascinated by the man who died in his place, he seeks out Jesus's followers to understand him.",
+   "代替耶稣被释放的强盗巴拉巴，站在各各他山人群的边上。他怀疑耶稣的神圣，却又被这个替他而死的人吸引，于是去寻找耶稣的追随者，想弄懂他。",
+   "Golgotha", "各各他", W + "Barabbas_(novel)"),
+]
+append("se", E, "12-06: excerpts for books that had none (Swedish originals with our English and Chinese; scene notes), all draft")
+for e in E[:4]: print("--", e["id"]); print(e["text_orig"][:300])
