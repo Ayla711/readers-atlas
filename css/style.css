@@ -83,7 +83,7 @@
   --font-display: "Bona Nova", "Noto Serif SC", "Songti SC", Georgia, serif;
   --font-ui: "Josefin Sans", "PingFang SC", "Hiragino Sans GB", system-ui, -apple-system, sans-serif;
   --font-mono: "IBM Plex Mono", Menlo, monospace;
-  --font-hand: "Caveat", "Bradley Hand", "Kaiti SC", "STKaiti", "KaiTi", cursive;
+  --font-hand: "Cedarville Cursive", "Bradley Hand", "Kaiti SC", "STKaiti", "KaiTi", cursive;
   /* layout */
   --sidebar-width: 340px;
   --control-size: 34px;
@@ -621,7 +621,7 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 .note-box {
   width: 100%; min-height: 120px; padding: 12px 14px;
   border: 1px solid var(--paper-line); border-radius: var(--radius-sm); background: var(--paper-raised);
-  font-family: var(--font-hand); font-weight: 500; font-size: 20px; line-height: 24px; resize: vertical;
+  font-family: var(--font-hand); font-weight: 400; font-size: 19px; line-height: 25px; resize: vertical;
 }
 .note-box:focus { border-color: var(--ink-soft); }
 .note-box:focus-visible { outline: 2px solid var(--postage); outline-offset: 2px; }
@@ -768,7 +768,7 @@ body.intro-running .attribution { opacity: 0; }
 .j-head:has(.j-cover) > :not(.j-cover) { grid-column: 2; }
 .j-cover { grid-row: 1 / span 2; width: 64px; height: 64px; object-fit: cover; border: 1px solid var(--paper-line); background: var(--paper-line); }
 .j-date { font: 500 10.5px/1.4 var(--font-mono); color: var(--ink-soft); }
-.j-text { margin-top: 4px; font: 500 20px/24px var(--font-hand); color: var(--ink); white-space: pre-line; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.j-text { margin-top: 4px; font: 400 19px/25px var(--font-hand); color: var(--ink); white-space: pre-line; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .j-card.is-open .j-text { -webkit-line-clamp: unset; display: block; }
 .j-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; }
 .j-thumb { position: relative; padding: 0; border: 1px solid var(--paper-line); background: var(--paper-line); aspect-ratio: 1; overflow: hidden; cursor: zoom-in; }

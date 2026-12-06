@@ -456,7 +456,7 @@ readers_atlas/
 | `--map-label` / `--map-label-water` / `--map-halo` | `#64453f` / `#2c3a33` / `#f9f1dc` | 地名 / 水名（斜体）/ 文字光晕 |
 | 大区底色 | 六种相近的纸色调 | 12 个大区，靠手绘色带区分 |
 
-**字体**：标题、书名、摘句和地图上的地名用 Bona Nova；界面用 Josefin Sans；数字、日期、计数用 IBM Plex Mono；用户自己写的笔记用 Caveat；中文用思源宋体（Noto Serif SC）和系统中文字体。街道底图的文字只能用 Noto Sans。
+**字体**：标题、书名、摘句和地图上的地名用 Bona Nova；界面用 Josefin Sans；数字、日期、计数用 IBM Plex Mono；用户自己写的笔记用 Cedarville Cursive；中文用思源宋体（Noto Serif SC）和系统中文字体。街道底图的文字只能用 Noto Sans。
 
 **动效原则**：只有开场动画是“表演”；其余动画都只回应用户操作（视图切换、展开、卡片悬停）。
 
