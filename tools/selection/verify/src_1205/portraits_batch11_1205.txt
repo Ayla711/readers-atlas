@@ -1,0 +1,18 @@
+Literary portraits, batch 11 (2026-12-05): la tj hn na ae bt kp pg fj sb lr to bi ne bf cf mr gw km li ad sz vc
+(the countries with a writer of their own on the map; mn left out, as its one native book, the Secret History of the
+Mongols, is anonymous, as Manas was left out for Kyrgyzstan). Read 12-05 in the built-in browser on thegreatestbooks.org.
+
+Author list (/authors/view/condensed and /page/2): none of these writers is on it (Pang Kham, Rudaki, Amaya Amador,
+Andreas, Gargash, Unnikrishnan, Choden, Hyeonseo Lee, Eri, Nandan, Saunana, Helene Cooper, Hau'ofa, Gaël Faye, Mamani,
+Nazi Boni, Goyémidé, Beyrouk, Sila, Zamir, Quaderer, Morell, Mkhonza, H. Nigel Thomas).
+
+National lists:
+  empty: lao, laotian, tajikistani, honduran, namibian, bhutanese, north-korean, liberian, burundian, nigerien,
+         burkinabe, central-african, liechtensteiner, andorran, swazi
+  emirati: 1 Recognition (Abu Al-Rish), not on the map
+  mauritanian: 1 Unknown Grave (Ould Abdel-Qader), not on the map
+  fall back to the all-time list (no such list): tajik, papua-new-guinean, fijian, solomon-islander, tongan,
+         burkinabé, bissau-guinean, comorian, emaswati, vincentian
+
+So every country but ae has its one native writer and that writer's book; ae has two by the table (0 points each),
+the book by Goodreads ratings: Temporary People 1096 to The Sand Fish 863.

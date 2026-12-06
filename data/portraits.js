@@ -47,7 +47,12 @@
 //            Basilica of Sainte-Anne in Brazzaville, ml the Great Mosque of Djenné, rw the King's Palace at Nyanza, ls Qiloane
 //            and rondavels, bw a baobab on the Makgadikgadi, mu Le Morne Brabant, dm Scotts Head, kn Brimstone Hill, bz El
 //            Castillo at Xunantunich, kh Angkor Wat, tl a Fataluku sacred house, gq Annobón from the sea, bj the Royal Palaces
-//            of Abomey
+//            of Abomey; batch 11 (2026-12-05): la Pha That Luang, tj the Hisor gate, hn the fort at Omoa, na Deadvlei,
+//            ae wind towers on Dubai Creek, bt Taktsang, kp the crater lake of Paektu, pg a haus tambaran on the Sepik, fj a
+//            bure, sb an artificial island in Lau Lagoon, lr the Ducor Hotel, to the Haʻamonga ʻa Maui, bi Lake Tanganyika at
+//            Bujumbura, ne the Agadez minaret, bf the Sindou Peaks, cf Dzanga Bai, mr the Chinguetti minaret, gw the Governor's
+//            Palace at Bolama, km the Old Friday Mosque at Moroni, li Vaduz Castle, ad Sant Joan de Caselles, sz beehive huts
+//            under Sibebe, vc Fort Charlotte
 //            (batches 1 and 2 redrawn 2026-12-01 late, larger and in fuller detail, to the standard of uk; the
 //            Matterhorn, the Opera House, Christ the Redeemer and all of batch 3 redrawn again that evening, the reader having
 //            found them flat: buildings modelled as blocks in perspective again, shaded sides and far things back on the
@@ -68,6 +73,7 @@
 // Batch 8 (2026-12-05): tt am kz th ws af cr do et gl gt lb my np uz zw ao az ci cm, by the same rule (src_1205/portraits_batch8_1205.txt).
 // Batch 9 (2026-12-05): gh tz ni lk sd tn ly kg ye sg ug mz mw sv so mg zm gn cv tm, by the same rule (src_1205/portraits_batch9_1205.txt).
 // Batch 10 (2026-12-05): lc bb ag ht sl om kw cg ml rw ls bw mu dm kn bz kh tl gq bj, by the same rule (src_1205/portraits_batch10_1205.txt).
+// Batch 11 (2026-12-05): la tj hn na ae bt kp pg fj sb lr to bi ne bf cf mr gw km li ad sz vc, one writer each but ae (src_1205/portraits_batch11_1205.txt).
 // THIRD VERSION, 2026-11-30 night (docs/selection-rubric.md section 13 has the rule in full): the writers are one
 // to an era over four eras, by the site's author list, with the reader's decisions where she made one; the book is
 // chosen apart from the writers, by comparing five lists (tools/selection/verify/src_1130/signature_books_1130.txt).
@@ -1092,5 +1098,166 @@ window.RA_PORTRAITS = {
     writers: ["Paul Hazoumé"],
     book: "doguicimi",
     style: { en: "the historical novel of the kingdom of Dahomey", zh: "达荷美王国的历史小说" },
+  },
+  la: {
+    emblem: "569ccf6da5",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Pang Kham: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book
+    writers: ["Pang Kham"],
+    book: "sang-sinxay",
+    style: { en: "the Lao epic of the hero Sinxay", zh: "老挝英雄信赛史诗" },
+  },
+  tj: {
+    emblem: "84d4a78f63",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Rudaki: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book (born near Panjakent; counted here, as he is on no other portrait; Volos counts for Russia)
+    writers: ["Rudaki"],
+    book: "rudaki-poems",
+    style: { en: "the father of Persian poetry", zh: "波斯诗歌之父" },
+  },
+  hn: {
+    emblem: "cc3f175c2f",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Ramón Amaya Amador: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book
+    writers: ["Ramón Amaya Amador"],
+    book: "prision-verde",
+    style: { en: "the banana plantation novel of the north coast", zh: "北海岸的香蕉种植园小说" },
+  },
+  na: {
+    emblem: "d685a9ff87",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Neshani Andreas: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book
+    writers: ["Neshani Andreas"],
+    book: "purple-violet-oshaantu",
+    style: { en: "village women's lives in the north", zh: "北方村庄的女性生活" },
+  },
+  ae: {
+    emblem: "784c24cec9",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: not on the author list and the Emirati list's one book (Abu Al-Rish) is not on the map; Gargash and Unnikrishnan (grew up in Abu Dhabi; counted here, as he is on no other portrait) by the table. Book: Temporary People (0 points each; Goodreads 1096 to 863)
+    writers: ["Maha Gargash", "Deepak Unnikrishnan"],
+    book: "temporary-people",
+    style: { en: "a pearl-diving village in the 1950s · the guest workers of the Gulf", zh: "1950 年代的采珠村 · 海湾的外来劳工" },
+  },
+  bt: {
+    emblem: "3d4f96f40c",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Kunzang Choden: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book
+    writers: ["Kunzang Choden"],
+    book: "circle-of-karma",
+    style: { en: "a woman's journey through Bhutan and India", zh: "一个女子穿行于不丹与印度" },
+  },
+  kp: {
+    emblem: "aebe0fd303",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Hyeonseo Lee: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book (Hwang Sok-yong counts for South Korea)
+    writers: ["Hyeonseo Lee"],
+    book: "girl-with-seven-names",
+    style: { en: "the memoir of an escape from the North", zh: "逃离朝鲜的回忆录" },
+  },
+  pg: {
+    emblem: "cacc4803d8",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Vincent Eri: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book
+    writers: ["Vincent Eri"],
+    book: "crocodile-eri",
+    style: { en: "the first novel by a Papua New Guinean", zh: "第一部巴布亚新几内亚人写的小说" },
+  },
+  fj: {
+    emblem: "a375e94934",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Satendra Nandan: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book
+    writers: ["Satendra Nandan"],
+    book: "wounded-sea-nandan",
+    style: { en: "an Indo-Fijian boyhood and the coups", zh: "印度裔斐济人的童年与政变" },
+  },
+  sb: {
+    emblem: "12a34b41a7",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: John Saunana: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book
+    writers: ["John Saunana"],
+    book: "the-alternative-saunana",
+    style: { en: "the first Solomon Islands novel", zh: "第一部所罗门群岛小说" },
+  },
+  lr: {
+    emblem: "65e9b4d064",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Helene Cooper: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book (Liberian-American; counted here, as she is on no other portrait)
+    writers: ["Helene Cooper"],
+    book: "the-house-at-sugar-beach",
+    style: { en: "a Monrovia childhood and the coup of 1980", zh: "蒙罗维亚的童年与 1980 年政变" },
+  },
+  to: {
+    emblem: "f4fad09083",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Epeli Hauʻofa: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book (Tongan, born in Papua; counted here)
+    writers: ["Epeli Hauʻofa"],
+    book: "tales-of-the-tikongs",
+    style: { en: "a satire of a small Pacific kingdom", zh: "南太平洋小王国的讽刺故事" },
+  },
+  bi: {
+    emblem: "d350f629a1",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Gaël Faye: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book (French and Rwandan, born in Bujumbura; counted here, as he is on no other portrait)
+    writers: ["Gaël Faye"],
+    book: "small-country",
+    style: { en: "a childhood in Bujumbura before the war", zh: "战前布琼布拉的童年" },
+  },
+  ne: {
+    emblem: "1fef0468c8",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Abdoulaye Mamani: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book
+    writers: ["Abdoulaye Mamani"],
+    book: "sarraounia",
+    style: { en: "the queen who stood against a French column", zh: "抵抗法国纵队的女王" },
+  },
+  bf: {
+    emblem: "ec52f41b20",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Nazi Boni: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book
+    writers: ["Nazi Boni"],
+    book: "crepuscule-des-temps-anciens",
+    style: { en: "the first Burkinabé novel, the Bwa world before the colony", zh: "第一部布基纳法索小说，殖民前的布瓦人世界" },
+  },
+  cf: {
+    emblem: "d630a8949a",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Étienne Goyémidé: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book (Maran counts for French Guiana, not here)
+    writers: ["Étienne Goyémidé"],
+    book: "le-silence-de-la-foret",
+    style: { en: "a schools inspector who goes to live with the forest people", zh: "走进森林民族生活的督学" },
+  },
+  mr: {
+    emblem: "bcb437929a",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Mbarek Ould Beyrouk: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book
+    writers: ["Mbarek Ould Beyrouk"],
+    book: "the-desert-and-the-drum",
+    style: { en: "a nomad girl's flight from the desert", zh: "游牧少女逃离沙漠" },
+  },
+  gw: {
+    emblem: "f2a798178f",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Abdulai Sila: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book
+    writers: ["Abdulai Sila"],
+    book: "the-ultimate-tragedy",
+    style: { en: "a servant girl in colonial Bissau", zh: "殖民时期比绍的女佣" },
+  },
+  km: {
+    emblem: "4ab18edd94",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Ali Zamir: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book
+    writers: ["Ali Zamir"],
+    book: "a-girl-called-eel",
+    style: { en: "a girl's one-sentence monologue in Anjouan", zh: "昂儒昂岛一个女孩一句到底的独白" },
+  },
+  li: {
+    emblem: "a5abc2cefe",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Benjamin Quaderer: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book
+    writers: ["Benjamin Quaderer"],
+    book: "fur-immer-die-alpen",
+    style: { en: "the con man behind the bank-data affair", zh: "银行数据风波背后的骗子" },
+  },
+  ad: {
+    emblem: "9ca4f8bb39",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Antoni Morell: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book
+    writers: ["Antoni Morell"],
+    book: "boris-i-rei-dandorra",
+    style: { en: "the adventurer who made himself king of Andorra", zh: "自封为安道尔国王的冒险家" },
+  },
+  sz: {
+    emblem: "975fffc5b6",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: Sarah Mkhonza: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book
+    writers: ["Sarah Mkhonza"],
+    book: "weeding-the-flowerbeds",
+    style: { en: "a memoir of school and dissent in Eswatini", zh: "斯威士兰的求学与异见回忆录" },
+  },
+  vc: {
+    emblem: "07e109ccfc",
+    // ranks: batch 11 (12-05; the reader asked 12-05 for the countries that have a writer of their own on the map): author list and national lists read 12-05 in a browser, src_1205/portraits_batch11_1205.txt: H. Nigel Thomas: not on the author list and no book of the national list is on the map; the one writer from the country on the map, so one writer and that writer's book (born in St Vincent, writes in Canada; counted here, as he is on no other portrait)
+    writers: ["H. Nigel Thomas"],
+    book: "spirits-in-the-dark",
+    style: { en: "faith and selfhood on a Caribbean island", zh: "加勒比岛上的信仰与自我" },
   },
 };
