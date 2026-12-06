@@ -20,11 +20,11 @@
     unfoldStart: 1100,  // globe → flat, overlapping the spin
     unfoldEnd: 4300,
     reveal: 4300,       // the SVG map's region washes switch on underneath while the canvas still covers them
-    handoff: 4700,      // then only the canvas fades out (cheap for the browser), uncovering the map
-    handoffLen: 600,
-    title: 4900,        // title, then tagline 400 ms later
-    enter: 6500,        // the world page takes over (same title, same place); the overlay fades
-    enterLen: 600,
+    handoff: 4500,      // then only the canvas fades out (cheap for the browser), uncovering the map
+    handoffLen: 450,    // (12-06: from here on a little quicker; the spin and the unfolding keep their pace)
+    title: 4600,        // title, then tagline 400 ms later
+    enter: 5900,        // the world page takes over (same title, same place); the overlay fades
+    enterLen: 500,
   };
   const MAX_STEP = 34;
   const LOADING_MAX = 500;
@@ -241,6 +241,9 @@
     function enter() {
       overlay.classList.add("is-entering");
       api.finish(true);
+      // a link that opens the panel (My travels, a shared page) moves the page's own title over to the middle of what is
+      // left of the map: this title would show beside it as a double while it fades, so it goes at once
+      if (!document.body.classList.contains("panel-closed")) overlay.classList.add("is-shifted");
       overlay.style.transition = `opacity ${T.enterLen}ms ease-out`;
       overlay.style.opacity = "0";
       later(T.enterLen, cleanup);

@@ -61,6 +61,7 @@
   const names = () => RS.prefs.get("name", {}) || {};
   const tidyName = (s) => String(s == null ? "" : s).replace(/[\u0000-\u001f\u007f\u200b-\u200f\u2028-\u202f\u2066-\u2069]/g, "").replace(/\s+/g, " ").trim().slice(0, NAME_MAX).trim();
   const myName = () => (user ? tidyName(names()[user.id]) : "");
+  let editingName = false;   // the account card shows the name; the pencil beside it opens the field
   function paintButton() {
     if (!btn) return;
     btn.hidden = !user;
@@ -75,10 +76,12 @@
     if (view === "account" && user) {
       dlg.innerHTML = `<form method="dialog"><h2>${t.acctTitle}</h2>
         <div class="acct-portrait">${P(mine(), 104)}</div>
+        ${editingName
+          ? `<label class="acct-name"><span>${t.acctName}</span> <span class="acct-name-row"><input type="text" name="reader-name" maxlength="${NAME_MAX}" autocomplete="nickname" spellcheck="false" placeholder="${esc(t.acctNamePlaceholder)}" value="${esc(myName())}"><button type="button" class="dark" data-acct="name-done">${t.acctNameDone}</button></span></label>
+        <p class="acct-hint">${t.acctNameHint}</p>`
+          : `<p class="acct-who"><span class="acct-who-name${myName() ? "" : " is-empty"}">${esc(myName() || t.acctNamePlaceholder)}</span><button type="button" class="acct-edit" data-acct="name-edit" aria-label="${esc(t.acctNameEdit)}" title="${esc(t.acctNameEdit)}"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M2.5 13.5l.6-3L10.6 3a1.2 1.2 0 0 1 1.7 0l.7.7a1.2 1.2 0 0 1 0 1.7L5.5 12.9z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M9.6 4l2.4 2.4" stroke="currentColor" stroke-width="1.3"/></svg></button></p>`}
         <p class="acct-line acct-email">${esc(user.email)}</p>
         <p class="acct-sync" role="status">${syncLine()}</p>
-        <label class="acct-name"><span>${t.acctName}</span> <input type="text" name="reader-name" maxlength="${NAME_MAX}" autocomplete="nickname" spellcheck="false" placeholder="${esc(t.acctNamePlaceholder)}" value="${esc(myName())}"></label>
-        <p class="acct-hint">${t.acctNameHint}</p>
         <p class="acct-label">${t.acctChoose}</p>
         <div class="acct-choices" role="radiogroup" aria-label="${t.acctChoose}">${P.keys.map((k) => `<button type="button" role="radio" aria-checked="${k === mine()}" aria-label="${P.label(k, zh())}" title="${P.label(k, zh())}" data-pick="${k}">${P(k, 38)}</button>`).join("")}</div>
         <div class="dialog-actions"><button type="button" class="ghost" data-acct="out">${t.acctSignOut}</button><button type="button" class="dark" data-acct="close">${t.acctClose}</button></div></form>`;
@@ -134,6 +137,13 @@
     const act = e.target.dataset && e.target.dataset.acct;
     if (act === "close") dlg.close();
     if (act === "back") { view = "email"; message = ""; paint(); }
+    const actBtn = e.target.closest && e.target.closest("[data-acct='name-edit'], [data-acct='name-done']");
+    if (actBtn && user) {
+      editingName = actBtn.dataset.acct === "name-edit";
+      paint();
+      const next = dlg.querySelector(editingName ? "input[name='reader-name']" : "[data-acct='name-edit']");
+      if (next) { next.focus(); if (next.select) next.select(); }
+    }
     const pickBtn = e.target.closest && e.target.closest("[data-pick]");
     if (pickBtn && user) { const n = picks(); n[user.id] = pickBtn.dataset.pick; RS.prefs.set("portrait", n); paint(); paintButton(); const again = dlg.querySelector(`[data-pick="${pickBtn.dataset.pick}"]`); if (again) again.focus(); }
     if (act === "out") { e.target.disabled = true; clearTimeout(timer); if (note().dirty || moved) await push(); await client.auth.signOut({ scope: "local" }); dlg.close(); } // this browser only; unsaved changes go first
@@ -145,7 +155,14 @@
     if (v) n[user.id] = v; else delete n[user.id];
     RS.prefs.set("name", n);
   });
-  if (btn) btn.addEventListener("click", () => { view = "account"; message = ""; pending = null; paint(); dlg.showModal(); });
+  // Enter in the name field finishes the name; it must not close the whole card
+  dlg.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter" || !e.target || e.target.name !== "reader-name") return;
+    e.preventDefault();
+    editingName = false; paint();
+    const pen = dlg.querySelector("[data-acct='name-edit']"); if (pen) pen.focus();
+  });
+  if (btn) btn.addEventListener("click", () => { view = "account"; message = ""; pending = null; editingName = false; paint(); dlg.showModal(); });
   dlg.addEventListener("submit", async (e) => {
     // only the two sign-in forms are handled here; the account card has nothing to submit
     if (e.target.id !== "account-email" && e.target.id !== "account-code") return;

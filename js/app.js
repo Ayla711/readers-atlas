@@ -1907,12 +1907,15 @@
   // another reader signed in or out, or their records arrived from the account: redraw the flags, the markers and the panel.
   // Signing out also puts the atlas back at the start (the world, no place or book open, no trail), so whoever uses
   // this browser next does not begin on the page the last reader left open.
-  let signedIn = !!(CLOUD && CLOUD.user());
+  let signedIn = !!(CLOUD && CLOUD.user()), accountWaiting = false;
   if (CLOUD) CLOUD.onChange((u) => {
     const left = signedIn && !u;
     if (signedIn !== !!u) whereReady = false;
     signedIn = !!u;
     if (!started) return;
+    // while the opening animation plays, redrawing every flag and marker held the page up for a third of a second,
+    // right as the map unfolded (12-06); the page is drawn when the animation hands over, so do it then
+    if (document.body.classList.contains("intro-running") && !left) { accountWaiting = true; return; }
     syncFlags(); updateMarkers();
     if (left) { forget(); goWorld(true); } else rerender();
   });
@@ -2453,13 +2456,14 @@
     const p = [...new Set([...me.wishlist, ...me.visited, ...me.itinerary.map((x) => x.place_id)])].filter((id) => !places.has(id));
     return { book: b, place: p };
   }
-  let savedAsked = false;
+  let savedAsked = false, quietUntil = 0;
   function loadSaved() {
     if (!LOADER.index || !OPEN.some((c) => !mounted.has(c.code))) return 0;
     const miss = savedMissing(), n = miss.book.length + miss.place.length;
     if (!n || savedAsked) return n;
     savedAsked = true;
-    LOADER.index().then((idx) => {
+    // mounting a country holds the page up for a moment: not while the opening animation is still fading out
+    new Promise((go) => setTimeout(go, Math.max(0, quietUntil - performance.now()))).then(() => LOADER.index()).then((idx) => {
       const codes = new Set();
       for (const kind of ["book", "place"]) for (const id of miss[kind]) for (const code of (idx && idx[kind] && idx[kind].get(id)) || []) codes.add(code);
       return Promise.all([...codes].filter((code) => !mounted.has(code)).map((code) => ensureCountry(code, false, true).catch(() => {})));
@@ -2475,7 +2479,9 @@
     if (locked()) return show(h(`<h2>${t.travelTitle}</h2>${CLOUD.promptHTML(t.acctTravelPrompt)}`));
     loadSaved();
     const visited = [...me.visited].map((id) => places.get(id)).filter(Boolean);
-    const trips = me.itinerary.map((x, i) => ({ ...x, i })).sort((a, b) => a.date.localeCompare(b.date));
+    // (a trip to a place whose country has not arrived yet waits with it: loadSaved fetches it and redraws; before
+    // 12-06 such a trip stopped the whole page from being drawn)
+    const trips = me.itinerary.map((x, i) => ({ ...x, i })).filter((x) => places.has(x.place_id)).sort((a, b) => a.date.localeCompare(b.date));
     const wish = [...me.wishlist].map((id) => places.get(id)).filter(Boolean);
     // regions covered, only for the countries the reader has been to: with 18 countries open a number for each no longer fits
     const beenIn = mountedList().map(({ cfg, geo }) => ({ cfg, n: new Set(visited.filter((p) => p.country === cfg.code).map((p) => p.region)).size, of: geo.regions.length })).filter((x) => x.n > 0);
@@ -3217,6 +3223,8 @@
       finish() {
         gUK.style.opacity = "1";
         document.body.classList.remove("intro-running");
+        quietUntil = performance.now() + 900;   // the overlay is still fading: nothing heavy until it has gone
+        if (accountWaiting) { accountWaiting = false; syncFlags(); updateMarkers(); }
         setTimeout(prefetchOthers, 1500);
         routing = true;
         goWorld(false);
