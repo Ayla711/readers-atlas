@@ -2430,16 +2430,18 @@
     const list = el.querySelector(".board-list"), t = T(), P = window.RA_PORTRAIT, u = CLOUD.user();
     if (!r.places || !P) { list.innerHTML = ""; return; }
     const own = u ? ((RS.prefs.get("portrait", {}) || {})[u.id]) : null, mine = P.keys.includes(own) ? own : P.pick(u ? u.id : "");
+    const me0 = CLOUD.name ? CLOUD.name() : "";
     let rows = (boardKept || []).filter((x) => x && x.places > 0);
     if (!rows.some((x) => x.me)) rows = rows.filter((x) => x.rank < r.places_rank || x.places > r.places).concat([{ rank: r.places_rank, places: r.places, me: true }]);
     const top = rows.filter((x, k) => k < 5 || x.me);
     list.innerHTML = top.map((x, k) => {
       const key = x.me ? mine : P.keys.includes(x.portrait) ? x.portrait : P.pick("reader " + k);
       const gap = x.me && k === top.length - 1 && k > 0 && x.rank > top[k - 1].rank + 1;
-      return `${gap ? `<li class="board-gap" aria-hidden="true">···</li>` : ""}<li class="${x.me ? "is-me" : ""}${x.rank === 1 ? " is-top" : ""}"><span class="b-rank">${x.rank}</span><span class="b-face">${P(key, 28)}</span><span class="b-name">${x.me ? t.boardYou : t.boardReader}</span><span class="b-n">${t.boardPlaces(x.places)}</span></li>`;
+      return `${gap ? `<li class="board-gap" aria-hidden="true">···</li>` : ""}<li class="${x.me ? "is-me" : ""}${x.rank === 1 ? " is-top" : ""}"><span class="b-rank">${x.rank}</span><span class="b-face">${P(key, 28)}</span><span class="b-name">${x.me ? (me0 ? `${esc(me0)} <small>${t.boardYouTag}</small>` : t.boardYou) : typeof x.name === "string" && x.name.trim() ? esc(x.name.trim().slice(0, 24)) : t.boardReader}</span><span class="b-n">${t.boardPlaces(x.places)}</span></li>`;
     }).join("");
   }
   if (CLOUD) CLOUD.onChange((u) => { if (!u) { rankKept = null; boardKept = null; rankAsk++; } });
+  RS.onChange((k) => { if ((k === "prefs:name" || k === "prefs:portrait") && rankKept && reader.querySelector("[data-board]")) paintBoard(rankKept); });   // the reader's own row follows the account dialog
 
   // The reader's own records name books and places by id, and a country's books and places are only here once that
   // country has been fetched. My reading and My travels used to show just the ones already fetched, so after a reload a

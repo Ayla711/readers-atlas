@@ -55,6 +55,12 @@
   const picks = () => RS.prefs.get("portrait", {}) || {};
   const mine = () => { const k = user && picks()[user.id]; return P.keys.includes(k) ? k : P.pick(user ? user.id : ""); };
   const zh = () => RS.prefs.get("lang", "en") === "zh";
+  // the name the reader gives themselves (12-06): shown beside their row on the readers' board, to other readers too.
+  // Kept like the portrait, by account id in this browser and with the account's records. Empty: they stay "A reader".
+  const NAME_MAX = 24;
+  const names = () => RS.prefs.get("name", {}) || {};
+  const tidyName = (s) => String(s == null ? "" : s).replace(/[\u0000-\u001f\u007f\u200b-\u200f\u2028-\u202f\u2066-\u2069]/g, "").replace(/\s+/g, " ").trim().slice(0, NAME_MAX).trim();
+  const myName = () => (user ? tidyName(names()[user.id]) : "");
   function paintButton() {
     if (!btn) return;
     btn.hidden = !user;
@@ -71,6 +77,8 @@
         <div class="acct-portrait">${P(mine(), 104)}</div>
         <p class="acct-line acct-email">${esc(user.email)}</p>
         <p class="acct-sync" role="status">${syncLine()}</p>
+        <label class="acct-name"><span>${t.acctName}</span> <input type="text" name="reader-name" maxlength="${NAME_MAX}" autocomplete="nickname" spellcheck="false" placeholder="${esc(t.acctNamePlaceholder)}" value="${esc(myName())}"></label>
+        <p class="acct-hint">${t.acctNameHint}</p>
         <p class="acct-label">${t.acctChoose}</p>
         <div class="acct-choices" role="radiogroup" aria-label="${t.acctChoose}">${P.keys.map((k) => `<button type="button" role="radio" aria-checked="${k === mine()}" aria-label="${P.label(k, zh())}" title="${P.label(k, zh())}" data-pick="${k}">${P(k, 38)}</button>`).join("")}</div>
         <div class="dialog-actions"><button type="button" class="ghost" data-acct="out">${t.acctSignOut}</button><button type="button" class="dark" data-acct="close">${t.acctClose}</button></div></form>`;
@@ -130,6 +138,13 @@
     if (pickBtn && user) { const n = picks(); n[user.id] = pickBtn.dataset.pick; RS.prefs.set("portrait", n); paint(); paintButton(); const again = dlg.querySelector(`[data-pick="${pickBtn.dataset.pick}"]`); if (again) again.focus(); }
     if (act === "out") { e.target.disabled = true; clearTimeout(timer); if (note().dirty || moved) await push(); await client.auth.signOut({ scope: "local" }); dlg.close(); } // this browser only; unsaved changes go first
   });
+  // the name is kept as it is typed (and written to the account a moment later, like any other record)
+  dlg.addEventListener("input", (e) => {
+    if (!user || !e.target || e.target.name !== "reader-name") return;
+    const n = names(), v = tidyName(e.target.value);
+    if (v) n[user.id] = v; else delete n[user.id];
+    RS.prefs.set("name", n);
+  });
   if (btn) btn.addEventListener("click", () => { view = "account"; message = ""; pending = null; paint(); dlg.showModal(); });
   dlg.addEventListener("submit", async (e) => {
     // only the two sign-in forms are handled here; the account card has nothing to submit
@@ -171,6 +186,7 @@
     const d = RS.exportData();
     delete d.user_prefs; delete d.exported_at; // language and sound belong to the browser
     d.portrait = picks()[user.id] || null;
+    d.name = myName() || null;
     return d;
   }
   // put what the account holds into this browser; `merge` keeps what is only here as well
@@ -181,6 +197,7 @@
       if (merge) RS.importData(d); else RS.replaceData(d);
       if (here !== null) RS.where.set(here);
       if (P.keys.includes(d.portrait) && !(merge && picks()[user.id])) { const n = picks(); n[user.id] = d.portrait; RS.prefs.set("portrait", n); }
+      if (!(merge && myName())) { const n = names(), v = tidyName(d.name); if (v) n[user.id] = v; else delete n[user.id]; RS.prefs.set("name", n); }
     } finally { applying = false; }
   }
   async function push() {
@@ -212,7 +229,7 @@
     setStatus("saved");
   }
   RS.onChange((k) => {
-    if (!user || applying || k === "account" || (k.startsWith("prefs:") && k !== "prefs:portrait")) return;
+    if (!user || applying || k === "account" || (k.startsWith("prefs:") && k !== "prefs:portrait" && k !== "prefs:name")) return;
     // moving to another view is saved too, but quietly and less often, and it never counts as an unsaved record
     if (k === "last") { moved++; clearTimeout(timer); timer = setTimeout(push, note().dirty ? 1200 : 4000); return; }
     mark();
@@ -273,6 +290,7 @@
     sync: () => status,
     rank,
     board,
+    name: myName,
     onArrive(fn) { arrivals.add(fn); return () => arrivals.delete(fn); },
     promptHTML: (text) => `<div class="card acct-card"><p>${esc(text)}</p><div class="actions"><button class="btn" data-acct-open>${T().acctSignIn}</button></div></div>`,
   };
