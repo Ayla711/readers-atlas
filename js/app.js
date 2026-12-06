@@ -2419,9 +2419,37 @@
   }
   if (CLOUD) CLOUD.onChange((u) => { if (!u) { rankKept = null; rankAsk++; } });
 
+  // The reader's own records name books and places by id, and a country's books and places are only here once that
+  // country has been fetched. My reading and My travels used to show just the ones already fetched, so after a reload a
+  // shelf of seven favourites could show one until the background loading got round to the rest (12-06). Now the
+  // countries holding a saved book or place are fetched at once (the index says which), and the page is drawn again
+  // as they arrive. Nothing is removed from the records either way: they keep every id.
+  function savedMissing() {
+    const b = [...new Set([...me.faves, ...Object.keys(me.shelf), ...Object.keys(me.notes)])].filter((id) => !books.has(id));
+    const p = [...new Set([...me.wishlist, ...me.visited, ...me.itinerary.map((x) => x.place_id)])].filter((id) => !places.has(id));
+    return { book: b, place: p };
+  }
+  let savedAsked = false;
+  function loadSaved() {
+    if (!LOADER.index || !OPEN.some((c) => !mounted.has(c.code))) return 0;
+    const miss = savedMissing(), n = miss.book.length + miss.place.length;
+    if (!n || savedAsked) return n;
+    savedAsked = true;
+    LOADER.index().then((idx) => {
+      const codes = new Set();
+      for (const kind of ["book", "place"]) for (const id of miss[kind]) for (const code of (idx && idx[kind] && idx[kind].get(id)) || []) codes.add(code);
+      return Promise.all([...codes].filter((code) => !mounted.has(code)).map((code) => ensureCountry(code, false, true).catch(() => {})));
+    }).then(() => { savedAsked = false; redrawSaved(); }, () => { savedAsked = false; });
+    return n;
+  }
+  function redrawSaved() {
+    if (window.RA_BOOKOPEN && RA_BOOKOPEN.isOpen()) return;   // the open book's own close redraws the page
+    if (state.tab === "reading") renderReading(true); else if (state.tab === "travel") renderTravel(true);
+  }
   function renderTravel(keepScroll) {
     const t = T();
     if (locked()) return show(h(`<h2>${t.travelTitle}</h2>${CLOUD.promptHTML(t.acctTravelPrompt)}`));
+    loadSaved();
     const visited = [...me.visited].map((id) => places.get(id)).filter(Boolean);
     const trips = me.itinerary.map((x, i) => ({ ...x, i })).sort((a, b) => a.date.localeCompare(b.date));
     const wish = [...me.wishlist].map((id) => places.get(id)).filter(Boolean);
@@ -2567,9 +2595,10 @@
       </div>` : "";
     return `<div class="shelf-wrap">${r.svg}${pager}</div>`;
   }
-  function renderReading() {
+  function renderReading(keepScroll) {
     const t = T();
     if (locked()) return show(h(`<h2>${t.readingTitle}</h2>${CLOUD.promptHTML(t.acctReadingPrompt)}`));
+    const coming = loadSaved() ? savedMissing().book.filter((id) => me.faves.has(id)).length : 0;   // favourites still on their way
     const list = (kind) => Object.entries(me.shelf).filter(([, v]) => v === kind).map(([id]) => books.get(id)).filter(Boolean);
     const read = list("read"), want = list("want");
     const faves = [...me.faves].map((id) => books.get(id)).filter(Boolean);
@@ -2578,14 +2607,14 @@
       <h2>${t.readingTitle}</h2>
       <p class="sub">${CLOUD && CLOUD.gated ? t.storedAccount : t.storedLocal}</p>
       <p class="rank-line" data-rank="books" role="status" hidden></p>
-      <h3>${t.faveN(faves.length)}</h3>
-      ${shelfHTML(faves)}${faves.length ? "" : `<p class="empty-note shelf-empty-note">${t.faveEmpty}</p>`}
+      <h3>${t.faveN(faves.length + coming)}</h3>
+      ${shelfHTML(faves)}${coming ? `<p class="empty-note shelf-empty-note" role="status">${t.faveComing(coming)}</p>` : faves.length ? "" : `<p class="empty-note shelf-empty-note">${t.faveEmpty}</p>`}
       <h3>${t.readN(read.length)}</h3>
       ${read.length ? `<ul class="place-list">${read.map(bookRow).join("")}</ul>` : `<p class="empty-note">${t.readEmpty}</p>`}
       <h3>${t.wantN(want.length)}</h3>
       ${want.length ? `<ul class="place-list">${want.map(bookRow).join("")}</ul>` : `<p class="empty-note">${t.wantEmpty}</p>`}
       <h3>${t.notedN(noted.length)}</h3>
-      ${noted.length ? `<ul class="place-list">${noted.map(bookRow).join("")}</ul>` : `<p class="empty-note">${t.notedEmpty}</p>`}`));
+      ${noted.length ? `<ul class="place-list">${noted.map(bookRow).join("")}</ul>` : `<p class="empty-note">${t.notedEmpty}</p>`}`), keepScroll);
     paintRank();
   }
 
