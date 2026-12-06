@@ -232,6 +232,16 @@
     if (error || !data || !user || user.id !== uid) return null;
     return data;
   }
+  // The readers' board (docs/cloud-sync.sql, reader_board): the five readers with the most visited places and the
+  // caller's own row, each as { rank, places, portrait, me }. Resolves to null when there is no answer.
+  async function board() {
+    if (!user) return null;
+    const uid = user.id;
+    let data = null, error = null;
+    try { ({ data, error } = await client.rpc("reader_board")); } catch (err) { error = err; }
+    if (error || !Array.isArray(data) || !user || user.id !== uid) return null;
+    return data;
+  }
   // back on this tab: another browser may have changed the records meanwhile
   const refresh = () => { if (user && !document.hidden && Date.now() - lastPull > 4000) pull(); };
   document.addEventListener("visibilitychange", refresh);
@@ -262,6 +272,7 @@
     require(forWhat, then) { if (user) { if (then) then(); return; } open(forWhat, then); },
     sync: () => status,
     rank,
+    board,
     onArrive(fn) { arrivals.add(fn); return () => arrivals.delete(fn); },
     promptHTML: (text) => `<div class="card acct-card"><p>${esc(text)}</p><div class="actions"><button class="btn" data-acct-open>${T().acctSignIn}</button></div></div>`,
   };

@@ -73,3 +73,44 @@ $$;
 
 revoke all on function public.reader_rank() from public, anon;
 grant execute on function public.reader_rank() to authenticated;
+
+-- ---------------------------------------------------------------------------------------------------------------
+-- The readers' board on My travels (12-06). Run this part in the SQL Editor too; safe to run again.
+-- reader_board() takes nothing from the page. It returns the five readers with the most visited places, and the
+-- caller's own row if they are further down, as a list of
+--   rank      1 + readers with more places (equal counts share a rank)
+--   places    how many places that reader has visited
+--   portrait  the animal that reader picked for their portrait, or null
+--   me        true on the caller's own row
+-- Nothing else about another reader leaves the database: no id, email, name, place or book. Readers with no
+-- visited place are not on the board. Same rights and limits as reader_rank above.
+create or replace function public.reader_board()
+returns json
+language sql
+stable
+security definer
+set search_path = ''
+as $$
+  with counts as (
+    select d.user_id, d.data->>'portrait' as portrait,
+      (select count(distinct e->>'place_id')
+         from jsonb_array_elements(case when jsonb_typeof(d.data->'user_places') = 'array' then d.data->'user_places' else '[]'::jsonb end) e
+        where e->>'kind' = 'visited') as p
+    from public.user_data d
+  ),
+  ranked as (
+    select c.user_id, c.portrait, c.p,
+      rank() over (order by c.p desc) as r,
+      row_number() over (order by c.p desc, c.user_id) as o
+    from counts c
+    where c.p > 0
+  )
+  select coalesce(
+    json_agg(json_build_object('rank', r, 'places', p, 'portrait', portrait, 'me', user_id = (select auth.uid())) order by o),
+    '[]'::json)
+  from ranked
+  where o <= 5 or user_id = (select auth.uid());
+$$;
+
+revoke all on function public.reader_board() from public, anon;
+grant execute on function public.reader_board() to authenticated;

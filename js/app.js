@@ -2412,12 +2412,34 @@
   }
   function paintRank() {
     if (!CLOUD || !CLOUD.gated || !reader.querySelector("[data-rank]")) return;
-    const put = (r) => { const el = reader.querySelector("[data-rank]"); if (el && r) { el.textContent = rankText(el.dataset.rank, r); el.hidden = false; } };
+    const put = (r) => { const el = reader.querySelector("[data-rank]"); if (el && r) { el.textContent = rankText(el.dataset.rank, r); el.hidden = false; paintBoard(r); } };
     put(rankKept);
     const ask = ++rankAsk;
     CLOUD.rank().then((r) => { if (ask !== rankAsk || !r) return; rankKept = r; put(r); });
+    if (CLOUD.board && reader.querySelector("[data-board]")) CLOUD.board().then((rows) => { if (ask !== rankAsk || !Array.isArray(rows)) return; boardKept = rows; if (rankKept) paintBoard(rankKept); });
   }
-  if (CLOUD) CLOUD.onChange((u) => { if (!u) { rankKept = null; rankAsk++; } });
+  // The readers' board on My travels (12-06): the readers with the most visited places, five at most, and the reader's
+  // own row whatever their place. A row is a rank, a portrait and a count; no name, id or place of anyone else leaves
+  // the database (docs/cloud-sync.sql, reader_board). With few readers it is simply a short list; a reader on their own
+  // sees their own row and a line saying so. Until reader_board exists in the database the reader's own row is shown.
+  let boardKept = null;
+  function paintBoard(r) {
+    const el = reader.querySelector("[data-board]");
+    if (!el) return;
+    el.hidden = false;
+    const list = el.querySelector(".board-list"), t = T(), P = window.RA_PORTRAIT, u = CLOUD.user();
+    if (!r.places || !P) { list.innerHTML = ""; return; }
+    const own = u ? ((RS.prefs.get("portrait", {}) || {})[u.id]) : null, mine = P.keys.includes(own) ? own : P.pick(u ? u.id : "");
+    let rows = (boardKept || []).filter((x) => x && x.places > 0);
+    if (!rows.some((x) => x.me)) rows = rows.filter((x) => x.rank < r.places_rank || x.places > r.places).concat([{ rank: r.places_rank, places: r.places, me: true }]);
+    const top = rows.filter((x, k) => k < 5 || x.me);
+    list.innerHTML = top.map((x, k) => {
+      const key = x.me ? mine : P.keys.includes(x.portrait) ? x.portrait : P.pick("reader " + k);
+      const gap = x.me && k === top.length - 1 && k > 0 && x.rank > top[k - 1].rank + 1;
+      return `${gap ? `<li class="board-gap" aria-hidden="true">···</li>` : ""}<li class="${x.me ? "is-me" : ""}${x.rank === 1 ? " is-top" : ""}"><span class="b-rank">${x.rank}</span><span class="b-face">${P(key, 28)}</span><span class="b-name">${x.me ? t.boardYou : t.boardReader}</span><span class="b-n">${t.boardPlaces(x.places)}</span></li>`;
+    }).join("");
+  }
+  if (CLOUD) CLOUD.onChange((u) => { if (!u) { rankKept = null; boardKept = null; rankAsk++; } });
 
   // The reader's own records name books and places by id, and a country's books and places are only here once that
   // country has been fetched. My reading and My travels used to show just the ones already fetched, so after a reload a
@@ -2458,13 +2480,18 @@
     show(h(`
       <h2>${t.travelTitle}</h2>
       <p class="sub">${CLOUD && CLOUD.gated ? t.storedAccount : t.storedLocal}</p>
-      <div class="stat-row">
-        <div><strong>${visited.length}</strong>${t.statVisited}</div>
-        <div><strong>${beenIn.length}/${OPEN.length}</strong>${t.statCountries}</div>
-        <div><strong>${trips.length}</strong>${t.statStops}</div>
+      <div class="tstats">
+        <div><strong>${visited.length}</strong><span>${t.statVisited}</span></div>
+        <div><strong>${beenIn.length}<small>/${OPEN.length}</small></strong><span>${t.statCountries}</span></div>
+        <div><strong>${trips.length}</strong><span>${t.statStops}</span></div>
       </div>
-      <p class="rank-line" data-rank="places" role="status" hidden></p>
-      ${beenIn.length ? `<div class="stat-row stat-countries">${beenIn.map(({ cfg, n, of }) => `<div><strong>${n}/${of}</strong>${t.statRegions(countryShort(cfg), zh() ? cfg.region_term.zh : cfg.region_term.en)}</div>`).join("")}</div>` : ""}
+      ${beenIn.length ? `<ul class="tregions">${beenIn.map(({ cfg, n, of }) => `<li>${flagImg(cfg.code)}<span class="tr-name">${esc(countryShort(cfg))}</span><span class="tr-bar" aria-hidden="true"><i style="width:${Math.round((n / of) * 100)}%"></i></span><span class="tr-n">${t.statRegions(n, of, zh() ? cfg.region_term.zh : cfg.region_term.en)}</span></li>`).join("")}</ul>` : ""}
+      <section class="board" data-board hidden>
+        <h3>${t.boardTitle}</h3>
+        <p class="list-sub">${t.boardSub}</p>
+        <ol class="board-list"></ol>
+        <p class="rank-line" data-rank="places" role="status" hidden></p>
+      </section>
       <h3>${t.trip}</h3>
       <p class="list-sub">${t.tripSub}</p>
       ${trips.length ? `<ul class="trip-list">${trips.map((x) => {

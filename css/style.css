@@ -988,3 +988,35 @@ img.is-missing { visibility: hidden; }
   mask-image: linear-gradient(to bottom, transparent 0, #000 12px, #000 calc(100% - 18px), transparent 100%);
 }
 .shelf-empty-note { margin-top: 8px; }
+.rank-line:empty { display: none; }
+/* My travels, the head of the page (12-06): three figures of one size in a ruled strip, the regions covered as one line
+   a country with a thin bar, then the readers' board */
+.tstats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 4px 0 0; border-top: 1px solid var(--paper-line); border-bottom: 1px solid var(--paper-line); }
+.tstats > div { padding: 12px 0 11px 14px; border-left: 1px solid var(--paper-line); }
+.tstats > div:first-child { padding-left: 0; border-left: 0; }
+.tstats strong { display: block; font-family: var(--font-display); font-weight: 700; font-size: 30px; line-height: 1; color: var(--postage); }
+.tstats strong small { font-size: 15px; font-weight: 400; color: var(--ink-soft); margin-left: 1px; }
+.tstats span { display: block; margin-top: 7px; font-size: 10.5px; font-weight: 600; letter-spacing: 0.12em; line-height: 1.3; text-transform: uppercase; color: var(--ink-soft); }
+:lang(zh) .tstats span { font-size: 12px; letter-spacing: 0.04em; }
+.tregions { list-style: none; margin: 0; padding: 0; }
+.tregions li { display: flex; align-items: center; gap: 8px; padding: 9px 0; border-bottom: 1px solid var(--paper-line); font-size: 13px; }
+.tregions .flag { flex: none; border-radius: 1px; box-shadow: 0 0 0 0.5px rgba(43, 52, 60, 0.25); }
+.tregions .tr-name { font-weight: 600; color: var(--ink); }
+.tregions .tr-bar { flex: 1; height: 3px; min-width: 24px; background: var(--paper-line); border-radius: 2px; overflow: hidden; }
+.tregions .tr-bar i { display: block; height: 100%; background: var(--btn-fill); }
+.tregions .tr-n { font: 400 11.5px var(--font-mono); color: var(--ink-soft); white-space: nowrap; }
+.board[hidden] { display: none; }
+.board-list { list-style: none; margin: 6px 0 0; padding: 0; border: 1px solid var(--paper-line); border-radius: var(--radius-md); background: var(--paper-raised); overflow: hidden; }
+.board-list:empty { display: none; }
+.board-list li { display: flex; align-items: center; gap: 10px; padding: 7px 12px; border-top: 1px solid var(--paper-line); font-size: 13.5px; color: var(--ink-body); }
+.board-list li:first-child { border-top: 0; }
+.board-list .b-rank { width: 18px; font-family: var(--font-display); font-weight: 700; font-size: 17px; color: var(--ink-soft); text-align: center; }
+.board-list .is-top .b-rank { color: var(--postage); }
+.board-list .b-face { flex: none; width: 28px; height: 28px; }
+.board-list .b-face svg { display: block; }
+.board-list .b-name { flex: 1; min-width: 0; }
+.board-list .b-n { font: 400 12px var(--font-mono); color: var(--ink-soft); white-space: nowrap; }
+.board-list .is-me { background: #f3ead9; }
+.board-list .is-me .b-name { font-weight: 700; color: var(--ink); }
+.board-list .board-gap { justify-content: center; padding: 0; height: 14px; line-height: 10px; color: var(--ink-soft); letter-spacing: 0.3em; }
+.board .rank-line { margin-top: 8px; }
