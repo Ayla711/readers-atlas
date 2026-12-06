@@ -110,6 +110,7 @@ body {
   font-family: var(--font-ui);
   font-size: 14px;
   line-height: 1.5;
+  font-variant-numeric: lining-nums; /* Bona Nova's default figures are old-style (3, 4, 5, 7, 9 hang below the line) and run into the label under a big number */
   color: var(--ink);
   background: var(--paper);
   overflow: hidden;
