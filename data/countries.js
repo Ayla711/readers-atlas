@@ -1114,7 +1114,7 @@ window.RA_COUNTRIES = [
   "stats": {
    "books": 50,
    "places": 38,
-   "lines": 20
+   "lines": 37
   },
   "tint": "--wash-ochre"
  },
@@ -7095,4 +7095,4 @@ window.RA_COUNTRIES = [
  }
 ];
 // Totals over every open country, for the world page.
-window.RA_WORLD_STATS = {"countries": 198, "books": 2525, "lines": 2489, "places": 2556};
+window.RA_WORLD_STATS = {"countries": 198, "books": 2525, "lines": 2506, "places": 2556};
