@@ -4,8 +4,8 @@
   --ink: #2b343c; --ink-soft: #5f6873; --ink-body: #3d4750;
   --postage: #c0392b; --postage-deep: #9c2b1f; --postage-tint: #ecd0ca;
   --stamp-blue: #2c5f8a; --highlight: #e9c995; --ok: #2f6e4f; --ok-tint: #d9e8dc;
-  --f-display: "Fraunces", "Noto Serif SC", Georgia, serif;
-  --f-ui: "Inter", "Noto Sans SC", system-ui, sans-serif;
+  --f-display: "Bona Nova", "Noto Serif SC", Georgia, serif;
+  --f-ui: "Josefin Sans", "Noto Sans SC", system-ui, sans-serif;
   --f-mono: "IBM Plex Mono", ui-monospace, monospace;
   --radius: 10px;
 }

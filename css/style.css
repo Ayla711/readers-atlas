@@ -1,7 +1,7 @@
 /* The Reader's Atlas — prototype styles
    Design system: "The Reader's Atlas" (claude.ai design system artifact).
    地图：MapTiler Vintage 风格——泛黄纸面、灰绿海面、赭红国界、衬线地名。
-   右侧栏：参照 cartogram.earth——固定 340px、平铺纸色、细线分隔、Fraunces + Inter + IBM Plex Mono。 */
+   右侧栏：参照 cartogram.earth——固定 340px、平铺纸色、细线分隔、Bona Nova + Josefin Sans + IBM Plex Mono。 */
 :root {
   /* paper & ink */
   --paper: #f7f2e8;
@@ -80,8 +80,8 @@
   --wash-aqua: #dfe2c0;
   --wash-peach: #fbe6b8;
   /* type */
-  --font-display: "Fraunces", "Noto Serif SC", "Songti SC", Georgia, serif;
-  --font-ui: "Inter", "PingFang SC", "Hiragino Sans GB", system-ui, -apple-system, sans-serif;
+  --font-display: "Bona Nova", "Noto Serif SC", "Songti SC", Georgia, serif;
+  --font-ui: "Josefin Sans", "PingFang SC", "Hiragino Sans GB", system-ui, -apple-system, sans-serif;
   --font-mono: "IBM Plex Mono", Menlo, monospace;
   --font-hand: "Caveat", "Bradley Hand", "Kaiti SC", "STKaiti", "KaiTi", cursive;
   /* layout */
@@ -108,7 +108,7 @@ body.is-loading *, body.is-loading *::before, body.is-loading *::after { transit
 html, body { height: 100%; margin: 0; }
 body {
   font-family: var(--font-ui);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.5;
   color: var(--ink);
   background: var(--paper);
@@ -194,7 +194,7 @@ button { cursor: pointer; }
   paint-order: stroke; stroke: var(--map-halo); stroke-width: 3px; stroke-linejoin: round;
   pointer-events: none; text-anchor: middle;
 }
-.country-label .cl-counts { font-size: 0.86em; font-weight: 500; font-style: italic; letter-spacing: 0.04em; text-transform: none; fill-opacity: 0.85; }
+.country-label .cl-counts { font-size: 1em; font-weight: 400; font-style: italic; letter-spacing: 0.04em; text-transform: none; }
 body.lang-zh .country-label .cl-counts { font-style: normal; }
 .marker { cursor: pointer; }
 .marker .m-hit { fill: transparent; }
@@ -263,7 +263,7 @@ body.lang-zh .country-label .cl-counts { font-style: normal; }
 @keyframes ring-pulse { 0% { transform: scale(0.85); opacity: 1; } 70% { transform: scale(1.7); opacity: 0; } 100% { transform: scale(1.7); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { #map.is-searching .marker.is-focus .m-ring, #map .marker.is-pointed .m-ring { animation: none; } }
 .marker-label {
-  font-family: var(--font-display); font-weight: 500; font-size: 12px; fill: var(--map-label); pointer-events: none;
+  font-family: var(--font-display); font-weight: 700; font-size: 12px; fill: var(--map-label); pointer-events: none;
   paint-order: stroke; stroke: var(--map-halo); stroke-width: 3px; stroke-linejoin: round;
 }
 
@@ -465,13 +465,13 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
   font-family: var(--font-display); font-weight: 600; font-size: 24px; line-height: 1.05; color: var(--ink-title);
   margin: 2px 0 8px;
 }
-.reader .sub { color: var(--ink-soft); font-size: 11.5px; margin: 0 0 16px; }
+.reader .sub { color: var(--ink-soft); font-size: 12.5px; margin: 0 0 16px; }
 .reader > *:first-child { margin-top: 0; }
 .reader h3 {
   margin: 24px 0 8px;
   font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft);
 }
-.reader p { margin: 0 0 10px; font-size: 13px; line-height: 1.55; color: var(--ink-body); }
+.reader p { margin: 0 0 10px; font-size: 14px; line-height: 1.55; color: var(--ink-body); }
 .reader h3:has(+ .list-sub) { margin-bottom: 2px; }
 .reader .list-sub { margin: 0 0 8px; font-size: 12px; color: var(--ink-soft); }
 .reader a { color: var(--stamp-blue); text-underline-offset: 3px; }
@@ -568,7 +568,7 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 }
 .quote blockquote {
   margin: 0 0 12px; white-space: pre-line;
-  font-family: var(--font-display); font-style: italic; font-size: 15px; line-height: 24px;
+  font-family: var(--font-display); font-size: 15px; line-height: 24px;
 }
 .quote blockquote[lang="zh"], .quote blockquote[lang="ja"] { font-style: normal; font-size: 15px; line-height: 26px; }
 .quote blockquote.is-scene { font-style: normal; } /* own-words summary: upright, never styled as a quotation */
@@ -823,7 +823,7 @@ img.is-missing { visibility: hidden; }
 .shelf-book { cursor: pointer; outline: none; }
 .shelf-book:hover rect:first-of-type, .shelf-book:focus-visible rect:first-of-type { filter: brightness(1.08); }
 .shelf-book:focus-visible > rect:first-of-type { stroke: var(--postage); stroke-width: 1.2; }
-.shelf-title { font-family: var(--font-display); font-weight: 500; fill: #2b1d14; pointer-events: none; }
+.shelf-title { font-family: var(--font-display); font-weight: 700; fill: #2b1d14; pointer-events: none; }
 .shelf-pager { display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 6px; font-family: var(--font-mono); font-size: 11px; color: var(--ink-soft); }
 .shelf-pg { width: 24px; height: 24px; border-radius: var(--radius-pill); border: 1px solid var(--paper-line); background: var(--paper-raised); color: var(--ink); cursor: pointer; font-size: 14px; line-height: 1; }
 .shelf-pg:disabled { opacity: .4; cursor: default; }
