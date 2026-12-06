@@ -1017,6 +1017,25 @@
     };
     requestAnimationFrame(step);
   }
+  // For the first-visit tour (js/tour.js): plant a flag of a kind on a place's marker, with the planting animation,
+  // without putting the place on any list. Returns a function that takes it down again, or null when the marker is not
+  // on the map or already carries the reader's own flag (that one is left alone). The next syncFlags also clears it.
+  window.RA_FLAGS = {
+    demo(id, kind) {
+      const g = markerNodes.get(id);
+      if (!g || !FLAG_KINDS.includes(kind)) return null;
+      const own = g.querySelector(".m-flag:not(.is-demo)");
+      if (own) return null;
+      const old = g.querySelector(".m-flag.is-demo");
+      if (old) old.remove();
+      const n = flagNode(kind);
+      n.classList.add("is-demo");
+      g.insertBefore(n, g.querySelector(".m-shape"));
+      g.classList.add("has-flag");
+      raiseFlag(n);
+      return () => { n.remove(); if (!g.querySelector(".m-flag")) g.classList.remove("has-flag"); };
+    },
+  };
   const flagsShown = new Set(FLAG_KINDS); // each kind can be switched off in the legend
   function flagKind(id, trips) {
     const on = { been: me.visited.has(id), trip: trips.has(id), wish: me.wishlist.has(id) };

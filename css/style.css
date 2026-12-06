@@ -1012,6 +1012,45 @@ img.is-missing { visibility: hidden; }
 .tstats strong small { font-size: 15px; font-weight: 400; color: var(--ink-soft); margin-left: 1px; }
 .tstats span { display: block; margin-top: 7px; font-size: 10.5px; font-weight: 600; letter-spacing: 0.12em; line-height: 1.3; text-transform: uppercase; color: var(--ink-soft); }
 :lang(zh) .tstats span { font-size: 12px; letter-spacing: 0.04em; }
+/* the first-visit tour (js/tour.js, 12-06): the page dims, one thing is ringed, a paper card with an arrow says what it is */
+/* while favourites are still on their way (the line under the shelf says how many), the books already here wait unseen
+   and the shelf fills in one go: one book that then rearranged itself for seven read as books going missing (12-06) */
+.shelf-wrap:has(+ .shelf-empty-note[role="status"]) [data-shelf-book] { visibility: hidden; }
+.tour-btn.lang-toggle { min-width: 0; width: 24px; padding-left: 0; padding-right: 0; text-align: center; }
+/* signed in, the row holds ?, the language and the reader's portrait: the tabs close up and never break a name in two */
+.tab-row .tab { white-space: nowrap; }
+.tab-row:has(.account-btn:not([hidden])) .tabs { gap: 12px; }
+.tour { position: fixed; inset: 0; z-index: 400; }
+.tour-block { position: absolute; inset: 0; }                         /* the page is not to be clicked while the tour drives it */
+.tour.is-centred .tour-block { background: rgba(38, 30, 24, 0.44); }
+.tour-hole { position: absolute; border-radius: 10px; box-shadow: 0 0 0 2px var(--paper-raised), 0 0 0 4px rgba(100, 69, 63, 0.75), 0 0 0 9999px rgba(38, 30, 24, 0.44); transition: left 0.28s ease, top 0.28s ease, width 0.28s ease, height 0.28s ease, opacity 0.18s; pointer-events: none; }
+.tour.is-centred .tour-hole, .tour.is-moving .tour-hole { opacity: 0; }
+.tour-card { position: absolute; width: 268px; box-sizing: border-box; padding: 16px 18px 14px; background: var(--paper-raised); border: 1px solid var(--border-core); border-radius: var(--radius-lg); box-shadow: 0 14px 40px rgba(38, 30, 24, 0.28); transition: left 0.28s ease, top 0.28s ease, opacity 0.18s; }
+.tour.is-moving .tour-card { opacity: 0; }
+.tour-kicker { margin: 0 0 6px; font-size: 10.5px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--postage-deep); }
+:lang(zh) .tour-kicker { font-size: 12px; letter-spacing: 0.04em; }
+.tour-card h2 { margin: 0 0 6px; font-family: var(--font-display); font-weight: 700; font-size: 19px; line-height: 1.25; color: var(--ink-title); }
+.tour-card #tour-body { margin: 0 0 14px; font-size: 13.5px; line-height: 1.55; color: var(--ink-body); }
+.tour-actions { display: flex; align-items: center; gap: 8px; }
+.tour-actions .tour-gap { flex: 1; }
+.tour-actions .ghost, .tour-actions .dark { height: 32px; padding: 4px 14px 0; font-size: 12.5px; }
+:lang(zh) .tour-actions .ghost, :lang(zh) .tour-actions .dark { padding-top: 0; }
+.tour-actions .tour-skip { font-size: 12px; color: var(--ink-soft); }
+/* the arrow: one stroke of pale ink across the dimmed page, from the card to the ring, drawn in as each step opens */
+.tour-ink { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; filter: drop-shadow(0 1px 2px rgba(38, 30, 24, 0.55)); }
+.tour-ink path { fill: none; stroke: var(--paper-raised); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.tour.is-centred .tour-ink, .tour.is-moving .tour-ink { opacity: 0; }
+.tour-ink.is-drawn .tour-ink-line { stroke-dasharray: 1; stroke-dashoffset: 1; animation: tour-ink 0.45s 0.12s ease-out forwards; }
+.tour-ink.is-drawn .tour-ink-head { opacity: 0; animation: tour-ink-head 0.15s 0.5s ease-out forwards; }
+@keyframes tour-ink { to { stroke-dashoffset: 0; } }
+@keyframes tour-ink-head { to { opacity: 1; } }
+/* over a book the tour has opened (js/bookopen.js sits at z-index 1000): the card goes to the corner, nothing is dimmed or ringed */
+.tour.is-over { z-index: 1003; }
+.tour.is-docked .tour-block { background: none; }
+.tour.is-docked .tour-hole, .tour.is-docked .tour-ink { opacity: 0; }
+/* a sample book stood on an empty shelf for the tour: the "your shelf is empty" line under it waits */
+.shelf-wrap.is-tour-sample + .shelf-empty-note { visibility: hidden; }
+@media (prefers-reduced-motion: reduce) { .tour-hole, .tour-card { transition: none; } .tour-ink.is-drawn path { animation: none; stroke-dasharray: none; stroke-dashoffset: 0; opacity: 1; } }
 /* the Map tab's world page (12-06): what the atlas holds, as a sentence with its figures picked out; then every country
    as a small sheet of parchment (the portrait's sheet and drawing, small), two to a row */
 .reader .colophon { margin: 12px 0 18px; font-family: var(--font-display); font-style: italic; font-size: 16.5px; line-height: 1.6; color: var(--ink-body); }
