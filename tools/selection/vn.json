@@ -28,8 +28,8 @@
     "A2",
     "E"
    ],
-   "in_app": null,
-   "decision": "新增",
+   "in_app": "sorrow-of-war",
+   "decision": "保留",
    "first_draft": "",
    "note": "专家第 1 · 读者第 1 · D 2332 · Goodreads 12,697"
   },
@@ -48,8 +48,8 @@
     "A2",
     "B"
    ],
-   "in_app": null,
-   "decision": "新增",
+   "in_app": "dumb-luck",
+   "decision": "保留",
    "first_draft": "",
    "note": "专家第 2 · 读者第 2 · 十二年级课本一章 · Goodreads 4,068"
   },
@@ -192,8 +192,8 @@
     "A1",
     "A2"
    ],
-   "in_app": null,
-   "decision": "新增",
+   "in_app": "bi-vo",
+   "decision": "保留",
    "first_draft": "",
    "note": "专家第 10 · 读者第 8 · Goodreads 1,539"
   },
@@ -276,9 +276,9 @@
    "points": {},
    "score": 0,
    "cats": [],
-   "in_app": null,
-   "decision": "不收",
-   "first_draft": "",
+   "in_app": "tale-of-kieu",
+   "decision": "破例收：12-05 用户点名补（诗体长篇也收）",
+   "first_draft": "破例收：12-05 用户点名补（诗体长篇也收）",
    "note": "诗体，不在长篇评选里 · 不在 D · Goodreads 2,014"
   },
   {
@@ -296,8 +296,8 @@
     "E",
     "I"
    ],
-   "in_app": null,
-   "decision": "新增",
+   "in_app": "the-lover-duras",
+   "decision": "保留",
    "first_draft": "",
    "note": "龚古尔奖 1984 · D 299 · Goodreads 82,823；沙沥"
   },
@@ -314,8 +314,8 @@
     "E",
     "I"
    ],
-   "in_app": null,
-   "decision": "新增",
+   "in_app": "the-quiet-american",
+   "decision": "保留",
    "first_draft": "",
    "note": "D 745 · Goodreads 76,667；西贡大陆酒店"
   },
@@ -332,8 +332,8 @@
     "C",
     "E"
    ],
-   "in_app": null,
-   "decision": "新增",
+   "in_app": "the-sympathizer",
+   "decision": "保留",
    "first_draft": "",
    "note": "普利策奖 2016 · Goodreads 146,495；已在应用里（美国），只加西贡"
   }

@@ -1,4 +1,100 @@
 {
+ "ad": [
+  {
+   "id": "boris-i-rei-dandorra",
+   "title": "Borís I, rei d'Andorra",
+   "author": "Antoni Morell",
+   "home": "ad",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "ae": [
+  {
+   "id": "temporary-people",
+   "title": "Temporary People",
+   "author": "Deepak Unnikrishnan",
+   "home": "ae",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "sand-fish-gargash",
+   "title": "The Sand Fish",
+   "author": "Maha Gargash",
+   "home": "ae",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "arabian-sands",
+   "title": "Arabian Sands",
+   "author": "Wilfred Thesiger",
+   "home": "om",
+   "via": [
+    "line"
+   ]
+  }
+ ],
+ "af": [
+  {
+   "id": "the-kite-runner",
+   "title": "The Kite Runner",
+   "author": "Khaled Hosseini",
+   "home": "af",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-far-pavilions",
+   "title": "The Far Pavilions",
+   "author": "M. M. Kaye",
+   "home": "af",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "baburnama",
+   "title": "Baburnama",
+   "author": "Babur",
+   "home": "af",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "study-in-scarlet",
+   "title": "A Study in Scarlet",
+   "author": "Arthur Conan Doyle",
+   "home": "uk",
+   "via": [
+    "line"
+   ]
+  }
+ ],
+ "ag": [
+  {
+   "id": "annie-john",
+   "title": "Annie John",
+   "author": "Jamaica Kincaid",
+   "home": "ag",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
  "al": [
   {
    "id": "general-of-the-dead-army",
@@ -7,6 +103,93 @@
    "home": "al",
    "via": [
     "book",
+    "line"
+   ]
+  }
+ ],
+ "am": [
+  {
+   "id": "wounds-of-armenia",
+   "title": "Wounds of Armenia",
+   "author": "Khachatur Abovian",
+   "home": "am",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "anush-tumanyan",
+   "title": "Anush",
+   "author": "Hovhannes Tumanyan",
+   "home": "am",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "land-of-nairi",
+   "title": "Land of Nairi",
+   "author": "Yeghishe Charents",
+   "home": "am",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "abu-lala-mahari",
+   "title": "Abu Lala Mahari",
+   "author": "Avetik Isahakyan",
+   "home": "am",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "three-apples-fell-from-the-sky",
+   "title": "Three Apples Fell from the Sky",
+   "author": "Narine Abgaryan",
+   "home": "am",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  }
+ ],
+ "ao": [
+  {
+   "id": "general-theory-of-oblivion",
+   "title": "A General Theory of Oblivion",
+   "author": "José Eduardo Agualusa",
+   "home": "ao",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "mayombe-pepetela",
+   "title": "Mayombe",
+   "author": "Pepetela",
+   "home": "ao",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "pt-cus-de-judas",
+   "title": "The Land at the End of the World",
+   "author": "António Lobo Antunes",
+   "home": "pt",
+   "via": [
     "line"
    ]
   }
@@ -42,16 +225,6 @@
    ]
   },
   {
-   "id": "far-away-and-long-ago",
-   "title": "Far Away and Long Ago",
-   "author": "W. H. Hudson",
-   "home": "sa",
-   "via": [
-    "house",
-    "line"
-   ]
-  },
-  {
    "id": "cuentos-de-amor-locura-muerte",
    "title": "Stories of Love, Madness and Death",
    "author": "Horacio Quiroga",
@@ -61,28 +234,9 @@
    ]
   },
   {
-   "id": "imperio-jesuitico",
-   "title": "The Jesuit Empire",
-   "author": "Leopoldo Lugones",
-   "home": "sa",
-   "via": [
-    "line"
-   ]
-  },
-  {
    "id": "night-flight",
    "title": "Night Flight",
    "author": "Antoine de Saint-Exupéry",
-   "home": "sa",
-   "via": [
-    "house",
-    "line"
-   ]
-  },
-  {
-   "id": "lighthouse-at-the-end-of-the-world",
-   "title": "The Lighthouse at the End of the World",
-   "author": "Jules Verne",
    "home": "sa",
    "via": [
     "house",
@@ -175,18 +329,89 @@
    ]
   },
   {
-   "id": "operacion-masacre",
-   "title": "Operation Massacre",
-   "author": "Rodolfo Walsh",
+   "id": "ficciones",
+   "title": "Ficciones",
+   "author": "Jorge Luis Borges",
    "home": "sa",
    "via": [
-    "house",
     "line"
+   ]
+  },
+  {
+   "id": "el-tunel",
+   "title": "The Tunnel",
+   "author": "Ernesto Sabato",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "santa-evita",
+   "title": "Santa Evita",
+   "author": "Tomás Eloy Martínez",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "la-grande-saer",
+   "title": "La Grande",
+   "author": "Juan José Saer",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "el-pasado-pauls",
+   "title": "The Past",
+   "author": "Alan Pauls",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "el-vuelo-de-la-reina",
+   "title": "The Queen's Flight",
+   "author": "Tomás Eloy Martínez",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "santo-oficio-de-la-memoria",
+   "title": "Santo oficio de la memoria",
+   "author": "Mempo Giardinelli",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "invention-of-morel",
+   "title": "The Invention of Morel",
+   "author": "Adolfo Bioy Casares",
+   "home": "sa",
+   "via": [
+    "house"
    ]
   },
   {
    "id": "el-aleph",
    "title": "The Aleph",
+   "author": "Jorge Luis Borges",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "dreamtigers",
+   "title": "Dreamtigers",
    "author": "Jorge Luis Borges",
    "home": "sa",
    "via": [
@@ -206,6 +431,51 @@
    "id": "mafalda",
    "title": "Mafalda",
    "author": "Quino",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "blow-up-cortazar",
+   "title": "Blow-Up and Other Stories",
+   "author": "Julio Cortázar",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "betrayed-by-rita-hayworth",
+   "title": "Betrayed by Rita Hayworth",
+   "author": "Manuel Puig",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "heartbreak-tango",
+   "title": "Heartbreak Tango",
+   "author": "Manuel Puig",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "seven-madmen",
+   "title": "The Seven Madmen",
+   "author": "Roberto Arlt",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "flamethrowers-arlt",
+   "title": "The Flamethrowers",
+   "author": "Roberto Arlt",
    "home": "sa",
    "via": [
     "house"
@@ -756,6 +1026,26 @@
    ]
   },
   {
+   "id": "at-holzfaellen",
+   "title": "Woodcutters",
+   "author": "Thomas Bernhard",
+   "home": "at",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "at-beton",
+   "title": "Concrete",
+   "author": "Thomas Bernhard",
+   "home": "at",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "the-nibelungenlied",
    "title": "The Nibelungenlied",
    "author": "Anonymous",
@@ -1126,6 +1416,89 @@
     "book",
     "line"
    ]
+  },
+  {
+   "id": "man-who-loved-children",
+   "title": "The Man Who Loved Children",
+   "author": "Christina Stead",
+   "home": "au",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "transit-of-venus",
+   "title": "The Transit of Venus",
+   "author": "Shirley Hazzard",
+   "home": "au",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "getting-of-wisdom",
+   "title": "The Getting of Wisdom",
+   "author": "Henry Handel Richardson",
+   "home": "au",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "maurice-guest",
+   "title": "Maurice Guest",
+   "author": "Henry Handel Richardson",
+   "home": "au",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "fringe-of-leaves",
+   "title": "A Fringe of Leaves",
+   "author": "Patrick White",
+   "home": "au",
+   "via": [
+    "book",
+    "house"
+   ]
+  }
+ ],
+ "az": [
+  {
+   "id": "ali-and-nino",
+   "title": "Ali and Nino",
+   "author": "Kurban Said",
+   "home": "az",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "days-in-the-caucasus",
+   "title": "Days in the Caucasus",
+   "author": "Banine",
+   "home": "az",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "layla-and-majnun-nizami",
+   "title": "Layla and Majnun",
+   "author": "Nizami Ganjavi",
+   "home": "az",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
   }
  ],
  "ba": [
@@ -1156,6 +1529,109 @@
    "home": "ba",
    "via": [
     "book",
+    "line"
+   ]
+  },
+  {
+   "id": "rod-jergovic",
+   "title": "Kin",
+   "author": "Miljenko Jergović",
+   "home": "ba",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "dvori-od-oraha",
+   "title": "The Walnut Mansion",
+   "author": "Miljenko Jergović",
+   "home": "ba",
+   "via": [
+    "book",
+    "house"
+   ]
+  }
+ ],
+ "bb": [
+  {
+   "id": "in-the-castle-of-my-skin",
+   "title": "In the Castle of My Skin",
+   "author": "George Lamming",
+   "home": "bb",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "bd": [
+  {
+   "id": "lajja",
+   "title": "Lajja (Shame)",
+   "author": "Taslima Nasrin",
+   "home": "bd",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "padma-nadir-majhi",
+   "title": "Padma Nadir Majhi (The Boatman of the Padma)",
+   "author": "Manik Bandopadhyay",
+   "home": "bd",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "lalsalu",
+   "title": "Lalsalu (Tree Without Roots)",
+   "author": "Syed Waliullah",
+   "home": "bd",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "sultanas-dream",
+   "title": "Sultana's Dream",
+   "author": "Rokeya Sakhawat Hossain",
+   "home": "bd",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "the-shadow-lines",
+   "title": "The Shadow Lines",
+   "author": "Amitav Ghosh",
+   "home": "in",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "gitanjali",
+   "title": "Gitanjali",
+   "author": "Rabindranath Tagore",
+   "home": "in",
+   "via": [
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "midnights-children",
+   "title": "Midnight's Children",
+   "author": "Salman Rushdie",
+   "home": "uk",
+   "via": [
     "line"
    ]
   }
@@ -1282,6 +1758,116 @@
    ]
   },
   {
+   "id": "pietr-the-latvian",
+   "title": "The Strange Case of Peter the Lett",
+   "author": "Georges Simenon",
+   "home": "be",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "madman-of-bergerac",
+   "title": "The Madman of Bergerac",
+   "author": "Georges Simenon",
+   "home": "be",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "maigret-old-lady",
+   "title": "Maigret and the Old Lady",
+   "author": "Georges Simenon",
+   "home": "be",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "maigret-headless-corpse",
+   "title": "Maigret and the Headless Corpse",
+   "author": "Georges Simenon",
+   "home": "be",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "villa-des-roses",
+   "title": "Villa des Roses",
+   "author": "Willem Elsschot",
+   "home": "be",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "lijmen",
+   "title": "Soft Soap",
+   "author": "Willem Elsschot",
+   "home": "be",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "het-been",
+   "title": "The Leg",
+   "author": "Willem Elsschot",
+   "home": "be",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "het-dwaallicht",
+   "title": "Will o' the Wisp",
+   "author": "Willem Elsschot",
+   "home": "be",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "bezette-stad",
+   "title": "Occupied City",
+   "author": "Paul van Ostaijen",
+   "home": "be",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "oostakkerse-gedichten",
+   "title": "The Oostakker Poems",
+   "author": "Hugo Claus",
+   "home": "be",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "the-blue-bird",
+   "title": "The Blue Bird",
+   "author": "Maurice Maeterlinck",
+   "home": "be",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "fr-les-miserables",
    "title": "Les Misérables",
    "author": "Victor Hugo",
@@ -1323,6 +1909,19 @@
    "author": "W. G. Sebald",
    "home": "cz",
    "via": [
+    "line"
+   ]
+  }
+ ],
+ "bf": [
+  {
+   "id": "crepuscule-des-temps-anciens",
+   "title": "Crépuscule des temps anciens",
+   "author": "Nazi Boni",
+   "home": "bf",
+   "via": [
+    "book",
+    "house",
     "line"
    ]
   }
@@ -1389,27 +1988,65 @@
    ]
   }
  ],
+ "bh": [
+  {
+   "id": "the-meeting-point",
+   "title": "The Meeting Point",
+   "author": "Lucy Caldwell",
+   "home": "bh",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "bi": [
+  {
+   "id": "small-country",
+   "title": "Small Country",
+   "author": "Gaël Faye",
+   "home": "bi",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "bj": [
+  {
+   "id": "the-viceroy-of-ouidah",
+   "title": "The Viceroy of Ouidah",
+   "author": "Bruce Chatwin",
+   "home": "bj",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "doguicimi",
+   "title": "Doguicimi",
+   "author": "Paul Hazoumé",
+   "home": "bj",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "bn": [
+  {
+   "id": "devil-of-a-state",
+   "title": "Devil of a State",
+   "author": "Anthony Burgess",
+   "home": "bn",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
  "bo": [
-  {
-   "id": "conquest-of-peru",
-   "title": "History of the Conquest of Peru",
-   "author": "William H. Prescott",
-   "home": "sa",
-   "via": [
-    "house",
-    "line"
-   ]
-  },
-  {
-   "id": "adventures-in-bolivia",
-   "title": "Adventures in Bolivia",
-   "author": "C. H. Prodgers",
-   "home": "sa",
-   "via": [
-    "house",
-    "line"
-   ]
-  },
   {
    "id": "open-veins-of-latin-america",
    "title": "Open Veins of Latin America",
@@ -1424,6 +2061,33 @@
    "id": "marching-powder",
    "title": "Marching Powder",
    "author": "Rusty Young",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "juan-de-la-rosa",
+   "title": "Juan de la Rosa: Memoirs of the Last Soldier of the Independence Movement",
+   "author": "Nataniel Aguirre",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "raza-de-bronce",
+   "title": "Race of Bronze",
+   "author": "Alcides Arguedas",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "la-chaskanawi",
+   "title": "La Chaskañawi",
+   "author": "Carlos Medinaceli",
    "home": "sa",
    "via": [
     "line"
@@ -1460,46 +2124,9 @@
    ]
   },
   {
-   "id": "iracema",
-   "title": "Iracema",
-   "author": "José de Alencar",
-   "home": "sa",
-   "via": [
-    "line"
-   ]
-  },
-  {
-   "id": "naturalist-on-the-amazons",
-   "title": "The Naturalist on the River Amazons",
-   "author": "Henry Walter Bates",
-   "home": "sa",
-   "via": [
-    "line"
-   ]
-  },
-  {
-   "id": "through-the-brazilian-wilderness",
-   "title": "Through the Brazilian Wilderness",
-   "author": "Theodore Roosevelt",
-   "home": "sa",
-   "via": [
-    "line"
-   ]
-  },
-  {
    "id": "gabriela-clove-and-cinnamon",
    "title": "Gabriela, Clove and Cinnamon",
    "author": "Jorge Amado",
-   "home": "sa",
-   "via": [
-    "house",
-    "line"
-   ]
-  },
-  {
-   "id": "city-of-god",
-   "title": "City of God",
-   "author": "Paulo Lins",
    "home": "sa",
    "via": [
     "house",
@@ -1603,15 +2230,6 @@
    ]
   },
   {
-   "id": "a-dog-as-a-gift",
-   "title": "A Dog as a Gift",
-   "author": "Ariano Suassuna",
-   "home": "sa",
-   "via": [
-    "line"
-   ]
-  },
-  {
    "id": "an-invincible-memory",
    "title": "An Invincible Memory",
    "author": "João Ubaldo Ribeiro",
@@ -1685,6 +2303,79 @@
    ]
   },
   {
+   "id": "passion-according-to-gh",
+   "title": "The Passion According to G.H.",
+   "author": "Clarice Lispector",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "lavoura-arcaica",
+   "title": "Ancient Tillage",
+   "author": "Raduan Nassar",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "a-rosa-do-povo",
+   "title": "The People's Rose",
+   "author": "Carlos Drummond de Andrade",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "libertinagem",
+   "title": "Libertinagem",
+   "author": "Manuel Bandeira",
+   "home": "sa",
+   "via": [
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "um-defeito-de-cor",
+   "title": "A Defect of Colour",
+   "author": "Ana Maria Gonçalves",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "cancao-para-ninar-menino-grande",
+   "title": "Lullaby for a Big Boy",
+   "author": "Conceição Evaristo",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "o-som-do-rugido-da-onca",
+   "title": "The Sound of the Jaguar's Roar",
+   "author": "Micheliny Verunschk",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "tent-of-miracles",
+   "title": "Tent of Miracles",
+   "author": "Jorge Amado",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
    "id": "the-devil-to-pay-in-the-backlands",
    "title": "The Devil to Pay in the Backlands",
    "author": "João Guimarães Rosa",
@@ -1697,6 +2388,24 @@
    "id": "barren-lives",
    "title": "Barren Lives",
    "author": "Graciliano Ramos",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "sao-bernardo",
+   "title": "São Bernardo",
+   "author": "Graciliano Ramos",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "war-of-the-end-of-the-world",
+   "title": "The War of the End of the World",
+   "author": "Mario Vargas Llosa",
    "home": "sa",
    "via": [
     "house"
@@ -1718,6 +2427,118 @@
    "home": "sa",
    "via": [
     "house"
+   ]
+  },
+  {
+   "id": "near-to-the-wild-heart",
+   "title": "Near to the Wild Heart",
+   "author": "Clarice Lispector",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "a-hen-lispector",
+   "title": "The Hen",
+   "author": "Clarice Lispector",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "policarpo-quaresma",
+   "title": "The Sad End of Policarpo Quaresma",
+   "author": "Lima Barreto",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "obscene-madame-d",
+   "title": "The Obscene Madame D",
+   "author": "Hilda Hilst",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  }
+ ],
+ "bs": [
+  {
+   "id": "islands-in-the-stream",
+   "title": "Islands in the Stream",
+   "author": "Ernest Hemingway",
+   "home": "bs",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "bt": [
+  {
+   "id": "beyond-sky-and-earth",
+   "title": "Beyond the Sky and the Earth",
+   "author": "Jamie Zeppa",
+   "home": "bt",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "circle-of-karma",
+   "title": "The Circle of Karma",
+   "author": "Kunzang Choden",
+   "home": "bt",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "radio-shangri-la",
+   "title": "Radio Shangri-La",
+   "author": "Lisa Napoli",
+   "home": "bt",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "bw": [
+  {
+   "id": "no1-ladies-detective-agency",
+   "title": "The No. 1 Ladies' Detective Agency",
+   "author": "Alexander McCall Smith",
+   "home": "bw",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "mating-rush",
+   "title": "Mating",
+   "author": "Norman Rush",
+   "home": "bw",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "question-of-power",
+   "title": "A Question of Power",
+   "author": "Bessie Head",
+   "home": "bw",
+   "via": [
+    "book",
+    "line"
    ]
   }
  ],
@@ -1805,6 +2626,18 @@
    ]
   }
  ],
+ "bz": [
+  {
+   "id": "beka-lamb",
+   "title": "Beka Lamb",
+   "author": "Zee Edgell",
+   "home": "bz",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
  "ca": [
   {
    "id": "anne-of-green-gables",
@@ -1851,16 +2684,6 @@
   {
    "id": "two-solitudes",
    "title": "Two Solitudes",
-   "author": "Hugh MacLennan",
-   "home": "ca",
-   "via": [
-    "book",
-    "line"
-   ]
-  },
-  {
-   "id": "barometer-rising",
-   "title": "Barometer Rising",
    "author": "Hugh MacLennan",
    "home": "ca",
    "via": [
@@ -1940,39 +2763,9 @@
    ]
   },
   {
-   "id": "st-urbains-horseman",
-   "title": "St. Urbain's Horseman",
-   "author": "Mordecai Richler",
-   "home": "ca",
-   "via": [
-    "book",
-    "line"
-   ]
-  },
-  {
-   "id": "life-of-pi",
-   "title": "Life of Pi",
-   "author": "Yann Martel",
-   "home": "ca",
-   "via": [
-    "book",
-    "line"
-   ]
-  },
-  {
    "id": "book-of-negroes",
    "title": "The Book of Negroes",
    "author": "Lawrence Hill",
-   "home": "ca",
-   "via": [
-    "book",
-    "line"
-   ]
-  },
-  {
-   "id": "dance-of-the-happy-shades",
-   "title": "Dance of the Happy Shades",
-   "author": "Alice Munro",
    "home": "ca",
    "via": [
     "book",
@@ -2002,16 +2795,6 @@
   {
    "id": "fifth-business",
    "title": "Fifth Business",
-   "author": "Robertson Davies",
-   "home": "ca",
-   "via": [
-    "book",
-    "line"
-   ]
-  },
-  {
-   "id": "the-manticore",
-   "title": "The Manticore",
    "author": "Robertson Davies",
    "home": "ca",
    "via": [
@@ -2192,16 +2975,6 @@
    ]
   },
   {
-   "id": "i-heard-the-owl",
-   "title": "I Heard the Owl Call My Name",
-   "author": "Margaret Craven",
-   "home": "ca",
-   "via": [
-    "book",
-    "line"
-   ]
-  },
-  {
    "id": "season-in-the-life-of-emmanuel",
    "title": "A Season in the Life of Emmanuel",
    "author": "Marie-Claire Blais",
@@ -2222,11 +2995,427 @@
    ]
   },
   {
+   "id": "fall-on-your-knees",
+   "title": "Fall on Your Knees",
+   "author": "Ann-Marie MacDonald",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-birth-house",
+   "title": "The Birth House",
+   "author": "Ami McKay",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "colony-of-unrequited-dreams",
+   "title": "The Colony of Unrequited Dreams",
+   "author": "Wayne Johnston",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "annabel-winter",
+   "title": "Annabel",
+   "author": "Kathleen Winter",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-shipping-news",
+   "title": "The Shipping News",
+   "author": "Annie Proulx",
+   "home": "ca",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "lullabies-for-little-criminals",
+   "title": "Lullabies for Little Criminals",
+   "author": "Heather O'Neill",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-tin-flute",
+   "title": "The Tin Flute",
+   "author": "Gabrielle Roy",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "still-life-penny",
+   "title": "Still Life",
+   "author": "Louise Penny",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "solomon-gursky",
+   "title": "Solomon Gursky Was Here",
+   "author": "Mordecai Richler",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "in-the-skin-of-a-lion",
+   "title": "In the Skin of a Lion",
+   "author": "Michael Ondaatje",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "fifteen-dogs",
+   "title": "Fifteen Dogs",
+   "author": "André Alexis",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "station-eleven",
+   "title": "Station Eleven",
+   "author": "Emily St. John Mandel",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-robber-bride",
+   "title": "The Robber Bride",
+   "author": "Margaret Atwood",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "engineer-of-human-souls",
+   "title": "The Engineer of Human Souls",
+   "author": "Josef Škvorecký",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "cats-eye",
+   "title": "Cat's Eye",
+   "author": "Margaret Atwood",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "bloodletting-miraculous-cures",
+   "title": "Bloodletting & Miraculous Cures",
+   "author": "Vincent Lam",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "scott-pilgrim",
+   "title": "Scott Pilgrim's Precious Little Life",
+   "author": "Bryan Lee O'Malley",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "sunshine-sketches",
+   "title": "Sunshine Sketches of a Little Town",
+   "author": "Stephen Leacock",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-best-laid-plans",
+   "title": "The Best Laid Plans",
+   "author": "Terry Fallis",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-orenda",
+   "title": "The Orenda",
+   "author": "Joseph Boyden",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "essex-county",
+   "title": "The Collected Essex County",
+   "author": "Jeff Lemire",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "three-day-road",
+   "title": "Three Day Road",
+   "author": "Joseph Boyden",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "lives-of-girls-and-women",
+   "title": "Lives of Girls and Women",
+   "author": "Alice Munro",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "who-do-you-think-you-are",
+   "title": "Who Do You Think You Are?",
+   "author": "Alice Munro",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "419-ferguson",
+   "title": "419",
+   "author": "Will Ferguson",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "tale-for-the-time-being",
+   "title": "A Tale for the Time Being",
+   "author": "Ruth Ozeki",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "monkey-beach",
+   "title": "Monkey Beach",
+   "author": "Eden Robinson",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "obasan",
+   "title": "Obasan",
+   "author": "Joy Kogawa",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-jade-peony",
+   "title": "The Jade Peony",
+   "author": "Wayson Choy",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-outlander-adamson",
+   "title": "The Outlander",
+   "author": "Gil Adamson",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-stone-angel",
+   "title": "The Stone Angel",
+   "author": "Margaret Laurence",
+   "home": "ca",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "temptations-of-big-bear",
+   "title": "The Temptations of Big Bear",
+   "author": "Rudy Wiebe",
+   "home": "ca",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "ca-runaway",
+   "title": "Runaway",
+   "author": "Alice Munro",
+   "home": "ca",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "ca-hateship",
+   "title": "Hateship, Friendship, Courtship, Loveship, Marriage",
+   "author": "Alice Munro",
+   "home": "ca",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "us-call-of-the-wild",
    "title": "The Call of the Wild",
    "author": "Jack London",
    "home": "us",
    "via": [
+    "line"
+   ]
+  }
+ ],
+ "cd": [
+  {
+   "id": "the-poisonwood-bible",
+   "title": "The Poisonwood Bible",
+   "author": "Barbara Kingsolver",
+   "home": "cd",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "a-bend-in-the-river",
+   "title": "A Bend in the River",
+   "author": "V. S. Naipaul",
+   "home": "cd",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "heart-of-darkness",
+   "title": "Heart of Darkness",
+   "author": "Joseph Conrad",
+   "home": "uk",
+   "via": [
+    "line"
+   ]
+  }
+ ],
+ "cf": [
+  {
+   "id": "batouala",
+   "title": "Batouala",
+   "author": "René Maran",
+   "home": "cf",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "le-silence-de-la-foret",
+   "title": "The Silence of the Forest",
+   "author": "Étienne Goyémidé",
+   "home": "cf",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "cg": [
+  {
+   "id": "black-moses",
+   "title": "Black Moses",
+   "author": "Alain Mabanckou",
+   "home": "cg",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "travels-in-the-congo",
+   "title": "Travels in the Congo",
+   "author": "André Gide",
+   "home": "cg",
+   "via": [
+    "book",
     "line"
    ]
   }
@@ -2465,6 +3654,76 @@
    ]
   },
   {
+   "id": "malte-laurids-brigge",
+   "title": "The Notebooks of Malte Laurids Brigge",
+   "author": "Rainer Maria Rilke",
+   "home": "ch",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "jakob-von-gunten",
+   "title": "Jakob von Gunten",
+   "author": "Robert Walser",
+   "home": "ch",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "homo-faber",
+   "title": "Homo Faber",
+   "author": "Max Frisch",
+   "home": "ch",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "moravagine",
+   "title": "Moravagine",
+   "author": "Blaise Cendrars",
+   "home": "ch",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "the-physicists",
+   "title": "The Physicists",
+   "author": "Friedrich Dürrenmatt",
+   "home": "ch",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "uli-the-farmhand",
+   "title": "Uli the Farmhand",
+   "author": "Jeremias Gotthelf",
+   "home": "ch",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "derborence",
+   "title": "Derborence",
+   "author": "Charles Ferdinand Ramuz",
+   "home": "ch",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "pt-childe-harold",
    "title": "Childe Harold's Pilgrimage",
    "author": "Lord Byron",
@@ -2533,6 +3792,15 @@
   {
    "id": "narcissus-and-goldmund",
    "title": "Narcissus and Goldmund",
+   "author": "Hermann Hesse",
+   "home": "de",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "glass-bead-game",
+   "title": "The Glass Bead Game",
    "author": "Hermann Hesse",
    "home": "de",
    "via": [
@@ -2619,6 +3887,57 @@
    "via": [
     "house"
    ]
+  },
+  {
+   "id": "doctor-faustus",
+   "title": "Doctor Faustus",
+   "author": "Thomas Mann",
+   "home": "de",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "joseph-and-his-brothers",
+   "title": "Joseph and His Brothers",
+   "author": "Thomas Mann",
+   "home": "de",
+   "via": [
+    "house"
+   ]
+  }
+ ],
+ "ci": [
+  {
+   "id": "climbie-dadie",
+   "title": "Climbié",
+   "author": "Bernard Binlin Dadié",
+   "home": "ci",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "suns-of-independence",
+   "title": "The Suns of Independence",
+   "author": "Ahmadou Kourouma",
+   "home": "ci",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "aya-of-yop-city",
+   "title": "Aya of Yop City",
+   "author": "Marguerite Abouet and Clément Oubrerie",
+   "home": "ci",
+   "via": [
+    "book",
+    "line"
+   ]
   }
  ],
  "cl": [
@@ -2626,33 +3945,6 @@
    "id": "voyage-of-the-beagle",
    "title": "The Voyage of the Beagle",
    "author": "Charles Darwin",
-   "home": "sa",
-   "via": [
-    "line"
-   ]
-  },
-  {
-   "id": "azul",
-   "title": "Azul",
-   "author": "Rubén Darío",
-   "home": "sa",
-   "via": [
-    "line"
-   ]
-  },
-  {
-   "id": "across-patagonia",
-   "title": "Across Patagonia",
-   "author": "Florence Dixie",
-   "home": "sa",
-   "via": [
-    "line"
-   ]
-  },
-  {
-   "id": "crusoes-island",
-   "title": "Crusoe's Island",
-   "author": "J. Ross Browne",
    "home": "sa",
    "via": [
     "line"
@@ -2724,6 +4016,51 @@
    ]
   },
   {
+   "id": "hijo-de-ladron",
+   "title": "Born Guilty",
+   "author": "Manuel Rojas",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "papelucho",
+   "title": "Papelucho",
+   "author": "Marcela Paz",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "confieso-que-he-vivido",
+   "title": "Memoirs",
+   "author": "Pablo Neruda",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "putas-asesinas",
+   "title": "Putas asesinas",
+   "author": "Roberto Bolaño",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "ardiente-paciencia",
+   "title": "Burning Patience",
+   "author": "Antonio Skármeta",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
    "id": "canto-general",
    "title": "Canto General",
    "author": "Pablo Neruda",
@@ -2739,6 +4076,58 @@
    "home": "sa",
    "via": [
     "house"
+   ]
+  },
+  {
+   "id": "my-tender-matador",
+   "title": "My Tender Matador",
+   "author": "Pedro Lemebel",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "of-love-and-shadows",
+   "title": "Of Love and Shadows",
+   "author": "Isabel Allende",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  }
+ ],
+ "cm": [
+  {
+   "id": "behold-the-dreamers",
+   "title": "Behold the Dreamers",
+   "author": "Imbolo Mbue",
+   "home": "cm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "houseboy-oyono",
+   "title": "Houseboy",
+   "author": "Ferdinand Oyono",
+   "home": "cm",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "poor-christ-of-bomba",
+   "title": "The Poor Christ of Bomba",
+   "author": "Mongo Beti",
+   "home": "cm",
+   "via": [
+    "book",
+    "house",
+    "line"
    ]
   }
  ],
@@ -3634,19 +5023,171 @@
     "book",
     "house"
    ]
-  }
- ],
- "co": [
+  },
   {
-   "id": "up-the-orinoco-and-down-the-magdalena",
-   "title": "Up the Orinoco and Down the Magdalena",
-   "author": "J. A. Zahm",
-   "home": "sa",
+   "id": "dream-of-the-red-chamber",
+   "title": "Dream of the Red Chamber",
+   "author": "Cao Xueqin",
+   "home": "cn",
    "via": [
+    "book",
     "house",
     "line"
    ]
   },
+  {
+   "id": "tao-te-ching",
+   "title": "Tao Te Ching",
+   "author": "Laozi",
+   "home": "cn",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "analects",
+   "title": "The Analects",
+   "author": "Confucius",
+   "home": "cn",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "romance-of-the-three-kingdoms",
+   "title": "Romance of the Three Kingdoms",
+   "author": "Luo Guanzhong",
+   "home": "cn",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "art-of-war",
+   "title": "The Art of War",
+   "author": "Sun Tzu",
+   "home": "cn",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "i-ching",
+   "title": "I Ching (Book of Changes)",
+   "author": "Anonymous",
+   "home": "cn",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "plum-in-the-golden-vase",
+   "title": "The Plum in the Golden Vase",
+   "author": "Lanling Xiaoxiao Sheng",
+   "home": "cn",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "cat-country",
+   "title": "Cat Country",
+   "author": "Lao She",
+   "home": "cn",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "red-sorghum",
+   "title": "Red Sorghum",
+   "author": "Mo Yan",
+   "home": "cn",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "mencius",
+   "title": "Mencius",
+   "author": "Mencius",
+   "home": "cn",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "shijing",
+   "title": "The Book of Songs",
+   "author": "Anonymous",
+   "home": "cn",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "balzac-seamstress",
+   "title": "Balzac and the Little Chinese Seamstress",
+   "author": "Dai Sijie",
+   "home": "cn",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "soul-mountain",
+   "title": "Soul Mountain",
+   "author": "Gao Xingjian",
+   "home": "cn",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "gone-rainy-season",
+   "title": "Gone with the Rainy Season",
+   "author": "Sanmao",
+   "home": "cn",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "tale-of-kieu",
+   "title": "The Tale of Kiều",
+   "author": "Nguyễn Du",
+   "home": "vn",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "stories-of-the-sahara",
+   "title": "Stories of the Sahara",
+   "author": "Sanmao",
+   "home": "eh",
+   "via": [
+    "house"
+   ]
+  }
+ ],
+ "co": [
   {
    "id": "one-hundred-years-of-solitude",
    "title": "One Hundred Years of Solitude",
@@ -3706,12 +5247,250 @@
    ]
   },
   {
+   "id": "la-voragine",
+   "title": "The Vortex",
+   "author": "José Eustasio Rivera",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "la-tejedora-de-coronas",
+   "title": "La tejedora de coronas",
+   "author": "Germán Espinosa",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "la-casa-grande",
+   "title": "La casa grande",
+   "author": "Álvaro Cepeda Samudio",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "el-desbarrancadero",
+   "title": "The Abyss",
+   "author": "Fernando Vallejo",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "no-one-writes-to-the-colonel",
+   "title": "No One Writes to the Colonel",
+   "author": "Gabriel García Márquez",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "of-love-and-other-demons",
+   "title": "Of Love and Other Demons",
+   "author": "Gabriel García Márquez",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "autumn-of-the-patriarch",
+   "title": "The Autumn of the Patriarch",
+   "author": "Gabriel García Márquez",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "strange-pilgrims",
+   "title": "Strange Pilgrims",
+   "author": "Gabriel García Márquez",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "memories-of-my-melancholy-whores",
+   "title": "Memories of My Melancholy Whores",
+   "author": "Gabriel García Márquez",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
    "id": "silva-poesias",
    "title": "Poems",
    "author": "José Asunción Silva",
    "home": "sa",
    "via": [
     "house"
+   ]
+  },
+  {
+   "id": "our-lady-of-the-assassins",
+   "title": "Our Lady of the Assassins",
+   "author": "Fernando Vallejo",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  }
+ ],
+ "cr": [
+  {
+   "id": "jurassic-park",
+   "title": "Jurassic Park",
+   "author": "Michael Crichton",
+   "home": "cr",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "unica-mirando-al-mar",
+   "title": "Única Looking at the Sea",
+   "author": "Fernando Contreras Castro",
+   "home": "cr",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "isla-hombres-solos",
+   "title": "The Island of Lonely Men",
+   "author": "José León Sánchez",
+   "home": "cr",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "mamita-yunai",
+   "title": "Mamita Yunai",
+   "author": "Carlos Luis Fallas",
+   "home": "cr",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "cu": [
+  {
+   "id": "el-siglo-de-las-luces",
+   "title": "Explosion in a Cathedral",
+   "author": "Alejo Carpentier",
+   "home": "cu",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "paradiso-lezama",
+   "title": "Paradiso",
+   "author": "José Lezama Lima",
+   "home": "cu",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "la-novela-de-mi-vida",
+   "title": "The Novel of My Life",
+   "author": "Leonardo Padura",
+   "home": "cu",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "cecilia-valdes",
+   "title": "Cecilia Valdés, or Angel Hill",
+   "author": "Cirilo Villaverde",
+   "home": "cu",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "tres-tristes-tigres",
+   "title": "Three Trapped Tigers",
+   "author": "Guillermo Cabrera Infante",
+   "home": "cu",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "la-edad-de-oro",
+   "title": "The Golden Age",
+   "author": "José Martí",
+   "home": "cu",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "versos-sencillos",
+   "title": "Simple Verses",
+   "author": "José Martí",
+   "home": "cu",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "old-man-sea",
+   "title": "The Old Man and the Sea",
+   "author": "Ernest Hemingway",
+   "home": "us",
+   "via": [
+    "house",
+    "line"
+   ]
+  }
+ ],
+ "cv": [
+  {
+   "id": "the-last-will-and-testament-of-senhor-da-silva-araujo",
+   "title": "The Last Will and Testament of Senhor da Silva Araújo",
+   "author": "Germano Almeida",
+   "home": "cv",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "chiquinho",
+   "title": "Chiquinho",
+   "author": "Baltasar Lopes",
+   "home": "cv",
+   "via": [
+    "book",
+    "line"
    ]
   }
  ],
@@ -4266,6 +6045,36 @@
    "via": [
     "book",
     "line"
+   ]
+  },
+  {
+   "id": "cz-amerika",
+   "title": "Amerika",
+   "author": "Franz Kafka",
+   "home": "cz",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "cz-vyrozumeni",
+   "title": "The Memorandum",
+   "author": "Václav Havel",
+   "home": "cz",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "cz-lovci-mamutu",
+   "title": "The Mammoth Hunters",
+   "author": "Eduard Štorch",
+   "home": "cz",
+   "via": [
+    "book",
+    "house"
    ]
   },
   {
@@ -5337,6 +7146,36 @@
    ]
   },
   {
+   "id": "doctor-faustus",
+   "title": "Doctor Faustus",
+   "author": "Thomas Mann",
+   "home": "de",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "joseph-and-his-brothers",
+   "title": "Joseph and His Brothers",
+   "author": "Thomas Mann",
+   "home": "de",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "glass-bead-game",
+   "title": "The Glass Bead Game",
+   "author": "Hermann Hesse",
+   "home": "de",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "frankenstein",
    "title": "Frankenstein",
    "author": "Mary Shelley",
@@ -5362,6 +7201,18 @@
    "home": "pl",
    "via": [
     "house"
+   ]
+  }
+ ],
+ "dj": [
+  {
+   "id": "les-secrets-de-la-mer-rouge",
+   "title": "Secrets of the Red Sea",
+   "author": "Henry de Monfreid",
+   "home": "dj",
+   "via": [
+    "book",
+    "line"
    ]
   }
  ],
@@ -5413,7 +7264,8 @@
    "home": "dk",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -5620,10 +7472,102 @@
    ]
   },
   {
+   "id": "seven-gothic-tales",
+   "title": "Seven Gothic Tales",
+   "author": "Karen Blixen",
+   "home": "dk",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "anecdotes-of-destiny",
+   "title": "Anecdotes of Destiny",
+   "author": "Karen Blixen",
+   "home": "dk",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "emperors-new-clothes",
+   "title": "The Emperor's New Clothes",
+   "author": "Hans Christian Andersen",
+   "home": "dk",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "wild-swans-andersen",
+   "title": "The Wild Swans",
+   "author": "Hans Christian Andersen",
+   "home": "dk",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "hamlet",
    "title": "Hamlet",
    "author": "William Shakespeare",
    "home": "uk",
+   "via": [
+    "line"
+   ]
+  }
+ ],
+ "dm": [
+  {
+   "id": "wide-sargasso-sea",
+   "title": "Wide Sargasso Sea",
+   "author": "Jean Rhys",
+   "home": "jm",
+   "via": [
+    "house",
+    "line"
+   ]
+  }
+ ],
+ "do": [
+  {
+   "id": "in-the-time-of-the-butterflies",
+   "title": "In the Time of the Butterflies",
+   "author": "Julia Alvarez",
+   "home": "do",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "how-the-garcia-girls-lost-their-accents",
+   "title": "How the García Girls Lost Their Accents",
+   "author": "Julia Alvarez",
+   "home": "do",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "feast-of-the-goat",
+   "title": "The Feast of the Goat",
+   "author": "Mario Vargas Llosa",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "oscar-wao",
+   "title": "The Brief Wondrous Life of Oscar Wao",
+   "author": "Junot Díaz",
+   "home": "us",
    "via": [
     "line"
    ]
@@ -5709,6 +7653,26 @@
     "book",
     "line"
    ]
+  },
+  {
+   "id": "nedjma",
+   "title": "Nedjma",
+   "author": "Kateb Yacine",
+   "home": "dz",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "meursault-contre-enquete",
+   "title": "The Meursault Investigation",
+   "author": "Kamel Daoud",
+   "home": "dz",
+   "via": [
+    "book",
+    "house"
+   ]
   }
  ],
  "ec": [
@@ -5716,26 +7680,6 @@
    "id": "voyage-of-the-beagle",
    "title": "The Voyage of the Beagle",
    "author": "Charles Darwin",
-   "home": "sa",
-   "via": [
-    "house",
-    "line"
-   ]
-  },
-  {
-   "id": "the-encantadas",
-   "title": "The Encantadas, or Enchanted Isles",
-   "author": "Herman Melville",
-   "home": "sa",
-   "via": [
-    "house",
-    "line"
-   ]
-  },
-  {
-   "id": "my-delirium-on-chimborazo",
-   "title": "My Delirium on Chimborazo",
-   "author": "Simón Bolívar",
    "home": "sa",
    "via": [
     "house",
@@ -5755,6 +7699,15 @@
    "id": "through-gates-of-splendor",
    "title": "Through Gates of Splendor",
    "author": "Elisabeth Elliot",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "the-old-man-who-read-love-stories",
+   "title": "The Old Man Who Read Love Stories",
+   "author": "Luis Sepúlveda",
    "home": "sa",
    "via": [
     "line"
@@ -5860,6 +7813,36 @@
    "via": [
     "book",
     "line"
+   ]
+  },
+  {
+   "id": "professor-martensi-arasoit",
+   "title": "Professor Martens' Departure",
+   "author": "Jaan Kross",
+   "home": "ee",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "kooparahvas",
+   "title": "The Cavemen Chronicle",
+   "author": "Mihkel Mutt",
+   "home": "ee",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "lasnamae-lunastaja",
+   "title": "The Saviour of Lasnamäe",
+   "author": "Mari Saat",
+   "home": "ee",
+   "via": [
+    "book",
+    "house"
    ]
   }
  ],
@@ -6127,6 +8110,26 @@
    ]
   },
   {
+   "id": "miramar",
+   "title": "Miramar",
+   "author": "Naguib Mahfouz",
+   "home": "eg",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "fountain-and-tomb",
+   "title": "Fountain and Tomb",
+   "author": "Naguib Mahfouz",
+   "home": "eg",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "histories",
    "title": "The Histories",
    "author": "Herodotus",
@@ -6159,6 +8162,50 @@
    "author": "Paulo Coelho",
    "home": "ma",
    "via": [
+    "line"
+   ]
+  }
+ ],
+ "eh": [
+  {
+   "id": "stories-of-the-sahara",
+   "title": "Stories of the Sahara",
+   "author": "Sanmao",
+   "home": "eh",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "desert-le-clezio",
+   "title": "Desert",
+   "author": "J. M. G. Le Clézio",
+   "home": "eh",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "er": [
+  {
+   "id": "asmara-addio",
+   "title": "Asmara addio",
+   "author": "Erminia Dell'Oro",
+   "home": "er",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "ottava-vibrazione",
+   "title": "L'ottava vibrazione",
+   "author": "Carlo Lucarelli",
+   "home": "er",
+   "via": [
+    "book",
     "line"
    ]
   }
@@ -6306,6 +8353,7 @@
    "home": "es",
    "via": [
     "book",
+    "house",
     "line"
    ]
   },
@@ -6884,11 +8932,134 @@
    ]
   },
   {
+   "id": "manuscript-found-in-saragossa",
+   "title": "The Manuscript Found in Saragossa",
+   "author": "Jan Potocki",
+   "home": "es",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "vida-es-sueno",
+   "title": "Life Is a Dream",
+   "author": "Pedro Calderón de la Barca",
+   "home": "es",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "amadis-de-gaula",
+   "title": "Amadis of Gaul",
+   "author": "Garci Rodríguez de Montalvo",
+   "home": "es",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "guzman-de-alfarache",
+   "title": "Guzmán de Alfarache",
+   "author": "Mateo Alemán",
+   "home": "es",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "soledades",
+   "title": "The Solitudes",
+   "author": "Luis de Góngora",
+   "home": "es",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "2666",
+   "title": "2666",
+   "author": "Roberto Bolaño",
+   "home": "es",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "savage-detectives",
+   "title": "The Savage Detectives",
+   "author": "Roberto Bolaño",
+   "home": "es",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "la-nave-de-los-locos",
+   "title": "The Ship of Fools",
+   "author": "Cristina Peri Rossi",
+   "home": "es",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "fr-sun-also-rises",
    "title": "The Sun Also Rises",
    "author": "Ernest Hemingway",
    "home": "fr",
    "via": [
+    "line"
+   ]
+  }
+ ],
+ "et": [
+  {
+   "id": "cutting-for-stone",
+   "title": "Cutting for Stone",
+   "author": "Abraham Verghese",
+   "home": "et",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-shadow-king",
+   "title": "The Shadow King",
+   "author": "Maaza Mengiste",
+   "home": "et",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "rasselas",
+   "title": "The History of Rasselas, Prince of Abissinia",
+   "author": "Samuel Johnson",
+   "home": "et",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "love-to-the-grave",
+   "title": "Love to the Grave",
+   "author": "Haddis Alemayehu",
+   "home": "et",
+   "via": [
+    "book",
+    "house",
     "line"
    ]
   }
@@ -7031,6 +9202,109 @@
    "home": "fi",
    "via": [
     "book"
+   ]
+  },
+  {
+   "id": "moomins-great-flood",
+   "title": "The Moomins and the Great Flood",
+   "author": "Tove Jansson",
+   "home": "fi",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "comet-in-moominland",
+   "title": "Comet in Moominland",
+   "author": "Tove Jansson",
+   "home": "fi",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "moominland-midwinter",
+   "title": "Moominland Midwinter",
+   "author": "Tove Jansson",
+   "home": "fi",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "tales-from-moominvalley",
+   "title": "Tales from Moominvalley",
+   "author": "Tove Jansson",
+   "home": "fi",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "moominpappa-at-sea",
+   "title": "Moominpappa at Sea",
+   "author": "Tove Jansson",
+   "home": "fi",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "moominvalley-in-november",
+   "title": "Moominvalley in November",
+   "author": "Tove Jansson",
+   "home": "fi",
+   "via": [
+    "book",
+    "house"
+   ]
+  }
+ ],
+ "fj": [
+  {
+   "id": "south-sea-tales",
+   "title": "South Sea Tales",
+   "author": "Jack London",
+   "home": "fj",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "wounded-sea-nandan",
+   "title": "The Wounded Sea",
+   "author": "Satendra Nandan",
+   "home": "fj",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "barbarian-days",
+   "title": "Barbarian Days: A Surfing Life",
+   "author": "William Finnegan",
+   "home": "us",
+   "via": [
+    "line"
+   ]
+  }
+ ],
+ "fm": [
+  {
+   "id": "island-of-the-colorblind",
+   "title": "The Island of the Colorblind",
+   "author": "Oliver Sacks",
+   "home": "fm",
+   "via": [
+    "book",
+    "line"
    ]
   }
  ],
@@ -7209,6 +9483,7 @@
    "home": "fr",
    "via": [
     "book",
+    "house",
     "line"
    ]
   },
@@ -7901,12 +10176,346 @@
    ]
   },
   {
+   "id": "fr-second-sex",
+   "title": "The Second Sex",
+   "author": "Simone de Beauvoir",
+   "home": "fr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "fr-mans-fate",
+   "title": "Man's Fate",
+   "author": "André Malraux",
+   "home": "fr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "fr-bonjour-tristesse",
+   "title": "Bonjour Tristesse",
+   "author": "Françoise Sagan",
+   "home": "fr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "fr-counterfeiters",
+   "title": "The Counterfeiters",
+   "author": "André Gide",
+   "home": "fr",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "fr-democracy-in-america",
+   "title": "Democracy in America",
+   "author": "Alexis de Tocqueville",
+   "home": "fr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "fr-nausea",
+   "title": "Nausea",
+   "author": "Jean-Paul Sartre",
+   "home": "fr",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
    "id": "three-musketeers",
    "title": "The Three Musketeers",
    "author": "Alexandre Dumas",
    "home": "uk",
    "via": [
     "house",
+    "line"
+   ]
+  },
+  {
+   "id": "bloody-chamber",
+   "title": "The Bloody Chamber",
+   "author": "Angela Carter",
+   "home": "uk",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "charterhouse-of-parma",
+   "title": "The Charterhouse of Parma",
+   "author": "Stendhal",
+   "home": "it",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "the-stranger",
+   "title": "The Stranger",
+   "author": "Albert Camus",
+   "home": "dz",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "the-plague",
+   "title": "The Plague",
+   "author": "Albert Camus",
+   "home": "dz",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "hadrian",
+   "title": "Memoirs of Hadrian",
+   "author": "Marguerite Yourcenar",
+   "home": "gr",
+   "via": [
+    "house"
+   ]
+  }
+ ],
+ "ga": [
+  {
+   "id": "on-the-edge-of-the-primeval-forest",
+   "title": "On the Edge of the Primeval Forest",
+   "author": "Albert Schweitzer",
+   "home": "ga",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "travels-in-west-africa",
+   "title": "Travels in West Africa",
+   "author": "Mary Kingsley",
+   "home": "ga",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "gd": [
+  {
+   "id": "praisesong-for-the-widow",
+   "title": "Praisesong for the Widow",
+   "author": "Paule Marshall",
+   "home": "gd",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "ge": [
+  {
+   "id": "knight-in-the-panthers-skin",
+   "title": "The Knight in the Panther's Skin",
+   "author": "Shota Rustaveli",
+   "home": "ge",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "right-hand-of-the-grand-master",
+   "title": "The Right Hand of the Grand Master",
+   "author": "Konstantine Gamsakhurdia",
+   "home": "ge",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "host-and-guest",
+   "title": "Host and Guest",
+   "author": "Vazha-Pshavela",
+   "home": "ge",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "data-tutashkhia",
+   "title": "Data Tutashkhia",
+   "author": "Chabua Amirejibi",
+   "home": "ge",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-eighth-life",
+   "title": "The Eighth Life (for Brilka)",
+   "author": "Nino Haratischwili",
+   "home": "ge",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "mtsyri",
+   "title": "Mtsyri (The Novice)",
+   "author": "Mikhail Lermontov",
+   "home": "ge",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "gh": [
+  {
+   "id": "homegoing",
+   "title": "Homegoing",
+   "author": "Yaa Gyasi",
+   "home": "gh",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-beautyful-ones-are-not-yet-born",
+   "title": "The Beautyful Ones Are Not Yet Born",
+   "author": "Ayi Kwei Armah",
+   "home": "gh",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "changes-a-love-story",
+   "title": "Changes: A Love Story",
+   "author": "Ama Ata Aidoo",
+   "home": "gh",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "gl": [
+  {
+   "id": "saga-of-erik-the-red",
+   "title": "The Saga of Erik the Red",
+   "author": "Anonymous",
+   "home": "gl",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "prophets-of-eternal-fjord",
+   "title": "The Prophets of Eternal Fjord",
+   "author": "Kim Leine",
+   "home": "gl",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "last-night-in-nuuk",
+   "title": "Last Night in Nuuk",
+   "author": "Niviaq Korneliussen",
+   "home": "gl",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "flower-valley",
+   "title": "Flower Valley",
+   "author": "Niviaq Korneliussen",
+   "home": "gl",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "gm": [
+  {
+   "id": "roots-haley",
+   "title": "Roots: The Saga of an American Family",
+   "author": "Alex Haley",
+   "home": "gm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "travels-interior-africa",
+   "title": "Travels in the Interior Districts of Africa",
+   "author": "Mungo Park",
+   "home": "gm",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "gn": [
+  {
+   "id": "the-african-child",
+   "title": "The African Child",
+   "author": "Camara Laye",
+   "home": "gn",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-king-of-kahel",
+   "title": "The King of Kahel",
+   "author": "Tierno Monénembo",
+   "home": "gn",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "gq": [
+  {
+   "id": "by-night-the-mountain-burns",
+   "title": "By Night the Mountain Burns",
+   "author": "Juan Tomás Ávila Laurel",
+   "home": "gq",
+   "via": [
+    "book",
     "line"
    ]
   }
@@ -8511,15 +11120,183 @@
     "book",
     "line"
    ]
+  },
+  {
+   "id": "the-persians",
+   "title": "The Persians",
+   "author": "Aeschylus",
+   "home": "gr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "electra-sophocles",
+   "title": "Electra",
+   "author": "Sophocles",
+   "home": "gr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "philoctetes",
+   "title": "Philoctetes",
+   "author": "Sophocles",
+   "home": "gr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "works-and-days",
+   "title": "Works and Days",
+   "author": "Hesiod",
+   "home": "gr",
+   "via": [
+    "book",
+    "house"
+   ]
+  }
+ ],
+ "gt": [
+  {
+   "id": "el-senor-presidente",
+   "title": "Mister President",
+   "author": "Miguel Ángel Asturias",
+   "home": "gt",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "hombres-de-maiz",
+   "title": "Men of Maize",
+   "author": "Miguel Ángel Asturias",
+   "home": "gt",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "popol-vuh",
+   "title": "Popol Vuh",
+   "author": "Anonymous",
+   "home": "gt",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "la-hija-del-adelantado",
+   "title": "The Governor's Daughter",
+   "author": "José Milla y Vidaurre",
+   "home": "gt",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "gw": [
+  {
+   "id": "the-ultimate-tragedy",
+   "title": "The Ultimate Tragedy",
+   "author": "Abdulai Sila",
+   "home": "gw",
+   "via": [
+    "book",
+    "line"
+   ]
   }
  ],
  "gy": [
   {
-   "id": "wanderings-in-south-america",
-   "title": "Wanderings in South America",
-   "author": "Charles Waterton",
+   "id": "a-handful-of-dust",
+   "title": "A Handful of Dust",
+   "author": "Evelyn Waugh",
    "home": "sa",
    "via": [
+    "line"
+   ]
+  }
+ ],
+ "hi": [
+  {
+   "id": "hawaii-michener",
+   "title": "Hawaii",
+   "author": "James A. Michener",
+   "home": "hi",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "molokai-brennert",
+   "title": "Moloka'i",
+   "author": "Alan Brennert",
+   "home": "hi",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "house-of-pride",
+   "title": "The House of Pride, and Other Tales of Hawaii",
+   "author": "Jack London",
+   "home": "hi",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "from-here-eternity",
+   "title": "From Here to Eternity",
+   "author": "James Jones",
+   "home": "us",
+   "via": [
+    "line"
+   ]
+  }
+ ],
+ "hn": [
+  {
+   "id": "cabbages-and-kings",
+   "title": "Cabbages and Kings",
+   "author": "O. Henry",
+   "home": "hn",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "mosquito-coast",
+   "title": "The Mosquito Coast",
+   "author": "Paul Theroux",
+   "home": "hn",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "prision-verde",
+   "title": "Green Prison",
+   "author": "Ramón Amaya Amador",
+   "home": "hn",
+   "via": [
+    "book",
     "house",
     "line"
    ]
@@ -8598,11 +11375,103 @@
    ]
   },
   {
+   "id": "muzej-bezuvjetne-predaje",
+   "title": "The Museum of Unconditional Surrender",
+   "author": "Dubravka Ugrešić",
+   "home": "hr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "price-iz-davnine",
+   "title": "Croatian Tales of Long Ago",
+   "author": "Ivana Brlić-Mažuranić",
+   "home": "hr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "leica-format",
+   "title": "Leica Format",
+   "author": "Daša Drndić",
+   "home": "hr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "sonnenschein",
+   "title": "Trieste",
+   "author": "Daša Drndić",
+   "home": "hr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "belladonna-drndic",
+   "title": "Belladonna",
+   "author": "Daša Drndić",
+   "home": "hr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "eeg-drndic",
+   "title": "EEG",
+   "author": "Daša Drndić",
+   "home": "hr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "murder-on-the-orient-express",
    "title": "Murder on the Orient Express",
    "author": "Agatha Christie",
    "home": "tr",
    "via": [
+    "line"
+   ]
+  }
+ ],
+ "ht": [
+  {
+   "id": "the-kingdom-of-this-world",
+   "title": "The Kingdom of This World",
+   "author": "Alejo Carpentier",
+   "home": "ht",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-comedians",
+   "title": "The Comedians",
+   "author": "Graham Greene",
+   "home": "ht",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "brother-im-dying",
+   "title": "Brother, I'm Dying",
+   "author": "Edwidge Danticat",
+   "home": "ht",
+   "via": [
+    "book",
     "line"
    ]
   }
@@ -8735,6 +11604,108 @@
    "home": "hu",
    "via": [
     "book",
+    "line"
+   ]
+  },
+  {
+   "id": "embers",
+   "title": "Embers",
+   "author": "Sándor Márai",
+   "home": "hu",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "baron-wenckheims-homecoming",
+   "title": "Baron Wenckheim's Homecoming",
+   "author": "László Krasznahorkai",
+   "home": "hu",
+   "via": [
+    "book",
+    "house"
+   ]
+  }
+ ],
+ "id": [
+  {
+   "id": "bumi-manusia",
+   "title": "This Earth of Mankind",
+   "author": "Pramoedya Ananta Toer",
+   "home": "id",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "laskar-pelangi",
+   "title": "The Rainbow Troops",
+   "author": "Andrea Hirata",
+   "home": "id",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "laut-bercerita",
+   "title": "The Sea Speaks His Name",
+   "author": "Leila S. Chudori",
+   "home": "id",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "cantik-itu-luka",
+   "title": "Beauty Is a Wound",
+   "author": "Eka Kurniawan",
+   "home": "id",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "saman-utami",
+   "title": "Saman",
+   "author": "Ayu Utami",
+   "home": "id",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "negeri-5-menara",
+   "title": "The Land of Five Towers",
+   "author": "Ahmad Fuadi",
+   "home": "id",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "perahu-kertas",
+   "title": "Paper Boat",
+   "author": "Dewi Lestari",
+   "home": "id",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "max-havelaar",
+   "title": "Max Havelaar",
+   "author": "Multatuli",
+   "home": "nl",
+   "via": [
     "line"
    ]
   }
@@ -9298,6 +12269,96 @@
    ]
   },
   {
+   "id": "waiting-for-godot",
+   "title": "Waiting for Godot",
+   "author": "Samuel Beckett",
+   "home": "ie",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "molloy",
+   "title": "Molloy",
+   "author": "Samuel Beckett",
+   "home": "ie",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "malone-dies",
+   "title": "Malone Dies",
+   "author": "Samuel Beckett",
+   "home": "ie",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "the-unnamable",
+   "title": "The Unnamable",
+   "author": "Samuel Beckett",
+   "home": "ie",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "finnegans-wake",
+   "title": "Finnegans Wake",
+   "author": "James Joyce",
+   "home": "ie",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "third-policeman",
+   "title": "The Third Policeman",
+   "author": "Flann O'Brien",
+   "home": "ie",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "uncle-silas",
+   "title": "Uncle Silas",
+   "author": "Sheridan Le Fanu",
+   "home": "ie",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "carmilla",
+   "title": "Carmilla",
+   "author": "Sheridan Le Fanu",
+   "home": "ie",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "death-of-the-heart",
+   "title": "The Death of the Heart",
+   "author": "Elizabeth Bowen",
+   "home": "ie",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "gullivers-travels",
    "title": "Gulliver's Travels",
    "author": "Jonathan Swift",
@@ -9340,6 +12401,378 @@
    "home": "uk",
    "via": [
     "house"
+   ]
+  }
+ ],
+ "il": [
+  {
+   "id": "tale-of-love-and-darkness",
+   "title": "A Tale of Love and Darkness",
+   "author": "Amos Oz",
+   "home": "il",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "only-yesterday-agnon",
+   "title": "Only Yesterday",
+   "author": "S. Y. Agnon",
+   "home": "il",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "our-holocaust",
+   "title": "Our Holocaust",
+   "author": "Amir Gutfreund",
+   "home": "il",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "valley-of-strength",
+   "title": "Valley of Strength",
+   "author": "Shulamit Lapid",
+   "home": "il",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "a-horse-walks-into-a-bar",
+   "title": "A Horse Walks into a Bar",
+   "author": "David Grossman",
+   "home": "il",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-pessoptimist",
+   "title": "The Secret Life of Saeed the Pessoptimist",
+   "author": "Emile Habiby",
+   "home": "il",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "destinies-madhoun",
+   "title": "Destinies: Concerto of the Holocaust and the Nakba",
+   "author": "Rabai al-Madhoun",
+   "home": "il",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "exodus-uris",
+   "title": "Exodus",
+   "author": "Leon Uris",
+   "home": "il",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "nathan-the-wise",
+   "title": "Nathan the Wise",
+   "author": "Gotthold Ephraim Lessing",
+   "home": "de",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "ben-hur",
+   "title": "Ben-Hur: A Tale of the Christ",
+   "author": "Lew Wallace",
+   "home": "ps",
+   "via": [
+    "line"
+   ]
+  }
+ ],
+ "in": [
+  {
+   "id": "god-of-small-things",
+   "title": "The God of Small Things",
+   "author": "Arundhati Roy",
+   "home": "in",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-white-tiger-adiga",
+   "title": "The White Tiger",
+   "author": "Aravind Adiga",
+   "home": "in",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "mahabharata",
+   "title": "The Mahabharata",
+   "author": "Vyasa",
+   "home": "in",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-inheritance-of-loss",
+   "title": "The Inheritance of Loss",
+   "author": "Kiran Desai",
+   "home": "in",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-guide-narayan",
+   "title": "The Guide",
+   "author": "R. K. Narayan",
+   "home": "in",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "the-shadow-lines",
+   "title": "The Shadow Lines",
+   "author": "Amitav Ghosh",
+   "home": "in",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "gitanjali",
+   "title": "Gitanjali",
+   "author": "Rabindranath Tagore",
+   "home": "in",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "godaan",
+   "title": "Godaan",
+   "author": "Premchand",
+   "home": "in",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "midnights-children",
+   "title": "Midnight's Children",
+   "author": "Salman Rushdie",
+   "home": "uk",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "passage-to-india",
+   "title": "A Passage to India",
+   "author": "E. M. Forster",
+   "home": "uk",
+   "via": [
+    "line"
+   ]
+  }
+ ],
+ "iq": [
+  {
+   "id": "epic-of-gilgamesh",
+   "title": "The Epic of Gilgamesh",
+   "author": "Anonymous",
+   "home": "iq",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "arabian-nights",
+   "title": "One Thousand and One Nights",
+   "author": "Anonymous",
+   "home": "iq",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "in-search-of-walid-masoud",
+   "title": "In Search of Walid Masoud",
+   "author": "Jabra Ibrahim Jabra",
+   "home": "iq",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "men-in-the-sun",
+   "title": "Men in the Sun",
+   "author": "Ghassan Kanafani",
+   "home": "iq",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-long-way-back",
+   "title": "The Long Way Back",
+   "author": "Fuad al-Takarli",
+   "home": "iq",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "frankenstein-in-baghdad",
+   "title": "Frankenstein in Baghdad",
+   "author": "Ahmed Saadawi",
+   "home": "iq",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "redeployment",
+   "title": "Redeployment",
+   "author": "Phil Klay",
+   "home": "iq",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-yellow-birds",
+   "title": "The Yellow Birds",
+   "author": "Kevin Powers",
+   "home": "iq",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "tattoo-rubaie",
+   "title": "The Tattoo Mark",
+   "author": "Abdul Rahman Majeed al-Rubaie",
+   "home": "iq",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "ir": [
+  {
+   "id": "the-blind-owl",
+   "title": "The Blind Owl",
+   "author": "Sadegh Hedayat",
+   "home": "ir",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "shahnameh",
+   "title": "Shahnameh (The Book of Kings)",
+   "author": "Ferdowsi",
+   "home": "ir",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "divan-of-hafez",
+   "title": "The Divan of Hafez",
+   "author": "Hafez",
+   "home": "ir",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "gulistan",
+   "title": "Gulistan (The Rose Garden)",
+   "author": "Saadi",
+   "home": "ir",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "rubaiyat-khayyam",
+   "title": "Rubaiyat (Quatrains)",
+   "author": "Omar Khayyam",
+   "home": "ir",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "savushun",
+   "title": "Savushun",
+   "author": "Simin Daneshvar",
+   "home": "ir",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "alamut-bartol",
+   "title": "Alamut",
+   "author": "Vladimir Bartol",
+   "home": "ir",
+   "via": [
+    "book",
+    "line"
    ]
   }
  ],
@@ -9407,6 +12840,56 @@
   {
    "id": "advent-gunnarsson",
    "title": "Advent",
+   "author": "Gunnar Gunnarsson",
+   "home": "is",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "brekkukotsannall",
+   "title": "The Fish Can Sing",
+   "author": "Halldór Laxness",
+   "home": "is",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "grafarthogn",
+   "title": "Silence of the Grave",
+   "author": "Arnaldur Indriðason",
+   "home": "is",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "laxdaela-saga",
+   "title": "Laxdæla saga",
+   "author": "Anonymous",
+   "home": "is",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "prose-edda",
+   "title": "The Prose Edda",
+   "author": "Snorri Sturluson",
+   "home": "is",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "skibe-paa-himlen",
+   "title": "Ships of the Sky",
    "author": "Gunnar Gunnarsson",
    "home": "is",
    "via": [
@@ -10293,6 +13776,66 @@
    ]
   },
   {
+   "id": "if-on-a-winters-night",
+   "title": "If on a Winter's Night a Traveller",
+   "author": "Italo Calvino",
+   "home": "it",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "ragazzi-di-vita",
+   "title": "Ragazzi di vita",
+   "author": "Pier Paolo Pasolini",
+   "home": "it",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "the-skin-malaparte",
+   "title": "The Skin",
+   "author": "Curzio Malaparte",
+   "home": "it",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "death-of-virgil",
+   "title": "The Death of Virgil",
+   "author": "Hermann Broch",
+   "home": "it",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "bomarzo",
+   "title": "Bomarzo",
+   "author": "Manuel Mujica Láinez",
+   "home": "it",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "journey-by-moonlight",
+   "title": "Journey by Moonlight",
+   "author": "Antal Szerb",
+   "home": "it",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "pt-childe-harold",
    "title": "Childe Harold's Pilgrimage",
    "author": "Lord Byron",
@@ -10308,6 +13851,191 @@
    "home": "uk",
    "via": [
     "house"
+   ]
+  },
+  {
+   "id": "pl-quo-vadis",
+   "title": "Quo Vadis",
+   "author": "Henryk Sienkiewicz",
+   "home": "pl",
+   "via": [
+    "house"
+   ]
+  }
+ ],
+ "jm": [
+  {
+   "id": "a-brief-history-of-seven-killings",
+   "title": "A Brief History of Seven Killings",
+   "author": "Marlon James",
+   "home": "jm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-harder-they-come",
+   "title": "The Harder They Come",
+   "author": "Michael Thelwell",
+   "home": "jm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "hurricane-salkey",
+   "title": "Hurricane",
+   "author": "Andrew Salkey",
+   "home": "jm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "sprat-morrison",
+   "title": "Sprat Morrison",
+   "author": "Jean D'Costa",
+   "home": "jm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-lunatic-winkler",
+   "title": "The Lunatic",
+   "author": "Anthony C. Winkler",
+   "home": "jm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "escape-to-last-man-peak",
+   "title": "Escape to Last Man Peak",
+   "author": "Jean D'Costa",
+   "home": "jm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-cloud-with-the-silver-lining",
+   "title": "The Cloud with the Silver Lining",
+   "author": "C. Everard Palmer",
+   "home": "jm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "a-cow-called-boy",
+   "title": "A Cow Called Boy",
+   "author": "C. Everard Palmer",
+   "home": "jm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "my-father-sun-sun-johnson",
+   "title": "My Father, Sun-Sun Johnson",
+   "author": "C. Everard Palmer",
+   "home": "jm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "wide-sargasso-sea",
+   "title": "Wide Sargasso Sea",
+   "author": "Jean Rhys",
+   "home": "jm",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "jo": [
+  {
+   "id": "sultana-halasa",
+   "title": "Sultana",
+   "author": "Ghalib Halasa",
+   "home": "jo",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "confessions-of-a-silencer",
+   "title": "Confessions of a Silencer",
+   "author": "Mu'nis al-Razzaz",
+   "home": "jo",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "you-as-of-today",
+   "title": "You as of Today",
+   "author": "Tayseer Sboul",
+   "home": "jo",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "notebooks-of-the-bookseller",
+   "title": "Notebooks of the Bookseller",
+   "author": "Jalal Barjas",
+   "home": "jo",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "velvet-habayeb",
+   "title": "Velvet",
+   "author": "Huzama Habayeb",
+   "home": "jo",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "story-of-a-city",
+   "title": "Story of a City: A Childhood in Amman",
+   "author": "Abdul Rahman Munif",
+   "home": "jo",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "seven-pillars-of-wisdom",
+   "title": "Seven Pillars of Wisdom",
+   "author": "T. E. Lawrence",
+   "home": "ks",
+   "via": [
+    "line"
    ]
   }
  ],
@@ -10958,6 +14686,7 @@
    "home": "jp",
    "via": [
     "book",
+    "house",
     "line"
    ]
   },
@@ -11110,6 +14839,100 @@
     "book",
     "line"
    ]
+  },
+  {
+   "id": "thousand-cranes",
+   "title": "Thousand Cranes",
+   "author": "Yasunari Kawabata",
+   "home": "jp",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "confessions-of-a-mask",
+   "title": "Confessions of a Mask",
+   "author": "Yukio Mishima",
+   "home": "jp",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "some-prefer-nettles",
+   "title": "Some Prefer Nettles",
+   "author": "Jun'ichiro Tanizaki",
+   "home": "jp",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "norwegian-wood",
+   "title": "Norwegian Wood",
+   "author": "Haruki Murakami",
+   "home": "jp",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "beauty-and-sadness",
+   "title": "Beauty and Sadness",
+   "author": "Yasunari Kawabata",
+   "home": "jp",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "sound-of-the-mountain",
+   "title": "The Sound of the Mountain",
+   "author": "Yasunari Kawabata",
+   "home": "jp",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "twilight-years",
+   "title": "The Twilight Years",
+   "author": "Sawako Ariyoshi",
+   "home": "jp",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "forbidden-colors",
+   "title": "Forbidden Colors",
+   "author": "Yukio Mishima",
+   "home": "jp",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "out-kirino",
+   "title": "Out",
+   "author": "Natsuo Kirino",
+   "home": "jp",
+   "via": [
+    "book",
+    "house"
+   ]
   }
  ],
  "ke": [
@@ -11178,6 +15001,551 @@
    "author": "Luís de Camões",
    "home": "pt",
    "via": [
+    "line"
+   ]
+  }
+ ],
+ "kg": [
+  {
+   "id": "jamilia",
+   "title": "Jamilia",
+   "author": "Chingiz Aitmatov",
+   "home": "kg",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "the-white-steamship",
+   "title": "The White Steamship",
+   "author": "Chingiz Aitmatov",
+   "home": "kg",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "epic-of-manas",
+   "title": "The Epic of Manas",
+   "author": "Anonymous",
+   "home": "kg",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  }
+ ],
+ "kh": [
+  {
+   "id": "first-they-killed-my-father",
+   "title": "First They Killed My Father",
+   "author": "Loung Ung",
+   "home": "kh",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "royal-way",
+   "title": "The Royal Way",
+   "author": "André Malraux",
+   "home": "kh",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "sea-wall",
+   "title": "The Sea Wall",
+   "author": "Marguerite Duras",
+   "home": "kh",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "ki": [
+  {
+   "id": "a-pattern-of-islands",
+   "title": "A Pattern of Islands",
+   "author": "Arthur Grimble",
+   "home": "ki",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "km": [
+  {
+   "id": "a-girl-called-eel",
+   "title": "A Girl Called Eel",
+   "author": "Ali Zamir",
+   "home": "km",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "kn": [
+  {
+   "id": "a-state-of-independence",
+   "title": "A State of Independence",
+   "author": "Caryl Phillips",
+   "home": "kn",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "kp": [
+  {
+   "id": "orphan-masters-son",
+   "title": "The Orphan Master's Son",
+   "author": "Adam Johnson",
+   "home": "kp",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-guest-hwang",
+   "title": "The Guest",
+   "author": "Hwang Sok-yong",
+   "home": "kp",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "girl-with-seven-names",
+   "title": "The Girl with Seven Names",
+   "author": "Hyeonseo Lee",
+   "home": "kp",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "kr": [
+  {
+   "id": "the-square-choi",
+   "title": "The Square",
+   "author": "Choi In-hun",
+   "home": "kr",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "wings-yi-sang",
+   "title": "Wings",
+   "author": "Yi Sang",
+   "home": "kr",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "three-generations-yom",
+   "title": "Three Generations",
+   "author": "Yom Sang-seop",
+   "home": "kr",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "mujeong",
+   "title": "The Heartless",
+   "author": "Yi Kwang-su",
+   "home": "kr",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-vegetarian-han-kang",
+   "title": "The Vegetarian",
+   "author": "Han Kang",
+   "home": "kr",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-dwarf-cho",
+   "title": "The Dwarf",
+   "author": "Cho Se-hui",
+   "home": "kr",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "mujin-gihaeng",
+   "title": "Record of a Journey to Mujin",
+   "author": "Kim Seung-ok",
+   "home": "kr",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "toji-land",
+   "title": "Land",
+   "author": "Pak Kyong-ni",
+   "home": "kr",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "camellias-kim-yujeong",
+   "title": "Camellias",
+   "author": "Kim Yu-jeong",
+   "home": "kr",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "muddy-stream",
+   "title": "Muddy Stream",
+   "author": "Chae Man-sik",
+   "home": "kr",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "ks": [
+  {
+   "id": "cities-of-salt",
+   "title": "Cities of Salt",
+   "author": "Abdul Rahman Munif",
+   "home": "ks",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-doves-necklace",
+   "title": "The Dove's Necklace",
+   "author": "Raja Alem",
+   "home": "ks",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "throwing-sparks",
+   "title": "Throwing Sparks",
+   "author": "Abdo Khal",
+   "home": "ks",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "a-small-death",
+   "title": "A Small Death",
+   "author": "Mohammed Hasan Alwan",
+   "home": "ks",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "voyage-of-the-cranes",
+   "title": "Voyage of the Cranes in the Cities of Agate",
+   "author": "Omaima Al-Khamis",
+   "home": "ks",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "seven-pillars-of-wisdom",
+   "title": "Seven Pillars of Wisdom",
+   "author": "T. E. Lawrence",
+   "home": "ks",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "autobiography-malcolm-x",
+   "title": "The Autobiography of Malcolm X",
+   "author": "Malcolm X",
+   "home": "us",
+   "via": [
+    "line"
+   ]
+  }
+ ],
+ "kw": [
+  {
+   "id": "bamboo-stalk",
+   "title": "The Bamboo Stalk",
+   "author": "Saud Alsanousi",
+   "home": "kw",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "against-the-loveless-world",
+   "title": "Against the Loveless World",
+   "author": "Susan Abulhawa",
+   "home": "kw",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "men-in-the-sun",
+   "title": "Men in the Sun",
+   "author": "Ghassan Kanafani",
+   "home": "iq",
+   "via": [
+    "line"
+   ]
+  }
+ ],
+ "kz": [
+  {
+   "id": "path-of-abai",
+   "title": "The Path of Abai",
+   "author": "Mukhtar Auezov",
+   "home": "kz",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "day-lasts-more-than-a-hundred-years",
+   "title": "The Day Lasts More Than a Hundred Years",
+   "author": "Chingiz Aitmatov",
+   "home": "kz",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "faculty-of-useless-knowledge",
+   "title": "The Faculty of Useless Knowledge",
+   "author": "Yury Dombrovsky",
+   "home": "kz",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "ivan-denisovich",
+   "title": "One Day in the Life of Ivan Denisovich",
+   "author": "Aleksandr Solzhenitsyn",
+   "home": "ru",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "house-of-the-dead",
+   "title": "Notes from the House of the Dead",
+   "author": "Fyodor Dostoevsky",
+   "home": "ru",
+   "via": [
+    "house"
+   ]
+  }
+ ],
+ "la": [
+  {
+   "id": "sang-sinxay",
+   "title": "Sang Sinxay",
+   "author": "Pang Kham",
+   "home": "la",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "coroners-lunch",
+   "title": "The Coroner's Lunch",
+   "author": "Colin Cotterill",
+   "home": "la",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "lb": [
+  {
+   "id": "the-prophet-gibran",
+   "title": "The Prophet",
+   "author": "Kahlil Gibran",
+   "home": "lb",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "gate-of-the-sun",
+   "title": "Gate of the Sun",
+   "author": "Elias Khoury",
+   "home": "lb",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-story-of-zahra",
+   "title": "The Story of Zahra",
+   "author": "Hanan al-Shaykh",
+   "home": "lb",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "i-live-baalbaki",
+   "title": "I Live",
+   "author": "Layla Baalbaki",
+   "home": "lb",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "lc": [
+  {
+   "id": "omeros",
+   "title": "Omeros",
+   "author": "Derek Walcott",
+   "home": "lc",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "li": [
+  {
+   "id": "fur-immer-die-alpen",
+   "title": "Für immer die Alpen",
+   "author": "Benjamin Quaderer",
+   "home": "li",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "lk": [
+  {
+   "id": "the-seven-moons-of-maali-almeida",
+   "title": "The Seven Moons of Maali Almeida",
+   "author": "Shehan Karunatilaka",
+   "home": "lk",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "anils-ghost",
+   "title": "Anil's Ghost",
+   "author": "Michael Ondaatje",
+   "home": "lk",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "gamperaliya",
+   "title": "Gamperaliya (The Uprooted)",
+   "author": "Martin Wickramasinghe",
+   "home": "lk",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "lr": [
+  {
+   "id": "the-house-at-sugar-beach",
+   "title": "The House at Sugar Beach",
+   "author": "Helene Cooper",
+   "home": "lr",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "journey-without-maps",
+   "title": "Journey Without Maps",
+   "author": "Graham Greene",
+   "home": "lr",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "ls": [
+  {
+   "id": "pitseng",
+   "title": "Pitseng",
+   "author": "Thomas Mofolo",
+   "home": "ls",
+   "via": [
+    "book",
     "line"
    ]
   }
@@ -11380,6 +15748,40 @@
    ]
   }
  ],
+ "ly": [
+  {
+   "id": "bread-on-uncle-milads-table",
+   "title": "Bread on Uncle Milad's Table",
+   "author": "Mohammed Alnaas",
+   "home": "ly",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "the-return-matar",
+   "title": "The Return",
+   "author": "Hisham Matar",
+   "home": "ly",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-bleeding-of-the-stone",
+   "title": "The Bleeding of the Stone",
+   "author": "Ibrahim al-Koni",
+   "home": "ly",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  }
+ ],
  "ma": [
   {
    "id": "for-bread-alone",
@@ -11442,11 +15844,33 @@
    ]
   },
   {
+   "id": "le-passe-simple",
+   "title": "The Simple Past",
+   "author": "Driss Chraïbi",
+   "home": "ma",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "innocents-abroad",
    "title": "The Innocents Abroad",
    "author": "Mark Twain",
    "home": "it",
    "via": [
+    "line"
+   ]
+  }
+ ],
+ "mc": [
+  {
+   "id": "loser-takes-all",
+   "title": "Loser Takes All",
+   "author": "Graham Greene",
+   "home": "mc",
+   "via": [
+    "book",
     "line"
    ]
   }
@@ -11516,12 +15940,184 @@
    ]
   }
  ],
+ "mg": [
+  {
+   "id": "presque-songes",
+   "title": "Almost-Dreams (Presque-songes)",
+   "author": "Jean-Joseph Rabearivelo",
+   "home": "mg",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "beyond-the-rice-fields",
+   "title": "Beyond the Rice Fields",
+   "author": "Naivo",
+   "home": "mg",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "mh": [
+  {
+   "id": "melal",
+   "title": "Melal",
+   "author": "Robert Barclay",
+   "home": "mh",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
  "mk": [
   {
    "id": "pirej",
    "title": "Pirej (Couch Grass)",
    "author": "Petre M. Andreevski",
    "home": "mk",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "ml": [
+  {
+   "id": "segu-conde",
+   "title": "Segu",
+   "author": "Maryse Condé",
+   "home": "ml",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "fortunes-of-wangrin",
+   "title": "The Fortunes of Wangrin",
+   "author": "Amadou Hampâté Bâ",
+   "home": "ml",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "gods-bits-of-wood",
+   "title": "God's Bits of Wood",
+   "author": "Ousmane Sembène",
+   "home": "sn",
+   "via": [
+    "line"
+   ]
+  }
+ ],
+ "mm": [
+  {
+   "id": "burmese-days",
+   "title": "Burmese Days",
+   "author": "George Orwell",
+   "home": "mm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-glass-palace",
+   "title": "The Glass Palace",
+   "author": "Amitav Ghosh",
+   "home": "mm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "not-out-of-hate",
+   "title": "Not Out of Hate",
+   "author": "Journal Kyaw Ma Ma Lay",
+   "home": "mm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "shooting-an-elephant",
+   "title": "Shooting an Elephant",
+   "author": "George Orwell",
+   "home": "mm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "barrack-room-ballads",
+   "title": "Barrack-Room Ballads",
+   "author": "Rudyard Kipling",
+   "home": "mm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "residence-on-earth",
+   "title": "Residence on Earth",
+   "author": "Pablo Neruda",
+   "home": "sa",
+   "via": [
+    "house",
+    "line"
+   ]
+  }
+ ],
+ "mn": [
+  {
+   "id": "secret-history-of-the-mongols",
+   "title": "The Secret History of the Mongols",
+   "author": "Anonymous",
+   "home": "mn",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "beasts-men-and-gods",
+   "title": "Beasts, Men and Gods",
+   "author": "Ferdynand Ossendowski",
+   "home": "mn",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "wind-up-bird",
+   "title": "The Wind-Up Bird Chronicle",
+   "author": "Haruki Murakami",
+   "home": "jp",
+   "via": [
+    "line"
+   ]
+  }
+ ],
+ "mr": [
+  {
+   "id": "the-desert-and-the-drum",
+   "title": "The Desert and the Drum",
+   "author": "Mbarek Ould Beyrouk",
+   "home": "mr",
    "via": [
     "book",
     "line"
@@ -11544,6 +16140,298 @@
    "title": "V.",
    "author": "Thomas Pynchon",
    "home": "mt",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "mu": [
+  {
+   "id": "paul-et-virginie",
+   "title": "Paul and Virginia",
+   "author": "Jacques-Henri Bernardin de Saint-Pierre",
+   "home": "mu",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-last-brother",
+   "title": "The Last Brother",
+   "author": "Nathacha Appanah",
+   "home": "mu",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-prospector",
+   "title": "The Prospector",
+   "author": "J. M. G. Le Clézio",
+   "home": "mu",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "mv": [
+  {
+   "id": "the-rihla",
+   "title": "The Travels of Ibn Battuta",
+   "author": "Ibn Battuta",
+   "home": "mv",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "mw": [
+  {
+   "id": "boy-who-harnessed-the-wind",
+   "title": "The Boy Who Harnessed the Wind",
+   "author": "William Kamkwamba and Bryan Mealer",
+   "home": "mw",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "i-will-try-kayira",
+   "title": "I Will Try",
+   "author": "Legson Kayira",
+   "home": "mw",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "of-chameleons-and-gods",
+   "title": "Of Chameleons and Gods",
+   "author": "Jack Mapanje",
+   "home": "mw",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  }
+ ],
+ "mx": [
+  {
+   "id": "pedro-paramo",
+   "title": "Pedro Páramo",
+   "author": "Juan Rulfo",
+   "home": "mx",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "el-llano-en-llamas",
+   "title": "The Burning Plain",
+   "author": "Juan Rulfo",
+   "home": "mx",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "piedra-de-sol",
+   "title": "Sunstone",
+   "author": "Octavio Paz",
+   "home": "mx",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "labyrinth-of-solitude",
+   "title": "The Labyrinth of Solitude",
+   "author": "Octavio Paz",
+   "home": "mx",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "death-of-artemio-cruz",
+   "title": "The Death of Artemio Cruz",
+   "author": "Carlos Fuentes",
+   "home": "mx",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "like-water-for-chocolate",
+   "title": "Like Water for Chocolate",
+   "author": "Laura Esquivel",
+   "home": "mx",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "los-de-abajo",
+   "title": "The Underdogs",
+   "author": "Mariano Azuela",
+   "home": "mx",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "muerte-sin-fin",
+   "title": "Death without End",
+   "author": "José Gorostiza",
+   "home": "mx",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-power-and-the-glory",
+   "title": "The Power and the Glory",
+   "author": "Graham Greene",
+   "home": "mx",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "under-the-volcano",
+   "title": "Under the Volcano",
+   "author": "Malcolm Lowry",
+   "home": "uk",
+   "via": [
+    "line"
+   ]
+  }
+ ],
+ "my": [
+  {
+   "id": "hikayat-hang-tuah",
+   "title": "The Epic of Hang Tuah",
+   "author": "Anonymous",
+   "home": "my",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "garden-of-evening-mists",
+   "title": "The Garden of Evening Mists",
+   "author": "Tan Twan Eng",
+   "home": "my",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "gift-of-rain",
+   "title": "The Gift of Rain",
+   "author": "Tan Twan Eng",
+   "home": "my",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "liu-su-di",
+   "title": "Liu Su Di",
+   "author": "Li Zishu",
+   "home": "my",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "mz": [
+  {
+   "id": "sleepwalking-land",
+   "title": "Sleepwalking Land",
+   "author": "Mia Couto",
+   "home": "mz",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "niketche-chiziane",
+   "title": "The First Wife: A Tale of Polygamy",
+   "author": "Paulina Chiziane",
+   "home": "mz",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "we-killed-mangy-dog",
+   "title": "We Killed Mangy-Dog and Other Stories",
+   "author": "Luís Bernardo Honwana",
+   "home": "mz",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  }
+ ],
+ "na": [
+  {
+   "id": "sheltering-desert",
+   "title": "The Sheltering Desert",
+   "author": "Henno Martin",
+   "home": "na",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "purple-violet-oshaantu",
+   "title": "The Purple Violet of Oshaantu",
+   "author": "Neshani Andreas",
+   "home": "na",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "ne": [
+  {
+   "id": "sarraounia",
+   "title": "Sarraounia",
+   "author": "Abdoulaye Mamani",
+   "home": "ne",
    "via": [
     "book",
     "line"
@@ -11666,6 +16554,69 @@
    "title": "The Joys of Motherhood",
    "author": "Buchi Emecheta",
    "home": "ng",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "second-class-citizen",
+   "title": "Second-Class Citizen",
+   "author": "Buchi Emecheta",
+   "home": "ng",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "the-bride-price",
+   "title": "The Bride Price",
+   "author": "Buchi Emecheta",
+   "home": "ng",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "anthills-of-the-savannah",
+   "title": "Anthills of the Savannah",
+   "author": "Chinua Achebe",
+   "home": "ng",
+   "via": [
+    "book",
+    "house"
+   ]
+  }
+ ],
+ "ni": [
+  {
+   "id": "margarita-esta-linda-la-mar",
+   "title": "Margarita, How Beautiful the Sea",
+   "author": "Sergio Ramírez",
+   "home": "ni",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "azul-dario",
+   "title": "Azul...",
+   "author": "Rubén Darío",
+   "home": "ni",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "the-gospel-in-solentiname",
+   "title": "The Gospel in Solentiname",
+   "author": "Ernesto Cardenal",
+   "home": "ni",
    "via": [
     "book",
     "line"
@@ -11840,6 +16791,86 @@
    "home": "nl",
    "via": [
     "book"
+   ]
+  },
+  {
+   "id": "terug-naar-oegstgeest",
+   "title": "Return to Oegstgeest",
+   "author": "Jan Wolkers",
+   "home": "nl",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "mariken-van-nieumeghen",
+   "title": "Mary of Nijmegen",
+   "author": "Anonymous",
+   "home": "nl",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "spaanschen-brabander",
+   "title": "The Spanish Brabanter",
+   "author": "Gerbrand Adriaensz. Bredero",
+   "home": "nl",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "de-uitvreter",
+   "title": "The Freeloader",
+   "author": "Nescio",
+   "home": "nl",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "titaantjes",
+   "title": "Little Titans",
+   "author": "Nescio",
+   "home": "nl",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "lucifer-vondel",
+   "title": "Lucifer",
+   "author": "Joost van den Vondel",
+   "home": "nl",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "ministarstvo-boli",
+   "title": "The Ministry of Pain",
+   "author": "Dubravka Ugrešić",
+   "home": "nl",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "lisica-ugresic",
+   "title": "Fox",
+   "author": "Dubravka Ugrešić",
+   "home": "nl",
+   "via": [
+    "book",
+    "house"
    ]
   },
   {
@@ -12064,12 +17095,96 @@
    ]
   },
   {
+   "id": "master-builder",
+   "title": "The Master Builder",
+   "author": "Henrik Ibsen",
+   "home": "no",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "the-birds-vesaas",
+   "title": "The Birds",
+   "author": "Tarjei Vesaas",
+   "home": "no",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "septology",
+   "title": "Septology",
+   "author": "Jon Fosse",
+   "home": "no",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "jeppe-on-the-hill",
    "title": "Jeppe on the Hill",
    "author": "Ludvig Holberg",
    "home": "dk",
    "via": [
     "house"
+   ]
+  }
+ ],
+ "np": [
+  {
+   "id": "snow-leopard",
+   "title": "The Snow Leopard",
+   "author": "Peter Matthiessen",
+   "home": "np",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "annapurna-herzog",
+   "title": "Annapurna",
+   "author": "Maurice Herzog",
+   "home": "np",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "muna-madan",
+   "title": "Muna Madan",
+   "author": "Laxmi Prasad Devkota",
+   "home": "np",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "blue-mimosa",
+   "title": "Blue Mimosa",
+   "author": "Parijat",
+   "home": "np",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "nr": [
+  {
+   "id": "on-fragile-waves",
+   "title": "On Fragile Waves",
+   "author": "E. Lily Yu",
+   "home": "nr",
+   "via": [
+    "book",
+    "line"
    ]
   }
  ],
@@ -12264,18 +17379,93 @@
     "book",
     "line"
    ]
+  },
+  {
+   "id": "bliss-mansfield",
+   "title": "Bliss",
+   "author": "Katherine Mansfield",
+   "home": "nz",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "tangi",
+   "title": "Tangi",
+   "author": "Witi Ihimaera",
+   "home": "nz",
+   "via": [
+    "book",
+    "house"
+   ]
   }
  ],
- "pe": [
+ "om": [
   {
-   "id": "conquest-of-peru",
-   "title": "History of the Conquest of Peru",
-   "author": "William H. Prescott",
-   "home": "sa",
+   "id": "celestial-bodies",
+   "title": "Celestial Bodies",
+   "author": "Jokha Alharthi",
+   "home": "om",
    "via": [
+    "book",
     "line"
    ]
   },
+  {
+   "id": "arabian-sands",
+   "title": "Arabian Sands",
+   "author": "Wilfred Thesiger",
+   "home": "om",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "sandstorm-rollins",
+   "title": "Sandstorm",
+   "author": "James Rollins",
+   "home": "om",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "pa": [
+  {
+   "id": "tailor-of-panama",
+   "title": "The Tailor of Panama",
+   "author": "John le Carré",
+   "home": "pa",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "two-serious-ladies",
+   "title": "Two Serious Ladies",
+   "author": "Jane Bowles",
+   "home": "pa",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "great-divide-henriquez",
+   "title": "The Great Divide",
+   "author": "Cristina Henríquez",
+   "home": "pa",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "pe": [
   {
    "id": "voyage-of-the-beagle",
    "title": "The Voyage of the Beagle",
@@ -12315,16 +17505,6 @@
    ]
   },
   {
-   "id": "the-giant-raft",
-   "title": "Eight Hundred Leagues on the Amazon",
-   "author": "Jules Verne",
-   "home": "sa",
-   "via": [
-    "house",
-    "line"
-   ]
-  },
-  {
    "id": "the-motorcycle-diaries",
    "title": "The Motorcycle Diaries",
    "author": "Ernesto Che Guevara",
@@ -12353,12 +17533,316 @@
    ]
   },
   {
+   "id": "un-mundo-para-julius",
+   "title": "A World for Julius",
+   "author": "Alfredo Bryce Echenique",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "el-mundo-es-ancho-y-ajeno",
+   "title": "Broad and Alien Is the World",
+   "author": "Ciro Alegría",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "los-rios-profundos",
+   "title": "Deep Rivers",
+   "author": "José María Arguedas",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "la-palabra-del-mudo",
+   "title": "The Word of the Speechless",
+   "author": "Julio Ramón Ribeyro",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "los-inocentes-reynoso",
+   "title": "The Innocents",
+   "author": "Oswaldo Reynoso",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "huerto-cerrado",
+   "title": "Huerto cerrado",
+   "author": "Alfredo Bryce Echenique",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "death-in-the-andes",
+   "title": "Death in the Andes",
+   "author": "Mario Vargas Llosa",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
    "id": "tradiciones-peruanas",
    "title": "Peruvian Traditions",
    "author": "Ricardo Palma",
    "home": "sa",
    "via": [
     "house"
+   ]
+  },
+  {
+   "id": "aunt-julia",
+   "title": "Aunt Julia and the Scriptwriter",
+   "author": "Mario Vargas Llosa",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "the-storyteller-vargas-llosa",
+   "title": "The Storyteller",
+   "author": "Mario Vargas Llosa",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "feast-of-the-goat",
+   "title": "The Feast of the Goat",
+   "author": "Mario Vargas Llosa",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "trilce",
+   "title": "Trilce",
+   "author": "César Vallejo",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "poemas-humanos",
+   "title": "Human Poems",
+   "author": "César Vallejo",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "spain-take-this-chalice",
+   "title": "Spain, Take This Chalice from Me",
+   "author": "César Vallejo",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "captain-pantoja",
+   "title": "Captain Pantoja and the Special Service",
+   "author": "Mario Vargas Llosa",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "red-april",
+   "title": "Red April",
+   "author": "Santiago Roncagliolo",
+   "home": "sa",
+   "via": [
+    "house"
+   ]
+  }
+ ],
+ "pg": [
+  {
+   "id": "mister-pip",
+   "title": "Mister Pip",
+   "author": "Lloyd Jones",
+   "home": "pg",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "euphoria-king",
+   "title": "Euphoria",
+   "author": "Lily King",
+   "home": "pg",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "crocodile-eri",
+   "title": "The Crocodile",
+   "author": "Vincent Eri",
+   "home": "pg",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "ph": [
+  {
+   "id": "noli-me-tangere",
+   "title": "Noli Me Tángere",
+   "author": "José Rizal",
+   "home": "ph",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "florante-at-laura",
+   "title": "Florante and Laura",
+   "author": "Francisco Balagtas",
+   "home": "ph",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "dekada-70",
+   "title": "Dekada '70",
+   "author": "Lualhati Bautista",
+   "home": "ph",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "smaller-and-smaller-circles",
+   "title": "Smaller and Smaller Circles",
+   "author": "F. H. Batacan",
+   "home": "ph",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "america-is-in-the-heart",
+   "title": "America Is in the Heart",
+   "author": "Carlos Bulosan",
+   "home": "ph",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "po-on",
+   "title": "Po-on",
+   "author": "F. Sionil José",
+   "home": "ph",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "pk": [
+  {
+   "id": "khuda-ki-basti",
+   "title": "God's Own Land",
+   "author": "Shaukat Siddiqui",
+   "home": "pk",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "basti-intizar-husain",
+   "title": "Basti",
+   "author": "Intizar Husain",
+   "home": "pk",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "udaas-naslain",
+   "title": "The Weary Generations",
+   "author": "Abdullah Hussain",
+   "home": "pk",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "raja-gidh",
+   "title": "Raja Gidh",
+   "author": "Bano Qudsia",
+   "home": "pk",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "chakiwara-mein-visaal",
+   "title": "Love in Chakiwara",
+   "author": "Muhammad Khalid Akhtar",
+   "home": "pk",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "kim-kipling",
+   "title": "Kim",
+   "author": "Rudyard Kipling",
+   "home": "pk",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "toba-tek-singh",
+   "title": "Toba Tek Singh",
+   "author": "Saadat Hasan Manto",
+   "home": "pk",
+   "via": [
+    "book",
+    "house",
+    "line"
    ]
   }
  ],
@@ -12976,6 +18460,66 @@
    ]
   },
   {
+   "id": "pl-solaris",
+   "title": "Solaris",
+   "author": "Stanisław Lem",
+   "home": "pl",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "pl-quo-vadis",
+   "title": "Quo Vadis",
+   "author": "Henryk Sienkiewicz",
+   "home": "pl",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "pl-popiol-i-diament",
+   "title": "Ashes and Diamonds",
+   "author": "Jerzy Andrzejewski",
+   "home": "pl",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "pl-bieguni",
+   "title": "Flights",
+   "author": "Olga Tokarczuk",
+   "home": "pl",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "pl-koniec-i-poczatek",
+   "title": "The End and the Beginning",
+   "author": "Wisława Szymborska",
+   "home": "pl",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "pl-poczatek",
+   "title": "The Beautiful Mrs Seidenman",
+   "author": "Andrzej Szczypiorski",
+   "home": "pl",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "cz-svejk",
    "title": "The Good Soldier Švejk",
    "author": "Jaroslav Hašek",
@@ -12999,6 +18543,69 @@
    "author": "Balys Sruoga",
    "home": "lt",
    "via": [
+    "line"
+   ]
+  }
+ ],
+ "ps": [
+  {
+   "id": "passage-to-the-plaza",
+   "title": "Passage to the Plaza",
+   "author": "Sahar Khalifeh",
+   "home": "ps",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "i-saw-ramallah",
+   "title": "I Saw Ramallah",
+   "author": "Mourid Barghouti",
+   "home": "ps",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "a-mask-the-colour-of-the-sky",
+   "title": "A Mask, the Colour of the Sky",
+   "author": "Basim Khandaqji",
+   "home": "ps",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "madmen-of-bethlehem",
+   "title": "The Madmen of Bethlehem",
+   "author": "Osama Alaysa",
+   "home": "ps",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "ben-hur",
+   "title": "Ben-Hur: A Tale of the Christ",
+   "author": "Lew Wallace",
+   "home": "ps",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "leaves-of-olives",
+   "title": "Leaves of Olives",
+   "author": "Mahmoud Darwish",
+   "home": "ps",
+   "via": [
+    "book",
+    "house",
     "line"
    ]
   }
@@ -13475,6 +19082,7 @@
    "home": "pt",
    "via": [
     "book",
+    "house",
     "line"
    ]
   },
@@ -13519,11 +19127,143 @@
    ]
   },
   {
+   "id": "pt-ensaio-cegueira",
+   "title": "Blindness",
+   "author": "José Saramago",
+   "home": "pt",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "pt-cerco-de-lisboa",
+   "title": "The History of the Siege of Lisbon",
+   "author": "José Saramago",
+   "home": "pt",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "pt-jangada-de-pedra",
+   "title": "The Stone Raft",
+   "author": "José Saramago",
+   "home": "pt",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "pt-todos-os-nomes",
+   "title": "All the Names",
+   "author": "José Saramago",
+   "home": "pt",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "pt-caim",
+   "title": "Cain",
+   "author": "José Saramago",
+   "home": "pt",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "pt-cus-de-judas",
+   "title": "The Land at the End of the World",
+   "author": "António Lobo Antunes",
+   "home": "pt",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "pt-regresso-caravelas",
+   "title": "The Return of the Caravels",
+   "author": "António Lobo Antunes",
+   "home": "pt",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "pt-fado-alexandrino",
+   "title": "Fado Alexandrino",
+   "author": "António Lobo Antunes",
+   "home": "pt",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "pt-tratado-paixoes",
+   "title": "Treatise on the Passions of the Soul",
+   "author": "António Lobo Antunes",
+   "home": "pt",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "pt-sinais-de-fogo",
+   "title": "Signs of Fire",
+   "author": "Jorge de Sena",
+   "home": "pt",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "pt-guardador-rebanhos",
+   "title": "The Keeper of Sheep",
+   "author": "Fernando Pessoa",
+   "home": "pt",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "pt-sophia-poems",
+   "title": "Poems of Sophia de Mello Breyner",
+   "author": "Sophia de Mello Breyner Andresen",
+   "home": "pt",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "candide",
    "title": "Candide",
    "author": "Voltaire",
    "home": "sa",
    "via": [
+    "line"
+   ]
+  }
+ ],
+ "pw": [
+  {
+   "id": "with-the-old-breed",
+   "title": "With the Old Breed",
+   "author": "E. B. Sledge",
+   "home": "pw",
+   "via": [
+    "book",
     "line"
    ]
   }
@@ -13540,22 +19280,24 @@
    ]
   },
   {
-   "id": "a-vanished-arcadia",
-   "title": "A Vanished Arcadia",
-   "author": "R. B. Cunninghame Graham",
-   "home": "sa",
-   "via": [
-    "house",
-    "line"
-   ]
-  },
-  {
    "id": "i-the-supreme",
    "title": "I the Supreme",
    "author": "Augusto Roa Bastos",
    "home": "sa",
    "via": [
     "house",
+    "line"
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "id": "love-comes-later",
+   "title": "Love Comes Later",
+   "author": "Mohanalakshmi Rajakumar",
+   "home": "qa",
+   "via": [
+    "book",
     "line"
    ]
   }
@@ -13639,6 +19381,76 @@
    "via": [
     "book",
     "line"
+   ]
+  },
+  {
+   "id": "nostalgia-cartarescu",
+   "title": "Nostalgia",
+   "author": "Mircea Cărtărescu",
+   "home": "ro",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "padurea-spanzuratilor",
+   "title": "Forest of the Hanged",
+   "author": "Liviu Rebreanu",
+   "home": "ro",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "solenoid-cartarescu",
+   "title": "Solenoid",
+   "author": "Mircea Cărtărescu",
+   "home": "ro",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "orbitor",
+   "title": "Blinding",
+   "author": "Mircea Cărtărescu",
+   "home": "ro",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "intunecare",
+   "title": "Darkening",
+   "author": "Cezar Petrescu",
+   "home": "ro",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "la-medeleni",
+   "title": "At Medeleni",
+   "author": "Ionel Teodoreanu",
+   "home": "ro",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "craii-de-curtea-veche",
+   "title": "Rakes of the Old Court",
+   "author": "Mateiu Caragiale",
+   "home": "ro",
+   "via": [
+    "book",
+    "house"
    ]
   },
   {
@@ -14850,11 +20662,103 @@
    ]
   },
   {
+   "id": "demons",
+   "title": "Demons",
+   "author": "Fyodor Dostoevsky",
+   "home": "ru",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "ivan-denisovich",
+   "title": "One Day in the Life of Ivan Denisovich",
+   "author": "Aleksandr Solzhenitsyn",
+   "home": "ru",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "death-of-ivan-ilyich",
+   "title": "The Death of Ivan Ilyich",
+   "author": "Leo Tolstoy",
+   "home": "ru",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "red-cavalry",
+   "title": "Red Cavalry",
+   "author": "Isaac Babel",
+   "home": "ru",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "pnin",
+   "title": "Pnin",
+   "author": "Vladimir Nabokov",
+   "home": "ru",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "unknown-soldier",
    "title": "The Unknown Soldier",
    "author": "Väinö Linna",
    "home": "fi",
    "via": [
+    "line"
+   ]
+  }
+ ],
+ "rw": [
+  {
+   "id": "sunday-pool-kigali",
+   "title": "A Sunday at the Pool in Kigali",
+   "author": "Gil Courtemanche",
+   "home": "rw",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "gorillas-in-the-mist",
+   "title": "Gorillas in the Mist",
+   "author": "Dian Fossey",
+   "home": "rw",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "murambi-book-of-bones",
+   "title": "Murambi, the Book of Bones",
+   "author": "Boubacar Boris Diop",
+   "home": "rw",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "cockroaches-mukasonga",
+   "title": "Cockroaches",
+   "author": "Scholastique Mukasonga",
+   "home": "rw",
+   "via": [
+    "book",
     "line"
    ]
   }
@@ -14888,27 +20792,9 @@
    ]
   },
   {
-   "id": "far-away-and-long-ago",
-   "title": "Far Away and Long Ago",
-   "author": "W. H. Hudson",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
    "id": "cuentos-de-amor-locura-muerte",
    "title": "Stories of Love, Madness and Death",
    "author": "Horacio Quiroga",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
-   "id": "imperio-jesuitico",
-   "title": "The Jesuit Empire",
-   "author": "Leopoldo Lugones",
    "home": "sa",
    "via": [
     "book"
@@ -14942,36 +20828,9 @@
    ]
   },
   {
-   "id": "iracema",
-   "title": "Iracema",
-   "author": "José de Alencar",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
    "id": "o-cortico",
    "title": "The Slum",
    "author": "Aluísio Azevedo",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
-   "id": "naturalist-on-the-amazons",
-   "title": "The Naturalist on the River Amazons",
-   "author": "Henry Walter Bates",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
-   "id": "through-the-brazilian-wilderness",
-   "title": "Through the Brazilian Wilderness",
-   "author": "Theodore Roosevelt",
    "home": "sa",
    "via": [
     "book"
@@ -15023,33 +20882,6 @@
    ]
   },
   {
-   "id": "azul",
-   "title": "Azul",
-   "author": "Rubén Darío",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
-   "id": "across-patagonia",
-   "title": "Across Patagonia",
-   "author": "Florence Dixie",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
-   "id": "crusoes-island",
-   "title": "Crusoe's Island",
-   "author": "J. Ross Browne",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
    "id": "in-patagonia",
    "title": "In Patagonia",
    "author": "Bruce Chatwin",
@@ -15071,15 +20903,6 @@
    "id": "desolacion",
    "title": "Desolation",
    "author": "Gabriela Mistral",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
-   "id": "conquest-of-peru",
-   "title": "History of the Conquest of Peru",
-   "author": "William H. Prescott",
    "home": "sa",
    "via": [
     "book"
@@ -15113,15 +20936,6 @@
    ]
   },
   {
-   "id": "the-purple-land",
-   "title": "The Purple Land",
-   "author": "W. H. Hudson",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
    "id": "ficciones",
    "title": "Ficciones",
    "author": "Jorge Luis Borges",
@@ -15134,33 +20948,6 @@
    "id": "open-veins-of-latin-america",
    "title": "Open Veins of Latin America",
    "author": "Eduardo Galeano",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
-   "id": "the-encantadas",
-   "title": "The Encantadas, or Enchanted Isles",
-   "author": "Herman Melville",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
-   "id": "my-delirium-on-chimborazo",
-   "title": "My Delirium on Chimborazo",
-   "author": "Simón Bolívar",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
-   "id": "up-the-orinoco-and-down-the-magdalena",
-   "title": "Up the Orinoco and Down the Magdalena",
-   "author": "J. A. Zahm",
    "home": "sa",
    "via": [
     "book"
@@ -15212,36 +20999,9 @@
    ]
   },
   {
-   "id": "personal-narrative",
-   "title": "Personal Narrative of Travels to the Equinoctial Regions of America",
-   "author": "Alexander von Humboldt",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
-   "id": "discovery-of-guiana",
-   "title": "The Discovery of Guiana",
-   "author": "Walter Raleigh",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
    "id": "the-lost-world",
    "title": "The Lost World",
    "author": "Arthur Conan Doyle",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
-   "id": "adventures-in-bolivia",
-   "title": "Adventures in Bolivia",
-   "author": "C. H. Prodgers",
    "home": "sa",
    "via": [
     "book"
@@ -15257,27 +21017,9 @@
    ]
   },
   {
-   "id": "a-vanished-arcadia",
-   "title": "A Vanished Arcadia",
-   "author": "R. B. Cunninghame Graham",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
    "id": "i-the-supreme",
    "title": "I the Supreme",
    "author": "Augusto Roa Bastos",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
-   "id": "wanderings-in-south-america",
-   "title": "Wanderings in South America",
-   "author": "Charles Waterton",
    "home": "sa",
    "via": [
     "book"
@@ -15311,15 +21053,6 @@
    ]
   },
   {
-   "id": "lighthouse-at-the-end-of-the-world",
-   "title": "The Lighthouse at the End of the World",
-   "author": "Jules Verne",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
    "id": "on-heroes-and-tombs",
    "title": "On Heroes and Tombs",
    "author": "Ernesto Sabato",
@@ -15332,24 +21065,6 @@
    "id": "the-motorcycle-diaries",
    "title": "The Motorcycle Diaries",
    "author": "Ernesto Che Guevara",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
-   "id": "the-giant-raft",
-   "title": "Eight Hundred Leagues on the Amazon",
-   "author": "Jules Verne",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
-   "id": "city-of-god",
-   "title": "City of God",
-   "author": "Paulo Lins",
    "home": "sa",
    "via": [
     "book"
@@ -15377,15 +21092,6 @@
    "id": "el-eternauta",
    "title": "The Eternaut",
    "author": "Héctor Germán Oesterheld",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
-   "id": "operacion-masacre",
-   "title": "Operation Massacre",
-   "author": "Rodolfo Walsh",
    "home": "sa",
    "via": [
     "book"
@@ -15554,26 +21260,8 @@
    ]
   },
   {
-   "id": "spring-with-a-broken-corner",
-   "title": "Spring with a Broken Corner",
-   "author": "Mario Benedetti",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
    "id": "the-book-of-embraces",
    "title": "The Book of Embraces",
-   "author": "Eduardo Galeano",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
-   "id": "soccer-in-sun-and-shadow",
-   "title": "Soccer in Sun and Shadow",
    "author": "Eduardo Galeano",
    "home": "sa",
    "via": [
@@ -15680,15 +21368,6 @@
    ]
   },
   {
-   "id": "a-dog-as-a-gift",
-   "title": "A Dog as a Gift",
-   "author": "Ariano Suassuna",
-   "home": "sa",
-   "via": [
-    "book"
-   ]
-  },
-  {
    "id": "an-invincible-memory",
    "title": "An Invincible Memory",
    "author": "João Ubaldo Ribeiro",
@@ -15776,6 +21455,686 @@
    "home": "sa",
    "via": [
     "book"
+   ]
+  },
+  {
+   "id": "el-tunel",
+   "title": "The Tunnel",
+   "author": "Ernesto Sabato",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "santa-evita",
+   "title": "Santa Evita",
+   "author": "Tomás Eloy Martínez",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "la-grande-saer",
+   "title": "La Grande",
+   "author": "Juan José Saer",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "el-pasado-pauls",
+   "title": "The Past",
+   "author": "Alan Pauls",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "santo-oficio-de-la-memoria",
+   "title": "Santo oficio de la memoria",
+   "author": "Mempo Giardinelli",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "el-vuelo-de-la-reina",
+   "title": "The Queen's Flight",
+   "author": "Tomás Eloy Martínez",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "passion-according-to-gh",
+   "title": "The Passion According to G.H.",
+   "author": "Clarice Lispector",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "lavoura-arcaica",
+   "title": "Ancient Tillage",
+   "author": "Raduan Nassar",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "a-rosa-do-povo",
+   "title": "The People's Rose",
+   "author": "Carlos Drummond de Andrade",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "libertinagem",
+   "title": "Libertinagem",
+   "author": "Manuel Bandeira",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "um-defeito-de-cor",
+   "title": "A Defect of Colour",
+   "author": "Ana Maria Gonçalves",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "cancao-para-ninar-menino-grande",
+   "title": "Lullaby for a Big Boy",
+   "author": "Conceição Evaristo",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "o-som-do-rugido-da-onca",
+   "title": "The Sound of the Jaguar's Roar",
+   "author": "Micheliny Verunschk",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "hijo-de-ladron",
+   "title": "Born Guilty",
+   "author": "Manuel Rojas",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "papelucho",
+   "title": "Papelucho",
+   "author": "Marcela Paz",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "confieso-que-he-vivido",
+   "title": "Memoirs",
+   "author": "Pablo Neruda",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "putas-asesinas",
+   "title": "Putas asesinas",
+   "author": "Roberto Bolaño",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "ardiente-paciencia",
+   "title": "Burning Patience",
+   "author": "Antonio Skármeta",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "un-mundo-para-julius",
+   "title": "A World for Julius",
+   "author": "Alfredo Bryce Echenique",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "el-mundo-es-ancho-y-ajeno",
+   "title": "Broad and Alien Is the World",
+   "author": "Ciro Alegría",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "los-rios-profundos",
+   "title": "Deep Rivers",
+   "author": "José María Arguedas",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "la-palabra-del-mudo",
+   "title": "The Word of the Speechless",
+   "author": "Julio Ramón Ribeyro",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "los-inocentes-reynoso",
+   "title": "The Innocents",
+   "author": "Oswaldo Reynoso",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "huerto-cerrado",
+   "title": "Huerto cerrado",
+   "author": "Alfredo Bryce Echenique",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "death-in-the-andes",
+   "title": "Death in the Andes",
+   "author": "Mario Vargas Llosa",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "la-voragine",
+   "title": "The Vortex",
+   "author": "José Eustasio Rivera",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "la-tejedora-de-coronas",
+   "title": "La tejedora de coronas",
+   "author": "Germán Espinosa",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "la-casa-grande",
+   "title": "La casa grande",
+   "author": "Álvaro Cepeda Samudio",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "el-desbarrancadero",
+   "title": "The Abyss",
+   "author": "Fernando Vallejo",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "no-one-writes-to-the-colonel",
+   "title": "No One Writes to the Colonel",
+   "author": "Gabriel García Márquez",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "of-love-and-other-demons",
+   "title": "Of Love and Other Demons",
+   "author": "Gabriel García Márquez",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "el-astillero",
+   "title": "The Shipyard",
+   "author": "Juan Carlos Onetti",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "la-novela-luminosa",
+   "title": "The Luminous Novel",
+   "author": "Mario Levrero",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "the-old-man-who-read-love-stories",
+   "title": "The Old Man Who Read Love Stories",
+   "author": "Luis Sepúlveda",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "dona-barbara",
+   "title": "Doña Bárbara",
+   "author": "Rómulo Gallegos",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "juan-de-la-rosa",
+   "title": "Juan de la Rosa: Memoirs of the Last Soldier of the Independence Movement",
+   "author": "Nataniel Aguirre",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "raza-de-bronce",
+   "title": "Race of Bronze",
+   "author": "Alcides Arguedas",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "la-chaskanawi",
+   "title": "La Chaskañawi",
+   "author": "Carlos Medinaceli",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "a-handful-of-dust",
+   "title": "A Handful of Dust",
+   "author": "Evelyn Waugh",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "dreamtigers",
+   "title": "Dreamtigers",
+   "author": "Jorge Luis Borges",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "seven-madmen",
+   "title": "The Seven Madmen",
+   "author": "Roberto Arlt",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "flamethrowers-arlt",
+   "title": "The Flamethrowers",
+   "author": "Roberto Arlt",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "invention-of-morel",
+   "title": "The Invention of Morel",
+   "author": "Adolfo Bioy Casares",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "blow-up-cortazar",
+   "title": "Blow-Up and Other Stories",
+   "author": "Julio Cortázar",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "betrayed-by-rita-hayworth",
+   "title": "Betrayed by Rita Hayworth",
+   "author": "Manuel Puig",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "heartbreak-tango",
+   "title": "Heartbreak Tango",
+   "author": "Manuel Puig",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "near-to-the-wild-heart",
+   "title": "Near to the Wild Heart",
+   "author": "Clarice Lispector",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "a-hen-lispector",
+   "title": "The Hen",
+   "author": "Clarice Lispector",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "tent-of-miracles",
+   "title": "Tent of Miracles",
+   "author": "Jorge Amado",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "obscene-madame-d",
+   "title": "The Obscene Madame D",
+   "author": "Hilda Hilst",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "sao-bernardo",
+   "title": "São Bernardo",
+   "author": "Graciliano Ramos",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "policarpo-quaresma",
+   "title": "The Sad End of Policarpo Quaresma",
+   "author": "Lima Barreto",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "trilce",
+   "title": "Trilce",
+   "author": "César Vallejo",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "poemas-humanos",
+   "title": "Human Poems",
+   "author": "César Vallejo",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "spain-take-this-chalice",
+   "title": "Spain, Take This Chalice from Me",
+   "author": "César Vallejo",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "captain-pantoja",
+   "title": "Captain Pantoja and the Special Service",
+   "author": "Mario Vargas Llosa",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "red-april",
+   "title": "Red April",
+   "author": "Santiago Roncagliolo",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "aunt-julia",
+   "title": "Aunt Julia and the Scriptwriter",
+   "author": "Mario Vargas Llosa",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "feast-of-the-goat",
+   "title": "The Feast of the Goat",
+   "author": "Mario Vargas Llosa",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "the-storyteller-vargas-llosa",
+   "title": "The Storyteller",
+   "author": "Mario Vargas Llosa",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "war-of-the-end-of-the-world",
+   "title": "The War of the End of the World",
+   "author": "Mario Vargas Llosa",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "of-love-and-shadows",
+   "title": "Of Love and Shadows",
+   "author": "Isabel Allende",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "my-tender-matador",
+   "title": "My Tender Matador",
+   "author": "Pedro Lemebel",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "autumn-of-the-patriarch",
+   "title": "The Autumn of the Patriarch",
+   "author": "Gabriel García Márquez",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "strange-pilgrims",
+   "title": "Strange Pilgrims",
+   "author": "Gabriel García Márquez",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "memories-of-my-melancholy-whores",
+   "title": "Memories of My Melancholy Whores",
+   "author": "Gabriel García Márquez",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "our-lady-of-the-assassins",
+   "title": "Our Lady of the Assassins",
+   "author": "Fernando Vallejo",
+   "home": "sa",
+   "via": [
+    "book"
+   ]
+  }
+ ],
+ "sb": [
+  {
+   "id": "thin-red-line",
+   "title": "The Thin Red Line",
+   "author": "James Jones",
+   "home": "sb",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-alternative-saunana",
+   "title": "The Alternative",
+   "author": "John Saunana",
+   "home": "sb",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "south-sea-tales",
+   "title": "South Sea Tales",
+   "author": "Jack London",
+   "home": "fj",
+   "via": [
+    "line"
+   ]
+  }
+ ],
+ "sc": [
+  {
+   "id": "for-your-eyes-only",
+   "title": "For Your Eyes Only",
+   "author": "Ian Fleming",
+   "home": "sc",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "sd": [
+  {
+   "id": "season-of-migration-to-the-north",
+   "title": "Season of Migration to the North",
+   "author": "Tayeb Salih",
+   "home": "sd",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "the-wedding-of-zein",
+   "title": "The Wedding of Zein",
+   "author": "Tayeb Salih",
+   "home": "sd",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "the-longing-of-the-dervish",
+   "title": "The Longing of the Dervish",
+   "author": "Hammour Ziada",
+   "home": "sd",
+   "via": [
+    "book",
+    "line"
    ]
   }
  ],
@@ -15971,6 +22330,128 @@
     "book",
     "line"
    ]
+  },
+  {
+   "id": "barabbas",
+   "title": "Barabbas",
+   "author": "Pär Lagerkvist",
+   "home": "se",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "the-dwarf",
+   "title": "The Dwarf",
+   "author": "Pär Lagerkvist",
+   "home": "se",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "ronia",
+   "title": "Ronia, the Robber's Daughter",
+   "author": "Astrid Lindgren",
+   "home": "se",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "karlson-on-the-roof",
+   "title": "Karlson on the Roof",
+   "author": "Astrid Lindgren",
+   "home": "se",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "brothers-lionheart",
+   "title": "The Brothers Lionheart",
+   "author": "Astrid Lindgren",
+   "home": "se",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "emperor-of-portugallia",
+   "title": "The Emperor of Portugallia",
+   "author": "Selma Lagerlöf",
+   "home": "se",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "lowenskold-ring",
+   "title": "The Löwensköld Ring",
+   "author": "Selma Lagerlöf",
+   "home": "se",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "road-to-klockrike",
+   "title": "The Road to Klockrike",
+   "author": "Harry Martinson",
+   "home": "se",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "serious-game",
+   "title": "The Serious Game",
+   "author": "Hjalmar Söderberg",
+   "home": "se",
+   "via": [
+    "book",
+    "house"
+   ]
+  }
+ ],
+ "sg": [
+  {
+   "id": "if-we-dream-too-long",
+   "title": "If We Dream Too Long",
+   "author": "Goh Poh Seng",
+   "home": "sg",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "fistful-of-colours",
+   "title": "Fistful of Colours",
+   "author": "Suchen Christine Lim",
+   "home": "sg",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "state-of-emergency-tiang",
+   "title": "State of Emergency",
+   "author": "Jeremy Tiang",
+   "home": "sg",
+   "via": [
+    "book",
+    "line"
+   ]
   }
  ],
  "si": [
@@ -16064,6 +22545,154 @@
    ]
   }
  ],
+ "sl": [
+  {
+   "id": "a-long-way-gone",
+   "title": "A Long Way Gone",
+   "author": "Ishmael Beah",
+   "home": "sl",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-memory-of-love",
+   "title": "The Memory of Love",
+   "author": "Aminatta Forna",
+   "home": "sl",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "heart-of-the-matter",
+   "title": "The Heart of the Matter",
+   "author": "Graham Greene",
+   "home": "uk",
+   "via": [
+    "line"
+   ]
+  }
+ ],
+ "sm": [
+  {
+   "id": "remarks-on-several-parts-of-italy",
+   "title": "Remarks on Several Parts of Italy",
+   "author": "Joseph Addison",
+   "home": "sm",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "sn": [
+  {
+   "id": "so-long-a-letter",
+   "title": "So Long a Letter",
+   "author": "Mariama Bâ",
+   "home": "sn",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-most-secret-memory-of-men",
+   "title": "The Most Secret Memory of Men",
+   "author": "Mohamed Mbougar Sarr",
+   "home": "sn",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "at-night-all-blood-is-black",
+   "title": "At Night All Blood Is Black",
+   "author": "David Diop",
+   "home": "sn",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "gods-bits-of-wood",
+   "title": "God's Bits of Wood",
+   "author": "Ousmane Sembène",
+   "home": "sn",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "ambiguous-adventure",
+   "title": "Ambiguous Adventure",
+   "author": "Cheikh Hamidou Kane",
+   "home": "sn",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "chants-dombre",
+   "title": "Chants d'ombre",
+   "author": "Léopold Sédar Senghor",
+   "home": "sn",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-belly-of-the-atlantic",
+   "title": "The Belly of the Atlantic",
+   "author": "Fatou Diome",
+   "home": "sn",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "so": [
+  {
+   "id": "maps-farah",
+   "title": "Maps",
+   "author": "Nuruddin Farah",
+   "home": "so",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "infidel-hirsi-ali",
+   "title": "Infidel",
+   "author": "Ayaan Hirsi Ali",
+   "home": "so",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "orchard-of-lost-souls",
+   "title": "The Orchard of Lost Souls",
+   "author": "Nadifa Mohamed",
+   "home": "so",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
  "sr": [
   {
    "id": "oroonoko",
@@ -16082,6 +22711,336 @@
    "home": "sa",
    "via": [
     "house",
+    "line"
+   ]
+  }
+ ],
+ "ss": [
+  {
+   "id": "what-is-the-what",
+   "title": "What Is the What",
+   "author": "Dave Eggers",
+   "home": "ss",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "st": [
+  {
+   "id": "equador",
+   "title": "Equator",
+   "author": "Miguel Sousa Tavares",
+   "home": "st",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "sv": [
+  {
+   "id": "revulsion-castellanos-moya",
+   "title": "Revulsion: Thomas Bernhard in San Salvador",
+   "author": "Horacio Castellanos Moya",
+   "home": "sv",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "one-day-of-life",
+   "title": "One Day of Life",
+   "author": "Manlio Argueta",
+   "home": "sv",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "solito-zamora",
+   "title": "Solito",
+   "author": "Javier Zamora",
+   "home": "sv",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "sy": [
+  {
+   "id": "the-desolate-time",
+   "title": "The Desolate Time",
+   "author": "Haidar Haidar",
+   "home": "sy",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "no-knives-in-the-kitchens",
+   "title": "No Knives in the Kitchens of This City",
+   "author": "Khaled Khalifa",
+   "home": "sy",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-sail-and-the-storm",
+   "title": "The Sail and the Storm",
+   "author": "Hanna Mina",
+   "home": "sy",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-epidemic-rahib",
+   "title": "The Epidemic",
+   "author": "Hani al-Rahib",
+   "home": "sy",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "the-vortex-kilani",
+   "title": "The Vortex",
+   "author": "Qamar Kilani",
+   "home": "sy",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "remorse-test",
+   "title": "Remorse Test",
+   "author": "Khalil Sweileh",
+   "home": "sy",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "sz": [
+  {
+   "id": "weeding-the-flowerbeds",
+   "title": "Weeding the Flowerbeds",
+   "author": "Sarah Mkhonza",
+   "home": "sz",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "td": [
+  {
+   "id": "the-roots-of-heaven",
+   "title": "The Roots of Heaven",
+   "author": "Romain Gary",
+   "home": "td",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "tg": [
+  {
+   "id": "the-village-of-waiting",
+   "title": "The Village of Waiting",
+   "author": "George Packer",
+   "home": "tg",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "th": [
+  {
+   "id": "luk-isan",
+   "title": "A Child of the Northeast",
+   "author": "Kampoon Boontawee",
+   "home": "th",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "four-reigns",
+   "title": "Four Reigns",
+   "author": "Kukrit Pramoj",
+   "home": "th",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-beach-garland",
+   "title": "The Beach",
+   "author": "Alex Garland",
+   "home": "th",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "bangkok-8",
+   "title": "Bangkok 8",
+   "author": "John Burdett",
+   "home": "th",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "platform-houellebecq",
+   "title": "Platform",
+   "author": "Michel Houellebecq",
+   "home": "th",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "tj": [
+  {
+   "id": "hurramabad-volos",
+   "title": "Hurramabad",
+   "author": "Andrei Volos",
+   "home": "tj",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "rudaki-poems",
+   "title": "The Poems of Rudaki",
+   "author": "Rudaki",
+   "home": "tj",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  }
+ ],
+ "tl": [
+  {
+   "id": "the-crossing-cardoso",
+   "title": "The Crossing",
+   "author": "Luís Cardoso",
+   "home": "tl",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "tm": [
+  {
+   "id": "soul-platonov",
+   "title": "Soul",
+   "author": "Andrei Platonov",
+   "home": "tm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "tale-of-aypi",
+   "title": "The Tale of Aypi",
+   "author": "Ak Welsapar",
+   "home": "tm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "magtymguly-poems",
+   "title": "The Poems of Magtymguly",
+   "author": "Magtymguly",
+   "home": "tm",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "tn": [
+  {
+   "id": "thus-spoke-abu-huraira",
+   "title": "Thus Spoke Abu Huraira",
+   "author": "Mahmoud Messadi",
+   "home": "tn",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "the-italian-mabkhout",
+   "title": "The Italian",
+   "author": "Shukri Mabkhout",
+   "home": "tn",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-pillar-of-salt",
+   "title": "The Pillar of Salt",
+   "author": "Albert Memmi",
+   "home": "tn",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "to": [
+  {
+   "id": "tales-of-the-tikongs",
+   "title": "Tales of the Tikongs",
+   "author": "Epeli Hauʻofa",
+   "home": "to",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "voyage-round-the-world-forster",
+   "title": "A Voyage Round the World",
+   "author": "Georg Forster",
+   "home": "to",
+   "via": [
+    "book",
     "line"
    ]
   }
@@ -16268,11 +23227,179 @@
    ]
   },
   {
+   "id": "ajax-sophocles",
+   "title": "Ajax",
+   "author": "Sophocles",
+   "home": "tr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "forty-rules-of-love",
+   "title": "The Forty Rules of Love",
+   "author": "Elif Shafak",
+   "home": "tr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "they-burn-the-thistles",
+   "title": "They Burn the Thistles",
+   "author": "Yaşar Kemal",
+   "home": "tr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "cevdet-bey",
+   "title": "Cevdet Bey and His Sons",
+   "author": "Orhan Pamuk",
+   "home": "tr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "white-castle",
+   "title": "The White Castle",
+   "author": "Orhan Pamuk",
+   "home": "tr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "season-in-hakkari",
+   "title": "A Season in Hakkari",
+   "author": "Ferit Edgü",
+   "home": "tr",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "pod-svobodnim-soncem",
    "title": "Under the Free Sun",
    "author": "Fran Saleški Finžgar",
    "home": "si",
    "via": [
+    "line"
+   ]
+  }
+ ],
+ "tt": [
+  {
+   "id": "a-house-for-mr-biswas",
+   "title": "A House for Mr Biswas",
+   "author": "V. S. Naipaul",
+   "home": "tt",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "miguel-street",
+   "title": "Miguel Street",
+   "author": "V. S. Naipaul",
+   "home": "tt",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-dragon-cant-dance",
+   "title": "The Dragon Can't Dance",
+   "author": "Earl Lovelace",
+   "home": "tt",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "a-brighter-sun",
+   "title": "A Brighter Sun",
+   "author": "Sam Selvon",
+   "home": "tt",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-year-in-san-fernando",
+   "title": "The Year in San Fernando",
+   "author": "Michael Anthony",
+   "home": "tt",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-mermaid-of-black-conch",
+   "title": "The Mermaid of Black Conch",
+   "author": "Monique Roffey",
+   "home": "tt",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "tv": [
+  {
+   "id": "where-the-hell-is-tuvalu",
+   "title": "Where the Hell Is Tuvalu?",
+   "author": "Philip Ells",
+   "home": "tv",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "tz": [
+  {
+   "id": "paradise-gurnah",
+   "title": "Paradise",
+   "author": "Abdulrazak Gurnah",
+   "home": "tz",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "the-snows-of-kilimanjaro",
+   "title": "The Snows of Kilimanjaro",
+   "author": "Ernest Hemingway",
+   "home": "tz",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "utenzi-wa-vita-vya-uhuru",
+   "title": "Utenzi wa Vita vya Uhuru",
+   "author": "Shaaban Robert",
+   "home": "tz",
+   "via": [
+    "book",
+    "house",
     "line"
    ]
   }
@@ -16429,6 +23556,56 @@
    ]
   },
   {
+   "id": "street-of-crocodiles",
+   "title": "The Street of Crocodiles",
+   "author": "Bruno Schulz",
+   "home": "ua",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "odessa-stories",
+   "title": "Odessa Stories",
+   "author": "Isaac Babel",
+   "home": "ua",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "dancing-in-odessa",
+   "title": "Dancing in Odessa",
+   "author": "Ilya Kaminsky",
+   "home": "ua",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "sobor-honchar",
+   "title": "The Cathedral",
+   "author": "Oles Honchar",
+   "home": "ua",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "old-world-landowners",
+   "title": "The Old World Landowners",
+   "author": "Nikolai Gogol",
+   "home": "ua",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "cherry-orchard",
    "title": "The Cherry Orchard",
    "author": "Anton Chekhov",
@@ -16445,6 +23622,39 @@
    "home": "ru",
    "via": [
     "house",
+    "line"
+   ]
+  }
+ ],
+ "ug": [
+  {
+   "id": "song-of-lawino",
+   "title": "Song of Lawino",
+   "author": "Okot p'Bitek",
+   "home": "ug",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "kintu-makumbi",
+   "title": "Kintu",
+   "author": "Jennifer Nansubuga Makumbi",
+   "home": "ug",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "last-king-of-scotland",
+   "title": "The Last King of Scotland",
+   "author": "Giles Foden",
+   "home": "ug",
+   "via": [
+    "book",
     "line"
    ]
   }
@@ -18605,6 +25815,7 @@
    "home": "uk",
    "via": [
     "book",
+    "house",
     "line"
    ]
   },
@@ -18669,6 +25880,77 @@
    ]
   },
   {
+   "id": "under-the-volcano",
+   "title": "Under the Volcano",
+   "author": "Malcolm Lowry",
+   "home": "uk",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "golden-notebook",
+   "title": "The Golden Notebook",
+   "author": "Doris Lessing",
+   "home": "uk",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "judith-hearne",
+   "title": "The Lonely Passion of Judith Hearne",
+   "author": "Brian Moore",
+   "home": "uk",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "the-lonely-londoners",
+   "title": "The Lonely Londoners",
+   "author": "Sam Selvon",
+   "home": "uk",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "wise-children",
+   "title": "Wise Children",
+   "author": "Angela Carter",
+   "home": "uk",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "bloody-chamber",
+   "title": "The Bloody Chamber",
+   "author": "Angela Carter",
+   "home": "uk",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "the-hours",
+   "title": "The Hours",
+   "author": "Michael Cunningham",
+   "home": "us",
+   "via": [
+    "line"
+   ]
+  },
+  {
    "id": "voyage-of-the-beagle",
    "title": "The Voyage of the Beagle",
    "author": "Charles Darwin",
@@ -18682,6 +25964,15 @@
    "title": "A Room with a View",
    "author": "E. M. Forster",
    "home": "it",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "bell-jar",
+   "title": "The Bell Jar",
+   "author": "Sylvia Plath",
+   "home": "us",
    "via": [
     "house"
    ]
@@ -18741,27 +26032,6 @@
    ]
   },
   {
-   "id": "gold-bug",
-   "title": "The Gold-Bug",
-   "author": "Edgar Allan Poe",
-   "home": "us",
-   "via": [
-    "book",
-    "house",
-    "line"
-   ]
-  },
-  {
-   "id": "marrow-of-tradition",
-   "title": "The Marrow of Tradition",
-   "author": "Charles W. Chesnutt",
-   "home": "us",
-   "via": [
-    "book",
-    "line"
-   ]
-  },
-  {
    "id": "winesburg-ohio",
    "title": "Winesburg, Ohio",
    "author": "Sherwood Anderson",
@@ -18779,16 +26049,6 @@
    "via": [
     "book",
     "house",
-    "line"
-   ]
-  },
-  {
-   "id": "entailed-hat",
-   "title": "The Entailed Hat; Or, Patty Cannon’s Times",
-   "author": "George Alfred Townsend",
-   "home": "us",
-   "via": [
-    "book",
     "line"
    ]
   },
@@ -18885,26 +26145,6 @@
    ]
   },
   {
-   "id": "roughing-it",
-   "title": "Roughing It",
-   "author": "Mark Twain",
-   "home": "us",
-   "via": [
-    "book",
-    "line"
-   ]
-  },
-  {
-   "id": "travels-in-alaska",
-   "title": "Travels in Alaska",
-   "author": "John Muir",
-   "home": "us",
-   "via": [
-    "book",
-    "line"
-   ]
-  },
-  {
    "id": "virginian",
    "title": "The Virginian: A Horseman of the Plains",
    "author": "Owen Wister",
@@ -18933,16 +26173,6 @@
    "via": [
     "book",
     "house"
-   ]
-  },
-  {
-   "id": "main-travelled-roads",
-   "title": "Main-Travelled Roads",
-   "author": "Hamlin Garland",
-   "home": "us",
-   "via": [
-    "book",
-    "line"
    ]
   },
   {
@@ -19008,37 +26238,6 @@
    ]
   },
   {
-   "id": "american-notes",
-   "title": "American Notes for General Circulation",
-   "author": "Charles Dickens",
-   "home": "us",
-   "via": [
-    "book",
-    "line"
-   ]
-  },
-  {
-   "id": "life-in-iron-mills",
-   "title": "Life in the Iron-Mills",
-   "author": "Rebecca Harding Davis",
-   "home": "us",
-   "via": [
-    "book",
-    "line"
-   ]
-  },
-  {
-   "id": "letters-emily-dickinson",
-   "title": "Letters of Emily Dickinson",
-   "author": "Emily Dickinson",
-   "home": "us",
-   "via": [
-    "book",
-    "house",
-    "line"
-   ]
-  },
-  {
    "id": "us-call-of-the-wild",
    "title": "The Call of the Wild",
    "author": "Jack London",
@@ -19053,27 +26252,6 @@
    "id": "us-sea-wolf",
    "title": "The Sea-Wolf",
    "author": "Jack London",
-   "home": "us",
-   "via": [
-    "book",
-    "house",
-    "line"
-   ]
-  },
-  {
-   "id": "us-steep-trails",
-   "title": "Steep Trails",
-   "author": "John Muir",
-   "home": "us",
-   "via": [
-    "book",
-    "line"
-   ]
-  },
-  {
-   "id": "us-rolling-stones",
-   "title": "Rolling Stones",
-   "author": "O. Henry",
    "home": "us",
    "via": [
     "book",
@@ -19222,7 +26400,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -19242,7 +26421,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -19252,7 +26432,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -19292,7 +26473,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -19312,7 +26494,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -19332,7 +26515,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -19392,7 +26576,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -19402,7 +26587,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -19433,7 +26619,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -19551,7 +26738,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -19571,7 +26759,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -19581,7 +26770,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -19602,7 +26792,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -19684,7 +26875,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -19714,7 +26906,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -19776,7 +26969,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -19786,7 +26980,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -19857,7 +27052,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -19943,28 +27139,9 @@
    ]
   },
   {
-   "id": "secret-life-bees",
-   "title": "The Secret Life of Bees",
-   "author": "Sue Monk Kidd",
-   "home": "us",
-   "via": [
-    "book"
-   ]
-  },
-  {
    "id": "from-here-eternity",
    "title": "From Here to Eternity",
    "author": "James Jones",
-   "home": "us",
-   "via": [
-    "book",
-    "house"
-   ]
-  },
-  {
-   "id": "goon-squad",
-   "title": "A Visit from the Goon Squad",
-   "author": "Jennifer Egan",
    "home": "us",
    "via": [
     "book"
@@ -19988,15 +27165,6 @@
    "via": [
     "book",
     "house"
-   ]
-  },
-  {
-   "id": "known-world",
-   "title": "The Known World",
-   "author": "Edward P. Jones",
-   "home": "us",
-   "via": [
-    "book"
    ]
   },
   {
@@ -20087,7 +27255,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -20097,7 +27266,8 @@
    "home": "us",
    "via": [
     "book",
-    "house"
+    "house",
+    "line"
    ]
   },
   {
@@ -20119,15 +27289,6 @@
     "book",
     "house",
     "line"
-   ]
-  },
-  {
-   "id": "arctic-dreams",
-   "title": "Arctic Dreams",
-   "author": "Barry Lopez",
-   "home": "us",
-   "via": [
-    "book"
    ]
   },
   {
@@ -20166,7 +27327,8 @@
    "author": "Tara Westover",
    "home": "us",
    "via": [
-    "book"
+    "book",
+    "line"
    ]
   },
   {
@@ -20208,15 +27370,6 @@
    "via": [
     "book",
     "house"
-   ]
-  },
-  {
-   "id": "snowy-day",
-   "title": "The Snowy Day",
-   "author": "Ezra Jack Keats",
-   "home": "us",
-   "via": [
-    "book"
    ]
   },
   {
@@ -20286,7 +27439,8 @@
    "author": "Carol Ryrie Brink",
    "home": "us",
    "via": [
-    "book"
+    "book",
+    "line"
    ]
   },
   {
@@ -20300,30 +27454,13 @@
    ]
   },
   {
-   "id": "westing-game",
-   "title": "The Westing Game",
-   "author": "Ellen Raskin",
-   "home": "us",
-   "via": [
-    "book"
-   ]
-  },
-  {
-   "id": "holes",
-   "title": "Holes",
-   "author": "Louis Sachar",
-   "home": "us",
-   "via": [
-    "book"
-   ]
-  },
-  {
    "id": "absolutely-true-diary",
    "title": "The Absolutely True Diary of a Part-Time Indian",
    "author": "Sherman Alexie",
    "home": "us",
    "via": [
-    "book"
+    "book",
+    "line"
    ]
   },
   {
@@ -20347,6 +27484,626 @@
    ]
   },
   {
+   "id": "catcher-in-the-rye",
+   "title": "The Catcher in the Rye",
+   "author": "J. D. Salinger",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "winters-tale-helprin",
+   "title": "Winter's Tale",
+   "author": "Mark Helprin",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "ragtime",
+   "title": "Ragtime",
+   "author": "E. L. Doctorow",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "underworld-delillo",
+   "title": "Underworld",
+   "author": "Don DeLillo",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "autobiography-malcolm-x",
+   "title": "The Autobiography of Malcolm X",
+   "author": "Malcolm X",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "tree-grows-brooklyn",
+   "title": "A Tree Grows in Brooklyn",
+   "author": "Betty Smith",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "godfather-puzo",
+   "title": "The Godfather",
+   "author": "Mario Puzo",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "year-magical-thinking",
+   "title": "The Year of Magical Thinking",
+   "author": "Joan Didion",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "power-broker",
+   "title": "The Power Broker",
+   "author": "Robert A. Caro",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "plot-against-america",
+   "title": "The Plot Against America",
+   "author": "Philip Roth",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "american-pastoral",
+   "title": "American Pastoral",
+   "author": "Philip Roth",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "portnoys-complaint",
+   "title": "Portnoy's Complaint",
+   "author": "Philip Roth",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "independence-day-ford",
+   "title": "Independence Day",
+   "author": "Richard Ford",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "handmaids-tale",
+   "title": "The Handmaid's Tale",
+   "author": "Margaret Atwood",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "separate-peace",
+   "title": "A Separate Peace",
+   "author": "John Knowles",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "owen-meany",
+   "title": "A Prayer for Owen Meany",
+   "author": "John Irving",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "charlottes-web",
+   "title": "Charlotte's Web",
+   "author": "E. B. White",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "franklin-autobiography",
+   "title": "The Autobiography of Benjamin Franklin",
+   "author": "Benjamin Franklin",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "rabbit-angstrom",
+   "title": "Rabbit Angstrom (Rabbit, Run and its sequels)",
+   "author": "John Updike",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "lovely-bones",
+   "title": "The Lovely Bones",
+   "author": "Alice Sebold",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "killer-angels",
+   "title": "The Killer Angels",
+   "author": "Michael Shaara",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "confederacy-of-dunces",
+   "title": "A Confederacy of Dunces",
+   "author": "John Kennedy Toole",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "salvage-the-bones",
+   "title": "Salvage the Bones",
+   "author": "Jesmyn Ward",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "heart-lonely-hunter",
+   "title": "The Heart Is a Lonely Hunter",
+   "author": "Carson McCullers",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "deliverance-dickey",
+   "title": "Deliverance",
+   "author": "James Dickey",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "yearling",
+   "title": "The Yearling",
+   "author": "Marjorie Kinnan Rawlings",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "confessions-nat-turner",
+   "title": "The Confessions of Nat Turner",
+   "author": "William Styron",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-jungle",
+   "title": "The Jungle",
+   "author": "Upton Sinclair",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "main-street",
+   "title": "Main Street",
+   "author": "Sinclair Lewis",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "so-long-see-you-tomorrow",
+   "title": "So Long, See You Tomorrow",
+   "author": "William Maxwell",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "gilead-robinson",
+   "title": "Gilead",
+   "author": "Marilynne Robinson",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "evicted-desmond",
+   "title": "Evicted: Poverty and Profit in the American City",
+   "author": "Matthew Desmond",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "in-cold-blood",
+   "title": "In Cold Blood",
+   "author": "Truman Capote",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-outsiders",
+   "title": "The Outsiders",
+   "author": "S. E. Hinton",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "bless-me-ultima",
+   "title": "Bless Me, Ultima",
+   "author": "Rudolfo Anaya",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "blood-meridian",
+   "title": "Blood Meridian",
+   "author": "Cormac McCarthy",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "maltese-falcon",
+   "title": "The Maltese Falcon",
+   "author": "Dashiell Hammett",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "tales-of-the-city",
+   "title": "Tales of the City",
+   "author": "Armistead Maupin",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "joy-luck-club",
+   "title": "The Joy Luck Club",
+   "author": "Amy Tan",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "day-of-the-locust",
+   "title": "The Day of the Locust",
+   "author": "Nathanael West",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-sympathizer",
+   "title": "The Sympathizer",
+   "author": "Viet Thanh Nguyen",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "red-harvest",
+   "title": "Red Harvest",
+   "author": "Dashiell Hammett",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "housekeeping-robinson",
+   "title": "Housekeeping",
+   "author": "Marilynne Robinson",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "bury-my-heart",
+   "title": "Bury My Heart at Wounded Knee",
+   "author": "Dee Brown",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "pilgrim-tinker-creek",
+   "title": "Pilgrim at Tinker Creek",
+   "author": "Annie Dillard",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "faulkner-collected-stories",
+   "title": "Collected Stories of William Faulkner",
+   "author": "William Faulkner",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "lolita",
+   "title": "Lolita",
+   "author": "Vladimir Nabokov",
+   "home": "us",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "tobacco-road",
+   "title": "Tobacco Road",
+   "author": "Erskine Caldwell",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "hunt-red-october",
+   "title": "The Hunt for Red October",
+   "author": "Tom Clancy",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "interpreter-of-maladies",
+   "title": "Interpreter of Maladies",
+   "author": "Jhumpa Lahiri",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-hours",
+   "title": "The Hours",
+   "author": "Michael Cunningham",
+   "home": "us",
+   "via": [
+    "book"
+   ]
+  },
+  {
+   "id": "barbarian-days",
+   "title": "Barbarian Days: A Surfing Life",
+   "author": "William Finnegan",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "stevens-collected-poems",
+   "title": "The Collected Poems of Wallace Stevens",
+   "author": "Wallace Stevens",
+   "home": "us",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "absalom-absalom",
+   "title": "Absalom, Absalom!",
+   "author": "William Faulkner",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "portrait-of-a-lady",
+   "title": "The Portrait of a Lady",
+   "author": "Henry James",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "pale-fire",
+   "title": "Pale Fire",
+   "author": "Vladimir Nabokov",
+   "home": "us",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "poeta-en-nueva-york",
+   "title": "Poet in New York",
+   "author": "Federico García Lorca",
+   "home": "us",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "by-grand-central-station",
+   "title": "By Grand Central Station I Sat Down and Wept",
+   "author": "Elizabeth Smart",
+   "home": "us",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "trust-diaz",
+   "title": "Trust",
+   "author": "Hernan Diaz",
+   "home": "us",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "bell-jar",
+   "title": "The Bell Jar",
+   "author": "Sylvia Plath",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "lathe-of-heaven",
+   "title": "The Lathe of Heaven",
+   "author": "Ursula K. Le Guin",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "always-coming-home",
+   "title": "Always Coming Home",
+   "author": "Ursula K. Le Guin",
+   "home": "us",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
    "id": "hersenschimmen",
    "title": "Out of Mind",
    "author": "J. Bernlef",
@@ -20365,6 +28122,33 @@
    ]
   },
   {
+   "id": "catch-22",
+   "title": "Catch-22",
+   "author": "Joseph Heller",
+   "home": "it",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "fr-sun-also-rises",
+   "title": "The Sun Also Rises",
+   "author": "Ernest Hemingway",
+   "home": "fr",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "farewell-to-arms",
+   "title": "A Farewell to Arms",
+   "author": "Ernest Hemingway",
+   "home": "it",
+   "via": [
+    "house"
+   ]
+  },
+  {
    "id": "fr-journey-end-of-night",
    "title": "Journey to the End of the Night",
    "author": "Louis-Ferdinand Céline",
@@ -20375,16 +28159,6 @@
   }
  ],
  "uy": [
-  {
-   "id": "the-purple-land",
-   "title": "The Purple Land",
-   "author": "W. H. Hudson",
-   "home": "sa",
-   "via": [
-    "house",
-    "line"
-   ]
-  },
   {
    "id": "voyage-of-the-beagle",
    "title": "The Voyage of the Beagle",
@@ -20415,15 +28189,6 @@
    ]
   },
   {
-   "id": "spring-with-a-broken-corner",
-   "title": "Spring with a Broken Corner",
-   "author": "Mario Benedetti",
-   "home": "sa",
-   "via": [
-    "line"
-   ]
-  },
-  {
    "id": "the-book-of-embraces",
    "title": "The Book of Embraces",
    "author": "Eduardo Galeano",
@@ -20434,9 +28199,18 @@
    ]
   },
   {
-   "id": "soccer-in-sun-and-shadow",
-   "title": "Soccer in Sun and Shadow",
-   "author": "Eduardo Galeano",
+   "id": "el-astillero",
+   "title": "The Shipyard",
+   "author": "Juan Carlos Onetti",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  },
+  {
+   "id": "la-novela-luminosa",
+   "title": "The Luminous Novel",
+   "author": "Mario Levrero",
    "home": "sa",
    "via": [
     "line"
@@ -20461,6 +28235,47 @@
    ]
   }
  ],
+ "uz": [
+  {
+   "id": "cancer-ward",
+   "title": "Cancer Ward",
+   "author": "Aleksandr Solzhenitsyn",
+   "home": "uz",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "bygone-days",
+   "title": "Bygone Days",
+   "author": "Abdulla Qodiriy",
+   "home": "uz",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "samarkand-maalouf",
+   "title": "Samarkand",
+   "author": "Amin Maalouf",
+   "home": "uz",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "baburnama",
+   "title": "Baburnama",
+   "author": "Babur",
+   "home": "af",
+   "via": [
+    "line"
+   ]
+  }
+ ],
  "va": [
   {
    "id": "agony-and-the-ecstasy",
@@ -20473,37 +28288,19 @@
    ]
   }
  ],
+ "vc": [
+  {
+   "id": "spirits-in-the-dark",
+   "title": "Spirits in the Dark",
+   "author": "H. Nigel Thomas",
+   "home": "vc",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
  "ve": [
-  {
-   "id": "personal-narrative",
-   "title": "Personal Narrative of Travels to the Equinoctial Regions of America",
-   "author": "Alexander von Humboldt",
-   "home": "sa",
-   "via": [
-    "house",
-    "line"
-   ]
-  },
-  {
-   "id": "discovery-of-guiana",
-   "title": "The Discovery of Guiana",
-   "author": "Walter Raleigh",
-   "home": "sa",
-   "via": [
-    "house",
-    "line"
-   ]
-  },
-  {
-   "id": "up-the-orinoco-and-down-the-magdalena",
-   "title": "Up the Orinoco and Down the Magdalena",
-   "author": "J. A. Zahm",
-   "home": "sa",
-   "via": [
-    "house",
-    "line"
-   ]
-  },
   {
    "id": "the-lost-world",
    "title": "The Lost World",
@@ -20511,6 +28308,191 @@
    "home": "sa",
    "via": [
     "house",
+    "line"
+   ]
+  },
+  {
+   "id": "dona-barbara",
+   "title": "Doña Bárbara",
+   "author": "Rómulo Gallegos",
+   "home": "sa",
+   "via": [
+    "line"
+   ]
+  }
+ ],
+ "vn": [
+  {
+   "id": "sorrow-of-war",
+   "title": "The Sorrow of War",
+   "author": "Bảo Ninh",
+   "home": "vn",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "dumb-luck",
+   "title": "Dumb Luck",
+   "author": "Vũ Trọng Phụng",
+   "home": "vn",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "bi-vo",
+   "title": "The Pickpocket's Wife",
+   "author": "Nguyên Hồng",
+   "home": "vn",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-lover-duras",
+   "title": "The Lover",
+   "author": "Marguerite Duras",
+   "home": "vn",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-quiet-american",
+   "title": "The Quiet American",
+   "author": "Graham Greene",
+   "home": "vn",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "tale-of-kieu",
+   "title": "The Tale of Kiều",
+   "author": "Nguyễn Du",
+   "home": "vn",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "the-sympathizer",
+   "title": "The Sympathizer",
+   "author": "Viet Thanh Nguyen",
+   "home": "us",
+   "via": [
+    "line"
+   ]
+  }
+ ],
+ "vu": [
+  {
+   "id": "tales-of-the-south-pacific",
+   "title": "Tales of the South Pacific",
+   "author": "James A. Michener",
+   "home": "vu",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "getting-stoned-with-savages",
+   "title": "Getting Stoned with Savages",
+   "author": "J. Maarten Troost",
+   "home": "vu",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "ws": [
+  {
+   "id": "leaves-of-the-banyan-tree",
+   "title": "Leaves of the Banyan Tree",
+   "author": "Albert Wendt",
+   "home": "ws",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "der-papalagi",
+   "title": "The Papalagi",
+   "author": "Erich Scheurmann",
+   "home": "ws",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "treasure-island",
+   "title": "Treasure Island",
+   "author": "Robert Louis Stevenson",
+   "home": "uk",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "kidnapped",
+   "title": "Kidnapped",
+   "author": "Robert Louis Stevenson",
+   "home": "uk",
+   "via": [
+    "house"
+   ]
+  },
+  {
+   "id": "jekyll-and-hyde",
+   "title": "Strange Case of Dr Jekyll and Mr Hyde",
+   "author": "Robert Louis Stevenson",
+   "home": "uk",
+   "via": [
+    "house"
+   ]
+  }
+ ],
+ "ye": [
+  {
+   "id": "the-hostage-dammaj",
+   "title": "The Hostage",
+   "author": "Zayd Mutee' Dammaj",
+   "home": "ye",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "sanaa-an-open-city",
+   "title": "Sana'a: An Open City",
+   "author": "Mohammad Abdul-Wali",
+   "home": "ye",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "a-land-without-jasmine",
+   "title": "A Land Without Jasmine",
+   "author": "Wajdi al-Ahdal",
+   "home": "ye",
+   "via": [
+    "book",
     "line"
    ]
   }
@@ -20650,11 +28632,116 @@
    ]
   },
   {
+   "id": "julys-people",
+   "title": "July's People",
+   "author": "Nadine Gordimer",
+   "home": "za",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "the-conservationist",
+   "title": "The Conservationist",
+   "author": "Nadine Gordimer",
+   "home": "za",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "boyhood-coetzee",
+   "title": "Boyhood",
+   "author": "J. M. Coetzee",
+   "home": "za",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
+   "id": "the-blood-knot",
+   "title": "The Blood Knot",
+   "author": "Athol Fugard",
+   "home": "za",
+   "via": [
+    "book",
+    "house"
+   ]
+  },
+  {
    "id": "pt-lusiadas",
    "title": "The Lusiads",
    "author": "Luís de Camões",
    "home": "pt",
    "via": [
+    "line"
+   ]
+  }
+ ],
+ "zm": [
+  {
+   "id": "old-drift-serpell",
+   "title": "The Old Drift",
+   "author": "Namwali Serpell",
+   "home": "zm",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "patchwork-banda-aaku",
+   "title": "Patchwork",
+   "author": "Ellen Banda-Aaku",
+   "home": "zm",
+   "via": [
+    "book",
+    "line"
+   ]
+  }
+ ],
+ "zw": [
+  {
+   "id": "nervous-conditions",
+   "title": "Nervous Conditions",
+   "author": "Tsitsi Dangarembga",
+   "home": "zw",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "the-house-of-hunger",
+   "title": "The House of Hunger",
+   "author": "Dambudzo Marechera",
+   "home": "zw",
+   "via": [
+    "book",
+    "house",
+    "line"
+   ]
+  },
+  {
+   "id": "bones-hove",
+   "title": "Bones",
+   "author": "Chenjerai Hove",
+   "home": "zw",
+   "via": [
+    "book",
+    "line"
+   ]
+  },
+  {
+   "id": "butterfly-burning",
+   "title": "Butterfly Burning",
+   "author": "Yvonne Vera",
+   "home": "zw",
+   "via": [
+    "book",
     "line"
    ]
   }

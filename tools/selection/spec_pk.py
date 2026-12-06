@@ -20,7 +20,7 @@ rows=[
 ('Aag ka Darya','Qurratulain Hyder',"乌尔都文（作者算印度）",{'A1': 3, 'A2': 4},IN,'帕雷赫 100 · 黎明报 10'),
 ('Umrao Jaan Ada','Mirza Hadi Ruswa',"乌尔都文（分治前勒克瑙）",{'A1': 3, 'A2': 4},IN,'帕雷赫 100 · 黎明报 10'),
 ('Fasana-i-Azad','Ratan Nath Sarshar',"乌尔都文（分治前勒克瑙）",{'A1': 3, 'A2': 4},IN,'帕雷赫 100 · 黎明报 10'),
-('Manto ke afsaane','Saadat Hasan Manto',"本国（乌尔都文，短篇）",{'A1': 3},'','帕雷赫 100 ·《托巴·特克·辛格》D 5038 · Goodreads 2,188'),
+('Manto ke afsaane (Toba Tek Singh)','Saadat Hasan Manto',"本国（乌尔都文，短篇）",{'A1': 3},'破例收：12-05 用户点名补，收短篇《托巴·特克·辛格》','帕雷赫 100 ·《托巴·特克·辛格》D 5038 · Goodreads 2,188'),
 ('Kulliyat-i-Iqbal','Muhammad Iqbal',"本国（乌尔都文，诗）",{'A1': 3},'','帕雷赫 100 · Goodreads 892'),
 ('Nuskha-ha-e-Wafa','Faiz Ahmed Faiz',"本国（乌尔都文，诗）",{'A1': 3},'','帕雷赫 100 · Goodreads 4'),
 ('Exit West','Mohsin Hamid',"本国（英语）",{'E': 2},'','D 2192 · Goodreads 156,137'),

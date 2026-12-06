@@ -26,7 +26,7 @@ rows=[
 ('Chùa Đàn','Nguyễn Tuân',"本国",{'A1': 3, 'A2': 4},CAP,'专家第 11 · 读者第 7 · Goodreads 284'),
 ('When the Light Is Out (Tắt đèn)','Ngô Tất Tố',"本国",{'A1': 3, 'A2': 4},CAP,'专家第 40 · 读者第 9 · Goodreads 2,272'),
 ('Paradise of the Blind (Những thiên đường mù)','Dương Thu Hương',"本国",{'A1': 3, 'A2': 3},CAP,'专家第 17 · 读者第 23 · D 3047 · Goodreads 3,184'),
-('The Tale of Kiều (Truyện Kiều)','Nguyễn Du',"本国（诗）",{},'','诗体，不在长篇评选里 · 不在 D · Goodreads 2,014'),
+('The Tale of Kiều (Truyện Kiều)','Nguyễn Du',"本国（诗）",{},'破例收：12-05 用户点名补（诗体长篇也收）','诗体，不在长篇评选里 · 不在 D · Goodreads 2,014'),
 ('The Lover (L\'Amant)','Marguerite Duras',"外国（写越南）",{'C': 2, 'D': 2, 'E': 1},'','龚古尔奖 1984 · D 299 · Goodreads 82,823；沙沥'),
 ('The Quiet American','Graham Greene',"外国（写越南）",{'D': 1, 'E': 1},'','D 745 · Goodreads 76,667；西贡大陆酒店'),
 ('The Sympathizer','Viet Thanh Nguyen',"外国（美国作家写越南）",{'C': 2, 'E': 2},'','普利策奖 2016 · Goodreads 146,495；已在应用里（美国），只加西贡'),

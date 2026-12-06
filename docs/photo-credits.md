@@ -2368,3 +2368,7 @@
 | 107 The Chase, Clapham (Angela Carter) | Spudgun67 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Angela_Carter_-_107_The_Chase_Clapham_London_SW4_0NR_London_Borough_of_Lambeth.jpg) |
 | Sylvia Plath's grave, Heptonstall | Neil Theasby | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Sylvia_Plath's_grave_in_Heptonstall_-_geograph.org.uk_-_5708769.jpg) |
 | Mont-Saint-Michel | Lynx1211 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Mont_St_Michel_in_the_afternoon.jpg) |
+| Tiên Điền, Nguyễn Du's home village | NDS at Vietnamese Wikipedia | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Sông_Lam,_đoạn_qua_Nghi_Xuân,_Hà_Tĩnh.JPG) |
+| Qiantang River at Yanguan, Haining | 三猎 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:盐官一线潮5.jpg) |
+| Toba Tek Singh railway station | Hwt4321 at English Wikipedia | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Toba_Tek_Singh_Train_Station.jpg) |
+| Manto's grave, Miani Sahib, Lahore | Muhammad Imran Saeed | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Sa'adat_Hasan_Manto_(8325397649).jpg) |

@@ -43,8 +43,8 @@
     "A1",
     "A2"
    ],
-   "in_app": null,
-   "decision": "新增",
+   "in_app": "basti-intizar-husain",
+   "decision": "保留",
    "first_draft": "",
    "note": "帕雷赫 100 · 黎明报 10 · D 12029 · Goodreads 821；拉合尔"
   },
@@ -115,8 +115,8 @@
    "cats": [
     "A2"
    ],
-   "in_app": null,
-   "decision": "新增",
+   "in_app": "raja-gidh",
+   "decision": "保留",
    "first_draft": "",
    "note": "黎明报 10 · Goodreads 3,537；拉合尔真纳花园"
   },
@@ -175,7 +175,7 @@
    "note": "帕雷赫 100 · 黎明报 10"
   },
   {
-   "title": "Manto ke afsaane",
+   "title": "Manto ke afsaane (Toba Tek Singh)",
    "author": "Saadat Hasan Manto",
    "kind": "本国（乌尔都文，短篇）",
    "points": {
@@ -185,9 +185,9 @@
    "cats": [
     "A1"
    ],
-   "in_app": null,
-   "decision": "不收",
-   "first_draft": "",
+   "in_app": "toba-tek-singh",
+   "decision": "破例收：12-05 用户点名补，收短篇《托巴·特克·辛格》",
+   "first_draft": "破例收：12-05 用户点名补，收短篇《托巴·特克·辛格》",
    "note": "帕雷赫 100 ·《托巴·特克·辛格》D 5038 · Goodreads 2,188"
   },
   {
@@ -313,10 +313,46 @@
     "E",
     "I"
    ],
-   "in_app": null,
-   "decision": "新增",
+   "in_app": "kim-kipling",
+   "decision": "保留",
    "first_draft": "",
    "note": "D 257 · Goodreads 41,135；拉合尔赞赞玛大炮"
+  },
+  {
+   "title": "God's Own Land",
+   "author": "Shaukat Siddiqui",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "khuda-ki-basti",
+   "decision": "未评（要补评）",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "The Weary Generations",
+   "author": "Abdullah Hussain",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "udaas-naslain",
+   "decision": "未评（要补评）",
+   "first_draft": "",
+   "note": ""
+  },
+  {
+   "title": "Love in Chakiwara",
+   "author": "Muhammad Khalid Akhtar",
+   "kind": "本国",
+   "points": {},
+   "score": 0,
+   "cats": [],
+   "in_app": "chakiwara-mein-visaal",
+   "decision": "未评（要补评）",
+   "first_draft": "",
+   "note": ""
   }
  ]
 }

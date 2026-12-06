@@ -15,9 +15,9 @@
 
 | # | 书 | 作者 | 类 | 明细 | 分 | 证据项 | 已在应用里 | 处理（v2） | v1 初稿（作废，仅供对照） | 说明 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | The Sorrow of War (Nỗi buồn chiến tranh) | Bảo Ninh | 本国 | A1+4 A2+4 E+1 | 9 | 3 |  | 新增 |  | 专家第 1 · 读者第 1 · D 2332 · Goodreads 12,697 |
-| 2 | Dumb Luck (Số đỏ) | Vũ Trọng Phụng | 本国 | A1+4 A2+4 B+1 | 9 | 3 |  | 新增 |  | 专家第 2 · 读者第 2 · 十二年级课本一章 · Goodreads 4,068 |
-| 3 | The Pickpocket's Wife (Bỉ vỏ) | Nguyên Hồng | 本国 | A1+4 A2+4 | 8 | 2 |  | 新增 |  | 专家第 10 · 读者第 8 · Goodreads 1,539 |
+| 1 | The Sorrow of War (Nỗi buồn chiến tranh) | Bảo Ninh | 本国 | A1+4 A2+4 E+1 | 9 | 3 | 是 | 保留 |  | 专家第 1 · 读者第 1 · D 2332 · Goodreads 12,697 |
+| 2 | Dumb Luck (Số đỏ) | Vũ Trọng Phụng | 本国 | A1+4 A2+4 B+1 | 9 | 3 | 是 | 保留 |  | 专家第 2 · 读者第 2 · 十二年级课本一章 · Goodreads 4,068 |
+| 3 | The Pickpocket's Wife (Bỉ vỏ) | Nguyên Hồng | 本国 | A1+4 A2+4 | 8 | 2 | 是 | 保留 |  | 专家第 10 · 读者第 8 · Goodreads 1,539 |
 | 4 | Hồ Quý Ly | Nguyễn Xuân Khánh | 本国 | A1+4 A2+3 | 7 | 2 |  | 用户定不收：12-01 定每国 5–10 本；本国书只取专家、读者两份名单都进前 10 的长篇 | 用户定不收：12-01 定每国 5–10 本；本国书只取专家、读者两份名单都进前 10 的长篇 | 专家第 7 · 读者第 21 · Goodreads 206 |
 | 5 | Sông Côn mùa lũ | Nguyễn Mộng Giác | 本国 | A1+4 A2+3 | 7 | 2 |  | 用户定不收：12-01 定每国 5–10 本；本国书只取专家、读者两份名单都进前 10 的长篇 | 用户定不收：12-01 定每国 5–10 本；本国书只取专家、读者两份名单都进前 10 的长篇 | 专家第 8 · 读者第 15 · Goodreads 49 |
 | 6 | The Angel (Thiên sứ) | Phạm Thị Hoài | 本国 | A1+4 A2+3 | 7 | 2 |  | 用户定不收：12-01 定每国 5–10 本；本国书只取专家、读者两份名单都进前 10 的长篇 | 用户定不收：12-01 定每国 5–10 本；本国书只取专家、读者两份名单都进前 10 的长篇 | 专家第 9 · 读者第 13 · Goodreads 178 |
@@ -25,10 +25,10 @@
 | 8 | Chùa Đàn | Nguyễn Tuân | 本国 | A1+3 A2+4 | 7 | 2 |  | 用户定不收：12-01 定每国 5–10 本；本国书只取专家、读者两份名单都进前 10 的长篇 | 用户定不收：12-01 定每国 5–10 本；本国书只取专家、读者两份名单都进前 10 的长篇 | 专家第 11 · 读者第 7 · Goodreads 284 |
 | 9 | When the Light Is Out (Tắt đèn) | Ngô Tất Tố | 本国 | A1+3 A2+4 | 7 | 2 |  | 用户定不收：12-01 定每国 5–10 本；本国书只取专家、读者两份名单都进前 10 的长篇 | 用户定不收：12-01 定每国 5–10 本；本国书只取专家、读者两份名单都进前 10 的长篇 | 专家第 40 · 读者第 9 · Goodreads 2,272 |
 | 10 | Paradise of the Blind (Những thiên đường mù) | Dương Thu Hương | 本国 | A1+3 A2+3 | 6 | 2 |  | 用户定不收：12-01 定每国 5–10 本；本国书只取专家、读者两份名单都进前 10 的长篇 | 用户定不收：12-01 定每国 5–10 本；本国书只取专家、读者两份名单都进前 10 的长篇 | 专家第 17 · 读者第 23 · D 3047 · Goodreads 3,184 |
-| 11 | The Tale of Kiều (Truyện Kiều) | Nguyễn Du | 本国（诗） |  | 0 | 0 |  | 不收 |  | 诗体，不在长篇评选里 · 不在 D · Goodreads 2,014 |
-| 12 | The Lover (L'Amant) | Marguerite Duras | 外国（写越南） | C+2 D+2 E+1 | 5 | 3 |  | 新增 |  | 龚古尔奖 1984 · D 299 · Goodreads 82,823；沙沥 |
-| 13 | The Sympathizer | Viet Thanh Nguyen | 外国（美国作家写越南） | C+2 E+2 | 4 | 2 |  | 新增 |  | 普利策奖 2016 · Goodreads 146,495；已在应用里（美国），只加西贡 |
-| 14 | The Quiet American | Graham Greene | 外国（写越南） | D+1 E+1 | 2 | 2 |  | 新增 |  | D 745 · Goodreads 76,667；西贡大陆酒店 |
+| 11 | The Tale of Kiều (Truyện Kiều) | Nguyễn Du | 本国（诗） |  | 0 | 0 | 是 | 破例收：12-05 用户点名补（诗体长篇也收） | 破例收：12-05 用户点名补（诗体长篇也收） | 诗体，不在长篇评选里 · 不在 D · Goodreads 2,014 |
+| 12 | The Lover (L'Amant) | Marguerite Duras | 外国（写越南） | C+2 D+2 E+1 | 5 | 3 | 是 | 保留 |  | 龚古尔奖 1984 · D 299 · Goodreads 82,823；沙沥 |
+| 13 | The Sympathizer | Viet Thanh Nguyen | 外国（美国作家写越南） | C+2 E+2 | 4 | 2 | 是 | 保留 |  | 普利策奖 2016 · Goodreads 146,495；已在应用里（美国），只加西贡 |
+| 14 | The Quiet American | Graham Greene | 外国（写越南） | D+1 E+1 | 2 | 2 | 是 | 保留 |  | D 745 · Goodreads 76,667；西贡大陆酒店 |
 | 15 | The Crossroads and the Street Lamps (Những ngã tư và những cột đèn) | Trần Dần | 本国 | A1+4 A2+4 | 8 | 2 |  | 这一轮不算：查不到小说的确切地点（12-02），查到再加 | 这一轮不算：查不到小说的确切地点（12-02），查到再加 | 专家第 3 · 读者第 3 · Goodreads 1,031 |
 | 16 | Time Far Past (Thời xa vắng) | Lê Lựu | 本国 | A1+4 A2+4 | 8 | 2 |  | 这一轮不算：查不到小说的确切地点（12-02），查到再加 | 这一轮不算：查不到小说的确切地点（12-02），查到再加 | 专家第 4 · 读者第 6 · Goodreads 315；主人公的村子没有名字 |
 | 17 | Chronic Death (Sống mòn) | Nam Cao | 本国 | A1+4 A2+4 | 8 | 2 |  | 这一轮不算：查不到小说的确切地点（12-02），查到再加 | 这一轮不算：查不到小说的确切地点（12-02），查到再加 | 专家第 5 · 读者第 4 · Goodreads 973 |
