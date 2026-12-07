@@ -17,5 +17,8 @@ window.RA_DATA.books = [
   // —— 12-01: novels, plays and poems found missing against the Finnish, South African and Nigerian lists on thegreatestbooks.org (tools/content/batches/add_gaps_1201h.py) ——
   { id: "second-class-citizen", title: "Second-Class Citizen", title_zh: "二等公民", author: "Buchi Emecheta", author_zh: "布奇·埃梅切塔", author_orig: "Buchi Emecheta", year: "1974", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Adah"] },
   { id: "the-bride-price", title: "The Bride Price", title_zh: "新娘彩礼", author: "Buchi Emecheta", author_zh: "布奇·埃梅切塔", author_orig: "Buchi Emecheta", year: "1976", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Aku-nna", "Chike"] },
-  { id: "anthills-of-the-savannah", title: "Anthills of the Savannah", title_zh: "荒原蚁丘", author: "Chinua Achebe", author_zh: "钦努阿·阿契贝", author_orig: "Chinua Achebe", year: "1987", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Kangan"] }
+  { id: "anthills-of-the-savannah", title: "Anthills of the Savannah", title_zh: "荒原蚁丘", author: "Chinua Achebe", author_zh: "钦努阿·阿契贝", author_orig: "Chinua Achebe", year: "1987", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Kangan"] },
+  // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
+  { id: "stay-with-me", title: "Stay With Me", title_zh: "第二个妻子", author: "Ayọ̀bámi Adébáyọ̀", author_zh: "阿约巴米·阿德巴约", year: "2017", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "fishermen", title: "The Fishermen", title_zh: "钓鱼的男孩", author: "Chigozie Obioma", author_zh: "奇戈希·奥比奥玛", year: "2015", orig_lang: "en", public_domain: false, source_url: null }
 ];

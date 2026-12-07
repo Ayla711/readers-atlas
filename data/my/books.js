@@ -5,5 +5,8 @@ window.RA_DATA.books = [
   { id: "garden-of-evening-mists", title: "The Garden of Evening Mists", title_zh: "夕雾花园", author: "Tan Twan Eng", author_zh: "陈团英", year: "2011", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Yugiri", "Teoh Yun Ling", "Aritomo", "Cameron Highlands"] },
   { id: "gift-of-rain", title: "The Gift of Rain", title_zh: "雨之赐", author: "Tan Twan Eng", author_zh: "陈团英", year: "2007", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Philip Hutton", "Hayato Endo", "Penang"] },
   // —— 12-04: second pack, Li Zishu's Liu Su Di at Ipoh, added at the reader's suggestion (tools/content/batches/add_my2.py) ——
-  { id: "liu-su-di", title: "Liu Su Di", title_zh: "流俗地", title_orig: "流俗地", author: "Li Zishu", author_zh: "黎紫书", year: "2020", orig_lang: "zh", public_domain: false, source_url: null, aliases: ["流俗地", "Liusudi", "Li Zi Shu", "Gu Yinxia", "古银霞", "锡都", "楼上楼"] }
+  { id: "liu-su-di", title: "Liu Su Di", title_zh: "流俗地", title_orig: "流俗地", author: "Li Zishu", author_zh: "黎紫书", year: "2020", orig_lang: "zh", public_domain: false, source_url: null, aliases: ["流俗地", "Liusudi", "Li Zi Shu", "Gu Yinxia", "古银霞", "锡都", "楼上楼"] },
+  // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
+  { id: "harmony-silk-factory", title: "The Harmony Silk Factory", title_zh: "丝之谜", author: "Tash Aw", author_zh: "欧大旭", year: "2005", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "five-star-billionaire", title: "Five Star Billionaire", title_zh: "五星豪门", author: "Tash Aw", author_zh: "欧大旭", year: "2013", orig_lang: "en", public_domain: false, source_url: null }
 ];

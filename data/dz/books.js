@@ -13,5 +13,11 @@ window.RA_DATA.books = [
   // —— 12-01: books the batch-4 literary portraits need (tools/content/batches/add_gaps_1201j.py) ——
   { id: "nedjma", title: "Nedjma", title_zh: "奈吉玛", title_orig: "Nedjma", author: "Kateb Yacine", author_zh: "卡泰布·亚辛", author_orig: "Kateb Yacine", year: "1956", orig_lang: "fr", public_domain: false, source_url: null },
   // —— 12-01: novels, plays and poems found missing against the Icelandic, Croatian, Algerian, Moroccan, Lithuanian and Belarusian lists on thegreatestbooks.org (tools/content/batches/add_gaps_1201l.py) ——
-  { id: "meursault-contre-enquete", title: "The Meursault Investigation", title_zh: "默尔索案调查", title_orig: "Meursault, contre-enquête", author: "Kamel Daoud", author_zh: "卡迈勒·达乌德", author_orig: "Kamel Daoud", year: "2013", orig_lang: "fr", public_domain: false, source_url: null, aliases: ["Meursault, contre-enquête", "Musa", "Harun"] }
+  { id: "meursault-contre-enquete", title: "The Meursault Investigation", title_zh: "默尔索案调查", title_orig: "Meursault, contre-enquête", author: "Kamel Daoud", author_zh: "卡迈勒·达乌德", author_orig: "Kamel Daoud", year: "2013", orig_lang: "fr", public_domain: false, source_url: null, aliases: ["Meursault, contre-enquête", "Musa", "Harun"] },
+  // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
+  { id: "the-wretched-of-the-earth", title: "The Wretched of the Earth", title_zh: "全世界受苦的人", title_orig: "Les Damnés de la Terre", author: "Frantz Fanon", author_zh: "弗朗兹·法农", year: "1961", orig_lang: "fr", public_domain: false, source_url: null },
+  { id: "muqaddimah", title: "The Muqaddimah", title_zh: "历史绪论", title_orig: "المقدمة", author: "Ibn Khaldun", author_zh: "伊本·赫勒敦", author_orig: "ابن خلدون", year: "1370s", orig_lang: "ar", public_domain: true, source_url: null },
+  // —— 12-07: missing work types, section 2 of docs/genre-audit-1207.md (tools/content/batches/add_genre_batch_1207.py) ——
+  { id: "city-of-god", title: "The City of God", title_zh: "上帝之城", title_orig: "De civitate Dei contra paganos", author: "Augustine of Hippo", author_zh: "奥古斯丁", author_orig: "Aurelius Augustinus", year: "412–426", orig_lang: "la", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/45304" },
+  { id: "the-myth-of-sisyphus", title: "The Myth of Sisyphus", title_zh: "西西弗神话", title_orig: "Le Mythe de Sisyphe", author: "Albert Camus", author_zh: "加缪", author_orig: "Albert Camus", year: "1942", orig_lang: "fr", public_domain: false, source_url: null }
 ];

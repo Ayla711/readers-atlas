@@ -15,5 +15,7 @@ window.RA_DATA.books = [
   { id: "leica-format", title: "Leica Format", title_zh: "徕卡格式", title_orig: "Leica format", author: "Daša Drndić", author_zh: "达沙·德恩迪奇", author_orig: "Daša Drndić", year: "2003", orig_lang: "hr", public_domain: false, source_url: null },
   { id: "sonnenschein", title: "Trieste", title_zh: "的里雅斯特", title_orig: "Sonnenschein", author: "Daša Drndić", author_zh: "达沙·德恩迪奇", author_orig: "Daša Drndić", year: "2007", orig_lang: "hr", public_domain: false, source_url: null, aliases: ["Sonnenschein"] },
   { id: "belladonna-drndic", title: "Belladonna", title_zh: "颠茄", title_orig: "Belladonna", author: "Daša Drndić", author_zh: "达沙·德恩迪奇", author_orig: "Daša Drndić", year: "2012", orig_lang: "hr", public_domain: false, source_url: null },
-  { id: "eeg-drndic", title: "EEG", title_zh: "脑电图", title_orig: "EEG", author: "Daša Drndić", author_zh: "达沙·德恩迪奇", author_orig: "Daša Drndić", year: "2016", orig_lang: "hr", public_domain: false, source_url: null }
+  { id: "eeg-drndic", title: "EEG", title_zh: "脑电图", title_orig: "EEG", author: "Daša Drndić", author_zh: "达沙·德恩迪奇", author_orig: "Daša Drndić", year: "2016", orig_lang: "hr", public_domain: false, source_url: null },
+  // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
+  { id: "notebook-of-a-return-to-the-native-land", title: "Notebook of a Return to the Native Land", title_zh: "还乡笔记", title_orig: "Cahier d'un retour au pays natal", author: "Aimé Césaire", author_zh: "埃梅·塞泽尔", year: "1939", orig_lang: "fr", public_domain: false, source_url: null }
 ];

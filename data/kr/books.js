@@ -10,5 +10,10 @@ window.RA_DATA.books = [
   { id: "mujin-gihaeng", title: "Record of a Journey to Mujin", title_zh: "雾津纪行", title_orig: "무진기행", author: "Kim Seung-ok", author_zh: "金承钰", year: "1964", orig_lang: "ko", public_domain: false, source_url: null, aliases: ["무진기행", "Mujin"] },
   { id: "toji-land", title: "Land", title_zh: "土地", title_orig: "토지", author: "Pak Kyong-ni", author_zh: "朴景利", year: "1994", orig_lang: "ko", public_domain: false, source_url: null, aliases: ["토지", "Toji", "Choi Seo-hui"] },
   { id: "camellias-kim-yujeong", title: "Camellias", title_zh: "山茶花", title_orig: "동백꽃", author: "Kim Yu-jeong", author_zh: "金裕贞", year: "1936", orig_lang: "ko", public_domain: true, source_url: null, aliases: ["동백꽃", "Dongbaekkkot", "Jeom-sun"] },
-  { id: "muddy-stream", title: "Muddy Stream", title_zh: "浊流", title_orig: "탁류", author: "Chae Man-sik", author_zh: "蔡万植", year: "1938", orig_lang: "ko", public_domain: true, source_url: null, aliases: ["탁류", "Takryu", "Cho-bong"] }
+  { id: "muddy-stream", title: "Muddy Stream", title_zh: "浊流", title_orig: "탁류", author: "Chae Man-sik", author_zh: "蔡万植", year: "1938", orig_lang: "ko", public_domain: true, source_url: null, aliases: ["탁류", "Takryu", "Cho-bong"] },
+  // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
+  { id: "kim-jiyoung-born-1982", title: "Kim Jiyoung, Born 1982", title_zh: "82年生的金智英", title_orig: "82년생 김지영", author: "Cho Nam-joo", author_zh: "赵南柱", author_orig: "조남주", year: "2016", orig_lang: "ko", public_domain: false, source_url: null },
+  { id: "please-look-after-mom", title: "Please Look After Mom", title_zh: "请照顾好我妈妈", title_orig: "엄마를 부탁해", author: "Shin Kyung-sook", author_zh: "申京淑", author_orig: "신경숙", year: "2008", orig_lang: "ko", public_domain: false, source_url: null },
+  { id: "human-acts", title: "Human Acts", title_zh: "少年来了", title_orig: "소년이 온다", author: "Han Kang", author_zh: "韩江", author_orig: "한강", year: "2014", orig_lang: "ko", public_domain: false, source_url: null },
+  { id: "white-book", title: "The White Book", title_zh: "白", title_orig: "흰", author: "Han Kang", author_zh: "韩江", author_orig: "한강", year: "2016", orig_lang: "ko", public_domain: false, source_url: null }
 ];

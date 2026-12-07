@@ -14,5 +14,8 @@ window.RA_DATA.books = [
   // —— 12-01: novels, plays and poems found missing against the Romanian, Estonian, Uruguayan and Latvian lists on thegreatestbooks.org (tools/content/batches/add_gaps_1201k.py) ——
   { id: "professor-martensi-arasoit", title: "Professor Martens' Departure", title_zh: "马滕斯教授的离去", title_orig: "Professor Martensi ärasõit", author: "Jaan Kross", author_zh: "扬·克罗斯", year: "1984", orig_lang: "et", public_domain: false, source_url: null, aliases: ["Professor Martensi ärasõit"] },
   { id: "kooparahvas", title: "The Cavemen Chronicle", title_zh: "洞穴人纪事", title_orig: "Kooparahvas läheb ajalukku", author: "Mihkel Mutt", author_zh: "米赫克尔·穆特", author_orig: "Mihkel Mutt", year: "2012", orig_lang: "et", public_domain: false, source_url: null, aliases: ["Kooparahvas läheb ajalukku"] },
-  { id: "lasnamae-lunastaja", title: "The Saviour of Lasnamäe", title_zh: "拉斯纳梅的救赎者", title_orig: "Lasnamäe lunastaja", author: "Mari Saat", author_zh: "马里·萨特", author_orig: "Mari Saat", year: "2008", orig_lang: "et", public_domain: false, source_url: null, aliases: ["Lasnamäe lunastaja"] }
+  { id: "lasnamae-lunastaja", title: "The Saviour of Lasnamäe", title_zh: "拉斯纳梅的救赎者", title_orig: "Lasnamäe lunastaja", author: "Mari Saat", author_zh: "马里·萨特", author_orig: "Mari Saat", year: "2008", orig_lang: "et", public_domain: false, source_url: null, aliases: ["Lasnamäe lunastaja"] },
+  // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
+  { id: "purge", title: "Purge", title_zh: "清洗", title_orig: "Puhdistus", author: "Sofi Oksanen", author_zh: "索菲·奥克萨宁", year: "2008", orig_lang: "fi", public_domain: false, source_url: null },
+  { id: "when-the-doves-disappeared", title: "When the Doves Disappeared", title_zh: "鸽子消失的时候", title_orig: "Kun kyyhkyset katosivat", author: "Sofi Oksanen", author_zh: "索菲·奥克萨宁", year: "2012", orig_lang: "fi", public_domain: false, source_url: null }
 ];

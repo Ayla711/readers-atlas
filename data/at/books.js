@@ -56,5 +56,9 @@ window.RA_DATA.books = [
   { id: "at-felder-leben", title: "From My Life", title_zh: "我的一生", author: "Franz Michael Felder", author_zh: "弗朗茨·米夏埃尔·费尔德", year: "1904", orig_lang: "de", public_domain: true, source_url: null, title_orig: "Aus meinem Leben", aliases: ["Aus meinem Leben", "Bregenzerwald"] },
   // —— 12-01: novels, plays and poems found missing against the Irish, Greek and Austrian lists on thegreatestbooks.org (tools/content/batches/add_gaps_1201b.py) ——
   { id: "at-holzfaellen", title: "Woodcutters", title_zh: "伐木", title_orig: "Holzfällen", author: "Thomas Bernhard", author_zh: "托马斯·伯恩哈德", year: "1984", orig_lang: "de", public_domain: false, source_url: null, aliases: ["Holzfällen", "Auersberger", "Jeannie Billroth"] },
-  { id: "at-beton", title: "Concrete", title_zh: "水泥", title_orig: "Beton", author: "Thomas Bernhard", author_zh: "托马斯·伯恩哈德", year: "1982", orig_lang: "de", public_domain: false, source_url: null, aliases: ["Beton", "Rudolf"] }
+  { id: "at-beton", title: "Concrete", title_zh: "水泥", title_orig: "Beton", author: "Thomas Bernhard", author_zh: "托马斯·伯恩哈德", year: "1982", orig_lang: "de", public_domain: false, source_url: null, aliases: ["Beton", "Rudolf"] },
+  // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
+  { id: "meditations", title: "Meditations", title_zh: "沉思录", title_orig: "Τὰ εἰς ἑαυτόν", author: "Marcus Aurelius", author_zh: "马可·奥勒留", author_orig: "Μάρκος Αὐρήλιος", year: "c. 170–180", orig_lang: "grc", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/2680" },
+  { id: "mans-search-for-meaning", title: "Man's Search for Meaning", title_zh: "活出生命的意义", title_orig: "Ein Psychologe erlebt das Konzentrationslager", author: "Viktor Frankl", author_zh: "维克多·弗兰克尔", year: "1946", orig_lang: "de", public_domain: false, source_url: null },
+  { id: "when-nietzsche-wept", title: "When Nietzsche Wept", title_zh: "当尼采哭泣", author: "Irvin D. Yalom", author_zh: "欧文·亚隆", year: "1992", orig_lang: "en", public_domain: false, source_url: null }
 ];

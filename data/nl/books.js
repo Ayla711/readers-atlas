@@ -29,5 +29,7 @@ window.RA_DATA.books = [
   { id: "lucifer-vondel", title: "Lucifer", title_zh: "路西法", title_orig: "Lucifer", author: "Joost van den Vondel", author_zh: "冯德尔", author_orig: "Joost van den Vondel", year: "1654", orig_lang: "nl", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/17076" },
   // —— 12-01: novels, plays and poems found missing against the Icelandic, Croatian, Algerian, Moroccan, Lithuanian and Belarusian lists on thegreatestbooks.org (tools/content/batches/add_gaps_1201l.py) ——
   { id: "ministarstvo-boli", title: "The Ministry of Pain", title_zh: "痛苦部", title_orig: "Ministarstvo boli", author: "Dubravka Ugrešić", author_zh: "杜布拉夫卡·乌格雷西奇", author_orig: "Dubravka Ugrešić", year: "2004", orig_lang: "hr", public_domain: false, source_url: null, aliases: ["Ministarstvo boli"] },
-  { id: "lisica-ugresic", title: "Fox", title_zh: "狐狸", title_orig: "Lisica", author: "Dubravka Ugrešić", author_zh: "杜布拉夫卡·乌格雷西奇", author_orig: "Dubravka Ugrešić", year: "2017", orig_lang: "hr", public_domain: false, source_url: null, aliases: ["Lisica"] }
+  { id: "lisica-ugresic", title: "Fox", title_zh: "狐狸", title_orig: "Lisica", author: "Dubravka Ugrešić", author_zh: "杜布拉夫卡·乌格雷西奇", author_orig: "Dubravka Ugrešić", year: "2017", orig_lang: "hr", public_domain: false, source_url: null, aliases: ["Lisica"] },
+  // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
+  { id: "the-discomfort-of-evening", title: "The Discomfort of Evening", title_zh: "不安之夜", title_orig: "De avond is ongemak", author: "Marieke Lucas Rijneveld", author_zh: "玛丽克·卢卡斯·莱纳菲尔德", year: "2018", orig_lang: "nl", public_domain: false, source_url: null }
 ];

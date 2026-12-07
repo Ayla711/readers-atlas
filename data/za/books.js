@@ -19,5 +19,8 @@ window.RA_DATA.books = [
   { id: "julys-people", title: "July's People", title_zh: "七月的人民", author: "Nadine Gordimer", author_zh: "纳丁·戈迪默", author_orig: "Nadine Gordimer", year: "1981", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Maureen Smales", "July"] },
   { id: "the-conservationist", title: "The Conservationist", title_zh: "自然资源保护论者", author: "Nadine Gordimer", author_zh: "纳丁·戈迪默", author_orig: "Nadine Gordimer", year: "1974", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Mehring"] },
   { id: "boyhood-coetzee", title: "Boyhood", title_zh: "男孩", author: "J. M. Coetzee", author_zh: "J. M. 库切", author_orig: "J. M. Coetzee", year: "1997", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Boyhood: Scenes from Provincial Life"] },
-  { id: "the-blood-knot", title: "The Blood Knot", title_zh: "血结", author: "Athol Fugard", author_zh: "阿索尔·富加德", author_orig: "Athol Fugard", year: "1961", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Blood Knot", "Morris", "Zachariah"] }
+  { id: "the-blood-knot", title: "The Blood Knot", title_zh: "血结", author: "Athol Fugard", author_zh: "阿索尔·富加德", author_orig: "Athol Fugard", year: "1961", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Blood Knot", "Morris", "Zachariah"] },
+  // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
+  { id: "promise", title: "The Promise", title_zh: "承诺", author: "Damon Galgut", author_zh: "达蒙·加尔格特", year: "2021", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "good-doctor", title: "The Good Doctor", title_zh: "多余人", author: "Damon Galgut", author_zh: "达蒙·加尔格特", year: "2003", orig_lang: "en", public_domain: false, source_url: null }
 ];

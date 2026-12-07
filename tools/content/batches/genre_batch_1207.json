@@ -1,0 +1,1014 @@
+{
+ "books": [
+  {
+   "id": "murder-in-the-cathedral",
+   "title": "Murder in the Cathedral",
+   "title_zh": "大教堂凶杀案",
+   "author": "T. S. Eliot",
+   "author_zh": "T. S. 艾略特",
+   "year": "1935",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "uk",
+   "zh_edition": "https://book.douban.com/subject/5503738/ — 《大教堂凶杀案》, 李文俊 等译, 上海译文出版社, 2012 (艾略特文集; also 漓江 2023, 上海译文 2025 per Douban search)"
+  },
+  {
+   "id": "fr-hernani",
+   "title": "Hernani",
+   "title_zh": "欧那尼",
+   "title_orig": "Hernani, ou l'Honneur castillan",
+   "author": "Victor Hugo",
+   "author_zh": "雨果",
+   "author_orig": "Victor Hugo",
+   "year": "1830",
+   "orig_lang": "fr",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/9976",
+   "country": "fr",
+   "zh_edition": "https://book.douban.com/subject/30320192/ — 《欧那尼》, 东亚病夫（曾朴）译, 上海三联书店, 2018 (民国世界文学经典译著)"
+  },
+  {
+   "id": "government-inspector",
+   "title": "The Government Inspector",
+   "title_zh": "钦差大臣",
+   "title_orig": "Ревизор",
+   "author": "Nikolai Gogol",
+   "author_zh": "尼古拉·果戈理",
+   "author_orig": "Николай Гоголь",
+   "year": "1836",
+   "orig_lang": "ru",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/3735",
+   "country": "ru",
+   "zh_edition": "https://book.douban.com/subject/4906227/ — 《钦差大臣》, 满涛 译, 人民文学出版社, 1990"
+  },
+  {
+   "id": "cathleen-ni-houlihan",
+   "title": "Cathleen ni Houlihan",
+   "title_zh": "胡里痕的凯瑟琳",
+   "author": "W. B. Yeats",
+   "author_zh": "叶芝",
+   "year": "1902",
+   "orig_lang": "en",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/26144",
+   "country": "ie",
+   "zh_edition": "UNVERIFIED — no Douban subject found for the play (searched 胡里痕的凯瑟琳 / 胡里汉的凯瑟琳 / 叶芝 戏剧 / 叶芝 诗剧); title_zh is a placeholder rendering"
+  },
+  {
+   "id": "peter-pan-play",
+   "title": "Peter Pan, or The Boy Who Wouldn't Grow Up",
+   "title_zh": "彼得·潘",
+   "author": "J. M. Barrie",
+   "author_zh": "詹姆斯·巴里",
+   "year": "1904",
+   "orig_lang": "en",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/78131",
+   "country": "uk",
+   "zh_edition": "UNVERIFIED for the play — Douban search lists many 《彼得·潘》 editions (e.g. 杨静远 译, 生活·读书·新知三联书店 1996, https://book.douban.com/subject/1044156/ — not opened) but they are the 1911 novel Peter and Wendy; no mainland edition of the play text found"
+  },
+  {
+   "id": "the-raven",
+   "title": "The Raven",
+   "title_zh": "乌鸦",
+   "author": "Edgar Allan Poe",
+   "author_zh": "埃德加·爱伦·坡",
+   "year": "1845",
+   "orig_lang": "en",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/1065",
+   "country": "us"
+  },
+  {
+   "id": "ballad-of-reading-gaol",
+   "title": "The Ballad of Reading Gaol",
+   "title_zh": "里丁监狱的歌谣",
+   "author": "Oscar Wilde",
+   "author_zh": "奥斯卡·王尔德",
+   "year": "1898",
+   "orig_lang": "en",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/301",
+   "country": "uk"
+  },
+  {
+   "id": "ariel",
+   "title": "Ariel",
+   "title_zh": "爱丽尔",
+   "author": "Sylvia Plath",
+   "author_zh": "西尔维娅·普拉斯",
+   "year": "1965",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us"
+  },
+  {
+   "id": "civil-disobedience",
+   "title": "Civil Disobedience",
+   "title_zh": "论公民的不服从义务",
+   "author": "Henry David Thoreau",
+   "author_zh": "亨利·戴维·梭罗",
+   "year": "1849",
+   "orig_lang": "en",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/71",
+   "country": "us"
+  },
+  {
+   "id": "fr-jaccuse",
+   "title": "J'Accuse…!",
+   "title_zh": "我控诉",
+   "title_orig": "J'accuse…!",
+   "author": "Émile Zola",
+   "author_zh": "埃米尔·左拉",
+   "author_orig": "Émile Zola",
+   "year": "1898",
+   "orig_lang": "fr",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/76045",
+   "country": "fr"
+  },
+  {
+   "id": "fr-social-contract",
+   "title": "The Social Contract",
+   "title_zh": "社会契约论",
+   "title_orig": "Du contrat social; ou, Principes du droit politique",
+   "author": "Jean-Jacques Rousseau",
+   "author_zh": "让-雅克·卢梭",
+   "author_orig": "Jean-Jacques Rousseau",
+   "year": "1762",
+   "orig_lang": "fr",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/46333",
+   "country": "fr",
+   "zh_edition": "https://book.douban.com/subject/1277981/ — 商务印书馆 2003, tr. 何兆武 (汉译世界学术名著丛书)"
+  },
+  {
+   "id": "fr-spirit-of-laws",
+   "title": "The Spirit of the Laws",
+   "title_zh": "论法的精神",
+   "title_orig": "De l'esprit des lois",
+   "author": "Montesquieu",
+   "author_zh": "孟德斯鸠",
+   "author_orig": "Charles Louis de Secondat, baron de La Brède et de Montesquieu",
+   "year": "1748",
+   "orig_lang": "fr",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/27573",
+   "country": "fr",
+   "zh_edition": "https://book.douban.com/subject/1016930/ — 商务印书馆 1961, tr. 张雁深 (2 vols, 汉译世界学术名著丛书)"
+  },
+  {
+   "id": "the-prince",
+   "title": "The Prince",
+   "title_zh": "君主论",
+   "title_orig": "Il Principe",
+   "author": "Niccolò Machiavelli",
+   "author_zh": "马基雅维利",
+   "author_orig": "Niccolò Machiavelli",
+   "year": "1513",
+   "orig_lang": "it",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/1232",
+   "country": "it",
+   "zh_edition": "https://book.douban.com/subject/1060774/ — 商务印书馆 2005, tr. 潘汉典 (汉译世界学术名著丛书)"
+  },
+  {
+   "id": "fr-being-and-nothingness",
+   "title": "Being and Nothingness",
+   "title_zh": "存在与虚无",
+   "title_orig": "L'Être et le Néant",
+   "author": "Jean-Paul Sartre",
+   "author_zh": "让-保罗·萨特",
+   "author_orig": "Jean-Paul Sartre",
+   "year": "1943",
+   "orig_lang": "fr",
+   "public_domain": false,
+   "source_url": null,
+   "country": "fr",
+   "zh_edition": "https://book.douban.com/subject/26107897/ — 生活·读书·新知三联书店 2014, tr. 陈宣良 等, rev. 杜小真"
+  },
+  {
+   "id": "city-of-god",
+   "title": "The City of God",
+   "title_zh": "上帝之城",
+   "title_orig": "De civitate Dei contra paganos",
+   "author": "Augustine of Hippo",
+   "author_zh": "奥古斯丁",
+   "author_orig": "Aurelius Augustinus",
+   "year": "412–426",
+   "orig_lang": "la",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/45304",
+   "country": "dz",
+   "zh_edition": "https://book.douban.com/subject/30271885/ — 人民出版社 2018, tr. 王晓朝"
+  },
+  {
+   "id": "wind-sand-and-stars",
+   "title": "Wind, Sand and Stars",
+   "title_zh": "风沙星辰",
+   "title_orig": "Terre des hommes",
+   "author": "Antoine de Saint-Exupéry",
+   "author_zh": "安托万·德·圣埃克苏佩里",
+   "author_orig": "Antoine de Saint-Exupéry",
+   "year": "1939",
+   "orig_lang": "fr",
+   "public_domain": false,
+   "source_url": null,
+   "country": "fr",
+   "title_zh_source": "https://book.douban.com/subject/10439392/ — 湖南文艺出版社, 2012-2, tr. 梅思繁 (原作名 Terre des hommes)"
+  },
+  {
+   "id": "history-of-the-russian-state",
+   "title": "History of the Russian State",
+   "title_zh": "俄罗斯国家史",
+   "title_orig": "История государства Российского",
+   "author": "Nikolay Karamzin",
+   "author_zh": "尼古拉·卡拉姆津",
+   "author_orig": "Николай Карамзин",
+   "year": "1816–1829",
+   "orig_lang": "ru",
+   "public_domain": true,
+   "source_url": null,
+   "country": "ru",
+   "title_zh_source": "https://book.douban.com/subject/38926335/ — 海南出版社, 2026-10, tr. 焦东建 / 董茉莉 (原作名 История государства Российского)"
+  },
+  {
+   "id": "laocoon",
+   "title": "Laocoön",
+   "title_zh": "拉奥孔",
+   "title_orig": "Laokoon oder über die Grenzen der Mahlerey und Poesie",
+   "author": "Gotthold Ephraim Lessing",
+   "author_zh": "戈特霍尔德·埃弗莱姆·莱辛",
+   "author_orig": "Gotthold Ephraim Lessing",
+   "year": "1766",
+   "orig_lang": "de",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/73078",
+   "country": "de",
+   "title_zh_source": "https://book.douban.com/subject/1075540/ — 人民文学出版社, 1979-12, tr. 朱光潜"
+  },
+  {
+   "id": "the-myth-of-sisyphus",
+   "title": "The Myth of Sisyphus",
+   "title_zh": "西西弗神话",
+   "title_orig": "Le Mythe de Sisyphe",
+   "author": "Albert Camus",
+   "author_zh": "加缪",
+   "author_orig": "Albert Camus",
+   "year": "1942",
+   "orig_lang": "fr",
+   "public_domain": false,
+   "source_url": null,
+   "country": "dz",
+   "title_zh_source": "https://book.douban.com/subject/24257403/ — 上海译文出版社, 2013-8, tr. 沈志明 (原作名 Le Mythe de Sisyphe)"
+  },
+  {
+   "id": "the-last-temptation",
+   "title": "The Last Temptation of Christ",
+   "title_zh": "基督的最后诱惑",
+   "title_orig": "Ο τελευταίος πειρασμός",
+   "author": "Nikos Kazantzakis",
+   "author_zh": "卡赞扎基斯",
+   "author_orig": "Νίκος Καζαντζάκης",
+   "year": "1955",
+   "orig_lang": "el",
+   "public_domain": false,
+   "source_url": null,
+   "country": "gr",
+   "title_zh_source": "https://book.douban.com/subject/2254616/ — 译林出版社, 2007-8, tr. 董乐山 / 傅惟慈 (原作名 Ο τελευταίος πειρασμός)"
+  }
+ ],
+ "places": [
+  {
+   "id": "ru-alexandrinsky-theatre",
+   "country": "ru",
+   "name": "Alexandrinsky Theatre, St Petersburg",
+   "name_zh": "圣彼得堡 · 亚历山德林斯基剧院",
+   "lat": 59.9318,
+   "lon": 30.3362,
+   "place_type": "pilgrimage",
+   "coord_source": "Wikipedia 'Alexandrinsky Theatre' prop=coordinates (59.9318, 30.3362)",
+   "note_en": "The imperial drama theatre on Ostrovsky Square, off Nevsky Prospekt, in an Empire-style building by Carlo Rossi that opened in 1832 and is named after Empress Alexandra Feodorovna. Gogol's The Government Inspector had its premiere here on 19 April 1836, with Nicholas I in the audience. Plays by Griboyedov, Ostrovsky and Chekhov were also first staged here",
+   "note_zh": "涅瓦大街旁奥斯特洛夫斯基广场上的皇家剧院，卡尔·罗西设计的帝国风格建筑，1832 年启用，以皇后亚历山德拉·费奥多罗芙娜命名。1836 年 4 月 19 日，果戈理的《钦差大臣》在这里首演，尼古拉一世亲临观看。格里博耶多夫、奥斯特洛夫斯基和契诃夫的剧作也在这里首演过",
+   "book_ids": [
+    "government-inspector"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Alexandrinsky_Theatre ; https://en.wikipedia.org/wiki/The_Government_Inspector",
+   "photo": {
+    "file": "File:Alexandrinsky Theatre.jpg",
+    "author": "Florstein (WikiPhoto.Space)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alexandrinsky_Theatre.jpg",
+    "viewed": true,
+    "size": "3400x2255",
+    "alt_en": "The Alexandrinsky Theatre's colonnaded front with the quadriga on top",
+    "alt_zh": "亚历山德拉剧院的柱廊正立面，顶上是四驾马车雕像"
+   }
+  },
+  {
+   "id": "ie-abbey-theatre",
+   "country": "ie",
+   "name": "Abbey Theatre, Dublin",
+   "name_zh": "都柏林 · 艾比剧院",
+   "lat": 53.34833333,
+   "lon": -6.25722222,
+   "place_type": "pilgrimage",
+   "coord_source": "Wikipedia 'Abbey Theatre' prop=coordinates (53.34833333, -6.25722222)",
+   "note_en": "Ireland's national theatre, founded by Yeats, Lady Gregory and their circle. It opened on 27 December 1904 in the old Mechanics' Theatre on Lower Abbey Street, and Cathleen ni Houlihan was on the opening-night bill. After a fire in 1951 a new theatre was built, and it has stood at 26 Lower Abbey Street since 1966. The play's actual first performance, in April 1902, was in St Theresa's Hall on Clarendon Street",
+   "note_zh": "爱尔兰国家剧院，由叶芝、格雷戈里夫人等人创办。1904 年 12 月 27 日在下阿贝街原机械工剧院的旧址开幕，开幕夜的剧目里就有《胡里痕的凯瑟琳》。1951 年剧院失火，后重建，1966 年起位于下阿贝街 26 号。这出戏真正的首演是 1902 年 4 月，在克拉伦登街的圣特蕾莎会堂",
+   "book_ids": [
+    "cathleen-ni-houlihan"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Abbey_Theatre ; https://en.wikipedia.org/wiki/Cathleen_ni_Houlihan_(play)",
+   "photo": {
+    "file": "File:Abbey Theatre exterior.jpg",
+    "author": "bjaglin (Flickr)",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Abbey_Theatre_exterior.jpg",
+    "viewed": true,
+    "size": "2232x1548",
+    "alt_en": "The Abbey Theatre's entrance on Lower Abbey Street at night",
+    "alt_zh": "夜里下阿贝街上的阿贝剧院入口"
+   }
+  },
+  {
+   "id": "uk-duke-of-yorks-theatre",
+   "country": "uk",
+   "name": "Duke of York's Theatre (now Tom Stoppard Theatre), St Martin's Lane",
+   "name_zh": "圣马丁巷 · 约克公爵剧院（今汤姆·斯托帕德剧院）",
+   "lat": 51.510167,
+   "lon": -0.1273592,
+   "place_type": "pilgrimage",
+   "coord_source": "OpenStreetMap Nominatim, way 149173463 'Tom Stoppard Theatre, 104 St Martin's Lane' (Wikipedia coords 51.51, -0.1275 are too coarse)",
+   "note_en": "A West End theatre on St Martin's Lane, opened in 1892 as the Trafalgar Square Theatre and renamed the Duke of York's a few years later in honour of the future George V. Barrie's Peter Pan opened here on 27 December 1904. In July 2026 the theatre announced that it would take the name of Tom Stoppard",
+   "note_zh": "伦敦西区圣马丁巷上的剧院，1892 年以“特拉法加广场剧院”之名开张，几年后为纪念后来的乔治五世改名约克公爵剧院。1904 年 12 月 27 日，巴里的《彼得·潘》在这里首演。2026 年 7 月，剧院宣布改以汤姆·斯托帕德命名",
+   "book_ids": [
+    "peter-pan-play"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Tom_Stoppard_Theatre ; https://en.wikipedia.org/wiki/Peter_Pan_(play)",
+   "photo": {
+    "file": "File:Duke of York's Theatre - geograph.org.uk - 5242197.jpg",
+    "author": "Anthony O'Neil",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Duke_of_York%27s_Theatre_-_geograph.org.uk_-_5242197.jpg",
+    "viewed": true,
+    "size": "5725x3816",
+    "alt_en": "The Duke of York's Theatre front on St Martin's Lane in the evening",
+    "alt_zh": "傍晚圣马丁巷上的约克公爵剧院门面"
+   }
+  },
+  {
+   "id": "uk-moat-brae",
+   "country": "uk",
+   "name": "Moat Brae, Dumfries",
+   "name_zh": "邓弗里斯 · 莫特布雷",
+   "lat": 55.0716,
+   "lon": -3.6131,
+   "place_type": "pilgrimage",
+   "coord_source": "Wikipedia 'Moat Brae' prop=coordinates (55.0716, -3.6131)",
+   "note_en": "A Greek-revival townhouse of 1823 on George Street, Dumfries, whose garden slopes down to the River Nith. Barrie played in the house and garden from 13 to 18, while at Dumfries Academy, and in 1924 he called his boyhood escapades in this garden the genesis of Peter Pan. Saved from demolition in 2009, it opened in 2019 as a centre for children's literature, which closed in 2024",
+   "note_zh": "邓弗里斯乔治街上一座 1823 年的希腊复兴式宅邸，花园一直斜伸到尼斯河边。巴里 13 到 18 岁在邓弗里斯学院读书时常在这座房子和花园里玩耍，1924 年他说，少年时在这座花园里的冒险就是《彼得·潘》的起源。2009 年宅子险些被拆，2019 年作为儿童文学中心开放，2024 年中心关闭",
+   "book_ids": [
+    "peter-pan-play"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Moat_Brae",
+   "photo": {
+    "file": "File:Moat Brae, National Centre for Children's Literature and Storytelling.jpg",
+    "author": "Peter Pan Moat Brae Trust",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Moat_Brae,_National_Centre_for_Children%27s_Literature_and_Storytelling.jpg",
+    "viewed": true,
+    "size": "5015x3343",
+    "alt_en": "The red sandstone front of Moat Brae",
+    "alt_zh": "莫特布雷的红砂岩正立面"
+   }
+  },
+  {
+   "id": "us-poe-brennan-farmhouse",
+   "country": "us",
+   "name": "Site of the Brennan farmhouse, West 84th Street, New York",
+   "name_zh": "纽约 · 西 84 街布伦南农舍旧址",
+   "lat": 40.7864822,
+   "lon": -73.9767505,
+   "place_type": "pilgrimage",
+   "coord_source": "OpenStreetMap Nominatim, '206 West 84th Street, New York' (house node)",
+   "note_en": "In the summer of 1844 Poe, his wife and his mother-in-law boarded at Patrick Brennan's farmhouse, then out in the country on what is now the Upper West Side. The Raven was most likely written there. The house was pulled down in 1888; two plaques on West 84th Street claim its site, but it most likely stood where No. 206 is now, and the pin is there. The mantelpiece of the room where he wrote is kept at Columbia University's Butler Library",
+   "note_zh": "1844 年夏天，坡和妻子、岳母寄住在帕特里克·布伦南的农舍里，地方就在今天曼哈顿上西区。《乌鸦》很可能就写于这里。农舍 1888 年被拆，西 84 街上有两块牌子各自标称旧址，最可能的位置是今天的 206 号，图钉标在这里。他写诗那个房间的壁炉架拆下后送给了哥伦比亚大学，现存巴特勒图书馆",
+   "book_ids": [
+    "the-raven"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Raven (section on composition: 'In the summer of 1844, when the poem was likely written, Poe, his wife, and mother-in-law were boarding at the farmhouse of Patrick Brennan in New York ... demolished in 1888 ... two different plaques ... West 84th Street, it most likely stood where 206 West 84th Street is now'; mantel at Butler Library, sixth floor)",
+   "photo": {
+    "file": "File:EdgarAllanPoe 84th.jpg",
+    "author": "Taltal13",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:EdgarAllanPoe_84th.jpg",
+    "viewed": true,
+    "caveat": "Street sign 'Edgar Allan Poe St / W 84 St' at West End Ave with brick apartment block behind: shows the street, not No. 206. Alternative: File:PoeTRMColumbia.jpg (CorpPorPearl, CC0, 2048x1536, viewed) — the Raven Mantel itself at Columbia, not the site"
+   }
+  },
+  {
+   "id": "uk-court-green",
+   "country": "uk",
+   "name": "Court Green, North Tawton",
+   "name_zh": "北陶顿 · 宫廷绿居",
+   "lat": 50.8001,
+   "lon": -3.8951,
+   "place_type": "pilgrimage",
+   "coord_source": "Wikipedia 'Court Green' (prop=coordinates): 50.8001, -3.8951",
+   "note_en": "A Grade II listed house in the Devon village of North Tawton, still a private home. Sylvia Plath and Ted Hughes moved here in late August 1961, and Plath left in December 1962. She wrote most of the Ariel poems here; The Moon and the Yew Tree is about the old yew in the churchyard next door, which she could see from her bedroom window. Hughes went on living here on and off for the rest of his life",
+   "note_zh": "德文郡北陶顿村的一座二级登录建筑，至今是私宅。1961 年 8 月底普拉斯和特德·休斯搬来，1962 年 12 月普拉斯离开。《爱丽尔》里的诗大多写于这里；《月亮与紫杉》写的是隔壁教堂墓地里那棵老紫杉，从她卧室窗口就能看见。此后休斯断断续续在这里住了一辈子",
+   "book_ids": [
+    "ariel"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Court_Green ('Sylvia Plath wrote most of the Ariel (1965) poems at Court Green'; moved in late August 1961, Plath left 10 December 1962; Grade II; yew visible from her bedroom window; current home of Carol Hughes)",
+   "photo": {
+    "file": "File:St Peter's Church, North Tawton - geograph.org.uk - 7444990.jpg",
+    "author": "Roger Cornfoot",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Peter%27s_Church,_North_Tawton_-_geograph.org.uk_-_7444990.jpg",
+    "viewed": true,
+    "caveat": "No Commons photo of the house itself found (private home). This shows St Peter's church and churchyard beside Court Green (1024x768, landscape); alt_en could be 'St Peter's Church, North Tawton, next to Court Green'"
+   }
+  },
+  {
+   "id": "us-concord-jail-site",
+   "country": "us",
+   "name": "Site of the old Concord jail, Monument Square",
+   "name_zh": "康科德 · 纪念碑广场旧监狱遗址",
+   "lat": 42.4604752,
+   "lon": -71.349443,
+   "place_type": "pilgrimage",
+   "coord_source": "OpenStreetMap Nominatim, 'Monument Square, Concord, Massachusetts' (the square); the marker itself is below the memorial grounds, so the pin is approximate",
+   "note_en": "The town square of Concord, Massachusetts. A marker put up by the Thoreau Society in 1942 says Thoreau was locked up for one night in a jail on this site in July 1846, for refusing to pay taxes to a state that supported slavery. Someone else paid the tax and he was let out the next day. The jail is gone; the marker sits in the parking area below the war memorial grounds",
+   "note_zh": "马萨诸塞州康科德镇中心的广场。梭罗学会 1942 年立的标牌写着：1846 年 7 月，梭罗因拒绝向支持奴隶制的州政府纳税，在这里的监狱里关了一夜。第二天有人替他交了税，他被放了出来。监狱早已不在，标牌在纪念碑草地下方的停车处",
+   "book_ids": [
+    "civil-disobedience"
+   ],
+   "fact_source": "https://concordlibrary.org/special-collections/historical-markers (marker text: 'HENRY DAVID THOREAU was imprisoned for one night in a jail on this site July 1846 ... for refusing to recognize the right of the state to collect taxes from him in support of slavery'; erected by the Thoreau Society, 1942; location 'In the parking space below the roll of honor grounds'); https://en.wikipedia.org/wiki/Civil_Disobedience_(essay) (released next day when 'someone interfered, and paid that tax')",
+   "photo": {
+    "file": "File:Civil War Memorial, Monument Square, Concord MA.jpg",
+    "author": "John Phelan",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Civil_War_Memorial,_Monument_Square,_Concord_MA.jpg",
+    "viewed": true,
+    "caveat": "Obelisk on the green of Monument Square with the Colonial Inn behind (2048x1536). Plaque-only alternative: File:Thoreau in jail plaque - Concord, MA - IMG 1053.JPG (Daderot, public domain) — not viewed, plaque only"
+   }
+  },
+  {
+   "id": "fr-laurore-office",
+   "country": "fr",
+   "name": "Former offices of L'Aurore, 142 rue Montmartre, Paris",
+   "name_zh": "巴黎 · 蒙马特街 142 号《震旦报》旧址",
+   "lat": 48.8689175,
+   "lon": 2.3433816,
+   "place_type": "pilgrimage",
+   "coord_source": "OpenStreetMap Nominatim, '142 Rue Montmartre, Paris' (house node); Commons photo GPS 48.868903, 2.343208 agrees",
+   "note_en": "A press building in the 2nd arrondissement that housed several newspapers. The young daily L'Aurore had modest offices here, on the third floor of a building at the back of the courtyard, and on 13 January 1898 it ran Zola's J'Accuse…! across its front page",
+   "note_zh": "巴黎二区一座报馆楼，先后有好几家报纸设在这里。创刊不久的《震旦报》编辑部很小，在院子深处一栋楼的三层。1898 年 1 月 13 日，左拉的《我控诉》就登在这份报纸的头版",
+   "book_ids": [
+    "fr-jaccuse"
+   ],
+   "fact_source": "https://fr.wikipedia.org/wiki/J%27accuse%E2%80%A6_! ('Logé au 142, rue Montmartre, au troisième étage d'un immeuble en arrière-cour, il dispose de locaux modestes'); Commons description of the photo: 'the building where several newspapers were printed, including L'Aurore and La France : 142, rue Montmartre'",
+   "photo": {
+    "file": "File:Rue Montmartre, 144 detail.jpg",
+    "author": "Tangopaso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rue_Montmartre,_144_detail.jpg",
+    "viewed": true,
+    "caveat": "Facade with atlantes and 'Journal du soir · La France' lettering (4416x3312); a discount-shop sign is on the shutter. File name says 144, description says 142"
+   }
+  },
+  {
+   "id": "fr-mont-louis-rousseau",
+   "country": "fr",
+   "name": "Musée Jean-Jacques Rousseau (Mont-Louis), Montmorency",
+   "name_zh": "蒙莫朗西 · 卢梭博物馆（蒙路易）",
+   "lat": 48.98694,
+   "lon": 2.32139,
+   "place_type": "pilgrimage",
+   "coord_source": "French Wikipedia, Musée Jean-Jacques-Rousseau (article coordinates 48.98694, 2.32139); OSM Nominatim gives the museum at 48.9869805, 2.3215161, Rue du Mont Louis",
+   "note_en": "The small house of Mont-Louis at Montmorency, north of Paris, where Rousseau lived from December 1757 to 1762 after falling out with Madame d'Épinay, his hostess at the nearby Hermitage. His study was the \"donjon\", a little pavilion at the bottom of the garden, and there he wrote Julie, the Letter to d'Alembert, Emile and The Social Contract. The house is now the Rousseau museum",
+   "note_zh": "巴黎北边蒙莫朗西的一座小房子，叫蒙路易。卢梭先住在附近埃皮奈夫人的“退隐庐”，和女主人闹翻后，1757 年 12 月搬到这里，一直住到 1762 年。花园尽头有座小亭子，他叫它“城堡主楼”，当作书房，《新爱洛伊丝》《致达朗贝尔的信》《爱弥儿》和《社会契约论》都写在这里。房子如今是卢梭博物馆",
+   "book_ids": [
+    "fr-social-contract",
+    "julie-new-heloise"
+   ],
+   "fact_source": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Jean-Jacques-Rousseau (\"C'est là qu'il écrivit Julie ou la Nouvelle Héloïse, la Lettre à d'Alembert …, Émile, ou De l'éducation et le Du contrat social\"; moved in 15 Dec 1757; stayed 1757–1762)",
+   "photo": {
+    "file": "File:Montmorency (95), musée Jean-Jacques Rousseau.JPG",
+    "author": "Pierre Poschadel",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Montmorency_(95),_mus%C3%A9e_Jean-Jacques_Rousseau.JPG",
+    "viewed": true,
+    "alt_en": "The Rousseau museum at Montmorency, seen from the garden",
+    "alt_zh": "从花园望去的蒙莫朗西卢梭博物馆",
+    "alternates": [
+     "File:MontmorencyMuséeRousseau.jpg (Mussklprozz, CC BY-SA 3.0, 2458x1843, viewed: street entrance with the 'Musée Jean-Jacques Rousseau' sign, more of a doorway than the house)",
+     "File:Montmorency (95), musée Jean-Jacques Rousseau, le Donjon (cabinet de travail au jardin).JPG (Pierre Poschadel, CC BY-SA 3.0) — the study pavilion itself, but PORTRAIT 2736x3648, not viewed"
+    ]
+   }
+  },
+  {
+   "id": "dz-hippo-regius",
+   "country": "dz",
+   "name": "Ruins of Hippo Regius, Annaba",
+   "name_zh": "安纳巴 · 希波遗址",
+   "lat": 36.8824031,
+   "lon": 7.7503634,
+   "place_type": "pilgrimage",
+   "coord_source": "OpenStreetMap Nominatim, 'Site archéologique d'Hippone (Annaba)', historic=archaeological_site, osm_id 341070034 (en Wikipedia Hippo Regius gives only city-level 36.8825, 7.75)",
+   "note_en": "The ruins of Hippo Regius, the Roman port that is now Annaba in eastern Algeria. Augustine was its bishop from 396 until he died in 430, while the Vandals besieged the city, and he wrote The City of God here. On the hill above the ruins stands the Basilica of St Augustine, built 1881–1900, which keeps a relic of his arm brought from Pavia",
+   "note_zh": "希波是罗马时代的港城，就是今天阿尔及利亚东部的安纳巴。奥古斯丁 396 年起任希波主教，430 年汪达尔人围城时死在这里，《上帝之城》就写于他任主教的这些年。遗址上方的山丘上是 1881 至 1900 年建成的圣奥古斯丁大教堂，供奉着从帕维亚迎来的一段他的臂骨",
+   "book_ids": [
+    "city-of-god"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Hippo_Regius (bishop 396–430; died during the siege; ruins and basilica); https://fr.wikipedia.org/wiki/Basilique_Saint-Augustin_d%27Annaba (begun 1881, consecrated 29 March 1900, on a hill overlooking the sea; relic brought from Pavia from 1842); https://plato.stanford.edu/entries/augustine/ (De civitate dei begun 412, completed 426; Hippo Regius = modern Annaba)",
+   "photo": {
+    "file": "File:Vue depuis le site archéologique Hippone vers la basilique Saint Augustin.jpg",
+    "author": "Dounia_Chibane",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vue_depuis_le_site_arch%C3%A9ologique_Hippone_vers_la_basilique_Saint_Augustin.jpg",
+    "viewed": true,
+    "alt_en": "Roman ruins of Hippo, with the Basilica of St Augustine on the hill behind",
+    "alt_zh": "希波的罗马遗址，后面山上是圣奥古斯丁大教堂"
+   }
+  },
+  {
+   "id": "ma-saint-exupery-museum",
+   "country": "ma",
+   "name": "Antoine de Saint-Exupéry Museum, Tarfaya",
+   "name_zh": "塔尔法亚 · 圣埃克苏佩里博物馆",
+   "lat": 27.943924,
+   "lon": -12.92478,
+   "place_type": "pilgrimage",
+   "coord_source": "Musée Antoine-de-Saint-Exupéry (French Wikipedia, article coordinates) — https://fr.wikipedia.org/wiki/Mus%C3%A9e_Antoine-de-Saint-Exup%C3%A9ry, 2026-12-07",
+   "note_en": "A museum of the airmail service in Tarfaya, on Morocco's Atlantic coast, opened in 2004 at the edge of the old airfield runway, 30 m from the beach. In 1927 the Aéropostale line set up a refuelling airfield here at Cape Juby, and Antoine de Saint-Exupéry ran it for eighteen months; the hard, isolated life there fed Southern Mail and, later, Wind, Sand and Stars",
+   "note_zh": "摩洛哥大西洋岸边塔尔法亚的一座航空邮政博物馆，2004 年建在旧机场跑道边上，离海滩只有 30 米。1927 年，航空邮政公司在这里的朱比角设了一个加油机场，圣埃克苏佩里当了十八个月的站长；那段艰苦、与世隔绝的日子，后来写进了《南方邮航》，也写进了《风沙星辰》",
+   "book_ids": [
+    "wind-sand-and-stars"
+   ],
+   "fact_source": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Antoine-de-Saint-Exup%C3%A9ry (\"De 1927 à 1929 Saint-Exupéry est nommé durant dix huit mois, chef de l'aérodrome\"; the 18 months \"lui inspire ... des éléments d'écriture de ses œuvres littéraires dont Courrier sud ... puis plus tard Terre des hommes\"; museum founded 2004 \"au bord de l'ancienne piste de l'aérodrome, à 30 m de la plage\") ; https://en.wikipedia.org/wiki/Tarfaya ; https://en.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry",
+   "photo": {
+    "file": "File:Antoine de Saint Exupéry Museum outside view Aug 2017.jpg",
+    "author": "ElWaliElAlaoui",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antoine_de_Saint_Exup%C3%A9ry_Museum_outside_view_Aug_2017.jpg",
+    "viewed": true,
+    "size": "1160x632",
+    "alt_en": "The yellow front of the Saint-Exupéry Museum in Tarfaya",
+    "alt_zh": "塔尔法亚圣埃克苏佩里博物馆黄色的正面"
+   }
+  },
+  {
+   "id": "ru-ostafyevo",
+   "country": "ru",
+   "name": "Ostafyevo Estate, Moscow",
+   "name_zh": "莫斯科 · 奥斯塔菲耶沃庄园",
+   "lat": 55.49806,
+   "lon": 37.4975,
+   "place_type": "pilgrimage",
+   "coord_source": "Остафьево (усадьба) (Russian Wikipedia, article coordinates) — https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D1%82%D0%B0%D1%84%D1%8C%D0%B5%D0%B2%D0%BE_(%D1%83%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0), 2026-12-07",
+   "note_en": "The country estate of the Vyazemsky princes, built at the end of the 18th century and now within Moscow, in the Shcherbinka district; it was a gathering place for the poets of Pushkin's time and is today a museum. Nikolay Karamzin, married to Andrei Vyazemsky's eldest daughter, lived and worked here from 1804 to 1815, in a wing built for him, where the first eight volumes of the History of the Russian State were written. A monument to him, put up in the park in 1911, carries seven bronze volumes of the History",
+   "note_zh": "维亚泽姆斯基公爵家的庄园，建于 18 世纪末，如今在莫斯科市的谢尔宾卡区，曾是普希金时代诗人们聚会的地方，现在是博物馆。卡拉姆津娶了安德烈·维亚泽姆斯基的长女，1804 年到 1815 年在这里生活、工作，庄园专门为他盖了一座侧楼，《俄罗斯国家史》的前八卷就是在那里写成的。园中 1911 年立起的卡拉姆津纪念碑上，铸着七卷铜质的《俄罗斯国家史》",
+   "book_ids": [
+    "history-of-the-russian-state"
+   ],
+   "fact_source": "https://ru.wikipedia.org/wiki/Остафьево_(усадьба) (\"12 лет — с 1804 по 1815 год — в Остафьеве жил и работал Николай Михайлович Карамзин, женатый на старшей дочери Андрея Вяземского. Для него был построен отдельный флигель, где были написаны первые восемь томов «Истории государства Российского».\"; 1911 monument with \"семи томов «Истории государства Российского»\") ; https://ru.wikipedia.org/wiki/История_государства_Российского (\"Карамзин в 1804 году удалился от общества в усадьбу Остафьево\")",
+   "photo": {
+    "file": "File:Усадьба Остафьево - Главный дом.jpg",
+    "author": "Sergey Sebelev",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0_%D0%9E%D1%81%D1%82%D0%B0%D1%84%D1%8C%D0%B5%D0%B2%D0%BE_-_%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9_%D0%B4%D0%BE%D0%BC.jpg",
+    "viewed": true,
+    "size": "3531x1986",
+    "alt_en": "The white main house of Ostafyevo with its colonnades, seen across the lawn",
+    "alt_zh": "隔着草坪望去的奥斯塔菲耶沃庄园白色主楼和两侧柱廊"
+   }
+  },
+  {
+   "id": "pl-schreyvogel-palace",
+   "country": "pl",
+   "name": "Site of the Schreyvogel Palace, Wrocław",
+   "name_zh": "弗罗茨瓦夫 · 施赖福格尔宫旧址",
+   "lat": 51.109155,
+   "lon": 17.038178,
+   "place_type": "pilgrimage",
+   "coord_source": "Pałac Schreyvoglów we Wrocławiu (Polish Wikipedia, article coordinates) — https://pl.wikipedia.org/wiki/Pa%C5%82ac_Schreyvogl%C3%B3w_we_Wroc%C5%82awiu, 2026-12-07",
+   "note_en": "A Viennese-style baroque town palace at what is now 26 Wita Stwosza Street, built in 1705–11 and pulled down in 1886 for a new post office building. During the Seven Years' War General Tauentzien had his quarters here, with Gotthold Ephraim Lessing as his secretary; Lessing worked in Breslau from 1760 to 1765, and it was then that he wrote Laocoön. The picture is an 18th-century engraving of the palace. The pin is its site",
+   "note_zh": "一座维也纳式的巴洛克城市宫邸，在今天的维特·斯托斯街 26 号，1705 年至 1711 年建成，1886 年拆掉，原地盖了新的邮局大楼。七年战争期间，陶恩青将军住在这里，莱辛是他的秘书；莱辛 1760 年到 1765 年在布雷斯劳工作，《拉奥孔》就写于这段时间。图是 18 世纪的一幅宫邸铜版画。图钉标在宫邸旧址",
+   "book_ids": [
+    "laocoon"
+   ],
+   "fact_source": "https://pl.wikipedia.org/wiki/Pałac_Schreyvoglów_we_Wrocławiu (\"Podczas wojny siedmioletniej, w latach 1756–1763, w pałacu rezydował generał Friedrich Bogislav von Tauentzien wraz z adiutantem Gottholdem Ephraimem Lessingiem\"; built 1705–1711; demolished 1886 for the Poczta Główna building) ; https://en.wikipedia.org/wiki/Gotthold_Ephraim_Lessing (\"From 1760 to 1765, he worked in Breslau (now Wrocław) as secretary to General Tauentzien ... It was during this time that he wrote his famous Laocoön.\")",
+   "photo": {
+    "file": "File:Pałac scherey XVIIIa.jpg",
+    "author": "Karl Remshard (after a drawing by F. B. Werner)",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_scherey_XVIIIa.jpg",
+    "viewed": true,
+    "size": "1375x813",
+    "alt_en": "The Schreyvogel Palace in Breslau, an 18th-century engraving",
+    "alt_zh": "18 世纪铜版画里的布雷斯劳施赖福格尔宫"
+   }
+  }
+ ],
+ "lines": [
+  {
+   "id": "uk-mitc-1",
+   "book_id": "murder-in-the-cathedral",
+   "place_id": "canterbury-cathedral",
+   "location": "The play as a whole / First performance",
+   "location_zh": "全剧 / 首演",
+   "text_en": "T. S. Eliot's verse drama about the killing of Archbishop Thomas Becket in Canterbury Cathedral in December 1170. Part I is set in the Archbishop's hall on 2 December, where four tempters come to Becket; Part II moves into the cathedral on 29 December, where the king's knights break in and kill him. Eliot drew heavily on Edward Grim, a clerk who saw the murder. He wrote the play for the Canterbury Festival, and it was first performed on 15 June 1935 in the cathedral's Chapter House",
+   "text_zh": "《大教堂凶杀案》是 T. S. 艾略特的诗剧，写 1170 年 12 月大主教托马斯·贝克特在坎特伯雷大教堂遇刺。上部发生在 12 月 2 日的大主教府，四个诱惑者轮番来见贝克特；下部转到 12 月 29 日的大教堂，国王的骑士闯进来杀了他。艾略特大量取材于亲眼目睹刺杀的教士爱德华·格里姆的记述。剧本是为坎特伯雷艺术节写的，1935 年 6 月 15 日在大教堂的牧师会礼堂首演",
+   "highlight_en": [
+    "first performed on 15 June 1935 in the cathedral's Chapter House"
+   ],
+   "highlight_zh": [
+    "在大教堂的牧师会礼堂首演"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Murder_in_the_Cathedral"
+  },
+  {
+   "id": "fr-hernani-1",
+   "book_id": "fr-hernani",
+   "place_id": "fr-comedie-francaise",
+   "location": "First performance",
+   "location_zh": "首演",
+   "text_en": "Victor Hugo's drama in rhyming alexandrines, set at a fictitious Spanish court of 1519; the title comes from the Basque town of Hernani, where Hugo's mother stopped with her children on the way to join General Hugo. The Comédie-Française gave the premiere in Paris on 25 February 1830, and the first night is remembered for the demonstrations around it: Hugo had enlisted Romantics such as Berlioz and Gautier against the Classicists, who took the play as an attack on their values. The company had played in the Salle Richelieu since 1799. Verdi made it into the opera Ernani in 1844",
+   "text_zh": "《欧那尼》是雨果用押韵亚历山大体写成的剧本，故事放在一个虚构的 1519 年西班牙宫廷。剧名取自巴斯克小镇埃尔纳尼，雨果的母亲带着孩子去投奔雨果将军时曾在那里停留。1830 年 2 月 25 日，法兰西喜剧院在巴黎首演此剧，首演之夜以场内外的骚动留名：雨果拉来柏辽兹、戈蒂耶等浪漫派助阵，对抗把这出戏看作向他们开战的古典派。剧院自 1799 年起就在黎塞留厅演出。1844 年威尔第把它改成了歌剧《埃尔纳尼》",
+   "highlight_en": [
+    "the first night is remembered for the demonstrations around it"
+   ],
+   "highlight_zh": [
+    "首演之夜以场内外的骚动留名"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Hernani_(drama) ; https://en.wikipedia.org/wiki/Salle_Richelieu (Comédie-Française in the Salle Richelieu since 1799)"
+  },
+  {
+   "id": "ru-revizor-1",
+   "book_id": "government-inspector",
+   "place_id": "ru-alexandrinsky-theatre",
+   "location": "First performance",
+   "location_zh": "首演",
+   "text_en": "Gogol's satirical comedy of mistaken identity, built around the light-minded young Khlestakov and aimed at the greed, stupidity and corruption of Russian officialdom. The idea is said to have come from Pushkin, who had himself been taken for a government inspector in 1833. The play caused an outcry in the reactionary press, and only Nicholas I's personal intervention got it staged. The Tsar was in the audience at the premiere at the Alexandrinsky Theatre on 19 April 1836, and judged it a cheerful mockery of bad provincial officials",
+   "text_zh": "《钦差大臣》是果戈理的讽刺喜剧，一出错认身份的闹剧，围绕轻浮的年轻人赫列斯塔科夫展开，矛头指向俄国官场的贪婪、愚蠢与腐败。据说点子来自普希金——他 1833 年就曾被人当成钦差。剧本一出版就遭到反动报刊围攻，全靠尼古拉一世亲自过问才得以上演。1836 年 4 月 19 日在亚历山德林斯基剧院首演时，沙皇亲临观看，认为这不过是对外省坏官吏的一场善意嘲弄",
+   "highlight_en": [
+    "The Tsar was in the audience at the premiere at the Alexandrinsky Theatre on 19 April 1836"
+   ],
+   "highlight_zh": [
+    "沙皇亲临观看"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Government_Inspector"
+  },
+  {
+   "id": "ie-cathleen-1",
+   "book_id": "cathleen-ni-houlihan",
+   "place_id": "ie-abbey-theatre",
+   "location": "First performances",
+   "location_zh": "早期演出",
+   "text_en": "A one-act play by Yeats and Lady Gregory: Gregory wrote the peasant dialogue of the Gillane family, Yeats the words of Cathleen. In 1798, on the eve of a son's wedding, a mysterious old woman comes to the family's cottage, sings of men who died for Ireland, and draws the young man away to join the French who have landed at Killala Bay. It was first played in April 1902 by the Fay brothers' company in St Theresa's Hall, Clarendon Street, with Maud Gonne as Cathleen. On 27 December 1904 it was on the bill of the Abbey Theatre's opening night, with On Baile's Strand and Spreading the News",
+   "text_zh": "《胡里痕的凯瑟琳》是叶芝和格雷戈里夫人合写的独幕剧：吉兰一家的农民对白出自格雷戈里夫人，凯瑟琳的台词出自叶芝。1798 年，儿子婚礼的前夜，一个神秘的老妇人来到这家农舍，唱起为爱尔兰而死的人，把年轻人引去投奔在基拉拉湾登陆的法军。1902 年 4 月，费伊兄弟的剧团在克拉伦登街的圣特蕾莎会堂首演此剧，由莫德·冈扮演凯瑟琳。1904 年 12 月 27 日艾比剧院开幕之夜，它和《在贝勒海滩》《传播新闻》同台上演",
+   "highlight_en": [
+    "it was on the bill of the Abbey Theatre's opening night"
+   ],
+   "highlight_zh": [
+    "艾比剧院开幕之夜"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Cathleen_ni_Houlihan_(play) ; https://en.wikipedia.org/wiki/Abbey_Theatre (premiere at St Theresa's Hall, April 1902; opening-night bill 27 Dec 1904)"
+  },
+  {
+   "id": "uk-peterpan-1",
+   "book_id": "peter-pan-play",
+   "place_id": "uk-duke-of-yorks-theatre",
+   "location": "First performance",
+   "location_zh": "首演",
+   "text_en": "J. M. Barrie's play about Peter Pan, the boy who won't grow up, who takes Wendy and her brothers to the Neverland of the Lost Boys and Captain Hook. It opened at the Duke of York's Theatre on 27 December 1904, with Nina Boucicault, daughter of the playwright Dion Boucicault, as Peter, and was an instant success. Barrie wrote an extra scene, When Wendy Grew Up, four years after the premiere, and turned the play into the novel Peter and Wendy in 1911",
+   "text_zh": "《彼得·潘》是巴里的剧本，写不肯长大的男孩彼得·潘，带着温迪和她的弟弟们飞到有迷路男孩和胡克船长的永无乡。1904 年 12 月 27 日在约克公爵剧院首演，由剧作家迪昂·布西科的女儿尼娜·布西科扮演彼得，一炮而红。首演四年后，巴里又加写了一场《温迪长大以后》，1911 年把剧本改写成小说《彼得和温迪》",
+   "highlight_en": [
+    "It opened at the Duke of York's Theatre on 27 December 1904"
+   ],
+   "highlight_zh": [
+    "1904 年 12 月 27 日在约克公爵剧院首演"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Peter_Pan_(play) ; https://en.wikipedia.org/wiki/Tom_Stoppard_Theatre"
+  },
+  {
+   "id": "uk-peterpan-2",
+   "book_id": "peter-pan-play",
+   "place_id": "uk-moat-brae",
+   "location": "The play's beginnings",
+   "location_zh": "剧本的源头",
+   "text_en": "As a boy at Dumfries Academy, aged 13 to 18, Barrie played in the house and garden of Moat Brae. When he was given the freedom of Dumfries in 1924, he told the town that he and his schoolfriends, climbing trees and walls in a certain Dumfries garden after dark, had begun an odyssey that long afterwards became the play of Peter Pan; he called those escapades its genesis",
+   "text_zh": "巴里 13 到 18 岁在邓弗里斯学院读书，常在莫特布雷的宅子和花园里玩。1924 年他获授邓弗里斯荣誉市民，致辞时说，当年他和同学们天黑后在邓弗里斯一座花园里爬树翻墙，那场冒险很久以后变成了剧本《彼得·潘》，并称那些淘气事是这出戏的起源",
+   "highlight_en": [
+    "he called those escapades its genesis"
+   ],
+   "highlight_zh": [
+    "那场冒险很久以后变成了剧本《彼得·潘》"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Moat_Brae"
+  },
+  {
+   "id": "us-raven-1",
+   "book_id": "the-raven",
+   "place_id": "us-poe-brennan-farmhouse",
+   "location": "The poem as a whole",
+   "location_zh": "全诗",
+   "text_en": "The Raven is Poe's narrative poem about a grieving student visited at midnight by a raven that answers every question with one word, Nevermore. It was most likely written in the summer of 1844, when Poe was boarding at Patrick Brennan's farmhouse in what is now the Upper West Side. It appeared in the New York Evening Mirror on January 29, 1845, the first printing under his name, and its success made Poe popular in his lifetime. The farmhouse is gone, but the mantelpiece from the room where he wrote survives at Columbia University",
+   "text_zh": "《乌鸦》是坡的一首叙事诗：一个沉浸在丧失之痛中的学子，半夜迎来一只乌鸦，无论问它什么，它都只回答一个词“永不复焉”。这首诗很可能写于 1844 年夏天，当时坡寄住在帕特里克·布伦南的农舍，地方就在今天的上西区。1845 年 1 月 29 日，《纽约晚镜报》第一次以他的署名刊出此诗，这首诗让他在生前就声名大噪。农舍已经不在，他写诗那个房间的壁炉架留存在哥伦比亚大学",
+   "highlight_en": [
+    "Patrick Brennan's farmhouse",
+    "Upper West Side"
+   ],
+   "highlight_zh": [
+    "帕特里克·布伦南的农舍",
+    "上西区"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Raven"
+  },
+  {
+   "id": "uk-reading-ballad-1",
+   "book_id": "ballad-of-reading-gaol",
+   "place_id": "reading-gaol",
+   "location": "The poem as a whole",
+   "location_zh": "全诗",
+   "text_en": "The Ballad of Reading Gaol tells of the hanging of Charles Thomas Wooldridge, a trooper of the Royal Horse Guards executed at Reading on 7 July 1896 for killing his wife, while Wilde was a prisoner there. Wilde wrote it after his release in 1897, beginning it at Berneval-le-Grand in France and finishing it in Naples. Leonard Smithers published it on 13 February 1898 under the name C.3.3., Wilde's cell number: block C, landing 3, cell 3. His own name did not appear on the title page until the seventh printing in 1899",
+   "text_zh": "《里丁监狱的歌谣》写的是皇家骑兵卫队士兵查尔斯·托马斯·伍尔德里奇的绞刑。他因杀妻于 1896 年 7 月 7 日在雷丁监狱被处决，当时王尔德正在这里服刑。王尔德 1897 年出狱后写成此诗，在法国贝尔讷瓦勒动笔，在那不勒斯完成。1898 年 2 月 13 日由伦纳德·史密瑟斯出版，署名“C.3.3.”，即他的牢房编号：C 区三层三号。直到 1899 年第七次印刷，他的名字才出现在扉页上",
+   "highlight_en": [
+    "Reading",
+    "C.3.3."
+   ],
+   "highlight_zh": [
+    "雷丁监狱",
+    "C.3.3."
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Ballad_of_Reading_Gaol"
+  },
+  {
+   "id": "uk-ariel-1",
+   "book_id": "ariel",
+   "place_id": "uk-court-green",
+   "location": "The collection as a whole",
+   "location_zh": "全书",
+   "text_en": "Ariel is Sylvia Plath's second collection of poems, published in 1965, two years after her death. Most of its poems were written at Court Green, the Devon house she and Ted Hughes moved into in 1961. The Moon and the Yew Tree looks at the ancient yew in the churchyard beside the house, and The Bee Meeting comes from an event she watched outside the wool factory on the River Taw nearby. Hughes edited the first edition and changed her order; her own selection and arrangement were restored in 2004",
+   "text_zh": "《爱丽尔》是西尔维娅·普拉斯的第二部诗集，1965 年出版，距她去世已两年。集中大多数诗写于德文郡的宫廷绿居，她和特德·休斯 1961 年搬进这座房子。《月亮与紫杉》写的是房子旁边教堂墓地里那棵古老的紫杉，《蜂会》来自她在附近陶河边羊毛厂外看到的一次聚会。初版由休斯编定，改动了她的排序；2004 年的新版才恢复了她自己的选目和编排",
+   "highlight_en": [
+    "Court Green",
+    "churchyard beside the house"
+   ],
+   "highlight_zh": [
+    "宫廷绿居",
+    "教堂墓地"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Court_Green; https://en.wikipedia.org/wiki/Ariel_(poetry_collection)"
+  },
+  {
+   "id": "us-civil-disobedience-1",
+   "book_id": "civil-disobedience",
+   "place_id": "us-concord-jail-site",
+   "location": "The essay as a whole",
+   "location_zh": "全文",
+   "text_en": "Civil Disobedience argues that a person's conscience comes before obedience to unjust laws, and that a just person should refuse to support a government that upholds slavery and wages an unjust war, even at the cost of prison. Behind it lies Thoreau's own night in the Concord jail in July 1846, after he refused to pay his poll tax; he was let out the next morning when someone else paid it. He gave the argument as lectures at the Concord Lyceum in 1848 and published it in 1849 as Resistance to Civil Government",
+   "text_zh": "《论公民的不服从义务》主张，个人的良知高于对不义之法的服从；一个正直的人宁可坐牢，也不该支持维护奴隶制、发动不义战争的政府。文章背后是梭罗自己的经历：1846 年 7 月他拒交人头税，在康科德的监狱里关了一夜，第二天早上有人替他交了税，他才出来。1848 年他在康科德讲堂把这些想法讲了出来，1849 年以《抵制公民政府》为题发表",
+   "highlight_en": [
+    "the Concord jail"
+   ],
+   "highlight_zh": [
+    "康科德的监狱"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Civil_Disobedience_(essay); https://concordlibrary.org/special-collections/historical-markers"
+  },
+  {
+   "id": "fr-jaccuse-1",
+   "book_id": "fr-jaccuse",
+   "place_id": "fr-laurore-office",
+   "location": "Front page, L'Aurore, 13 January 1898",
+   "location_zh": "1898 年 1 月 13 日《震旦报》头版",
+   "text_en": "J'Accuse…! is Zola's open letter to President Félix Faure, charging the government and the army with convicting Alfred Dreyfus falsely and with antisemitism. It filled the front page of L'Aurore, issue no. 87, on 13 January 1898, and between 200,000 and 300,000 copies sold in Paris within hours. Zola had called it Letter to the President of the Republic; Clemenceau pointed out that the right title was already in the text, the words J'accuse. The paper was then run from modest third-floor rooms at 142 rue Montmartre",
+   "text_zh": "《我控诉》是左拉写给总统费利克斯·富尔的公开信，指控政府和军方诬判阿尔弗雷德·德雷福斯，并且出于反犹偏见。1898 年 1 月 13 日，它占满了《震旦报》第 87 期的头版，几个小时里在巴黎卖出二三十万份。左拉原定的题目是《致共和国总统的信》，克列孟梭提出，好标题就在文章里——“我控诉”。当时报社设在蒙马特街 142 号，只有三楼几间简陋的屋子",
+   "highlight_en": [
+    "L'Aurore",
+    "142 rue Montmartre"
+   ],
+   "highlight_zh": [
+    "《震旦报》",
+    "蒙马特街 142 号"
+   ],
+   "fact_source": "https://fr.wikipedia.org/wiki/J%27accuse%E2%80%A6_! ; https://en.wikipedia.org/wiki/J%27Accuse...!"
+  },
+  {
+   "id": "fr-sc-1",
+   "kind": "scene",
+   "book_id": "fr-social-contract",
+   "place_id": "fr-mont-louis-rousseau",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "The Social Contract (1762) is Rousseau's treatise on political right: on what makes power legitimate and how a people can govern itself, with his native Geneva in mind as the small republic where freedom can best flourish. He wrote it at Montmorency, in the garden pavilion of the house of Mont-Louis that served as his study. Soon after it appeared the book was burned in Geneva and banned in Paris",
+   "text_zh": "《社会契约论》（1762）是卢梭论政治权利的著作：权力凭什么正当，一个民族怎样自己治理自己；他心目中最能保全自由的，是故乡日内瓦那样的小共和国。书写于蒙莫朗西，就在蒙路易小屋花园尽头那座当书房用的小亭子里。出版不久，这本书就在日内瓦被焚，在巴黎被禁",
+   "highlight_en": [
+    "the garden pavilion of the house of Mont-Louis"
+   ],
+   "highlight_zh": [
+    "蒙路易小屋花园尽头那座当书房用的小亭子"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Social_Contract (principles of political right; small city-states like Geneva; burned in Geneva, banned in Paris); https://fr.wikipedia.org/wiki/Mus%C3%A9e_Jean-Jacques-Rousseau"
+  },
+  {
+   "id": "fr-sol-1",
+   "kind": "scene",
+   "book_id": "fr-spirit-of-laws",
+   "place_id": "fr-chateau-la-brede",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "The Spirit of the Laws (1748) compares the laws and governments of many societies and sets out the separation of legislative, executive and judicial powers. Montesquieu spent about ten years on it, drawing on what he had seen on his travels through Europe and in England, from which he returned to La Brède in 1731. He wrote much of his work, this book included, at the château where he was born. It first appeared anonymously",
+   "text_zh": "《论法的精神》（1748）比较了许多社会的法律和政体，提出立法、行政、司法三权分立。孟德斯鸠为这本书花了大约十年，书里用上了他游历欧洲和英国时的见闻；1731 年他从英国回到拉布雷德。他的许多著作，包括这一部，都写在他出生的这座城堡里。书初版时没有署名",
+   "highlight_en": [
+    "at the château where he was born"
+   ],
+   "highlight_zh": [
+    "都写在他出生的这座城堡里"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Spirit_of_Law (about ten years; published anonymously 1748); https://en.wikipedia.org/wiki/Montesquieu (travels, returned to La Brède 1731; separation of powers); https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_La_Br%C3%A8de (\"rédigé nombre de ses ouvrages, dont De l'esprit des lois\")"
+  },
+  {
+   "id": "it-prince-1",
+   "kind": "scene",
+   "book_id": "the-prince",
+   "place_id": "it-albergaccio",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "The Prince is a short treatise on how principalities are won and held, first called De Principatibus. Machiavelli wrote it in 1513, a few months after the returning Medici had him arrested, tortured and banished, while he lived on his farm at Sant'Andrea in Percussina. In his letter to Francesco Vettori he called it a little work he was filling with everything he knew. He dedicated it to Lorenzo di Piero de' Medici, but it was printed only in 1532, five years after his death",
+   "text_zh": "《君主论》是一本讲如何夺取和保住君主国的小书，起初题作《论君主国》。1513 年，重新掌权的美第奇家族把马基雅维利逮捕、施刑、逐出城，几个月后，他在圣安德烈亚因佩尔库西纳的农庄上写下了这本书。他在给弗朗切斯科·韦托里的信里说，要把自己所知的一切都写进去。书题献给洛伦佐·迪·皮耶罗·德·美第奇，却直到 1532 年、他死后五年才印出来",
+   "highlight_en": [
+    "his farm at Sant'Andrea in Percussina"
+   ],
+   "highlight_zh": [
+    "圣安德烈亚因佩尔库西纳的农庄"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Prince (De Principatibus; written 1513 a few months after arrest, torture and banishment; dedicated to Lorenzo di Piero de' Medici; published 1532); https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli (retired to his farm estate at Sant'Andrea in Percussina; letter describing the project, 'filling the work with everything he knows')"
+  },
+  {
+   "id": "fr-bn-1",
+   "kind": "scene",
+   "book_id": "fr-being-and-nothingness",
+   "place_id": "fr-cafe-de-flore",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "Being and Nothingness (1943) is Sartre's main philosophical work, an essay in phenomenological ontology on consciousness, freedom and bad faith; he had read Heidegger's Being and Time as a prisoner of war in 1940–41. He wrote it during the German occupation, largely in an upstairs room of the Café de Flore, which Simone de Beauvoir also used because it was better heated than the cafés nearby. Its famous pages on the café waiter who plays at being a waiter point back to where it was written",
+   "text_zh": "《存在与虚无》（1943）是萨特最主要的哲学著作，副题“现象学本体论”，讨论意识、自由和自欺；1940 至 1941 年当战俘时，他读了海德格尔的《存在与时间》。书写于德军占领期间，大半是在花神咖啡馆二楼的一间屋子里写的，波伏瓦也常去那里，因为比附近的咖啡馆暖和。书中那几页著名的“扮演侍者的咖啡馆侍者”，写的正是他写书的地方",
+   "highlight_en": [
+    "an upstairs room of the Café de Flore"
+   ],
+   "highlight_zh": [
+    "花神咖啡馆二楼的一间屋子里"
+   ],
+   "fact_source": "https://fr.wikipedia.org/wiki/L%27%C3%8Atre_et_le_N%C3%A9ant (\"rédigé durant l'occupation allemande et en grande partie dans une salle située au premier étage du Café de Flore\"; Beauvoir, better heated; café-waiter pages refer to the place of writing); https://en.wikipedia.org/wiki/Being_and_Nothingness (1943; read Heidegger as POW 1940–41; bad faith, café waiter)"
+  },
+  {
+   "id": "dz-cog-1",
+   "kind": "scene",
+   "book_id": "city-of-god",
+   "place_id": "dz-hippo-regius",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "After the Visigoths sacked Rome in 410, many Romans blamed Christianity for abandoning the old gods. Augustine, bishop of Hippo since 396, answered with The City of God, begun in 412 and finished in 426: twenty-two books that first attack Roman religion and philosophy and then set the heavenly city against the earthly one. He wrote it to console his fellow Christians, in the years he spent as bishop in this port",
+   "text_zh": "410 年西哥特人洗劫罗马，许多罗马人归咎于基督教，说是背弃旧神遭了报应。396 年起任希波主教的奥古斯丁写《上帝之城》回应，412 年动笔，426 年完成，共二十二卷：前半部批驳罗马的宗教和哲学，后半部把上帝之城和地上之城对照着讲。他写这本书是为了安慰同道的基督徒，写作的这些年，他就在这座港城当主教",
+   "highlight_en": [
+    "bishop of Hippo since 396"
+   ],
+   "highlight_zh": [
+    "396 年起任希波主教"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_City_of_God (sack of 410, written to console Christians; structure; 22 books via https://en.wikipedia.org/wiki/Augustine_of_Hippo); https://plato.stanford.edu/entries/augustine/ (\"begun in 412, two years after the sack of Rome, and completed in 426\"); https://en.wikipedia.org/wiki/Hippo_Regius (bishop 396–430)"
+  },
+  {
+   "id": "ma-wss-1",
+   "book_id": "wind-sand-and-stars",
+   "place_id": "ma-saint-exupery-museum",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "Wind, Sand and Stars is Antoine de Saint-Exupéry's memoir of his years as an airmail pilot, published in France in February 1939 as Terre des hommes; it won the Grand Prix du roman of the Académie française and, in English, the U.S. National Book Award. Its central incident is his 1935 crash in the Sahara between Benghazi and Cairo, where he and his mechanic-navigator André Prévot nearly died of thirst before a Bedouin on a camel saved them. Before that, from 1927, he had spent eighteen months as station manager of the Aéropostale airfield at Cape Juby, now Tarfaya, and that lonely post in the desert fed the book",
+   "text_zh": "《风沙星辰》是圣埃克苏佩里写自己当航空邮政飞行员那些年的回忆录，1939 年 2 月在法国出版，原名《人的大地》，获得法兰西学院小说大奖，英译本又获美国国家图书奖。书的核心是 1935 年他在班加西和开罗之间的撒哈拉坠机：他和机械师兼领航员安德烈·普雷沃几乎渴死，最后被一个骑骆驼的贝都因人救下。更早的 1927 年起，他在朱比角（今塔尔法亚）的航空邮政机场当了十八个月站长，这个沙漠里的孤寂岗位也成了这本书的养分",
+   "highlight_en": [
+    "Cape Juby, now Tarfaya",
+    "eighteen months as station manager"
+   ],
+   "highlight_zh": [
+    "朱比角（今塔尔法亚）",
+    "十八个月站长"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Wind,_Sand_and_Stars ; https://fr.wikipedia.org/wiki/Terre_des_hommes ; https://fr.wikipedia.org/wiki/Mus%C3%A9e_Antoine-de-Saint-Exup%C3%A9ry"
+  },
+  {
+   "id": "ru-igr-1",
+   "book_id": "history-of-the-russian-state",
+   "place_id": "ru-ostafyevo",
+   "location": "Volumes 1–8",
+   "location_zh": "第一至八卷",
+   "text_en": "Karamzin's History of the Russian State tells Russian history from the peoples of the land and the origins of the Slavs up to 1612. Alexander I backed the project, naming Karamzin official historiographer by a decree of 31 October 1803, and in 1804 Karamzin withdrew from society to the Ostafyevo estate to give himself wholly to the work. The first eight volumes, written in a wing built for him there, came out together on 1 February 1818, and the 3,000 copies sold out in under a month. He wrote on until his death in 1826 and left the twelfth volume unfinished",
+   "text_zh": "卡拉姆津的《俄罗斯国家史》从这片土地上的各族和斯拉夫人的起源一直写到 1612 年。亚历山大一世支持这项工作，1803 年 10 月 31 日下令授予他“俄国史官”的正式头衔；1804 年，卡拉姆津避开社交，住进奥斯塔菲耶沃庄园，专心写书。前八卷是在庄园为他盖的侧楼里写成的，1818 年 2 月 1 日同时上市，三千册不到一个月就卖光了。他一直写到 1826 年去世，第十二卷没能写完",
+   "highlight_en": [
+    "Ostafyevo estate",
+    "written in a wing built for him there"
+   ],
+   "highlight_zh": [
+    "奥斯塔菲耶沃庄园",
+    "庄园为他盖的侧楼"
+   ],
+   "fact_source": "https://ru.wikipedia.org/wiki/История_государства_Российского ; https://ru.wikipedia.org/wiki/Остафьево_(усадьба)"
+  },
+  {
+   "id": "pl-laok-1",
+   "book_id": "laocoon",
+   "place_id": "pl-schreyvogel-palace",
+   "location": "The essay as a whole",
+   "location_zh": "全书",
+   "text_en": "Laocoön, or On the Limits of Painting and Poetry (1766) is Gotthold Ephraim Lessing's attempt to work out the basic artistic differences between the visual arts and literature, arguing against the archaeologist and art theorist Johann Joachim Winckelmann. From 1760 to 1765 Lessing was in Breslau as secretary to General Tauentzien during the Seven Years' War, and it was during these years that he wrote it. The general's quarters, with Lessing beside him, were in the Schreyvogel Palace",
+   "text_zh": "《拉奥孔，或论画与诗的界限》（1766）是莱辛想要厘清造型艺术和文学在艺术上的根本区别的一部论著，矛头指向考古学家、艺术理论家温克尔曼。1760 年到 1765 年，莱辛在布雷斯劳给陶恩青将军当秘书，正值七年战争，《拉奥孔》就是这几年写的。将军的住处，连同身边的莱辛，就在施赖福格尔宫",
+   "highlight_en": [
+    "Breslau",
+    "Schreyvogel Palace"
+   ],
+   "highlight_zh": [
+    "布雷斯劳",
+    "施赖福格尔宫"
+   ],
+   "fact_source": "https://de.wikipedia.org/wiki/Laokoon_(Lessing) ; https://en.wikipedia.org/wiki/Gotthold_Ephraim_Lessing ; https://pl.wikipedia.org/wiki/Pałac_Schreyvoglów_we_Wrocławiu"
+  },
+  {
+   "id": "dz-mys-1",
+   "book_id": "the-myth-of-sisyphus",
+   "place_id": "dz-oran",
+   "location": "The essay as a whole",
+   "location_zh": "全书",
+   "text_en": "The Myth of Sisyphus is Camus's philosophical essay on the absurd and on whether suicide answers it. He began it in 1940, during the Fall of France; in June that year he withdrew with his newspaper to Clermont-Ferrand, where he wrote most of it, and at the end of the year he married Francine Faure, a woman from Oran. In 1941 he went back to Algeria, to Oran, where he put the finishing touches to the essay before starting The Plague",
+   "text_zh": "《西西弗神话》是加缪谈荒诞、谈自杀是不是出路的哲学随笔。他 1940 年法国沦陷时动笔；那年 6 月随报社撤到克莱蒙费朗，在那里写出了大部分，年底娶了奥兰姑娘弗朗辛·富尔。1941 年他回到阿尔及利亚的奥兰，在这里给《西西弗神话》做了最后的修订，随后开始写《鼠疫》",
+   "highlight_en": [
+    "to Oran, where he put the finishing touches"
+   ],
+   "highlight_zh": [
+    "奥兰",
+    "最后的修订"
+   ],
+   "fact_source": "https://www.larousse.fr/encyclopedie/personnage/Albert_Camus/111047 (\"En juin, il se replie avec le journal à Clermont-Ferrand, où il rédige l'essentiel du recueil le Mythe de Sisyphe ... En 1941, il retourne en Algérie, à Oran, où il met la dernière main au Mythe de Sisyphe, puis il entame la Peste\") ; https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus (\"Camus began the work in 1940, during the Fall of France\")"
+  },
+  {
+   "id": "il-lt-1",
+   "book_id": "the-last-temptation",
+   "place_id": "il-jerusalem-old-city",
+   "location": "The novel as a whole",
+   "location_zh": "全书",
+   "text_en": "Kazantzakis's novel follows Jesus through the last months of his ministry, a man full of doubt who struggles with fear, pride and lust, up to his arrest, trial and crucifixion; dying on the cross, he is shown a vision of an ordinary life married to Mary Magdalene, and turns it down. A first version was written on Aegina in 1942 as The Memoirs of Christ, and the novel took its final form in Antibes in 1950–51. In Martin Scorsese's 1988 film of the book, which French Wikipedia calls a faithful adaptation, Jesus's ministry reaches Jerusalem, where he and his followers drive the money changers from the Temple",
+   "text_zh": "卡赞扎基斯的这部小说跟着耶稣走过传道的最后几个月：他满怀疑虑，与恐惧、骄傲和情欲搏斗，直到被捕、受审、钉上十字架；临死时他看见一个幻象，自己和抹大拉的马利亚成婚，过上普通人的一生，最终他拒绝了这最后的诱惑。小说初稿 1942 年写于埃伊纳岛，题为《基督回忆录》，1950 年至 1951 年在昂蒂布定稿。马丁·斯科塞斯 1988 年据此拍的电影被法文维基百科称为忠实的改编，片中耶稣传道来到耶路撒冷，和门徒把兑换银钱的人赶出了圣殿",
+   "highlight_en": [
+    "Jerusalem",
+    "drive the money changers from the Temple"
+   ],
+   "highlight_zh": [
+    "耶路撒冷",
+    "赶出了圣殿"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Last_Temptation_of_Christ_(novel) ; https://fr.wikipedia.org/wiki/La_Derni%C3%A8re_Tentation (\"La première version ... est rédigée en 1942 à Égine, sous le titre Les Mémoires du Christ. Le roman prend sa forme finale à Antibes en 1950-1951\"; the film is \"l'adaptation fidèle\") ; https://el.wikipedia.org/wiki/Ο_τελευταίος_πειρασμός ; https://en.wikipedia.org/wiki/The_Last_Temptation_of_Christ_(film) (Plot: \"Jesus' ministry reaches Jerusalem, where he and his followers chase out money changers from the temple\")"
+  }
+ ],
+ "existing_book_ids": {
+  "fr-comedie-francaise": [
+   "fr-hernani"
+  ],
+  "reading-gaol": [
+   "ballad-of-reading-gaol"
+  ],
+  "fr-chateau-la-brede": [
+   "fr-spirit-of-laws"
+  ],
+  "fr-cafe-de-flore": [
+   "fr-being-and-nothingness"
+  ]
+ },
+ "existing_edits": [
+  [
+   "data/uk/places.js",
+   "《雷丁监狱之歌》",
+   "《里丁监狱的歌谣》"
+  ]
+ ]
+}

@@ -224,5 +224,39 @@ window.RA_DATA.books = [
   // —— 12-05: Plath, Le Guin and Carter (tools/content/batches/add_authors_1205.py) ——
   { id: "bell-jar", title: "The Bell Jar", title_zh: "钟形罩", author: "Sylvia Plath", author_zh: "西尔维娅·普拉斯", year: "1963", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Victoria Lucas", "Esther Greenwood"] },
   { id: "lathe-of-heaven", title: "The Lathe of Heaven", title_zh: "天钧", author: "Ursula K. Le Guin", author_zh: "厄休拉·勒古恩", year: "1971", orig_lang: "en", public_domain: false, source_url: null, aliases: ["George Orr", "Le Guin"] },
-  { id: "always-coming-home", title: "Always Coming Home", title_zh: "总是回家", author: "Ursula K. Le Guin", author_zh: "厄休拉·勒古恩", year: "1985", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Kesh", "Le Guin"] }
+  { id: "always-coming-home", title: "Always Coming Home", title_zh: "总是回家", author: "Ursula K. Le Guin", author_zh: "厄休拉·勒古恩", year: "1985", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Kesh", "Le Guin"] },
+  // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
+  { id: "poetics-of-relation", title: "Poetics of Relation", title_zh: "关系诗学", title_orig: "Poétique de la Relation", author: "Édouard Glissant", author_zh: "爱德华·格里桑", year: "1990", orig_lang: "fr", public_domain: false, source_url: null },
+  { id: "new-york-trilogy", title: "The New York Trilogy", title_zh: "纽约三部曲", author: "Paul Auster", author_zh: "保罗·奥斯特", year: "1987", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "moon-palace", title: "Moon Palace", title_zh: "月宫", author: "Paul Auster", author_zh: "保罗·奥斯特", year: "1989", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "infinite-jest", title: "Infinite Jest", title_zh: "无尽的玩笑", author: "David Foster Wallace", author_zh: "大卫·福斯特·华莱士", year: "1996", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "supposedly-fun-thing", title: "A Supposedly Fun Thing I'll Never Do Again", title_zh: "所谓好玩的事，我再也不做了", author: "David Foster Wallace", author_zh: "大卫·福斯特·华莱士", year: "1997", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "a-little-life", title: "A Little Life", title_zh: "渺小一生", author: "Hanya Yanagihara", author_zh: "柳原汉雅", year: "2015", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "on-earth-were-briefly-gorgeous", title: "On Earth We're Briefly Gorgeous", title_zh: "大地上我们转瞬即逝的绚烂", author: "Ocean Vuong", author_zh: "王鸥行", year: "2019", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "city-we-became", title: "The City We Became", title_zh: "我们成为的城市", author: "N. K. Jemisin", author_zh: "N. K. 杰米辛", year: "2020", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "freedom-franzen", title: "Freedom", title_zh: "自由", author: "Jonathan Franzen", author_zh: "乔纳森·弗兰岑", year: "2010", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "purity-franzen", title: "Purity", title_zh: "纯洁", author: "Jonathan Franzen", author_zh: "乔纳森·弗兰岑", year: "2015", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "do-androids-dream", title: "Do Androids Dream of Electric Sheep?", title_zh: "仿生人会梦见电子羊吗？", author: "Philip K. Dick", author_zh: "菲利普·迪克", year: "1968", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "slouching-towards-bethlehem", title: "Slouching Towards Bethlehem", title_zh: "向伯利恒跋涉", author: "Joan Didion", author_zh: "琼·狄迪恩", year: "1968", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "white-album-didion", title: "The White Album", title_zh: "白色专辑", author: "Joan Didion", author_zh: "琼·狄迪恩", year: "1979", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "upstream-oliver", title: "Upstream: Selected Essays", title_zh: "上游", author: "Mary Oliver", author_zh: "玛丽·奥利弗", year: "2016", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "nature-emerson", title: "Nature", title_zh: "论自然", author: "Ralph Waldo Emerson", author_zh: "拉尔夫·瓦尔多·爱默生", year: "1836", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/29433" },
+  { id: "self-reliance", title: "Self-Reliance", title_zh: "自立", author: "Ralph Waldo Emerson", author_zh: "拉尔夫·瓦尔多·爱默生", year: "1841", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/2944" },
+  { id: "all-about-love", title: "All About Love: New Visions", title_zh: "关于爱的一切", author: "bell hooks", author_zh: "贝尔·胡克斯", year: "1999", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "belonging-hooks", title: "Belonging: A Culture of Place", title_zh: "归属：地方的文化", author: "bell hooks", author_zh: "贝尔·胡克斯", year: "2008", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "zami", title: "Zami: A New Spelling of My Name", title_zh: "扎米：我名字的新拼法", author: "Audre Lorde", author_zh: "奥德雷·洛德", year: "1982", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "wanderlust-solnit", title: "Wanderlust: A History of Walking", title_zh: "走路的历史", author: "Rebecca Solnit", author_zh: "丽贝卡·索尔尼特", year: "2000", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "savage-dreams", title: "Savage Dreams: A Journey into the Hidden Wars of the American West", title_zh: "野蛮之梦", author: "Rebecca Solnit", author_zh: "丽贝卡·索尔尼特", year: "1994", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "argonauts-nelson", title: "The Argonauts", title_zh: "阿尔戈", author: "Maggie Nelson", author_zh: "玛吉·尼尔森", year: "2015", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "gender-trouble", title: "Gender Trouble: Feminism and the Subversion of Identity", title_zh: "性别麻烦", author: "Judith Butler", author_zh: "朱迪斯·巴特勒", year: "1990", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "loves-knowledge", title: "Love's Knowledge: Essays on Philosophy and Literature", title_zh: "爱的知识", author: "Martha Nussbaum", author_zh: "玛莎·努斯鲍姆", year: "1990", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "zen-motorcycle-maintenance", title: "Zen and the Art of Motorcycle Maintenance", title_zh: "禅与摩托车维修艺术", author: "Robert M. Pirsig", author_zh: "罗伯特·M.波西格", year: "1974", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "lost-children-archive", title: "Lost Children Archive", title_zh: "失踪孩子档案", author: "Valeria Luiselli", author_zh: "瓦莱里娅·路易塞利", year: "2019", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "breath-eyes-memory", title: "Breath, Eyes, Memory", title_zh: "呼吸、眼睛、记忆", author: "Edwidge Danticat", author_zh: "埃德维奇·丹蒂卡", year: "1994", orig_lang: "en", public_domain: false, source_url: null },
+  // —— 12-07: Dune on the Oregon Dunes (where the novel began) and on Wadi Rum (Villeneuve's Arrakis) ——
+  { id: "dune", title: "Dune", title_zh: "沙丘", author: "Frank Herbert", author_zh: "弗兰克·赫伯特", year: "1965", orig_lang: "en", public_domain: false, source_url: null },
+  // —— 12-07: missing work types, section 2 of docs/genre-audit-1207.md (tools/content/batches/add_genre_batch_1207.py) ——
+  { id: "the-raven", title: "The Raven", title_zh: "乌鸦", author: "Edgar Allan Poe", author_zh: "埃德加·爱伦·坡", year: "1845", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/1065" },
+  { id: "ariel", title: "Ariel", title_zh: "爱丽尔", author: "Sylvia Plath", author_zh: "西尔维娅·普拉斯", year: "1965", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "civil-disobedience", title: "Civil Disobedience", title_zh: "论公民的不服从义务", author: "Henry David Thoreau", author_zh: "亨利·戴维·梭罗", year: "1849", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/71" }
 ];

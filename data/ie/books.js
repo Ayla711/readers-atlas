@@ -64,5 +64,9 @@ window.RA_DATA.books = [
   { id: "third-policeman", title: "The Third Policeman", title_zh: "第三个警察", author: "Flann O'Brien", author_zh: "弗兰·奥布莱恩", year: "1967", orig_lang: "en", public_domain: false, source_url: null, aliases: ["de Selby", "Sergeant Pluck", "Policeman MacCruiskeen"] },
   { id: "uncle-silas", title: "Uncle Silas", title_zh: "赛拉斯叔叔", author: "Sheridan Le Fanu", author_zh: "谢里登·勒法努", author_orig: "Sheridan Le Fanu", year: "1864", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/14851", aliases: ["Maud Ruthyn", "Bartram-Haugh"] },
   { id: "carmilla", title: "Carmilla", title_zh: "卡米拉", author: "Sheridan Le Fanu", author_zh: "谢里登·勒法努", author_orig: "Sheridan Le Fanu", year: "1872", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/10007", aliases: ["In a Glass Darkly", "Laura", "Styria"] },
-  { id: "death-of-the-heart", title: "The Death of the Heart", title_zh: "心之死", author: "Elizabeth Bowen", author_zh: "伊丽莎白·鲍恩", author_orig: "Elizabeth Bowen", year: "1938", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Portia Quayne", "Eddie"] }
+  { id: "death-of-the-heart", title: "The Death of the Heart", title_zh: "心之死", author: "Elizabeth Bowen", author_zh: "伊丽莎白·鲍恩", author_orig: "Elizabeth Bowen", year: "1938", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Portia Quayne", "Eddie"] },
+  // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
+  { id: "atomised", title: "Atomised", title_zh: "基本粒子", title_orig: "Les Particules élémentaires", author: "Michel Houellebecq", author_zh: "米歇尔·韦勒贝克", year: "1998", orig_lang: "fr", public_domain: false, source_url: null },
+  // —— 12-07: missing work types, section 2 of docs/genre-audit-1207.md (tools/content/batches/add_genre_batch_1207.py) ——
+  { id: "cathleen-ni-houlihan", title: "Cathleen ni Houlihan", title_zh: "胡里痕的凯瑟琳", author: "W. B. Yeats", author_zh: "叶芝", year: "1902", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/26144" }
 ];
