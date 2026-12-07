@@ -60,5 +60,11 @@ window.RA_DATA.books = [
   // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
   { id: "meditations", title: "Meditations", title_zh: "沉思录", title_orig: "Τὰ εἰς ἑαυτόν", author: "Marcus Aurelius", author_zh: "马可·奥勒留", author_orig: "Μάρκος Αὐρήλιος", year: "c. 170–180", orig_lang: "grc", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/2680" },
   { id: "mans-search-for-meaning", title: "Man's Search for Meaning", title_zh: "活出生命的意义", title_orig: "Ein Psychologe erlebt das Konzentrationslager", author: "Viktor Frankl", author_zh: "维克多·弗兰克尔", year: "1946", orig_lang: "de", public_domain: false, source_url: null },
-  { id: "when-nietzsche-wept", title: "When Nietzsche Wept", title_zh: "当尼采哭泣", author: "Irvin D. Yalom", author_zh: "欧文·亚隆", year: "1992", orig_lang: "en", public_domain: false, source_url: null }
+  { id: "when-nietzsche-wept", title: "When Nietzsche Wept", title_zh: "当尼采哭泣", author: "Irvin D. Yalom", author_zh: "欧文·亚隆", year: "1992", orig_lang: "en", public_domain: false, source_url: null },
+  // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
+  { id: "at-marie-antoinette", title: "Marie Antoinette: The Portrait of an Average Woman", title_zh: "断头王后：玛丽·安托瓦内特传", title_orig: "Marie Antoinette. Bildnis eines mittleren Charakters", author: "Stefan Zweig", author_zh: "茨威格", year: "1932", orig_lang: "de", public_domain: false, source_url: null },
+  { id: "offending-the-audience", title: "Offending the Audience", title_zh: "骂观众", title_orig: "Publikumsbeschimpfung", author: "Peter Handke", author_zh: "彼得·汉德克", year: "1966", orig_lang: "de", public_domain: false, source_url: null },
+  { id: "at-masse-und-macht", title: "Crowds and Power", title_zh: "群众与权力", title_orig: "Masse und Macht", author: "Elias Canetti", author_zh: "卡内蒂", year: "1960", orig_lang: "de", public_domain: false, source_url: null },
+  { id: "at-gerettete-zunge", title: "The Tongue Set Free", title_zh: "获救之舌", title_orig: "Die gerettete Zunge", author: "Elias Canetti", author_zh: "卡内蒂", year: "1977", orig_lang: "de", public_domain: false, source_url: null },
+  { id: "at-ein-sportstueck", title: "Sports Play", title_zh: "体育剧", title_orig: "Ein Sportstück", author: "Elfriede Jelinek", author_zh: "耶利内克", year: "1998", orig_lang: "de", public_domain: false, source_url: null }
 ];

@@ -35,5 +35,8 @@ window.RA_DATA.books = [
   { id: "wild-swans-andersen", title: "The Wild Swans", title_zh: "野天鹅", title_orig: "De vilde Svaner", author: "Hans Christian Andersen", author_zh: "安徒生", author_orig: "H.C. Andersen", year: "1838", orig_lang: "da", public_domain: true, source_url: "https://da.wikisource.org/wiki/De_vilde_Svaner", aliases: ["De vilde Svaner", "Elisa"] },
   // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
   { id: "mirror-shoulder-signal", title: "Mirror, Shoulder, Signal", title_zh: "镜子，肩膀，信号", title_orig: "Spejl, skulder, blink", author: "Dorthe Nors", author_zh: "多尔特·诺尔斯", year: "2016", orig_lang: "da", public_domain: false, source_url: null },
-  { id: "line-in-the-world", title: "A Line in the World: A Year on the North Sea Coast", title_zh: "世界上的一条线", title_orig: "En linje i verden", author: "Dorthe Nors", author_zh: "多尔特·诺尔斯", year: "2021", orig_lang: "da", public_domain: false, source_url: null }
+  { id: "line-in-the-world", title: "A Line in the World: A Year on the North Sea Coast", title_zh: "世界上的一条线", title_orig: "En linje i verden", author: "Dorthe Nors", author_zh: "多尔特·诺尔斯", year: "2021", orig_lang: "da", public_domain: false, source_url: null },
+  // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
+  { id: "the-employees", title: "The Employees", title_zh: "明日雇员停摆事件", title_orig: "De ansatte", author: "Olga Ravn", author_zh: "奥尔加·拉文", author_orig: "Olga Ravn", year: "2018", orig_lang: "da", public_domain: false, source_url: null },
+  { id: "digte-1906", title: "Poems 1906", title_zh: "诗集（1906）", title_orig: "Digte", author: "Johannes V. Jensen", author_zh: "约翰内斯·延森", author_orig: "Johannes V. Jensen", year: "1906", orig_lang: "da", public_domain: true, source_url: null }
 ];

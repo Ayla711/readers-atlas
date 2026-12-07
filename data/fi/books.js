@@ -23,5 +23,7 @@ window.RA_DATA.books = [
   { id: "moominland-midwinter", title: "Moominland Midwinter", title_zh: "姆明谷的冬天", title_orig: "Trollvinter", author: "Tove Jansson", author_zh: "托芙·扬松", author_orig: "Tove Jansson", year: "1957", orig_lang: "sv", public_domain: false, source_url: null },
   { id: "tales-from-moominvalley", title: "Tales from Moominvalley", title_zh: "姆明谷的故事", title_orig: "Det osynliga barnet och andra berättelser", author: "Tove Jansson", author_zh: "托芙·扬松", author_orig: "Tove Jansson", year: "1962", orig_lang: "sv", public_domain: false, source_url: null, aliases: ["The Invisible Child"] },
   { id: "moominpappa-at-sea", title: "Moominpappa at Sea", title_zh: "姆明爸爸航海记", title_orig: "Pappan och havet", author: "Tove Jansson", author_zh: "托芙·扬松", author_orig: "Tove Jansson", year: "1965", orig_lang: "sv", public_domain: false, source_url: null },
-  { id: "moominvalley-in-november", title: "Moominvalley in November", title_zh: "姆明谷的十一月", title_orig: "Sent i november", author: "Tove Jansson", author_zh: "托芙·扬松", author_orig: "Tove Jansson", year: "1970", orig_lang: "sv", public_domain: false, source_url: null }
+  { id: "moominvalley-in-november", title: "Moominvalley in November", title_zh: "姆明谷的十一月", title_orig: "Sent i november", author: "Tove Jansson", author_zh: "托芙·扬松", author_orig: "Tove Jansson", year: "1970", orig_lang: "sv", public_domain: false, source_url: null },
+  // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
+  { id: "fi-nummisuutarit", title: "Heath Cobblers", title_zh: "荒原鞋匠", title_orig: "Nummisuutarit", author: "Aleksis Kivi", author_zh: "阿莱克西斯·基维", year: "1864", orig_lang: "fi", public_domain: true, source_url: null }
 ];

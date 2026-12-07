@@ -6,5 +6,7 @@ window.RA_DATA.books = [
   { id: "the-dragon-cant-dance", title: "The Dragon Can't Dance", title_zh: "龙不会跳舞", author: "Earl Lovelace", author_zh: "厄尔·洛夫莱斯", year: "1979", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Aldrick", "Calvary Hill"] },
   { id: "a-brighter-sun", title: "A Brighter Sun", title_zh: "更明亮的太阳", author: "Sam Selvon", author_zh: "萨姆·塞尔文", year: "1952", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Tiger", "Urmilla"] },
   { id: "the-year-in-san-fernando", title: "The Year in San Fernando", title_zh: "圣费尔南多的一年", author: "Michael Anthony", author_zh: "迈克尔·安东尼", year: "1965", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Francis", "Mrs Chandles"] },
-  { id: "the-mermaid-of-black-conch", title: "The Mermaid of Black Conch", title_zh: "黑海螺岛的美人鱼", author: "Monique Roffey", author_zh: "莫妮克·罗菲", year: "2020", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Aycayia", "Black Conch"] }
+  { id: "the-mermaid-of-black-conch", title: "The Mermaid of Black Conch", title_zh: "黑海螺岛的美人鱼", author: "Monique Roffey", author_zh: "莫妮克·罗菲", year: "2020", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Aycayia", "Black Conch"] },
+  // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
+  { id: "area-of-darkness", title: "An Area of Darkness", title_zh: "幽暗国度", author: "V. S. Naipaul", author_zh: "V. S. 奈保尔", year: "1964", orig_lang: "en", public_domain: false, source_url: null }
 ];

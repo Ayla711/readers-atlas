@@ -76,5 +76,8 @@ window.RA_DATA.books = [
   { id: "temptations-of-big-bear", title: "The Temptations of Big Bear", title_zh: "大熊的诱惑", title_orig: "The Temptations of Big Bear", author: "Rudy Wiebe", author_zh: "鲁迪·维贝", year: "1973", orig_lang: "en", public_domain: false, source_url: null, author_orig: "Rudy Wiebe", aliases: ["The Temptations of Big Bear", "Big Bear", "Wandering Spirit", "Frog Lake"] },
   // —— 12-01: novels, plays and poems found missing against the Czech, Portuguese and Canadian lists on thegreatestbooks.org (tools/content/batches/add_gaps_1201c.py) ——
   { id: "ca-runaway", title: "Runaway", title_zh: "逃离", author: "Alice Munro", author_zh: "艾丽丝·门罗", author_orig: "Alice Munro", year: "2004", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Carla", "Juliet"] },
-  { id: "ca-hateship", title: "Hateship, Friendship, Courtship, Loveship, Marriage", title_zh: "恨、友谊、追求、爱情、婚姻", author: "Alice Munro", author_zh: "艾丽丝·门罗", author_orig: "Alice Munro", year: "2001", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Hateship"] }
+  { id: "ca-hateship", title: "Hateship, Friendship, Courtship, Loveship, Marriage", title_zh: "恨、友谊、追求、爱情、婚姻", author: "Alice Munro", author_zh: "艾丽丝·门罗", author_orig: "Alice Munro", year: "2001", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Hateship"] },
+  // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
+  { id: "neuromancer", title: "Neuromancer", title_zh: "神经漫游者", author: "William Gibson", author_zh: "威廉·吉布森", year: "1984", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "pattern-recognition", title: "Pattern Recognition", title_zh: "模式识别", author: "William Gibson", author_zh: "威廉·吉布森", year: "2003", orig_lang: "en", public_domain: false, source_url: null }
 ];

@@ -99,5 +99,10 @@ window.RA_DATA.books = [
   { id: "convenience-store-woman", title: "Convenience Store Woman", title_zh: "人间便利店", title_orig: "コンビニ人間", author: "Sayaka Murata", author_zh: "村田沙耶香", author_orig: "村田沙耶香", year: "2016", orig_lang: "ja", public_domain: false, source_url: null },
   { id: "breasts-and-eggs", title: "Breasts and Eggs", title_zh: "夏物语", title_orig: "夏物語", author: "Mieko Kawakami", author_zh: "川上未映子", author_orig: "川上未映子", year: "2019", orig_lang: "ja", public_domain: false, source_url: null },
   { id: "heaven", title: "Heaven", title_zh: "天堂", title_orig: "ヘヴン", author: "Mieko Kawakami", author_zh: "川上未映子", author_orig: "川上未映子", year: "2009", orig_lang: "ja", public_domain: false, source_url: null },
-  { id: "strange-weather-in-tokyo", title: "Strange Weather in Tokyo", title_zh: "老师的提包", title_orig: "センセイの鞄", author: "Hiromi Kawakami", author_zh: "川上弘美", author_orig: "川上弘美", year: "2001", orig_lang: "ja", public_domain: false, source_url: null }
+  { id: "strange-weather-in-tokyo", title: "Strange Weather in Tokyo", title_zh: "老师的提包", title_orig: "センセイの鞄", author: "Hiromi Kawakami", author_zh: "川上弘美", author_orig: "川上弘美", year: "2001", orig_lang: "ja", public_domain: false, source_url: null },
+  // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
+  { id: "sun-and-steel", title: "Sun and Steel", title_zh: "太阳与铁", title_orig: "太陽と鉄", author: "Yukio Mishima", author_zh: "三岛由纪夫", author_orig: "三島由紀夫", year: "1968", orig_lang: "ja", public_domain: false, source_url: null },
+  { id: "diary-of-lady-murasaki", title: "The Diary of Lady Murasaki", title_zh: "紫式部日记", title_orig: "紫式部日記", author: "Murasaki Shikibu", author_zh: "紫式部", author_orig: "紫式部", year: "c. 1008–1010", orig_lang: "ja", public_domain: true, source_url: null },
+  { id: "i-am-a-cat", title: "I Am a Cat", title_zh: "我是猫", title_orig: "吾輩は猫である", author: "Natsume Soseki", author_zh: "夏目漱石", author_orig: "夏目漱石", year: "1905–1906", orig_lang: "ja", public_domain: true, source_url: null },
+  { id: "jp-hiroshima-mon-amour", title: "Hiroshima mon amour", title_zh: "广岛之恋", title_orig: "Hiroshima mon amour", author: "Marguerite Duras", author_zh: "玛格丽特·杜拉斯", year: "1959", orig_lang: "fr", public_domain: false, source_url: null }
 ];

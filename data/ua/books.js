@@ -29,5 +29,9 @@ window.RA_DATA.books = [
   { id: "hunger-angel", title: "The Hunger Angel", title_zh: "呼吸秋千", title_orig: "Atemschaukel", author: "Herta Müller", author_zh: "赫塔·米勒", year: "2009", orig_lang: "de", public_domain: false, source_url: null },
   { id: "voroshilovgrad", title: "Voroshilovgrad", title_zh: "伏罗希洛夫格勒", title_orig: "Ворошиловград", author: "Serhiy Zhadan", author_zh: "谢尔希·扎丹", author_orig: "Сергій Жадан", year: "2010", orig_lang: "uk", public_domain: false, source_url: null },
   { id: "mesopotamia", title: "Mesopotamia", title_zh: "美索不达米亚", title_orig: "Месопотамія", author: "Serhiy Zhadan", author_zh: "谢尔希·扎丹", author_orig: "Сергій Жадан", year: "2014", orig_lang: "uk", public_domain: false, source_url: null },
-  { id: "death-fugue", title: "Death Fugue", title_zh: "死亡赋格", title_orig: "Todesfuge", author: "Paul Celan", author_zh: "保罗·策兰", year: "1948", orig_lang: "de", public_domain: false, source_url: null }
+  { id: "death-fugue", title: "Death Fugue", title_zh: "死亡赋格", title_orig: "Todesfuge", author: "Paul Celan", author_zh: "保罗·策兰", year: "1948", orig_lang: "de", public_domain: false, source_url: null },
+  // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
+  { id: "on-the-wings-of-songs", title: "On the Wings of Songs", title_zh: "在歌声的翅膀上", title_orig: "На крилах пісень", author: "Lesya Ukrainka", author_zh: "莱霞·乌克兰卡", author_orig: "Леся Українка", year: "1893", orig_lang: "uk", public_domain: true, source_url: null },
+  { id: "stolen-happiness", title: "Stolen Happiness", title_zh: "被偷走的幸福", title_orig: "Украдене щастя", author: "Ivan Franko", author_zh: "伊万·弗兰科", author_orig: "Іван Франко", year: "1893", orig_lang: "uk", public_domain: true, source_url: null },
+  { id: "franko-moses", title: "Moses", title_zh: "摩西", title_orig: "Мойсей", author: "Ivan Franko", author_zh: "伊万·弗兰科", author_orig: "Іван Франко", year: "1905", orig_lang: "uk", public_domain: true, source_url: null }
 ];

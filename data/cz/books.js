@@ -55,5 +55,9 @@ window.RA_DATA.books = [
   // —— 12-01: novels, plays and poems found missing against the Czech, Portuguese and Canadian lists on thegreatestbooks.org (tools/content/batches/add_gaps_1201c.py) ——
   { id: "cz-amerika", title: "Amerika", title_zh: "美国（失踪者）", title_orig: "Der Verschollene", author: "Franz Kafka", author_zh: "弗朗茨·卡夫卡", author_orig: "Franz Kafka", year: "1927", orig_lang: "de", public_domain: true, source_url: null, aliases: ["The Man Who Disappeared", "Der Verschollene", "Karl Rossmann", "失踪者"] },
   { id: "cz-vyrozumeni", title: "The Memorandum", title_zh: "备忘录", title_orig: "Vyrozumění", author: "Václav Havel", author_zh: "哈维尔", year: "1965", orig_lang: "cs", public_domain: false, source_url: null, aliases: ["Vyrozumeni", "Ptydepe"] },
-  { id: "cz-lovci-mamutu", title: "The Mammoth Hunters", title_zh: "猛犸猎人", title_orig: "Lovci mamutů", author: "Eduard Štorch", author_zh: "爱德华·施托尔赫", author_orig: "Eduard Štorch", year: "1918", orig_lang: "cs", public_domain: false, source_url: null, aliases: ["Lovci mamutu", "Lovci mamutů"] }
+  { id: "cz-lovci-mamutu", title: "The Mammoth Hunters", title_zh: "猛犸猎人", title_orig: "Lovci mamutů", author: "Eduard Štorch", author_zh: "爱德华·施托尔赫", author_orig: "Eduard Štorch", year: "1918", orig_lang: "cs", public_domain: false, source_url: null, aliases: ["Lovci mamutu", "Lovci mamutů"] },
+  // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
+  { id: "cz-dopisy-olze", title: "Letters to Olga", title_zh: "致奥尔加的信", title_orig: "Dopisy Olze", author: "Václav Havel", author_zh: "哈维尔", year: "1990", orig_lang: "cs", public_domain: false, source_url: null },
+  { id: "cz-sama-laska", title: "Nothing but Love", title_zh: "全是爱", title_orig: "Samá láska", author: "Jaroslav Seifert", author_zh: "塞弗尔特", year: "1923", orig_lang: "cs", public_domain: false, source_url: null },
+  { id: "cz-orbis-pictus", title: "Orbis Pictus", title_zh: "图画中见到的世界", title_orig: "Orbis sensualium pictus", author: "John Amos Comenius", author_zh: "夸美纽斯", year: "1658", orig_lang: "la", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/28299" }
 ];

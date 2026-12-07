@@ -18,5 +18,9 @@ window.RA_DATA.books = [
   { id: "freedom-from-the-known", title: "Freedom from the Known", title_zh: "从已知中解脱", author: "Jiddu Krishnamurti", author_zh: "吉杜·克里希那穆提", year: "1969", orig_lang: "en", public_domain: false, source_url: null },
   { id: "life-divine", title: "The Life Divine", title_zh: "神圣人生论", author: "Sri Aurobindo", author_zh: "室利·阿罗频多", author_orig: "শ্রী অরবিন্দ", year: "1939–1940", orig_lang: "en", public_domain: true, source_url: null },
   { id: "savitri", title: "Savitri: A Legend and a Symbol", title_zh: "莎维德丽", author: "Sri Aurobindo", author_zh: "室利·阿罗频多", author_orig: "শ্রী অরবিন্দ", year: "1950–1951", orig_lang: "en", public_domain: true, source_url: null },
-  { id: "annihilation-of-caste", title: "Annihilation of Caste", title_zh: "破除种姓", author: "B. R. Ambedkar", author_zh: "比姆拉奥·拉姆吉·安贝德卡", author_orig: "भीमराव रामजी आंबेडकर", year: "1936", orig_lang: "en", public_domain: false, source_url: null }
+  { id: "annihilation-of-caste", title: "Annihilation of Caste", title_zh: "破除种姓", author: "B. R. Ambedkar", author_zh: "比姆拉奥·拉姆吉·安贝德卡", author_orig: "भीमराव रामजी आंबेडकर", year: "1936", orig_lang: "en", public_domain: false, source_url: null },
+  // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
+  { id: "gora", title: "Gora", title_zh: "戈拉", title_orig: "গোরা", author: "Rabindranath Tagore", author_zh: "罗宾德拉纳特·泰戈尔", year: "1910", orig_lang: "bn", public_domain: true, source_url: null },
+  { id: "algebra-of-infinite-justice", title: "The Algebra of Infinite Justice", title_zh: "无限正义的代数", author: "Arundhati Roy", author_zh: "阿兰达蒂·洛伊", year: "2001", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "in-india-song", title: "India Song", title_zh: "印度之歌", title_orig: "India Song", author: "Marguerite Duras", author_zh: "玛格丽特·杜拉斯", year: "1973", orig_lang: "fr", public_domain: false, source_url: null }
 ];

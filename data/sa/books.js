@@ -28,7 +28,6 @@ window.RA_DATA.books = [
   { id: "maria-isaacs", title: "María", title_zh: "玛丽亚", title_orig: "María", author: "Jorge Isaacs", author_zh: "豪尔赫·伊萨克斯", year: "1867", orig_lang: "es", public_domain: true, source_url: null },
   { id: "silva-poesias", title: "Poems", title_zh: "诗集", title_orig: "Poesías", author: "José Asunción Silva", author_zh: "何塞·亚松森·席尔瓦", year: "1908", orig_lang: "es", public_domain: true, source_url: "https://es.wikisource.org/wiki/Nocturno_(Silva)" },
   { id: "the-lost-world", title: "The Lost World", title_zh: "失落的世界", author: "Arthur Conan Doyle", author_zh: "柯南·道尔", year: "1912", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/139" },
-  { id: "candide", title: "Candide", title_zh: "老实人", title_orig: "Candide, ou l'Optimisme", author: "Voltaire", author_zh: "伏尔泰", year: "1759", orig_lang: "fr", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/4650" },
   { id: "i-the-supreme", title: "I the Supreme", title_zh: "我，至高无上者", title_orig: "Yo el Supremo", author: "Augusto Roa Bastos", author_zh: "奥古斯托·罗亚·巴斯托斯", year: "1974", orig_lang: "es", public_domain: false, source_url: null },
   { id: "oroonoko", title: "Oroonoko", title_zh: "奥鲁诺可", author: "Aphra Behn", author_zh: "阿芙拉·贝恩", year: "1688", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/29854", aliases: ["Oroonoko, or the Royal Slave"] },
   { id: "mafalda", title: "Mafalda", title_zh: "玛法达", author: "Quino", author_zh: "季诺", author_orig: "Joaquín Salvador Lavado", year: "1964", orig_lang: "es", public_domain: false, source_url: null },
@@ -164,5 +163,7 @@ window.RA_DATA.books = [
   { id: "autobiography-of-red", title: "Autobiography of Red", title_zh: "红的自传", author: "Anne Carson", author_zh: "安妮·卡森", year: "1998", orig_lang: "en", public_domain: false, source_url: null },
   { id: "fever-dream", title: "Fever Dream", title_zh: "营救距离", title_orig: "Distancia de rescate", author: "Samanta Schweblin", author_zh: "萨曼塔·施维伯林", year: "2014", orig_lang: "es", public_domain: false, source_url: null },
   { id: "episode-landscape-painter", title: "An Episode in the Life of a Landscape Painter", title_zh: "风景画家的片段人生", title_orig: "Un episodio en la vida del pintor viajero", author: "César Aira", author_zh: "塞萨尔·艾拉", year: "2000", orig_lang: "es", public_domain: false, source_url: null },
-  { id: "how-i-became-a-nun", title: "How I Became a Nun", title_zh: "我如何成为修女", title_orig: "Cómo me hice monja", author: "César Aira", author_zh: "塞萨尔·艾拉", year: "1993", orig_lang: "es", public_domain: false, source_url: null }
+  { id: "how-i-became-a-nun", title: "How I Became a Nun", title_zh: "我如何成为修女", title_orig: "Cómo me hice monja", author: "César Aira", author_zh: "塞萨尔·艾拉", year: "1993", orig_lang: "es", public_domain: false, source_url: null },
+  // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
+  { id: "story-of-a-shipwrecked-sailor", title: "The Story of a Shipwrecked Sailor", title_zh: "一个海难幸存者的故事", title_orig: "Relato de un náufrago", author: "Gabriel García Márquez", author_zh: "加夫列尔·加西亚·马尔克斯", year: "1970", orig_lang: "es", public_domain: false, source_url: null }
 ];

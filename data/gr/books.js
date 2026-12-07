@@ -69,5 +69,7 @@ window.RA_DATA.books = [
   { id: "discourses-of-epictetus", title: "Discourses", title_zh: "爱比克泰德论说集", title_orig: "Διατριβαί", author: "Epictetus", author_zh: "爱比克泰德", author_orig: "Ἐπίκτητος", year: "c. 108", orig_lang: "grc", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/10661" },
   { id: "poetics", title: "Poetics", title_zh: "诗学", title_orig: "Περὶ ποιητικῆς", author: "Aristotle", author_zh: "亚里士多德", author_orig: "Ἀριστοτέλης", year: "c. 335 BC", orig_lang: "grc", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/1974" },
   // —— 12-07: missing work types, section 2 of docs/genre-audit-1207.md (tools/content/batches/add_genre_batch_1207.py) ——
-  { id: "the-last-temptation", title: "The Last Temptation of Christ", title_zh: "基督的最后诱惑", title_orig: "Ο τελευταίος πειρασμός", author: "Nikos Kazantzakis", author_zh: "卡赞扎基斯", author_orig: "Νίκος Καζαντζάκης", year: "1955", orig_lang: "el", public_domain: false, source_url: null }
+  { id: "the-last-temptation", title: "The Last Temptation of Christ", title_zh: "基督的最后诱惑", title_orig: "Ο τελευταίος πειρασμός", author: "Nikos Kazantzakis", author_zh: "卡赞扎基斯", author_orig: "Νίκος Καζαντζάκης", year: "1955", orig_lang: "el", public_domain: false, source_url: null },
+  // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
+  { id: "odyssey-modern-sequel", title: "The Odyssey: A Modern Sequel", title_zh: "奥德修记现代续篇", title_orig: "Οδύσσεια", author: "Nikos Kazantzakis", author_zh: "卡赞扎基斯", author_orig: "Νίκος Καζαντζάκης", year: "1938", orig_lang: "el", public_domain: false, source_url: null }
 ];

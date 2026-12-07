@@ -123,5 +123,7 @@ window.RA_DATA.books = [
   { id: "moment-in-peking", title: "Moment in Peking", title_zh: "京华烟云", author: "Lin Yutang", author_zh: "林语堂", author_orig: "林語堂", year: "1939", orig_lang: "en", public_domain: false, source_url: null },
   { id: "importance-of-living", title: "The Importance of Living", title_zh: "生活的艺术", author: "Lin Yutang", author_zh: "林语堂", author_orig: "林語堂", year: "1937", orig_lang: "en", public_domain: false, source_url: null },
   { id: "eastern-and-western-cultures-and-their-philosophies", title: "Eastern and Western Cultures and Their Philosophies", title_zh: "东西文化及其哲学", title_orig: "東西文化及其哲學", author: "Liang Shuming", author_zh: "梁漱溟", author_orig: "梁漱溟", year: "1921", orig_lang: "zh", public_domain: false, source_url: null },
-  { id: "theory-of-rural-reconstruction", title: "Theory of Rural Reconstruction", title_zh: "乡村建设理论", title_orig: "鄉村建設理論", author: "Liang Shuming", author_zh: "梁漱溟", author_orig: "梁漱溟", year: "1936", orig_lang: "zh", public_domain: false, source_url: null }
+  { id: "theory-of-rural-reconstruction", title: "Theory of Rural Reconstruction", title_zh: "乡村建设理论", title_orig: "鄉村建設理論", author: "Liang Shuming", author_zh: "梁漱溟", author_orig: "梁漱溟", year: "1936", orig_lang: "zh", public_domain: false, source_url: null },
+  // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
+  { id: "cn-bus-stop", title: "Bus Stop", title_zh: "车站", title_orig: "車站", author: "Gao Xingjian", author_zh: "高行健", author_orig: "高行健", year: "1983", orig_lang: "zh", public_domain: false, source_url: null }
 ];

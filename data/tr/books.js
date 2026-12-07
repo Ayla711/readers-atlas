@@ -30,5 +30,7 @@ window.RA_DATA.books = [
   { id: "white-castle", title: "The White Castle", title_zh: "白色城堡", title_orig: "Beyaz Kale", author: "Orhan Pamuk", author_zh: "奥尔罕·帕慕克", author_orig: "Orhan Pamuk", year: "1985", orig_lang: "tr", public_domain: false, source_url: null, aliases: ["Beyaz Kale", "Hoja"] },
   { id: "season-in-hakkari", title: "A Season in Hakkari", title_zh: "哈卡里的一季", title_orig: "Hakkari'de Bir Mevsim", author: "Ferit Edgü", author_zh: "费利特·埃德居", author_orig: "Ferit Edgü", year: "1977", orig_lang: "tr", public_domain: false, source_url: null, aliases: ["A Winter in Hakkari", "Hakkari'de Bir Mevsim", "O"] },
   // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
-  { id: "bastard-of-istanbul", title: "The Bastard of Istanbul", title_zh: "伊斯坦布尔孤儿", author: "Elif Shafak", author_zh: "艾丽芙·沙法克", year: "2006", orig_lang: "en", public_domain: false, source_url: null }
+  { id: "bastard-of-istanbul", title: "The Bastard of Istanbul", title_zh: "伊斯坦布尔孤儿", author: "Elif Shafak", author_zh: "艾丽芙·沙法克", year: "2006", orig_lang: "en", public_domain: false, source_url: null },
+  // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
+  { id: "cyropaedia", title: "Cyropaedia", title_zh: "居鲁士的教育", title_orig: "Κύρου παιδεία", author: "Xenophon", author_zh: "色诺芬", author_orig: "Ξενοφῶν", year: "c. 370 BC", orig_lang: "grc", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/2085" }
 ];

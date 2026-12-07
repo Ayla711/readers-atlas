@@ -20,5 +20,7 @@ window.RA_DATA.books = [
   { id: "baron-wenckheims-homecoming", title: "Baron Wenckheim's Homecoming", title_zh: "温克海姆男爵归乡", title_orig: "Báró Wenckheim hazatér", author: "László Krasznahorkai", author_zh: "克拉斯诺霍尔卡伊·拉斯洛", author_orig: "Krasznahorkai László", year: "2016", orig_lang: "hu", public_domain: false, source_url: null, aliases: ["Báró Wenckheim hazatér"] },
   // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
   { id: "book-of-memories", title: "A Book of Memories", title_zh: "回忆之书", title_orig: "Emlékiratok könyve", author: "Péter Nádas", author_zh: "纳道诗·彼得", author_orig: "Nádas Péter", year: "1986", orig_lang: "hu", public_domain: false, source_url: null },
-  { id: "parallel-stories", title: "Parallel Stories", title_zh: "平行故事", title_orig: "Párhuzamos történetek", author: "Péter Nádas", author_zh: "纳道诗·彼得", author_orig: "Nádas Péter", year: "2005", orig_lang: "hu", public_domain: false, source_url: null }
+  { id: "parallel-stories", title: "Parallel Stories", title_zh: "平行故事", title_orig: "Párhuzamos történetek", author: "Péter Nádas", author_zh: "纳道诗·彼得", author_orig: "Nádas Péter", year: "2005", orig_lang: "hu", public_domain: false, source_url: null },
+  // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
+  { id: "liliom", title: "Liliom", title_zh: "利利翁", title_orig: "Liliom", author: "Ferenc Molnár", author_zh: "莫尔纳·费伦茨", author_orig: "Molnár Ferenc", year: "1909", orig_lang: "hu", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/48749" }
 ];

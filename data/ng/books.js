@@ -20,5 +20,8 @@ window.RA_DATA.books = [
   { id: "anthills-of-the-savannah", title: "Anthills of the Savannah", title_zh: "荒原蚁丘", author: "Chinua Achebe", author_zh: "钦努阿·阿契贝", author_orig: "Chinua Achebe", year: "1987", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Kangan"] },
   // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
   { id: "stay-with-me", title: "Stay With Me", title_zh: "第二个妻子", author: "Ayọ̀bámi Adébáyọ̀", author_zh: "阿约巴米·阿德巴约", year: "2017", orig_lang: "en", public_domain: false, source_url: null },
-  { id: "fishermen", title: "The Fishermen", title_zh: "钓鱼的男孩", author: "Chigozie Obioma", author_zh: "奇戈希·奥比奥玛", year: "2015", orig_lang: "en", public_domain: false, source_url: null }
+  { id: "fishermen", title: "The Fishermen", title_zh: "钓鱼的男孩", author: "Chigozie Obioma", author_zh: "奇戈希·奥比奥玛", year: "2015", orig_lang: "en", public_domain: false, source_url: null },
+  // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
+  { id: "we-should-all-be-feminists", title: "We Should All Be Feminists", title_zh: "我们都应该是女性主义者", author: "Chimamanda Ngozi Adichie", author_zh: "奇玛曼达·恩戈兹·阿迪契", year: "2014 (talk 2012)", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "an-image-of-africa", title: "An Image of Africa: Racism in Conrad's Heart of Darkness", title_zh: "非洲的一种形象：康拉德《黑暗的心》中的种族主义", author: "Chinua Achebe", author_zh: "钦努阿·阿契贝", author_orig: "Chinua Achebe", year: "1975", orig_lang: "en", public_domain: false, source_url: null }
 ];
