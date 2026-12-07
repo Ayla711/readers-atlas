@@ -2381,3 +2381,5 @@
 | Point Wild, Elephant Island | Carina Gsottbauer | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3APoint_Wild_on_Elephant_Island.jpg) |
 | Mawson's Huts, Cape Denison | Frank Hurley | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AMawson_main_base.jpg) |
 | Bay of Whales (Framheim) | Michael Van Woert, NOAA NESDIS, ORA | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File%3AWhalesBayIceShelf.jpg) |
+| Iris Murdoch's house, 30 Charlbury Road, Oxford | A J Paxton | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File%3A30_Charlbury_Road%2C_Oxford%2C_with_blue_plaque_to_Iris_Murdoch_-_geograph.org.uk_-_8084214.jpg) |
+| Universidad de los Andes, Bogotá | JS Rolón | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File%3AUniandes_Campus.jpg) |
