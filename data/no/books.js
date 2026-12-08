@@ -31,5 +31,7 @@ window.RA_DATA.books = [
   { id: "snowman", title: "The Snowman", title_zh: "雪人", title_orig: "Snømannen", author: "Jo Nesbø", author_zh: "尤·奈斯博", year: "2007", orig_lang: "no", public_domain: false, source_url: null },
   // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
   { id: "sigurd-slembe", title: "Sigurd Slembe", title_zh: "西居尔·斯伦贝", title_orig: "Sigurd Slembe", author: "Bjørnstjerne Bjørnson", author_zh: "比约恩斯滕·比昂松", author_orig: "Bjørnstjerne Bjørnson", year: "1862", orig_lang: "no", public_domain: true, source_url: null },
-  { id: "ja-vi-elsker", title: "Yes, We Love This Country", title_zh: "是的，我们热爱这片土地", title_orig: "Ja, vi elsker dette landet", author: "Bjørnstjerne Bjørnson", author_zh: "比约恩斯滕·比昂松", author_orig: "Bjørnstjerne Bjørnson", year: "1859", orig_lang: "no", public_domain: true, source_url: null }
+  { id: "ja-vi-elsker", title: "Yes, We Love This Country", title_zh: "是的，我们热爱这片土地", title_orig: "Ja, vi elsker dette landet", author: "Bjørnstjerne Bjørnson", author_zh: "比约恩斯滕·比昂松", author_orig: "Bjørnstjerne Bjørnson", year: "1859", orig_lang: "no", public_domain: true, source_url: null },
+  // —— 12-08: gaps found in the check of 12-07 (tools/content/batches/add_batch4_1208.py) ——
+  { id: "someone-is-going-to-come", title: "Someone Is Going to Come", title_zh: "有人将至", title_orig: "Nokon kjem til å komme", author: "Jon Fosse", author_zh: "约恩·福瑟", author_orig: "Jon Fosse", year: "1996", orig_lang: "nn", public_domain: false, source_url: null }
 ];

@@ -1,0 +1,1233 @@
+{
+ "books": [
+  {
+   "id": "foundation",
+   "title": "Foundation",
+   "title_zh": "基地",
+   "author": "Isaac Asimov",
+   "author_zh": "艾萨克·阿西莫夫",
+   "year": "1951",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us",
+   "douban": "https://book.douban.com/subject/1258490/ (天地出版社, 2005-1, tr. 叶李华; opened 12-07)"
+  },
+  {
+   "id": "i-robot",
+   "title": "I, Robot",
+   "title_zh": "我，机器人",
+   "author": "Isaac Asimov",
+   "author_zh": "艾萨克·阿西莫夫",
+   "year": "1950",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us",
+   "douban": "https://book.douban.com/subject/37257479/ (江苏凤凰文艺出版社/读客, 2015-9, tr. 叶李华; opened 12-07)"
+  },
+  {
+   "id": "stranger-in-a-strange-land",
+   "title": "Stranger in a Strange Land",
+   "title_zh": "异乡异客",
+   "author": "Robert A. Heinlein",
+   "author_zh": "罗伯特·海因莱因",
+   "year": "1961",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us",
+   "douban": "https://book.douban.com/subject/2064688/ (四川科学技术出版社/科幻世界, 2006-12, tr. 吴为、陈宁; opened 12-07)"
+  },
+  {
+   "id": "childhoods-end",
+   "title": "Childhood's End",
+   "title_zh": "童年的终结",
+   "author": "Arthur C. Clarke",
+   "author_zh": "阿瑟·克拉克",
+   "year": "1953",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "uk",
+   "douban": "https://book.douban.com/subject/26390907/ (江苏凤凰文艺出版社/读客, 2018-9, tr. 于大卫; opened 12-07)"
+  },
+  {
+   "id": "rendezvous-with-rama",
+   "title": "Rendezvous with Rama",
+   "title_zh": "与拉玛相会",
+   "author": "Arthur C. Clarke",
+   "author_zh": "阿瑟·克拉克",
+   "year": "1973",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "uk",
+   "douban": "https://book.douban.com/subject/6744648/ (四川科学技术出版社/科幻世界, 2011-11, tr. 胡瑛; opened 12-07)"
+  },
+  {
+   "id": "martian-chronicles",
+   "title": "The Martian Chronicles",
+   "title_zh": "火星编年史",
+   "author": "Ray Bradbury",
+   "author_zh": "雷·布拉德伯里",
+   "year": "1950",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us",
+   "douban": "https://book.douban.com/subject/27077127/ (上海译文出版社, 2017-7, tr. 林翰昌; opened 12-07)"
+  },
+  {
+   "id": "inter-ice-age-4",
+   "title": "Inter Ice Age 4",
+   "title_zh": "第四间冰期",
+   "title_orig": "第四間氷期",
+   "author": "Kobo Abe",
+   "author_zh": "安部公房",
+   "author_orig": "安部公房",
+   "year": "1959",
+   "orig_lang": "ja",
+   "public_domain": false,
+   "source_url": null,
+   "country": "jp",
+   "douban": "UNVERIFIED: no mainland Chinese edition found (Douban search for 第四间冰期 on 12-07 returns only the Japanese Shinchosha edition, subject 1950415, and the Tuttle English one). 第四间冰期 is a literal rendering of the title"
+  },
+  {
+   "id": "stars-my-destination",
+   "title": "The Stars My Destination",
+   "title_zh": "群星，我的归宿",
+   "author": "Alfred Bester",
+   "author_zh": "阿尔弗雷德·贝斯特",
+   "year": "1956",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us",
+   "aliases": [
+    "Tiger! Tiger!"
+   ],
+   "douban": "https://book.douban.com/subject/1292322/ (四川科学技术出版社/科幻世界, 2004-1, tr. 赵海虹; opened 12-07)"
+  },
+  {
+   "id": "city-and-the-city",
+   "title": "The City & the City",
+   "title_zh": "城与城",
+   "author": "China Miéville",
+   "author_zh": "柴纳·米耶维",
+   "year": "2009",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "uk",
+   "douban": "https://book.douban.com/subject/25833221/ (重庆大学出版社/楚尘文化, 2014-5, tr. 胡绍晏; opened 12-07)"
+  },
+  {
+   "id": "fifth-season",
+   "title": "The Fifth Season",
+   "title_zh": "第五季",
+   "author": "N. K. Jemisin",
+   "author_zh": "N. K. 杰米辛",
+   "year": "2015",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us",
+   "douban": "https://book.douban.com/subject/27168435/ (天地出版社/狮鹫文学, 2018-3, tr. 雒城; opened 12-07)"
+  },
+  {
+   "id": "piranesi",
+   "title": "Piranesi",
+   "title_zh": "皮拉内西",
+   "author": "Susanna Clarke",
+   "author_zh": "苏珊娜·克拉克",
+   "year": "2020",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "uk",
+   "douban": "https://book.douban.com/subject/35358050/ (湖南文艺出版社, 2021-12, tr. 王爽; opened 12-07)"
+  },
+  {
+   "id": "orientalism",
+   "title": "Orientalism",
+   "title_zh": "东方学",
+   "author": "Edward Said",
+   "author_zh": "爱德华·萨义德",
+   "year": "1978",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "ps",
+   "title_zh_source": "https://book.douban.com/subject/1025001/ (opened): 东方学, 王宇根译, 生活·读书·新知三联书店 2007-7; also 2019 edition https://book.douban.com/subject/33411421/ (opened). Douban writes the author 爱德华·W. 萨义德"
+  },
+  {
+   "id": "out-of-place",
+   "title": "Out of Place",
+   "title_zh": "格格不入",
+   "author": "Edward Said",
+   "author_zh": "爱德华·萨义德",
+   "year": "1999",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "ps",
+   "title_zh_source": "https://book.douban.com/subject/1001848/ (opened): 格格不入, 彭淮栋译, 生活·读书·新知三联书店 2004-12, 原作名 Out of Place: A Memoir"
+  },
+  {
+   "id": "sapiens",
+   "title": "Sapiens: A Brief History of Humankind",
+   "title_zh": "人类简史",
+   "title_orig": "קיצור תולדות האנושות",
+   "author": "Yuval Noah Harari",
+   "author_zh": "尤瓦尔·赫拉利",
+   "year": "2011",
+   "orig_lang": "he",
+   "public_domain": false,
+   "source_url": null,
+   "country": "il",
+   "title_zh_source": "https://book.douban.com/subject/25985021/ (opened): 人类简史, 林俊宏译, 中信出版社 2014-11"
+  },
+  {
+   "id": "at-juden-auf-wanderschaft",
+   "title": "The Wandering Jews",
+   "title_zh": "漫游的犹太人",
+   "title_orig": "Juden auf Wanderschaft",
+   "author": "Joseph Roth",
+   "author_zh": "约瑟夫·罗特",
+   "year": "1927",
+   "orig_lang": "de",
+   "public_domain": true,
+   "source_url": null,
+   "country": "at",
+   "title_zh_source": "UNVERIFIED: no Chinese edition found on Douban (suggest searches 行走的犹太人 / 流浪的犹太人 / 漫游的犹太人 / 罗特 犹太人 / Juden auf Wanderschaft returned only the German original, subject 34437930). 漫游的犹太人 is a working translation of the title, not a published one"
+  },
+  {
+   "id": "hiroshima-notes",
+   "title": "Hiroshima Notes",
+   "title_zh": "广岛札记",
+   "title_orig": "ヒロシマ・ノート",
+   "author": "Kenzaburo Oe",
+   "author_zh": "大江健三郎",
+   "author_orig": "大江健三郎",
+   "year": "1965",
+   "orig_lang": "ja",
+   "public_domain": false,
+   "source_url": null,
+   "country": "jp",
+   "title_zh_source": "https://book.douban.com/subject/36839285/ (opened): 广岛札记, 翁家慧译, 生活·读书·新知三联书店 2025-9; earlier https://book.douban.com/subject/1037523/ (opened): 光明日报出版社 1995-05"
+  },
+  {
+   "id": "home-and-the-world",
+   "title": "The Home and the World",
+   "title_zh": "家庭与世界",
+   "title_orig": "ঘরে বাইরে",
+   "author": "Rabindranath Tagore",
+   "author_zh": "罗宾德拉纳特·泰戈尔",
+   "year": "1916",
+   "orig_lang": "bn",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/7166",
+   "country": "in",
+   "title_zh_source": "https://book.douban.com/subject/3232896/ (opened): 家庭与世界, 邵洵美译, 人民文学出版社 1987-07. Gutenberg #7166 page opened: The Home and the World, tr. Surendranath Tagore (1872–1940), English"
+  },
+  {
+   "id": "last-chance-to-see",
+   "title": "Last Chance to See",
+   "title_zh": "消逝世界漫游指南",
+   "author": "Douglas Adams",
+   "author_zh": "道格拉斯·亚当斯",
+   "year": "1990",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "uk",
+   "title_zh_source": "https://book.douban.com/subject/33445985/ (opened): 消逝世界漫游指南, 道格拉斯·亚当斯 / 马克·卡沃丁, 姬茜茹译, 北京联合出版公司 2020-6. Co-author Mark Carwardine (马克·卡沃丁) is not in the author field"
+  },
+  {
+   "id": "de-vulgari-eloquentia",
+   "title": "De vulgari eloquentia (On Eloquence in the Vernacular)",
+   "title_zh": "论俗语",
+   "title_orig": "De vulgari eloquentia",
+   "author": "Dante Alighieri",
+   "author_zh": "但丁",
+   "author_orig": "Dante Alighieri",
+   "year": "c. 1302–1305",
+   "orig_lang": "la",
+   "public_domain": true,
+   "source_url": null,
+   "country": "it",
+   "douban": "unverified: no Douban edition found under 论俗语 (searched 2026-12-07); 论俗语 is the customary Chinese title, not checked against an edition"
+  },
+  {
+   "id": "the-spectator",
+   "title": "The Spectator",
+   "title_zh": "旁观者",
+   "author": "Joseph Addison",
+   "author_zh": "约瑟夫·艾迪生",
+   "year": "1711–1712",
+   "orig_lang": "en",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/12030",
+   "country": "uk",
+   "douban": "No complete mainland edition found. A selection of Addison's essays: https://book.douban.com/subject/27661593/ (《约瑟夫·艾迪生散文选译》, 中央编译出版社, 2018-8, tr. 肖波), whose page calls the paper 《旁观者》"
+  },
+  {
+   "id": "someone-is-going-to-come",
+   "title": "Someone Is Going to Come",
+   "title_zh": "有人将至",
+   "title_orig": "Nokon kjem til å komme",
+   "author": "Jon Fosse",
+   "author_zh": "约恩·福瑟",
+   "author_orig": "Jon Fosse",
+   "year": "1996",
+   "orig_lang": "nn",
+   "public_domain": false,
+   "source_url": null,
+   "country": "no",
+   "douban": "https://book.douban.com/subject/25956998/ (上海译文出版社, 2014-11, tr. 邹鲁路; a volume of five plays named after this one)"
+  },
+  {
+   "id": "madame-de-sade",
+   "title": "Madame de Sade",
+   "title_zh": "萨德侯爵夫人",
+   "title_orig": "サド侯爵夫人",
+   "author": "Yukio Mishima",
+   "author_zh": "三岛由纪夫",
+   "author_orig": "三島由紀夫",
+   "year": "1965",
+   "orig_lang": "ja",
+   "public_domain": false,
+   "source_url": null,
+   "country": "jp",
+   "douban": "https://book.douban.com/subject/4617900/ (上海译文出版社, 2010-7, tr. 陈德文)"
+  },
+  {
+   "id": "alcyone",
+   "title": "Alcyone",
+   "title_zh": "阿尔库俄涅",
+   "title_orig": "Alcyone",
+   "author": "Gabriele D'Annunzio",
+   "author_zh": "加布里埃莱·邓南遮",
+   "author_orig": "Gabriele D'Annunzio",
+   "year": "1903",
+   "orig_lang": "it",
+   "public_domain": true,
+   "source_url": null,
+   "country": "it",
+   "douban": "unpublished/unverified: no mainland edition found on Douban (searched 邓南遮, 阿尔库俄涅); the Chinese title is a transliteration that needs the owner's decision"
+  },
+  {
+   "id": "bustan",
+   "title": "Bustan (The Orchard)",
+   "title_zh": "果园",
+   "title_orig": "بوستان",
+   "author": "Saadi",
+   "author_zh": "萨迪",
+   "year": "1257",
+   "orig_lang": "fa",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/60471",
+   "country": "ir",
+   "douban": "https://book.douban.com/subject/27060644/ (商务印书馆, 2016-12, tr. 张鸿年)"
+  },
+  {
+   "id": "nunca-mas",
+   "title": "Nunca Más (Never Again)",
+   "title_zh": "永不再",
+   "title_orig": "Nunca más",
+   "author": "Ernesto Sabato",
+   "author_zh": "埃内斯托·萨瓦托",
+   "year": "1984",
+   "orig_lang": "es",
+   "public_domain": false,
+   "source_url": null,
+   "country": "sa",
+   "douban": "unpublished/unverified: no mainland edition found on Douban; 永不再 is a literal rendering of the title"
+  },
+  {
+   "id": "great-didactic",
+   "title": "The Great Didactic",
+   "title_zh": "大教学论",
+   "title_orig": "Didactica magna",
+   "author": "John Amos Comenius",
+   "author_zh": "夸美纽斯",
+   "year": "1657",
+   "orig_lang": "la",
+   "public_domain": true,
+   "source_url": null,
+   "country": "cz",
+   "douban": "https://book.douban.com/subject/1588708/ (教育科学出版社, 1999-5, tr. 傅任敢)"
+  }
+ ],
+ "places": [
+  {
+   "id": "us-walnut-hill-asimov",
+   "country": "us",
+   "name": "Walnut Hill, West Philadelphia (Asimov's wartime home)",
+   "name_zh": "西费城 · 核桃山（阿西莫夫战时住处）",
+   "lat": 39.956,
+   "lon": -75.219,
+   "place_type": "pilgrimage",
+   "coord_source": "Walnut Hill, Philadelphia — https://en.wikipedia.org/wiki/Walnut_Hill,_Philadelphia (article coordinates), 2026-12-07. The block at 50th and Spruce is about 400 m to the south-west (Nominatim: 5000 Spruce Street, way 1135912444, 39.953868, -75.222247); which corner Wyngate Hall stands on was not verified, so the pin stays on the neighbourhood",
+   "note_en": "A residential neighbourhood of West Philadelphia, between 45th and 52nd Streets. From 1942 to 1945 Isaac Asimov worked as a civilian chemist at the Philadelphia Navy Yard and lived here in Wyngate Hall (now The Terrace), a garden apartment building at 50th and Spruce, where he wrote several of the stories that make up I, Robot and the Foundation series. Neither book has a real setting, so both are pinned on this writing place. The photo shows the La Blanche Apartments on Walnut Street, another apartment house in the neighbourhood; the pin is the neighbourhood",
+   "note_zh": "西费城的一片住宅区，在第 45 街和第 52 街之间。1942 到 1945 年，艾萨克·阿西莫夫在费城海军造船厂当文职化学师，住在这里第 50 街和云杉街口的温盖特公寓（今名 The Terrace），《我，机器人》和“基地”系列里的好几篇就是在这里写的。两本书都没有真实的场景，所以都挂在这处写作地。照片是区内核桃街上的另一座公寓楼拉布朗什公寓，图钉标在街区",
+   "book_ids": [
+    "foundation",
+    "i-robot"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Walnut_Hill,_Philadelphia ('Science fiction author Isaac Asimov lived at Wyngate Hall (now called The Terrace), a garden apartment building at 50th and Spruce, from 1942 to 1945, and wrote several of the stories that comprise I, Robot and the Foundation series while living there.') ; https://en.wikipedia.org/wiki/Isaac_Asimov ('From 1942 to 1945 ... Asimov worked as a civilian chemist at the Philadelphia Navy Yard's Naval Air Experimental Station and lived in the Walnut Hill section of West Philadelphia') ; https://en.wikipedia.org/wiki/Foundation_(novel_series) ('Asimov wrote these early stories in his West Philadelphia apartment when he worked at the Philadelphia Naval Yard.')",
+   "photo": {
+    "file": "File:La Blanche Philly A.JPG",
+    "author": "Smallbones",
+    "license": "Public domain",
+    "license_url": null,
+    "page": "https://commons.wikimedia.org/wiki/File:La_Blanche_Philly_A.JPG",
+    "viewed": true,
+    "note": "File page: 'La Blanche Apartments in Philadelphia on the NRHP since March 7, 1985. At 5100 Walnut Street in the Walnut Hill neighborhood of West Philly.' 2301x1726. No Commons photo of Wyngate Hall/The Terrace was found (no Commons category for Walnut Hill), so this shows the neighbourhood, not Asimov's building. alt_en: 'La Blanche Apartments on Walnut Street, Walnut Hill'; alt_zh: '核桃山区核桃街上的拉布朗什公寓'"
+   }
+  },
+  {
+   "id": "us-broadmoor-heinlein",
+   "country": "us",
+   "name": "Broadmoor, Colorado Springs (Heinlein's house)",
+   "name_zh": "科罗拉多斯普林斯 · 布罗德莫尔（海因莱因故居所在）",
+   "lat": 38.7955,
+   "lon": -104.8414,
+   "place_type": "pilgrimage",
+   "coord_source": "Broadmoor, Colorado — https://en.wikipedia.org/wiki/Broadmoor,_Colorado (article coordinates), 2026-12-07. The house itself was not geocoded (private; earlier Nominatim lookup found Mesa Avenue only at street level)",
+   "note_en": "A neighbourhood of Colorado Springs, Colorado, that grew up around a lake and resort hotel below Cheyenne Mountain. Robert A. Heinlein and his wife Virginia settled here soon after their marriage in 1948, in a house they designed themselves at 1776 Mesa Avenue, and stayed until 1965. Heinlein got the idea for Stranger in a Strange Land in 1948 and worked on it on and off for more than a decade, so the novel belongs to these years; it has no setting to pin except a future Earth. The house is private. The photo shows the lake of the Broadmoor Hotel; the pin is the neighbourhood",
+   "note_zh": "科罗拉多斯普林斯的一个街区，在夏延山脚下，围着一片湖和一座度假酒店发展起来。罗伯特·海因莱因和妻子弗吉尼亚 1948 年结婚后不久搬到这里，住进两人自己设计的房子，门牌是梅萨大道 1776 号，一直住到 1965 年。《异乡异客》的点子就是 1948 年想出来的，他断断续续写了十多年，所以这本书属于这段岁月；书里除了未来的地球，没有可以落脚的真实地点。房子是私宅。照片是布罗德莫尔酒店的湖，图钉标在街区",
+   "book_ids": [
+    "stranger-in-a-strange-land"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Robert_A._Heinlein ('they set up housekeeping in the Broadmoor district of Colorado Springs, Colorado, in a house that Heinlein and his wife designed. As the area was newly developed, they were allowed to choose their own house number, 1776 Mesa Avenue. ... In 1965 ... they moved to Santa Cruz, California'; 'in 1958 he interrupted work on The Heretic (the working title of Stranger in a Strange Land)') ; https://en.wikipedia.org/wiki/Stranger_in_a_Strange_Land ('Heinlein got the idea for the novel when he and his wife Virginia were brainstorming one evening in 1948. ... worked on the story on and off for more than a decade') ; https://en.wikipedia.org/wiki/Broadmoor,_Colorado",
+   "photo": {
+    "file": "File:Broadmoor lake panorama to west.jpg",
+    "author": "Tim Chambers",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Broadmoor_lake_panorama_to_west.jpg",
+    "viewed": true,
+    "note": "File page: 'a view from the main building of the Broadmoor Hotel facing west', taken 7 January 2006. 3631x1312 (wide panorama). Shows the hotel lake and mountains, not the Heinlein house (no Commons photo of the house found). alt_en: 'The lake of the Broadmoor Hotel, looking west to the mountains'; alt_zh: '布罗德莫尔酒店的湖，向西望山'"
+   }
+  },
+  {
+   "id": "uk-minehead",
+   "country": "uk",
+   "name": "Minehead (Arthur C. Clarke's birthplace)",
+   "name_zh": "迈恩黑德（阿瑟·克拉克出生地）",
+   "lat": 51.204,
+   "lon": -3.481,
+   "place_type": "pilgrimage",
+   "city": true,
+   "coord_source": "Minehead — https://en.wikipedia.org/wiki/Minehead (article coordinates), 2026-12-07",
+   "note_en": "A coastal town in Somerset, on the south bank of the Bristol Channel, close to Exmoor. Arthur C. Clarke was born here in 1917 and grew up on a farm at nearby Bishops Lydeard, stargazing and reading American science fiction magazines, before moving to London in 1936. Childhood's End, his first successful novel, has no place a pin could mark, and the pages consulted do not say where in England he wrote it, so it is hung on his birthplace. The photo shows the harbour; the pin is the town",
+   "note_zh": "萨默塞特郡的海滨小镇，在布里斯托尔湾南岸，紧邻埃克斯穆尔。阿瑟·克拉克 1917 年生在这里，在附近毕晓普斯莱迪尔德的农场长大，从小爱看星星、读美国科幻杂志，1936 年去了伦敦。《童年的终结》是他第一部成功的长篇，书里没有可以标图钉的地方，查到的资料也没说他是在英国哪里写的，所以挂在他的出生地。照片是小镇的港口，图钉标在镇上",
+   "book_ids": [
+    "childhoods-end"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Arthur_C._Clarke ('Clarke was born in Minehead, Somerset, England, and grew up in nearby Bishops Lydeard. As a boy, he lived on a farm, where he enjoyed stargazing, fossil collecting and reading American science fiction pulp magazines.'; 'He moved to London in 1936') ; https://en.wikipedia.org/wiki/Minehead ('Arthur C. Clarke (1917–2008), science fiction writer, was born in Minehead.') ; https://en.wikipedia.org/wiki/Childhood%27s_End",
+   "photo": {
+    "file": "File:Minehead , Minehead Harbour - geograph.org.uk - 3707790.jpg",
+    "author": "Lewis Clarke",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Minehead_,_Minehead_Harbour_-_geograph.org.uk_-_3707790.jpg",
+    "viewed": true,
+    "note": "File page: 'Minehead : Minehead Harbour', 2013-10-19, from Geograph. 4288x2848. Shows the harbour wall at low tide with a boat; plain but clearly the place. alt_en: 'The harbour wall at Minehead'; alt_zh: '迈恩黑德的港口堤岸'"
+   }
+  },
+  {
+   "id": "lk-colombo",
+   "country": "lk",
+   "name": "Colombo (Arthur C. Clarke's home)",
+   "name_zh": "科伦坡（阿瑟·克拉克的家）",
+   "lat": 6.93444444,
+   "lon": 79.84277778,
+   "place_type": "pilgrimage",
+   "city": true,
+   "coord_source": "Colombo — https://en.wikipedia.org/wiki/Colombo (article coordinates), 2026-12-07",
+   "note_en": "Sri Lanka's most populous city. Arthur C. Clarke lived in Sri Lanka from 1956 until his death in 2008, first at Unawatuna on the south coast and then, for most of the time, in Colombo, and it was from here that he published Rendezvous with Rama in 1973. The novel takes place inside an alien starship, so it is pinned on the city where its author lived. Clarke died in Colombo on 19 March 2008 and is buried in Kanatte Cemetery, the city's main burial ground. The photo shows the city centre with Beira Lake; the pin is the city",
+   "note_zh": "斯里兰卡人口最多的城市。阿瑟·克拉克从 1956 年起住在斯里兰卡，直到 2008 年去世，先在南海岸的乌纳瓦图纳，后来大部分时间住在科伦坡；1973 年的《与拉玛相会》就是在这里的岁月里出版的。小说发生在一艘外星飞船内部，所以挂在作者生活的这座城市。克拉克 2008 年 3 月 19 日在科伦坡去世，葬在城里最大的墓地卡纳特公墓。照片是市中心和贝拉湖，图钉标在城里",
+   "book_ids": [
+    "rendezvous-with-rama"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Arthur_C._Clarke ('Clarke lived in Sri Lanka from 1956 until his death in 2008, first in Unawatuna on the south coast and then in Colombo.'; 'Though Clarke lived mostly in Colombo'; 'Clarke died in Colombo on 19 March 2008'; 'Clarke is buried with Ekanayake ... in Kanatte Cemetery, Colombo's main burial ground and crematorium'; 'In the early 1970s, Clarke signed a three-book publishing deal ... The first of the three was Rendezvous with Rama in 1973') ; https://en.wikipedia.org/wiki/Kanatte_Cemetery ; https://en.wikipedia.org/wiki/Rendezvous_with_Rama",
+   "photo": {
+    "file": "File:Colombo skyline from Hilton.jpg",
+    "author": "Sergei Gussev",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Colombo_skyline_from_Hilton.jpg",
+    "viewed": true,
+    "note": "File page description: 'Sri Lanka - August 2018' (title: Colombo skyline from Hilton; Flickr source). 5411x2957. Thumbnail shows the lake, towers and the sea. alt_en: 'Central Colombo and Beira Lake from above'; alt_zh: '俯瞰科伦坡市中心和贝拉湖'"
+   }
+  },
+  {
+   "id": "us-waukegan-carnegie-library",
+   "country": "us",
+   "name": "Carnegie Library, Waukegan (Bradbury's home town)",
+   "name_zh": "沃基根 · 卡内基图书馆（布拉德伯里的家乡）",
+   "lat": 42.3598354,
+   "lon": -87.8293902,
+   "place_type": "pilgrimage",
+   "coord_source": "OpenStreetMap Nominatim, 'Waukegan History Museum at the Carnegie, 1 North Sheridan Road, Waukegan' (way 243730605), 2026-12-07. (The coordinates in the Wikipedia article Waukegan Public Library, 42.36217, -87.83285, are the present library, not this building.)",
+   "note_en": "The old public library of Waukegan, Illinois, a Carnegie building of 1903 at the corner of Sheridan Road and Washington Street, on the shore of Lake Michigan north of Chicago. Ray Bradbury was born in Waukegan in 1920; as a boy he spent much of his time in this library reading Wells, Verne and Poe, loved Edgar Rice Burroughs's John Carter of Mars books, and at twelve wrote his own sequel to one of them. The Martian Chronicles is set on Mars, so it is pinned on the home town where he first read about the planet; in his fiction Waukegan becomes Green Town. The pin and photo are the Carnegie building",
+   "note_zh": "伊利诺伊州沃基根的老公共图书馆，1903 年用卡内基的捐款建成，在谢里登路和华盛顿街口；沃基根在芝加哥以北的密歇根湖边。雷·布拉德伯里 1920 年生在沃基根，小时候常泡在这座图书馆里读威尔斯、凡尔纳和爱伦·坡，又迷上埃德加·赖斯·巴勒斯的“火星上的约翰·卡特”系列，十二岁就自己动手给其中一本写了续集。《火星编年史》的故事在火星上，所以挂在他最早读到火星的家乡；在他的小说里，沃基根就是“绿镇”。图钉和照片都是这座卡内基图书馆",
+   "book_ids": [
+    "martian-chronicles"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Ray_Bradbury ('Bradbury was born on August 22, 1920, in Waukegan, Illinois'; 'In his youth, he spent much time in the Carnegie Library in Waukegan, reading such authors as H. G. Wells, Jules Verne and Edgar Allan Poe. ... He loved the work of Edgar Rice Burroughs, especially his John Carter of Mars series; The Warlord of Mars impressed him so much that at age 12, he wrote his own sequel.'; 'In Bradbury's fiction, 1920s Waukegan becomes Green Town, Illinois.') ; https://en.wikipedia.org/wiki/Waukegan_Public_Library ('The Carnegie library, which still stands as of 2013, was located at the corner of Sheridan Road and Washington Street. During the 1930s, the library provided a frequent refuge for the young Ray Bradbury') ; https://en.wikipedia.org/wiki/Waukegan,_Illinois",
+   "photo": {
+    "file": "File:Waukegan Public Library, Carnegie building.jpg",
+    "author": "Nyttend",
+    "license": "Public domain",
+    "license_url": null,
+    "page": "https://commons.wikimedia.org/wiki/File:Waukegan_Public_Library,_Carnegie_building.jpg",
+    "viewed": true,
+    "note": "File page: 'Front and southern side of the former Waukegan Public Libary building, located at 1 N. Sheridan Road in Waukegan, Illinois, United States. A Carnegie library built in 1903, it is listed on the National Register of Historic Places.' Taken 29 March 2014. 2816x1584. alt_en: 'The former Carnegie library of Waukegan'; alt_zh: '沃基根的旧卡内基图书馆'"
+   }
+  },
+  {
+   "id": "it-rome",
+   "country": "it",
+   "name": "Rome",
+   "name_zh": "罗马",
+   "lat": 41.89333333,
+   "lon": 12.48277778,
+   "place_type": "pilgrimage",
+   "city": true,
+   "coord_source": "Rome — https://en.wikipedia.org/wiki/Rome (article coordinates), 2026-12-07",
+   "note_en": "The capital of Italy. Alfred Bester, very nearly a lifelong New Yorker, lived in Europe for a little over a year in the mid-1950s; he outlined The Stars My Destination in Britain and wrote most of it while living in Rome. The novel is set in space and on a far-future Earth, so it is pinned on the city where it was written; the sources give no address. The photo shows the city and the dome of St Peter's from the Janiculum; the pin is the city centre",
+   "note_zh": "意大利的首都。阿尔弗雷德·贝斯特几乎一辈子都是纽约人，只在 20 世纪 50 年代中期去欧洲住了一年多；《群星，我的归宿》的提纲是在英国拟的，主体是住在罗马时写成的。小说发生在太空和遥远未来的地球上，所以挂在它写成的这座城市；资料里没有给出具体地址。照片是从贾尼科洛山望去的罗马城和圣彼得大教堂的穹顶，图钉标在市中心",
+   "book_ids": [
+    "stars-my-destination"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Stars_My_Destination ('The novel was outlined by Bester while he was living in Britain, and actually written mainly when he was living in Rome.'; 'Bester's initial work on the book began in England, and he took the names for his characters from a UK telephone directory.') ; https://en.wikipedia.org/wiki/Alfred_Bester ('Bester was very nearly a lifelong New Yorker, although he lived in Europe for a little over a year in the mid-1950s')",
+   "photo": {
+    "file": "File:20110327 Roma - Gianicolo 006.jpg",
+    "author": "Amaunet",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20110327_Roma_-_Gianicolo_006.jpg",
+    "viewed": true,
+    "note": "File page: 'Panorama di Roma e della cupola della Basilica di San Pietro viste dal Gianicolo', 2011-03-27. 2897x1885. alt_en: 'Rome and the dome of St Peter's from the Janiculum'; alt_zh: '从贾尼科洛山望罗马和圣彼得大教堂穹顶'"
+   }
+  },
+  {
+   "id": "uk-nottingham",
+   "country": "uk",
+   "name": "Nottingham (Susanna Clarke's birthplace)",
+   "name_zh": "诺丁汉（苏珊娜·克拉克出生地）",
+   "lat": 52.96,
+   "lon": -1.15,
+   "place_type": "pilgrimage",
+   "city": true,
+   "coord_source": "Nottingham — https://en.wikipedia.org/wiki/Nottingham (article coordinates), 2026-12-07",
+   "note_en": "A city in the East Midlands of England, named a UNESCO City of Literature in 2015. Susanna Clarke was born here in 1959, the eldest daughter of a Methodist minister whose postings then took the family to towns across northern England and Scotland. Piranesi takes place in the House, an endless building of halls and statues that is nowhere on earth, and the pages consulted name no town where it was written (only that she moved to Derbyshire while writing it), so the book is hung on her birthplace. The photo shows the Council House on the Old Market Square; the pin is the city",
+   "note_zh": "英格兰东米德兰的城市，2015 年被联合国教科文组织列为“文学之城”。苏珊娜·克拉克 1959 年生在这里，是一位循道宗牧师的长女，后来随父亲的调任在英格兰北部和苏格兰的好几个城镇长大。《皮拉内西》的故事发生在“大屋”里，那是一座由无尽的厅堂和雕像组成的建筑，不在世上任何地方；查到的资料也没说这本书写于哪座城镇，只说她写作期间搬到了德比郡，所以挂在她的出生地。照片是老集市广场上的市政厅，图钉标在城里",
+   "book_ids": [
+    "piranesi"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Susanna_Clarke ('Clarke was born in Nottingham, England, the eldest daughter of a Methodist minister and his wife. Owing to her father's posts, she spent her childhood in various towns across Northern England and Scotland'; 'While writing this book she moved to Derbyshire.') ; https://en.wikipedia.org/wiki/Piranesi_(novel) ; https://en.wikipedia.org/wiki/Nottingham ('In December 2015, Nottingham was named a 'City of Literature' by UNESCO')",
+   "photo": {
+    "file": "File:Nottingham Council House and Old Market Square - geograph.org.uk - 5940655.jpg",
+    "author": "Chris Holifield",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nottingham_Council_House_and_Old_Market_Square_-_geograph.org.uk_-_5940655.jpg",
+    "viewed": true,
+    "note": "File page: 'Nottingham Council House and Old Market Square', 2018-10-13, from Geograph. 4032x3024. Dusk view with tram wires across the sky. alt_en: 'The Council House on the Old Market Square, Nottingham'; alt_zh: '诺丁汉老集市广场上的市政厅'"
+   }
+  },
+  {
+   "id": "eg-zamalek",
+   "country": "eg",
+   "name": "Zamalek, Cairo",
+   "name_zh": "开罗 · 扎马雷克",
+   "lat": 30.06666667,
+   "lon": 31.21666667,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Zamalek', article coordinates (prop=coordinates) — https://en.wikipedia.org/wiki/Zamalek",
+   "note_en": "A well-to-do district on the northern part of Gezira Island in the Nile, in western Cairo. Edward Said was born in Jerusalem but grew up here, where his father ran a stationery business in the city, and his memoir Out of Place is above all a book about this Cairo childhood, its English and American schools and his family. The photo looks over the roofs of Zamalek. The pin is the district",
+   "note_zh": "尼罗河中杰济拉岛北部的富裕街区，在开罗西部。爱德华·萨义德生在耶路撒冷，却是在这里长大的，父亲在开罗经营文具生意；回忆录《格格不入》写得最多的就是这段开罗童年：英国和美国学校，还有他的家人。照片是扎马雷克的屋顶。图钉标在这个街区",
+   "fact_source": "https://www.nybooks.com/articles/1999/11/18/exiles-return/ (Amos Elon's review of Out of Place: 'they lived in Zamalek, an upper-class garden enclave'; the book focuses on his formative years in Cairo and the US) ; https://faculty.history.umd.edu/BCooperman/NewCity/Secureitems/Said1999.html (Said, 'Leaving Palestine', NYRB 23 Sept 1999: an aunt 'established herself in Zamalek, Cairo, about three blocks from where we lived') ; https://en.wikipedia.org/wiki/Edward_Said (father's stationery business in Cairo, 1919; 'Said's childhood was split between Jerusalem and Cairo') ; https://en.wikipedia.org/wiki/Zamalek",
+   "photo": {
+    "file": "File:Zamalek (Cairo) (2348060732).jpg",
+    "author": "Francisco Anzola",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zamalek_(Cairo)_(2348060732).jpg",
+    "viewed": true
+   }
+  },
+  {
+   "id": "il-talbiya",
+   "country": "il",
+   "name": "Talbiya, Jerusalem",
+   "name_zh": "耶路撒冷 · 塔尔比耶",
+   "lat": 31.76666667,
+   "lon": 35.21666667,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Talbiya', article coordinates (prop=coordinates) — https://en.wikipedia.org/wiki/Talbiya",
+   "note_en": "A neighbourhood of West Jerusalem built in the 1920s and 1930s, whose first residents were mostly well-off Christian Arabs. Edward Said was born in Jerusalem in 1935 and his family's house was here; the family left for Cairo just before Christmas 1947, and his relatives abandoned the house when the quarter fell in 1948. Out of Place begins from this lost Jerusalem, and Orientalism, which has no setting, is pinned here too. The photo shows one of Talbiya's stone houses, not the Said house. The pin is the neighbourhood",
+   "note_zh": "西耶路撒冷的一个街区，建于 1920、1930 年代，最早的住户多是富裕的阿拉伯基督徒。爱德华·萨义德 1935 年生在耶路撒冷，家族的房子就在这里；1947 年圣诞节前全家回了开罗，1948 年这一带陷落，留下的亲戚也弃屋离开。《格格不入》就从这个失去的耶路撒冷写起；《东方学》没有具体的场景，也挂在这里。照片是塔尔比耶的一座石头房子，并不是萨义德家那一座。图钉标在这个街区",
+   "fact_source": "https://en.wikipedia.org/wiki/Talbiya ('built in the 1920s and 1930s… Most of the early residents were affluent Christian Arabs'; Edward Said listed under Notable residents) ; https://faculty.history.umd.edu/BCooperman/NewCity/Secureitems/Said1999.html (Said, 'Leaving Palestine', NYRB 1999: his cousin 'had abandoned the Talbiyah house because the whole quarter had fallen to the Hagganah'; the family decided to return to Cairo just before Christmas 1947) ; https://www.publishersweekly.com/pw/print/19990906/27780-edward-said-a-contested-history.html (the house was registered to Said's relatives, not his parents; Said: a family house 'in the Arab sense') ; https://en.wikipedia.org/wiki/Edward_Said (born 1 November 1935 in Jerusalem). CAUTION: no fetched page says in so many words that the memoir's Jerusalem chapters are set in Talbiya; 'Out of Place begins from this lost Jerusalem' rests on Said's LRB essay (the memoir records places that 'no longer exist')",
+   "photo": {
+    "file": "File:Talbiya House 2018 1.jpg",
+    "author": "McKaby",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Talbiya_House_2018_1.jpg",
+    "viewed": true
+   }
+  },
+  {
+   "id": "il-hebrew-university-mount-scopus",
+   "country": "il",
+   "name": "Hebrew University of Jerusalem, Mount Scopus",
+   "name_zh": "耶路撒冷希伯来大学 · 斯科普斯山校区",
+   "lat": 31.79444444,
+   "lon": 35.23888889,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Hebrew University of Jerusalem', article coordinates (prop=coordinates) — https://en.wikipedia.org/wiki/Hebrew_University_of_Jerusalem",
+   "note_en": "The main campus of the Hebrew University, opened on Mount Scopus in north-eastern Jerusalem in 1925 and home to its Faculty of Humanities. Yuval Noah Harari studied here from 1993 and is a professor of history here; Sapiens grew out of the twenty lectures of a world history course he taught to undergraduates. The photo shows the main entrance to the campus. The pin is the campus",
+   "note_zh": "希伯来大学的主校区，1925 年在耶路撒冷东北的斯科普斯山落成，人文学院就在这里。尤瓦尔·赫拉利 1993 年起在这里读书，如今是这里的历史系教授；《人类简史》脱胎于他给本科生讲的一门世界史课，一共二十讲。照片是校区的正门。图钉标在校区",
+   "fact_source": "https://en.wikipedia.org/wiki/Sapiens:_A_Brief_History_of_Humankind ('based on a series of lectures he gave at the Hebrew University of Jerusalem') ; https://en.wikipedia.org/wiki/Yuval_Noah_Harari ('a professor of history at the Hebrew University of Jerusalem'; 'based on the 20 lectures of an undergraduate world history class he was teaching'; studied there 1993–1998) ; https://en.wikipedia.org/wiki/Hebrew_University_of_Jerusalem (campus on Mount Scopus opened 1 April 1925; Mount Scopus 'is home to the main campus, which contains the Faculties of Humanities, Social Sciences, Law…'). That the lectures were held on Mount Scopus is an inference from the Faculty of Humanities being there",
+   "photo": {
+    "file": "File:Hebrew University Entrance.jpg",
+    "author": "BlueHorizon",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hebrew_University_Entrance.jpg",
+    "viewed": true
+   }
+  },
+  {
+   "id": "de-scheunenviertel",
+   "country": "de",
+   "name": "Scheunenviertel, Berlin",
+   "name_zh": "柏林 · 谷仓区",
+   "lat": 52.52611111,
+   "lon": 13.41,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Scheunenviertel', article coordinates (prop=coordinates) — https://en.wikipedia.org/wiki/Scheunenviertel",
+   "note_en": "The 'Barn Quarter' near Alexanderplatz in Berlin-Mitte, until the Second World War a poor district with many Jewish migrants from Eastern Europe. The Berlin chapter of Joseph Roth's The Wandering Jews describes it; he called Hirtenstraße, on its southern edge, the saddest and the most Jewish of Berlin's streets. The photo looks from the corner of Hirtenstraße towards the Volksbühne theatre. The pin is the quarter",
+   "note_zh": "柏林米特区亚历山大广场附近的“谷仓区”，二战以前是一片穷街区，住着许多从东欧来的犹太移民。约瑟夫·罗特《漫游的犹太人》写柏林的一章写的就是这里；他说区南缘的牧人街（Hirtenstraße）是柏林最悲伤、也最有犹太味的一条街。照片是从牧人街口望向人民剧院。图钉标在这个街区",
+   "fact_source": "https://de.wikipedia.org/wiki/Scheunenviertel_(Berlin) ('Als „traurigste“ und „jüdischste aller Berliner Straßen“ nannte der Schriftsteller Joseph Roth 1927 die Hirtenstraße, die das Abrissgebiet im Süden begrenzte'; under literature set in the quarter: 'Joseph Roth: Die westlichen Gettos: Berlin. Essay (1926). In: ders.: Juden auf Wanderschaft') ; https://en.wikipedia.org/wiki/Scheunenviertel ('Until the Second World War it was regarded as a slum district and had a substantial Jewish population with a high proportion of migrants from Eastern Europe')",
+   "photo": {
+    "file": "File:Rosa-Luxemburg-Ecke-Hirtenstrasse 2025.jpg",
+    "author": "Traktorminze",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rosa-Luxemburg-Ecke-Hirtenstrasse_2025.jpg",
+    "viewed": true
+   }
+  },
+  {
+   "id": "id-komodo",
+   "country": "id",
+   "name": "Komodo Island",
+   "name_zh": "科莫多岛",
+   "lat": -8.55,
+   "lon": 119.45,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Komodo (island)', article coordinates (prop=coordinates) — https://en.wikipedia.org/wiki/Komodo_(island)",
+   "note_en": "An island in the Lesser Sunda chain, west of Flores, and the home of the Komodo dragon, the largest lizard on Earth; it is part of Komodo National Park, a World Heritage Site. Douglas Adams and the zoologist Mark Carwardine came here to see the dragon, one of the journeys in Last Chance to See. The photo shows the island from the sea. The pin is the island",
+   "note_zh": "小巽他群岛中的一座岛，在弗洛勒斯岛以西，是世界上最大的蜥蜴科莫多巨蜥的家；它属于科莫多国家公园，是世界遗产。道格拉斯·亚当斯和动物学家马克·卡沃丁来这里看巨蜥，这是《消逝世界漫游指南》里的一段旅程。照片是从海上看科莫多岛。图钉标在岛上",
+   "fact_source": "https://en.wikipedia.org/wiki/Last_Chance_to_See ('The journeys undertaken were to see: … The Komodo dragon on the island of Komodo in Indonesia') ; https://en.wikipedia.org/wiki/Komodo_(island)",
+   "photo": {
+    "file": "File:Komodo island in Indonesia - 2013-08-30.jpg",
+    "author": "Oliver Dodd (oliver.dodd on Flickr)",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Komodo_island_in_Indonesia_-_2013-08-30.jpg",
+    "viewed": true
+   }
+  },
+  {
+   "id": "no-det-norske-teatret",
+   "country": "no",
+   "name": "Det Norske Teatret, Oslo",
+   "name_zh": "奥斯陆 · 挪威剧院",
+   "lat": 59.915,
+   "lon": 10.73861111,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Det Norske Teatret', article coordinates (prop=coordinates) — https://en.wikipedia.org/wiki/Det_Norske_Teatret",
+   "note_en": "A theatre in Oslo, founded in 1912, that mainly stages plays written in or translated into Nynorsk. Five of Jon Fosse's plays were first produced here, beginning with Someone Is Going to Come on 26 April 1996. The pin is on the theatre",
+   "note_zh": "奥斯陆的一家剧院，1912 年创办，主要上演用新挪威语写成或译成新挪威语的戏。约恩·福瑟有五部剧作在这里首演，第一部就是 1996 年 4 月 26 日的《有人将至》。图钉标在剧院",
+   "fact_source": "https://en.wikipedia.org/wiki/Det_Norske_Teatret ('Five of Jon Fosse's plays saw their first productions on Det Norske Teatret: Nokon kjem til å komme (1996) …') ; https://www.nobelprize.org/prizes/literature/2023/bio-bibliography/ ('Nokon kjem til å komme / regi: Otto Homlung. Det Norske Teatret, Oslo 26. april 1996')",
+   "photo": {
+    "file": "File:DetNorskeTeatret.JPG",
+    "author": "Hans A. Rosbach",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:DetNorskeTeatret.JPG",
+    "viewed": true,
+    "note": "2816x2112, landscape; street view of the red-brick theatre front with the theatre's banner. File description: 'Det norske teatret - A theater i Oslo, Norway. Built 1985'. Alternative: File:Oslo Det norske teatret IMG 0553.JPG (Bjoertvedt, CC BY-SA 3.0, 5184x3456), not viewed"
+   }
+  },
+  {
+   "id": "jp-kinokuniya-hall",
+   "country": "jp",
+   "name": "Kinokuniya Hall, Shinjuku",
+   "name_zh": "新宿 · 纪伊国屋剧场",
+   "lat": 35.69219444,
+   "lon": 139.703,
+   "place_type": "original",
+   "coord_source": "Japanese Wikipedia '紀伊國屋ホール', article coordinates (prop=coordinates) — https://ja.wikipedia.org/wiki/紀伊國屋ホール",
+   "note_en": "A small theatre on the fourth floor of the Kinokuniya bookshop's main store in Shinjuku, Tokyo, opened in 1964 in a building designed by Kunio Maekawa. Mishima's Madame de Sade was first performed here from 14 to 29 November 1965. The play itself is set in a Paris salon; the pin is on the bookshop building",
+   "note_zh": "东京新宿纪伊国屋书店本店四楼的小剧场，1964 年开业，大楼由前川国男设计。三岛由纪夫的《萨德侯爵夫人》1965 年 11 月 14 日至 29 日在这里首演。戏里的故事发生在巴黎的一间客厅；图钉标在书店大楼",
+   "fact_source": "https://ja.wikipedia.org/wiki/紀伊國屋ホール ('1964年（昭和39年）に開場…前川國男による設計…紀伊國屋書店本店の4階') ; https://ja.wikipedia.org/wiki/サド侯爵夫人 ('初演…1965年11月14日 - 29日 東京・紀伊國屋ホール') ; https://en.wikipedia.org/wiki/Madame_de_Sade",
+   "photo": {
+    "file": "File:紀伊國屋書店 (3574888639).jpg",
+    "author": "柏強 趙",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%E7%B4%80%E4%BC%8A%E5%9C%8B%E5%B1%8B%E6%9B%B8%E5%BA%97_(3574888639).jpg",
+    "viewed": true,
+    "note": "3648x2736, landscape; street front of the bookshop with the 紀伊國屋書店 sign (2009). The file description does not name the branch; identified as the Shinjuku main store by matching the brick piers, balconies and wall lettering with File:Books Kinokuniya Shinjuku main branch east side 2019-06-06.jpg (Asanagi, CC0, portrait 3023x4032, viewed), which is the fallback if the owner wants a file whose description names the store (needs cropping). Shows the building, not the hall inside"
+   }
+  },
+  {
+   "id": "it-marina-di-pisa",
+   "country": "it",
+   "name": "Marina di Pisa (mouth of the Arno)",
+   "name_zh": "比萨海滨（阿尔诺河口）",
+   "lat": 43.672222,
+   "lon": 10.276944,
+   "place_type": "original",
+   "coord_source": "Italian Wikipedia 'Marina di Pisa', article coordinates (prop=coordinates) — https://it.wikipedia.org/wiki/Marina_di_Pisa",
+   "note_en": "A seaside village of Pisa on the left bank of the Arno where it meets the sea, laid out from 1872, with the pinewood of the Pisan coast behind it. The summer poems of D'Annunzio's Alcyone are set on this shore between the mouths of the Arno and the Serchio, and the pinewood is said to have inspired La pioggia nel pineto. The road from Pisa to the village is now named Viale D'Annunzio",
+   "note_zh": "比萨的海滨小镇，在阿尔诺河入海口的左岸，1872 年起规划兴建，背后是比萨海岸的松林。邓南遮《阿尔库俄涅》里写夏天的诗，就以阿尔诺河口到塞尔基奥河口之间的这段海岸为背景，据说《松林中的雨》写的就是这片松林。从比萨通往小镇的大路如今叫邓南遮大道",
+   "fact_source": "https://it.wikipedia.org/wiki/Marina_di_Pisa ('dalla pineta del litorale pisano (che ispirò a D'Annunzio i versi de La pioggia nel Pineto)'; 'Viale dei Platani, oggi Viale D'Annunzio'; founding act 1872) ; https://it.wikipedia.org/wiki/Alcyone ('ambientata nel clima selvaggio del litorale tra le foci dell'Arno e del Serchio (Marina di Pisa, Il Gombo e San Rossore)')",
+   "photo": {
+    "file": "File:Marina di Pisa Italy Aerial View.jpg",
+    "author": "Toksave",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Marina_di_Pisa_Italy_Aerial_View.jpg",
+    "viewed": true,
+    "note": "1200x814, landscape; aerial view of the village, the mouth of the Arno and the pinewood behind. File description: 'Aerial view of Marina di Pisa at the mouth of Arno river, Italy'"
+   }
+  },
+  {
+   "id": "ar-esma",
+   "country": "ar",
+   "name": "ESMA Museum and Site of Memory, Buenos Aires",
+   "name_zh": "布宜诺斯艾利斯 · 海军机械学校旧址（ESMA 记忆遗址博物馆）",
+   "lat": -34.5384,
+   "lon": -58.4636,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Navy Petty-Officers School', article coordinates (prop=coordinates) — https://en.wikipedia.org/wiki/Navy_Petty-Officers_School",
+   "note_en": "The former Navy School of Mechanics on Avenida del Libertador in the Núñez district, the largest secret detention centre of the 1976–1983 dictatorship: almost 5,000 people were held here and all but about 150 were killed. Nunca Más, the report of the commission chaired by Ernesto Sabato, describes it among the clandestine centres, with the Officers' Club where the prisoners were kept. The campus became a memorial museum in 2004 and a UNESCO World Heritage Site in 2023",
+   "note_zh": "原海军机械学校，在努涅斯区的解放者大道上，是 1976 至 1983 年军政府时期最大的秘密拘留中心：近 5000 人被关押在这里，除约 150 人外全部遇害。埃内斯托·萨瓦托主持的委员会写成的报告《永不再》，在秘密拘留中心的部分记下了这里，以及关押囚犯的军官俱乐部楼。2004 年校园改为纪念博物馆，2023 年列入联合国教科文组织世界遗产名录",
+   "fact_source": "https://en.wikipedia.org/wiki/Navy_Petty-Officers_School ('ESMA was the largest detention center of its kind'; 'Almost 5,000 people were abducted and held … all except 150 were killed'; law of 5 August 2004; UNESCO 2023) ; http://www.desaparecidos.org/nuncamas/web/ccd/e/esma01.htm (the report's entry 'ESMA (Escuela de Mecánica de la Armada)': 'El Casino de Oficiales era el edificio destinado al Grupo de Tareas 3.3.2 … estaban alojados los detenidos')",
+   "photo": {
+    "file": "File:Museo Sitio de Memoria ESMA, 03.jpg",
+    "author": "Roberto Fiadone",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Sitio_de_Memoria_ESMA,_03.jpg",
+    "viewed": true,
+    "note": "3148x2098, landscape; the four-column main building with 'ESCUELA DE MECANICA DE LA ARMADA' on the entablature (2024). File description: 'Museo Sitio de Memoria ESMA, Buenos Aires, Argentina.' Rejected: File:Casino de Oficiales … (ESMA).jpg (building under scaffolding, heavy filter) and File:ESMA 2.JPG (author given only as 'ownwork')"
+   }
+  },
+  {
+   "id": "pl-leszno",
+   "country": "pl",
+   "name": "Leszno (former church of the Bohemian Brethren)",
+   "name_zh": "莱什诺（原波希米亚兄弟会教堂）",
+   "lat": 51.841389,
+   "lon": 16.5775,
+   "place_type": "pilgrimage",
+   "coord_source": "Polish Wikipedia 'Kościół św. Jana Chrzciciela w Lesznie', article coordinates (prop=coordinates) — https://pl.wikipedia.org/wiki/Kościół_św._Jana_Chrzciciela_w_Lesznie",
+   "note_en": "A town in Greater Poland where the Bohemian Brethren had settled since 1516. Comenius came here as an exile in 1628, became a bishop of the Brethren and helped run their school, and it was here that he wrote the Great Didactic, in Czech, before recasting it in Latin. In 1656 the town was burnt and he lost his house and manuscripts and fled to Amsterdam. The pin is on St John's Church, built in 1652–1654 as the Brethren's church",
+   "note_zh": "大波兰地区的一座城市，波希米亚兄弟会从 1516 年起就在这里落脚。夸美纽斯 1628 年流亡到此，当上兄弟会的主教，并参与主持兄弟会的学校；《大教学论》就是他在这里用捷克语写成的，后来才改写成拉丁文。1656 年城市被烧，他的房子和手稿都毁于大火，他逃往阿姆斯特丹。图钉标在圣约翰教堂，它建于 1652 至 1654 年，原是兄弟会的教堂",
+   "book_ids": [
+    "great-didactic"
+   ],
+   "fact_source": "https://cs.wikipedia.org/wiki/Jan_Amos_Komenský ('odešel v roce 1628 … do polského Lešna … V Lešně byl zvolen biskupem a písařem, brzy se stal i zástupcem rektora gymnázia … Napsal Velkou didaktiku, kterou později přepracoval do latinské podoby Didactica magna') ; https://en.wikipedia.org/wiki/John_Amos_Comenius (1656: house, manuscripts and press burnt; fled to Amsterdam) ; https://pl.wikipedia.org/wiki/Leszno ('1516 – Do Leszna przybywa pierwsza nieduża grupa Braci Czeskich'; '1628 – Miasto przyjmuje kolejnych braci czeskich z J.A. Komeńskim') ; https://pl.wikipedia.org/wiki/Kościół_św._Jana_Chrzciciela_w_Lesznie ('zbudowana w latach 1652–1654 jako zbór braci czeskich')",
+   "photo": {
+    "file": "File:Kościół św. Jana w Lesznie.jpg",
+    "author": "Jacek Pacholczyk",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Jana_w_Lesznie.jpg",
+    "viewed": true,
+    "note": "1538x865, landscape; the church at dusk across a lawn. File description: 'Dawny zbór Braci Czeskich w Lesznie. Obecnie kościół katolicki pod wezwaniem św. Jana, przy ul. Chrobrego'. Caveats: strongly processed colours and a small 'Fot. Jacek Pacholczyk' watermark in the lower left corner (can be cropped off). Other landscape options were not found; portrait alternatives: File:Kościół pw. Św. Jana- Leszno.jpg (Mieczysaw, CC BY-SA 3.0 pl), not viewed"
+   }
+  }
+ ],
+ "lines": [
+  {
+   "id": "us-fnd-1",
+   "book_id": "foundation",
+   "place_id": "us-walnut-hill-asimov",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "Foundation (1951) is a cycle of five linked stories. The mathematician Hari Seldon has developed psychohistory, a science that can predict future events, and has foreseen the fall of the Galactic Empire; a Foundation is set up on the mineral-poor planet Terminus to preserve the Empire's knowledge. Asimov proposed the idea to the editor John W. Campbell on 1 August 1941, modelling it on the fall of the Roman Empire, and the stories appeared in Astounding Science Fiction between 1942 and 1950. From 1942 to 1945 he worked at the Philadelphia Navy Yard and lived at Wyngate Hall in Walnut Hill, where several of the Foundation stories were written.",
+   "text_zh": "《基地》（1951）由五个相连的故事组成。数学家哈里·谢顿创立了能预测未来事件的“心理史学”，算出银河帝国即将衰亡；于是人们在矿产贫乏的端点星上建起“基地”，保存帝国的知识。1941 年 8 月 1 日，阿西莫夫向编辑约翰·坎贝尔提出这个构想，蓝本是罗马帝国的衰亡；这些故事 1942 到 1950 年间陆续登在《惊奇科幻》上。1942 到 1945 年，他在费城海军造船厂工作，住在核桃山的温盖特公寓，“基地”系列里有好几篇就是在那里写的。",
+   "highlight_en": [
+    "lived at Wyngate Hall in Walnut Hill, where several of the Foundation stories were written"
+   ],
+   "highlight_zh": [
+    "住在核桃山的温盖特公寓"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Foundation_(Asimov_novel) ; https://en.wikipedia.org/wiki/Foundation_(novel_series) ; https://en.wikipedia.org/wiki/Walnut_Hill,_Philadelphia"
+  },
+  {
+   "id": "us-irb-1",
+   "book_id": "i-robot",
+   "place_id": "us-walnut-hill-asimov",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "I, Robot (1950) gathers nine robot stories that Asimov published in Super Science Stories and Astounding Science Fiction between 1940 and 1950, beginning with \"Robbie\". He linked them with a frame in which Dr Susan Calvin, chief robopsychologist at U.S. Robots and Mechanical Men, looks back over her life's work; the book includes the story in which the Three Laws of Robotics first appear. Asimov wanted to call it Mind and Iron, and the publisher chose the title over his objections. Several of the stories were written between 1942 and 1945 at Wyngate Hall in Walnut Hill, West Philadelphia, while he was a chemist at the Navy Yard.",
+   "text_zh": "《我，机器人》（1950）收了阿西莫夫 1940 到 1950 年间发表在《超级科学故事》和《惊奇科幻》上的九个机器人故事，第一篇是《罗比》。他用一个框架把它们串起来：美国机器人与机械人公司的首席机器人心理学家苏珊·卡尔文博士回顾自己一生的工作；“机器人三定律”第一次出现的那篇也在书里。阿西莫夫本想给书取名《心与铁》，现在的书名是出版社不顾他反对定下的。其中好几篇写于 1942 到 1945 年，那时他在海军造船厂当化学师，住在西费城核桃山的温盖特公寓。",
+   "highlight_en": [
+    "written between 1942 and 1945 at Wyngate Hall in Walnut Hill, West Philadelphia"
+   ],
+   "highlight_zh": [
+    "住在西费城核桃山的温盖特公寓"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/I,_Robot ; https://en.wikipedia.org/wiki/Walnut_Hill,_Philadelphia"
+  },
+  {
+   "id": "us-sisl-1",
+   "book_id": "stranger-in-a-strange-land",
+   "place_id": "us-broadmoor-heinlein",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "Stranger in a Strange Land (1961) tells of Valentine Michael Smith, a human born on Mars and raised by Martians, who comes to Earth as a young man; sheltered by the writer Jubal Harshaw, he founds a Martian-inspired Church of All Worlds and is finally killed by a mob. The idea came one evening in 1948, when Heinlein's wife Virginia suggested a new Jungle Book with a child raised by Martians instead of wolves. After their marriage that October the couple settled in the Broadmoor district of Colorado Springs, in a house they designed themselves, and lived there until 1965. He worked on the book on and off for more than a decade; in 1958, when it was still called The Heretic, he broke off to write Starship Troopers.",
+   "text_zh": "《异乡异客》（1961）讲瓦伦丁·迈克尔·史密斯的故事：他是生在火星、由火星人养大的地球人，成年后才来到地球；作家朱巴尔·哈肖收留了他，他创立了带有火星色彩的“万界教会”，最后死在暴民手里。点子来自 1948 年的一个晚上：海因莱因的妻子弗吉尼亚提议写一部新的《丛林之书》，把养大孩子的狼换成火星人。那年十月两人结婚，不久便搬到科罗拉多斯普林斯的布罗德莫尔，住进自己设计的房子，一直住到 1965 年。这本书他断断续续写了十多年；1958 年它还叫《异端》的时候，他曾停下来先写了《星船伞兵》。",
+   "highlight_en": [
+    "settled in the Broadmoor district of Colorado Springs, in a house they designed themselves"
+   ],
+   "highlight_zh": [
+    "搬到科罗拉多斯普林斯的布罗德莫尔，住进自己设计的房子"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Stranger_in_a_Strange_Land ; https://en.wikipedia.org/wiki/Robert_A._Heinlein"
+  },
+  {
+   "id": "uk-ce-1",
+   "book_id": "childhoods-end",
+   "place_id": "uk-minehead",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "In Childhood's End (1953) alien ships appear over the Earth's principal cities and the Overlords take charge of human affairs, bringing decades of peace and plenty at the cost of human identity and culture. The book grew out of a short story, \"Guardian Angel\", which Clarke wrote in July 1946; he began turning it into a novel in February 1952 and finished the first draft that December. It sold out its first printing and became his first successful novel. The story has no place of its own to pin, so it is marked at Minehead, the Somerset town where Clarke was born in 1917.",
+   "text_zh": "《童年的终结》（1953）里，外星飞船出现在地球各大城市上空，“超主”接管了人类事务，带来几十年的和平与富足，代价是人类自己的身份和文化。这本书脱胎于克拉克 1946 年 7 月写的短篇《守护天使》；1952 年 2 月他动手把它扩成长篇，同年 12 月写完初稿。首印很快售罄，这是他第一部成功的长篇。故事本身没有可以标图钉的地方，所以标在萨默塞特郡的迈恩黑德，1917 年克拉克生在这座小镇。",
+   "highlight_en": [
+    "Minehead, the Somerset town where Clarke was born in 1917"
+   ],
+   "highlight_zh": [
+    "萨默塞特郡的迈恩黑德"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Childhood%27s_End ; https://en.wikipedia.org/wiki/Arthur_C._Clarke"
+  },
+  {
+   "id": "lk-rama-1",
+   "book_id": "rendezvous-with-rama",
+   "place_id": "lk-colombo",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "Rendezvous with Rama (1973) is set in the 2130s: a cylindrical alien starship fifty kilometres long enters the Solar System, and the crew of the spaceship Endeavour go inside to explore its plains, its Cylindrical Sea and its cities before it gathers energy from the Sun and leaves the Solar System. The novel won the Hugo, Locus and Nebula awards. It was the first book of a three-book deal that Clarke signed in the early 1970s, when he had been living in Sri Lanka for more than fifteen years, mostly in Colombo. He died in Colombo in 2008 and is buried in the city's Kanatte Cemetery.",
+   "text_zh": "《与拉玛相会》（1973）的故事发生在 22 世纪 30 年代：一艘五十公里长的圆柱形外星飞船闯进太阳系，飞船“奋进号”的船员进入其中，探索里面的平原、“圆柱海”和一座座城市，直到它从太阳汲取能量、飞出太阳系。小说拿下了雨果奖、轨迹奖和星云奖。它是克拉克 20 世纪 70 年代初签下的三本书合约里的第一本，那时他已经在斯里兰卡住了十五年以上，大部分时间在科伦坡。2008 年他在科伦坡去世，葬在城里的卡纳特公墓。",
+   "highlight_en": [
+    "living in Sri Lanka for more than fifteen years, mostly in Colombo"
+   ],
+   "highlight_zh": [
+    "大部分时间在科伦坡"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Rendezvous_with_Rama ; https://en.wikipedia.org/wiki/Arthur_C._Clarke ; https://en.wikipedia.org/wiki/Kanatte_Cemetery"
+  },
+  {
+   "id": "us-mc-1",
+   "book_id": "martian-chronicles",
+   "place_id": "us-waukegan-carnegie-library",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "The Martian Chronicles (1950) chronicles the exploration and settlement of Mars, home of the native Martians, by Americans leaving a troubled Earth that is finally devastated by nuclear war. Bradbury did not write it as one work: most of the stories had already appeared in magazines, and it was a Doubleday editor in New York, in 1949, who suggested weaving them into a book, which Bradbury modelled on Sherwood Anderson's Winesburg, Ohio. His Mars began much earlier, in Waukegan, Illinois, where he was born in 1920: he spent much of his boyhood reading in the town's Carnegie Library, and at twelve he was so taken with Edgar Rice Burroughs's John Carter of Mars books that he wrote his own sequel.",
+   "text_zh": "《火星编年史》（1950）写美国人离开动荡的地球，去探索、移居火星人的故乡火星，而地球最终毁于核战争。它起初并不是一部完整的作品：大部分故事早已在杂志上发表，1949 年纽约双日出版社的一位编辑建议把它们编成一本书，布拉德伯里便照着舍伍德·安德森《小城畸人》的样子把它们连缀起来。他的火星开始得更早，在伊利诺伊州的沃基根：1920 年他生在那里，小时候常泡在镇上的卡内基图书馆里读书，十二岁时迷上埃德加·赖斯·巴勒斯的“火星上的约翰·卡特”系列，自己动手写了一部续集。",
+   "highlight_en": [
+    "reading in the town's Carnegie Library"
+   ],
+   "highlight_zh": [
+    "镇上的卡内基图书馆"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Martian_Chronicles ; https://en.wikipedia.org/wiki/Ray_Bradbury ; https://en.wikipedia.org/wiki/Waukegan_Public_Library"
+  },
+  {
+   "id": "jp-iia4-1",
+   "book_id": "inter-ice-age-4",
+   "place_id": "jp-tokyo",
+   "location": "The novel as a whole",
+   "location_zh": "全书",
+   "text_en": "Inter Ice Age 4, serialized in the magazine Sekai in 1958–59 and often called Japan's first full-length science fiction novel, is set in a near-future Japan. Professor Katsumi, of a computing institute in Tokyo, has built a machine that predicts the future. When he and his assistant test it on a middle-aged man picked out in the street, the man is murdered, and the trail leads to a secret project to breed gilled, water-breathing children for a world the rising seas will drown. At the end an aquatic boy climbs on to a small island among the ruins of Tokyo to feel the wind. Abe was born in Tokyo in 1924 and died there in 1993.",
+   "text_zh": "《第四间冰期》1958 到 1959 年连载于《世界》杂志，常被称为日本第一部真正的长篇科幻小说，故事发生在不远的未来的日本。东京一家计算技术研究所的胜见博士造出了一台能预言未来的机器。他和助手在街上随便挑了一个中年男人来试验，这个人却被杀了；顺着线索查下去，他们发现了一项秘密计划：培育长着鳃、能在水里呼吸的孩子，为海水终将淹没的世界做准备。结尾处，一个水栖少年爬上“东京”遗迹中的一座小岛，只为感受一下风。安部公房 1924 年生在东京，1993 年也在东京去世。",
+   "highlight_en": [
+    "a computing institute in Tokyo",
+    "a small island among the ruins of Tokyo"
+   ],
+   "highlight_zh": [
+    "东京一家计算技术研究所",
+    "“东京”遗迹中的一座小岛"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Inter_Ice_Age_4 ('set in a near-future Japan'; 'the institute of a Tokyo professor') ; https://ja.wikipedia.org/wiki/第四間氷期 (中央計算技術研究所の勝見博士; 遺跡「東京」の小島で風を受け) ; https://en.wikipedia.org/wiki/K%C5%8Db%C5%8D_Abe ('born on March 7, 1924 in Kita, Tokyo'; 'died aged 68 of heart failure in Tokyo')"
+  },
+  {
+   "id": "it-smd-1",
+   "book_id": "stars-my-destination",
+   "place_id": "it-rome",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "The Stars My Destination, first published in Britain in 1956 as Tiger! Tiger!, is set in the 24th or 25th century, when people have learned to teleport and the Inner Planets are at war with the Outer Satellites. Gully Foyle, marooned in a wrecked spaceship and ignored by a passing vessel, remakes himself to take revenge: a future retelling of The Count of Monte Cristo. Bester, a New Yorker, was spending a little over a year in Europe. He outlined the novel in Britain, taking his characters' names from a British telephone directory, and wrote most of it while living in Rome.",
+   "text_zh": "《群星，我的归宿》1956 年先在英国出版，书名是《虎！虎！》。故事发生在 24 或 25 世纪，人类学会了瞬间移动，内行星正和外卫星交战。格列佛·佛雷被困在一艘飞船残骸里，路过的飞船对他的求救视而不见；他把自己彻底改造，只为复仇——这是一部放在未来的《基督山伯爵》。贝斯特是纽约人，那时正在欧洲住一年多。小说的提纲是在英国拟的，人物的名字取自一本英国电话簿；主体则是他住在罗马时写成的。",
+   "highlight_en": [
+    "wrote most of it while living in Rome"
+   ],
+   "highlight_zh": [
+    "主体则是他住在罗马时写成的"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Stars_My_Destination ; https://en.wikipedia.org/wiki/Alfred_Bester"
+  },
+  {
+   "id": "uk-catc-1",
+   "book_id": "city-and-the-city",
+   "place_id": "london",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "The City & the City (2009) is a murder investigation in two invented cities, Besźel and Ul Qoma, which occupy much of the same ground somewhere in eastern Europe. The citizens of each are taught from childhood to \"unsee\" the other, and to cross between them unlawfully is a crime worse than murder. Inspector Tyador Borlú of Besźel is looking into the death of a foreign student, Mahalia Geary. Miéville wrote the book as a gift for his terminally ill mother, who loved police procedurals. The two cities are on no map, so the pin is London, where he was brought up, in Willesden, and has lived since early childhood.",
+   "text_zh": "《城与城》（2009）写的是一桩凶杀案的调查，案子发生在两座虚构的城市贝歇尔和乌库姆，它们在东欧某处占着大致相同的一块地方。两城的居民从小就被教会对另一座城“视而不见”，非法越界是比杀人更重的罪。贝歇尔的探长提亚多·博鲁在查外国女学生玛哈莉亚·吉尔里的死因。这本书是米耶维写给病危母亲的礼物，她喜欢警察办案小说。两座城不在任何地图上，所以图钉标在伦敦：他在伦敦的威尔斯登长大，从小就一直住在这座城市。",
+   "highlight_en": [
+    "London, where he was brought up, in Willesden"
+   ],
+   "highlight_zh": [
+    "他在伦敦的威尔斯登长大"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_City_%26_the_City ('It was written as a gift for Miéville's terminally ill mother, who was a fan of the latter genre.') ; https://en.wikipedia.org/wiki/China_Mi%C3%A9ville ('Miéville was born in Norwich and brought up in Willesden, and has lived in London since early childhood.')"
+  },
+  {
+   "id": "us-fs-1",
+   "book_id": "fifth-season",
+   "place_id": "us-brooklyn",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "The Fifth Season (2015), the first volume of the Broken Earth series and winner of the 2016 Hugo Award for Best Novel, takes place on a single supercontinent called the Stillness. Every few centuries its people must live through a \"Fifth Season\" of catastrophic climate change, and orogenes, who can cause and prevent earthquakes, are hated, feared and kept under control. Nothing in the book is a real place. Jemisin, who was born in Iowa City and grew up in New York City and Mobile, Alabama, lives and works in Brooklyn, so the novel is pinned on her borough.",
+   "text_zh": "《第五季》（2015）是“破碎的星球”系列的第一部，获 2016 年雨果奖最佳长篇小说奖。故事发生在一块名叫“安宁洲”的超级大陆上：每隔几百年，那里的人就要熬过一次气候剧变的“第五季”；能引发也能平息地震的“原基人”遭人憎恨和畏惧，被严加管束。书里没有一处是真实的地方。杰米辛生在艾奥瓦城，在纽约和亚拉巴马州的莫比尔长大，如今在布鲁克林生活和写作，所以这本书挂在她所在的布鲁克林。",
+   "highlight_en": [
+    "lives and works in Brooklyn"
+   ],
+   "highlight_zh": [
+    "如今在布鲁克林生活和写作"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Fifth_Season_(novel) ; https://en.wikipedia.org/wiki/N._K._Jemisin ('Jemisin was born in Iowa City, Iowa ... She grew up in New York City and Mobile, Alabama.'; 'Jemisin lives and works in Brooklyn, New York.')"
+  },
+  {
+   "id": "uk-pir-1",
+   "book_id": "piranesi",
+   "place_id": "uk-nottingham",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "Piranesi (2020), which won the Women's Prize for Fiction in 2021, is the journal of a man who lives in the House, a world of endless halls lined with statues, with clouds in its upper levels and an ocean in the lower ones. Its title alludes to the 18th-century artist Giovanni Battista Piranesi and his prints of imaginary prisons. The book was an old unfinished project that Clarke took up again during years of chronic illness, because it had few characters and needed little research; she moved to Derbyshire while writing it. The House is nowhere on earth, so the book is pinned at Nottingham, where she was born in 1959.",
+   "text_zh": "《皮拉内西》（2020）获 2021 年女性小说奖。全书是一个人的日记，他住在“大屋”里：那是一个由无尽的厅堂组成的世界，厅里排满雕像，上层是云，下层是海。书名指向 18 世纪的艺术家乔瓦尼·巴蒂斯塔·皮拉内西和他那组想象中的监狱版画。这本书原是克拉克搁置多年的旧稿，她在长年患病期间重新拾起，因为它人物少，也不需要多少考证；写作期间她搬到了德比郡。“大屋”不在世上任何地方，所以图钉标在诺丁汉，1959 年她生在这里。",
+   "highlight_en": [
+    "Nottingham, where she was born in 1959"
+   ],
+   "highlight_zh": [
+    "图钉标在诺丁汉"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Piranesi_(novel) ; https://en.wikipedia.org/wiki/Susanna_Clarke"
+  },
+  {
+   "id": "il-orientalism-1",
+   "book_id": "orientalism",
+   "place_id": "il-talbiya",
+   "location": "Where the book was written",
+   "location_zh": "写作地",
+   "text_en": "Orientalism, published in 1978, is Edward Said's study of how Western scholars and writers pictured the 'Orient': as a world unlike and beneath their own, exotic and unable to speak for itself. It became a founding book of post-colonial studies. Said was born in Jerusalem and taught at Columbia University from 1963 to 2003. He wrote most of the book in 1975–76, the year he spent as a fellow at the Center for Advanced Study in the Behavioral Sciences at Stanford. The pin is Talbiya, the Jerusalem quarter where his family's house stood",
+   "text_zh": "《东方学》1978 年出版，爱德华·萨义德在书里考察西方学者和作家怎样描绘“东方”：一个与自己不同、低自己一等的世界，充满异国情调，却不能为自己说话。它成了后殖民研究的奠基之作。萨义德生于耶路撒冷，1963 年到 2003 年在哥伦比亚大学任教。这本书的大部分写于 1975—1976 年，那一年他在斯坦福的行为科学高等研究中心做研究员。图钉标在耶路撒冷的塔尔比耶，他家族的房子就在这个街区",
+   "highlight_en": [
+    "the year he spent as a fellow at the Center for Advanced Study in the Behavioral Sciences at Stanford"
+   ],
+   "highlight_zh": [
+    "在斯坦福的行为科学高等研究中心做研究员"
+   ],
+   "fact_source": "https://meis.gmu.edu/articles/12293 ; https://casbs.stanford.edu/node/6236 ; https://en.wikipedia.org/wiki/Orientalism_(book) ; https://en.wikipedia.org/wiki/Edward_Said"
+  },
+  {
+   "id": "eg-outofplace-1",
+   "book_id": "out-of-place",
+   "place_id": "eg-zamalek",
+   "location": "The Cairo childhood",
+   "location_zh": "开罗的童年",
+   "text_en": "Out of Place, published in 1999, is Edward Said's memoir of his early life, from his birth in Jerusalem in 1935 to his graduation from Harvard in 1963. Most of it is set in Cairo, where the family lived in Zamalek, an upper-class garden district on an island in the Nile, and where he went to British and American schools, the last of them Victoria College. Summers were spent in the Lebanese mountain village of Dhour el Shweir. In 1951 his father sent him to school in the United States. Said wrote that the places he grew up in no longer existed as they had been",
+   "text_zh": "《格格不入》1999 年出版，是爱德华·萨义德写早年生活的回忆录，从 1935 年生在耶路撒冷写到 1963 年哈佛毕业。书里大部分篇幅在开罗：一家人住在尼罗河岛上的扎马雷克，一片上层人家的花园街区，他在这里上英国和美国学校，最后一所是维多利亚学院。夏天则在黎巴嫩山村杜尔舒维尔度过。1951 年，父亲把他送去美国读书。萨义德说，他长大的那些地方都已不是当年的样子",
+   "highlight_en": [
+    "the family lived in Zamalek, an upper-class garden district on an island in the Nile"
+   ],
+   "highlight_zh": [
+    "一家人住在尼罗河岛上的扎马雷克"
+   ],
+   "fact_source": "https://www.nybooks.com/articles/1999/11/18/exiles-return/ (Amos Elon: Zamalek; Victoria College; sent to the US in 1951; 1991 diagnosis) ; https://www.lrb.co.uk/the-paper/v20/n09/edward-said/between-worlds (Said: 'The last one I went to before I left the Middle East… was Victoria College in Cairo'; Dhour el Shweir, 'where for years and years my father took us to spend our summers'; the memoir and the places that no longer exist) ; https://www.publishersweekly.com/pw/print/19990906/27780-edward-said-a-contested-history.html (ends with his graduation from Harvard in 1963) ; https://en.wikipedia.org/wiki/Zamalek"
+  },
+  {
+   "id": "il-outofplace-1",
+   "book_id": "out-of-place",
+   "place_id": "il-talbiya",
+   "location": "Jerusalem, 1935–1947",
+   "location_zh": "耶路撒冷，1935—1947",
+   "text_en": "Edward Said was born in Jerusalem on 1 November 1935, into a family of Palestinian Christians, and his childhood was divided between Jerusalem and Cairo. The family house stood in Talbiya, a quarter of elegant homes built by well-off Christian Arabs; in Jerusalem he went to St George's School. Just before Christmas 1947 his parents took the family back to Cairo, and in the spring of 1948 the relatives who had stayed abandoned the Talbiya house when the quarter fell. His memoir Out of Place sets out to record that world before it was lost",
+   "text_zh": "爱德华·萨义德 1935 年 11 月 1 日生在耶路撒冷一个巴勒斯坦基督徒家庭，童年一半在耶路撒冷，一半在开罗。家族的房子在塔尔比耶，一片由富裕的阿拉伯基督徒盖起的雅致住宅区；在耶路撒冷，他上的是圣乔治学校。1947 年圣诞节前，父母带全家回了开罗；1948 年春天这一带陷落，留下的亲戚也弃了塔尔比耶的房子。回忆录《格格不入》要记下的，就是那个还没有失去的世界",
+   "highlight_en": [
+    "The family house stood in Talbiya"
+   ],
+   "highlight_zh": [
+    "家族的房子在塔尔比耶"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Edward_Said (born 1 November 1935, Palestinian Christians; 'childhood was split between Jerusalem and Cairo'; St George's School) ; https://en.wikipedia.org/wiki/Talbiya ; https://faculty.history.umd.edu/BCooperman/NewCity/Secureitems/Said1999.html (Said, 'Leaving Palestine', NYRB 1999: the Talbiyah house; return to Cairo just before Christmas 1947; quarter fell, house abandoned by early spring 1948) ; https://www.publishersweekly.com/pw/print/19990906/27780-edward-said-a-contested-history.html (memoir captures 'an essentially lost or forgotten world, that of my early life'). 'stone villas' is my gloss of Wikipedia's 'elegant homes'"
+  },
+  {
+   "id": "il-sapiens-1",
+   "book_id": "sapiens",
+   "place_id": "il-hebrew-university-mount-scopus",
+   "location": "The lectures behind the book",
+   "location_zh": "成书的那门课",
+   "text_en": "Sapiens was published in Hebrew in 2011 and in English in 2014. It surveys the history of humankind from the Stone Age to the twenty-first century in four parts: the Cognitive Revolution, the Agricultural Revolution, the unification of humankind and the Scientific Revolution. Harari argues that Homo sapiens came to rule the world because it alone can cooperate flexibly in large numbers, thanks to its belief in things that exist only in the imagination, such as gods, nations, money and human rights. The book is based on the twenty lectures of a world history course he taught to undergraduates at the Hebrew University of Jerusalem",
+   "text_zh": "《人类简史》2011 年以希伯来文出版，2014 年出英文版。它把人类的历史从石器时代一直讲到二十一世纪，分成四部分：认知革命、农业革命、人类的融合统一、科学革命。赫拉利认为，智人之所以统治世界，是因为只有智人能大规模而灵活地合作，靠的是相信那些只存在于想象中的东西：神、国家、金钱、人权。这本书脱胎于他在耶路撒冷希伯来大学给本科生讲的一门世界史课，一共二十讲",
+   "highlight_en": [
+    "a world history course he taught to undergraduates at the Hebrew University of Jerusalem"
+   ],
+   "highlight_zh": [
+    "在耶路撒冷希伯来大学给本科生讲的一门世界史课"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Sapiens:_A_Brief_History_of_Humankind ; https://en.wikipedia.org/wiki/Yuval_Noah_Harari"
+  },
+  {
+   "id": "de-wanderschaft-1",
+   "book_id": "at-juden-auf-wanderschaft",
+   "place_id": "de-scheunenviertel",
+   "location": "The Western Ghettos: Berlin",
+   "location_zh": "西方的犹太区：柏林",
+   "text_en": "The Wandering Jews is a short non-fiction book of 1927 about the Jews who had fled west from Lithuania, Poland and Russia after the First World War and the Russian Revolution. Roth, himself born in the Galician town of Brody, writes of the Eastern Jews in the West, of the Jewish small town, of a Jew who goes to America, and of the 'western ghettos' of Vienna, Berlin and Paris; a last section on the Jews of Soviet Russia was written during his journey there in 1926. In Berlin the newcomers lived in the Scheunenviertel, and Roth called its Hirtenstraße the saddest and the most Jewish of the city's streets. He wrote with sympathy for the migrants and with none for the assimilated Jews of the West who looked down on them",
+   "text_zh": "《漫游的犹太人》是 1927 年出版的一本篇幅不长的纪实作品，写第一次世界大战和俄国革命之后从立陶宛、波兰和俄国逃往西方的犹太人。罗特自己生在加利西亚小城布罗迪，他写到了西方的东欧犹太人、犹太小城、一个去美国的犹太人，也写了维也纳、柏林、巴黎这几处“西方的犹太区”；最后论苏俄犹太人的一部分，是 1926 年他在苏联旅行时写的。在柏林，新来的人住在谷仓区，罗特说那里的牧人街是全城最悲伤、也最有犹太味的一条街。他同情这些流亡者，却不同情西方那些已经同化、瞧不起他们的犹太人",
+   "highlight_en": [
+    "In Berlin the newcomers lived in the Scheunenviertel"
+   ],
+   "highlight_zh": [
+    "在柏林，新来的人住在谷仓区"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Wandering_Jews ; https://en.wikipedia.org/wiki/Joseph_Roth ; https://de.wikipedia.org/wiki/Scheunenviertel_(Berlin) ; https://de.wikipedia.org/wiki/Ostjuden_und_Westjuden (chapter list: 'Ostjuden im Westen' – 'Das jüdische Städtchen' – 'Die westlichen Gettos' (Wien, Berlin, Paris) – 'Ein Jude geht nach Amerika' – 'Die Lage der Juden in Sowjetrußland')"
+  },
+  {
+   "id": "jp-hiroshimanotes-1",
+   "book_id": "hiroshima-notes",
+   "place_id": "jp-genbaku-dome",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "Hiroshima Notes is a collection of essays that Oe wrote for the journal Sekai from 1963, just after A Personal Matter, and published as a book in 1965. They come from his visits to Hiroshima in 1963 and 1964, when he went to report on the World Conference Against Atomic and Hydrogen Bombs. He writes less about the bombing of 1945 than about the people living after it: the hibakusha who refuse to be seen only as victims, Dr Fumio Shigeto, who gave his life to treating them, and Sadao Miyamoto, a hospital patient who spoke at a peace march despite his failing health. He is hard on the anti-nuclear movement for its quarrels. The pin is the Atomic Bomb Dome, the ruin kept as the city's memorial",
+   "text_zh": "《广岛札记》是大江健三郎从 1963 年起为《世界》杂志写的一组随笔，那时他刚写完《个人的体验》；1965 年结集出版。这些文章来自他 1963、1964 两年的广岛之行，起因是去采访禁止原子弹氢弹世界大会。他写 1945 年的轰炸不多，写得多的是此后活着的人：不肯只被当作受害者的被爆者，一位一生救治他们的医生，还有一位身体日渐衰弱、仍在和平游行中讲话的住院病人。他对反核运动内部的争吵批评得很不客气。图钉标在原爆圆顶，这座被保留下来的废墟是广岛的纪念物",
+   "highlight_en": [
+    "his visits to Hiroshima in 1963 and 1964"
+   ],
+   "highlight_zh": [
+    "他 1963、1964 两年的广岛之行"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Hiroshima_Notes ('based on his visits to Hiroshima between 1963 and 1964'; 'originated from Ōe's trips to Hiroshima to attend the World Conference Against Atomic and Hydrogen Bombs'; Shigetō Fumio; Miyamoto Sadao, 'a hospitalized survivor who spoke at a peace march despite his failing health'; Sekai 1963; Iwanami Shoten 1965). The kanji 重藤文夫 / 宫本定男 are NOT from a fetched page — check against the Chinese edition."
+  },
+  {
+   "id": "bd-gharebaire-1",
+   "book_id": "home-and-the-world",
+   "place_id": "bd-shilaidaha",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "The Home and the World (Ghare Baire, 1916) is set on a Bengal landowner's estate in the years of the Swadeshi movement, the boycott of British goods that followed the partition of Bengal in 1905. Nikhilesh, an idealistic zamindar who is rational and opposed to violence, is set against Sandip, who lets nothing stand in the way of his goals; between them is Nikhilesh's wife Bimala, at the start a traditional and obedient wife. The novel ends in violence between Hindus and Muslims. It names no real estate. The pin is Shilaidaha, where Tagore himself was the zamindar, managing his family's estates from 1890",
+   "text_zh": "《家庭与世界》（1916）的故事发生在孟加拉一位地主的庄园里，时间是抵制英货的“斯瓦德希”运动年间，这场运动由 1905 年孟加拉分治引发。尼基莱什是个理想主义的地主，讲理性，反对暴力；与他相对的桑迪普为达目的不择手段；夹在两人之间的是尼基莱什的妻子碧玛拉，起初她是个传统、顺从的妻子。小说以印度教徒和穆斯林之间的暴力冲突收场。书里的庄园没有真实的地名。图钉标在希莱达哈：泰戈尔自己就是这里的地主，从 1890 年起在此管理家族的庄园",
+   "highlight_en": [
+    "where Tagore himself was the zamindar"
+   ],
+   "highlight_zh": [
+    "泰戈尔自己就是这里的地主"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Home_and_the_World (Nikhilesh 'rational and opposes violence', Sandip 'will let nothing stand in his way'; Swadeshi movement after the 1905 Partition of Bengal; Bimala) ; https://en.wikipedia.org/wiki/Rabindranath_Tagore ('through the lens of the idealistic zamindar protagonist Nikhil… The novel ends in Hindu-Muslim violence'; 'In 1890, Tagore began managing his vast ancestral estates in Shelaidaha'; 'As Zamindar Babu, Tagore criss-crossed the Padma River'). Chinese character names 尼基莱什/桑迪普/碧玛拉 are my transliterations, not checked against 邵洵美's translation"
+  },
+  {
+   "id": "id-lastchance-1",
+   "book_id": "last-chance-to-see",
+   "place_id": "id-komodo",
+   "location": "The Komodo dragon",
+   "location_zh": "科莫多巨蜥",
+   "text_en": "Last Chance to See began in 1985, when a newspaper sent Douglas Adams to Madagascar to look for the aye-aye and he met the zoologist Mark Carwardine there. In 1988 the two travelled the world to find other animals on the edge of extinction, for a BBC radio series broadcast in 1989 and this book of 1990: the Komodo dragon on the island of Komodo, the kakapo in New Zealand, the mountain gorilla and the northern white rhinoceros in Zaire, the Yangtze river dolphin in China and the Rodrigues fruit bat. The book tells of the journeys in a comic tone. Adams called it his favourite of his own works",
+   "text_zh": "《消逝世界漫游指南》的缘起在 1985 年：一家报纸派道格拉斯·亚当斯去马达加斯加找指猴，他在那里认识了动物学家马克·卡沃丁。1988 年，两人走遍世界去找别的濒临灭绝的动物，做成 1989 年播出的 BBC 广播系列节目和 1990 年的这本书：科莫多岛上的科莫多巨蜥，新西兰的鸮鹦鹉，扎伊尔的山地大猩猩和北方白犀，中国的白鱀豚，还有罗德里格斯岛的果蝠。书里用喜剧的笔调讲这些旅程。亚当斯说，这是他最喜欢的一本自己的书",
+   "highlight_en": [
+    "the Komodo dragon on the island of Komodo"
+   ],
+   "highlight_zh": [
+    "科莫多岛上的科莫多巨蜥"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Last_Chance_to_See (1985 Observer/WWF trip to Madagascar; list of journeys; book 1990 'often with a comic tone'; 'Adams describes Last Chance to See as his favourite work') ; https://en.wikipedia.org/wiki/Douglas_Adams ('Adams and Carwardine spent 1988 travelling the world in search of other endangered species')"
+  },
+  {
+   "id": "it-dve-1",
+   "book_id": "de-vulgari-eloquentia",
+   "place_id": "it-casa-di-dante",
+   "location": "The treatise as a whole (Book I, chapter 6)",
+   "location_zh": "全书（第一卷第六章）",
+   "text_en": "An unfinished Latin treatise on writing in the vernacular, probably composed soon after Dante went into exile, between about 1302 and 1305. He planned four books and broke off in the middle of the second. The first surveys the languages of Europe, counts at least fourteen vernaculars in Italy and searches among them for an illustrious one fit for poetry; the second turns to the canzone. In it Dante says that he drank from the Arno before he had teeth and loves Florence so much that for loving her he suffers exile unjustly. The book was written somewhere in exile; the pin is the Casa di Dante, in the part of Florence where he was born.",
+   "text_zh": "一部没有写完的拉丁文论著，讨论用俗语写作，大概写于但丁刚被流放之后的 1302 至 1305 年前后。他原打算写四卷，写到第二卷中途就停了。第一卷纵览欧洲的语言，数出意大利至少有十四种俗语，要在其中找出一种配得上诗歌的“光辉的俗语”；第二卷转而讨论合组歌这种诗体。但丁在书里说，自己还没长牙就喝阿尔诺河的水，他爱佛罗伦萨，正因为爱它才蒙冤流放。《论俗语》写于流亡途中的某地；图钉标在佛罗伦萨他出生的街区里的但丁故居。",
+   "highlight_en": [
+    "Florence"
+   ],
+   "highlight_zh": [
+    "佛罗伦萨"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/De_vulgari_eloquentia ; https://it.wikipedia.org/wiki/De_vulgari_eloquentia ; Latin text, I.vi.3: https://www.thelatinlibrary.com/dante/vulgar.shtml ('quanquam Sarnum biberimus ante dentes et Florentiam adeo diligamus ut, quia dileximus, exilium patiamur iniuste')"
+  },
+  {
+   "id": "uk-spectator-1",
+   "book_id": "the-spectator",
+   "place_id": "covent-garden",
+   "location": "No. 1 (1 March 1711)",
+   "location_zh": "第 1 期（1711 年 3 月 1 日）",
+   "text_en": "The Spectator was a daily paper that Joseph Addison and Richard Steele published in London from 1 March 1711 to 1712, 555 numbers in its first run, each offering an essay or letters as the observations of Mr. Spectator, a silent watcher of the town. In the first number he says he is sometimes seen thrusting his head into a round of politicians at Will's, the coffee-house in Russell Street, Covent Garden, where the wits had gathered around Dryden; he also names Child's, St James's, the Grecian, the Cocoa-Tree and the theatres of Drury Lane and the Haymarket. Most of its readers were not subscribers but customers of the coffee-houses that took the paper. The pin is Covent Garden, where Will's stood.",
+   "text_zh": "《旁观者》是约瑟夫·艾迪生和理查德·斯梯尔 1711 年 3 月 1 日到 1712 年在伦敦出版的日报，第一轮共出 555 期，每期一篇随笔或几封来信，都算作“旁观者先生”的见闻，他是个只看不说的城市观察者。在第 1 期里他说，有时人们会看见他在威尔咖啡馆把头探进一圈议论政事的人中间；这家咖啡馆在科文特花园的罗素街，当年才子们曾围着德莱顿在这里聚会。他还提到柴尔德、圣詹姆斯、希腊人、可可树几家咖啡馆，以及德鲁里巷和干草市场的两家剧院。报纸的读者大多不是订户，而是订了报的咖啡馆里的客人。图钉标在威尔咖啡馆所在的科文特花园。",
+   "highlight_en": [
+    "Will's",
+    "Covent Garden"
+   ],
+   "highlight_zh": [
+    "威尔咖啡馆",
+    "科文特花园"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Spectator_(1711) ; Spectator No. 1 in https://www.gutenberg.org/ebooks/12030 ('sometimes I am seen thrusting my Head into a Round of Politicians at Will's'; footnote: 'the corner house on the north side of Russell Street, at the end of Bow Street') ; https://en.wikipedia.org/wiki/Will%27s_Coffee_House"
+  },
+  {
+   "id": "no-someone-1",
+   "book_id": "someone-is-going-to-come",
+   "place_id": "no-det-norske-teatret",
+   "location": "First performance",
+   "location_zh": "首演",
+   "text_en": "Someone Is Going to Come was the first play Jon Fosse wrote, in the autumn of 1992 and the winter of 1993, though it was the third to reach the stage: it opened at Det Norske Teatret in Oslo on 26 April 1996, directed by Otto Homlung, and was published the same year. She and He arrive at an old house by the sea that they have bought so as to be alone together. Soon the Man calls, an older neighbour who sold them the house, and the couple's unease fastens on him; the ending leaves open whether they can stay together. Claude Régy's Paris production of 1999 was Fosse's breakthrough as a dramatist in Europe.",
+   "text_zh": "《有人将至》是约恩·福瑟写的第一部剧本，写于 1992 年秋到 1993 年冬，却是第三部搬上舞台的：1996 年 4 月 26 日在奥斯陆的挪威剧院首演，导演是奥托·霍姆隆，剧本同年出版。“她”和“他”来到海边一幢老房子，他们买下它，就是为了两个人单独在一起。没多久，“男人”上门了，他是上了年纪的邻居，房子就是他卖给他们的，两人的不安全都落到了他身上；直到剧终，他们能不能走下去仍然悬着。1999 年克洛德·雷吉在巴黎排演此剧，福瑟由此在欧洲剧坛成名。",
+   "highlight_en": [
+    "Det Norske Teatret"
+   ],
+   "highlight_zh": [
+    "挪威剧院"
+   ],
+   "fact_source": "https://nn.wikipedia.org/wiki/Nokon_kjem_til_å_komme ; https://www.nobelprize.org/prizes/literature/2023/bio-bibliography/ ('Nokon kjem til å komme / regi: Otto Homlung. Det Norske Teatret, Oslo 26. april 1996'; 'Fosse's European breakthrough as a dramatist came with Claude Régy's 1999 Paris production')"
+  },
+  {
+   "id": "jp-sade-1",
+   "book_id": "madame-de-sade",
+   "place_id": "jp-kinokuniya-hall",
+   "location": "First performance",
+   "location_zh": "首演",
+   "text_en": "A play in three acts, all set in the salon of Madame de Montreuil's house in Paris, in 1772, 1778 and 1790. Six women talk about a man who never appears: the Marquis de Sade, whose wife Renée stands by him through his years in prison and then, when he is about to be freed, decides to enter a convent. Mishima published the play in 1965, and it was first performed at Kinokuniya Hall in Shinjuku from 14 to 29 November that year, by the NLT company under the director Takeo Matsuura, with Yatsuko Tannami as Renée. The pin is the hall, on the fourth floor of the Kinokuniya bookshop.",
+   "text_zh": "三幕剧，场景始终是巴黎蒙特勒伊夫人家的客厅，时间分别是 1772 年、1778 年和 1790 年。六个女人谈论着一个始终没有出场的男人：萨德侯爵。他的妻子勒内在他坐牢的这些年里一直守着他，等到他快要出狱时，却决定进修道院。三岛由纪夫 1965 年发表《萨德侯爵夫人》，同年 11 月 14 日至 29 日在新宿的纪伊国屋剧场首演，由剧团 NLT 演出，松浦竹夫导演，丹阿弥谷津子饰勒内。图钉标在纪伊国屋书店四楼的这座剧场。",
+   "highlight_en": [
+    "Kinokuniya Hall"
+   ],
+   "highlight_zh": [
+    "纪伊国屋剧场"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Madame_de_Sade ('All three acts take place in the salon of the home of Madame de Montreuil in Paris'; 'first performance was on November 14, 1965, at Kinokuniya Hall, Tokyo. It was directed by Takeo Matsuura') ; https://ja.wikipedia.org/wiki/サド侯爵夫人 ('初演・劇団NLT＋紀伊國屋ホールの第2回提携公演 1965年11月14日 - 29日 東京・紀伊國屋ホール')"
+  },
+  {
+   "id": "it-alcyone-1",
+   "book_id": "alcyone",
+   "place_id": "it-marina-di-pisa",
+   "location": "The second section (late June to early July)",
+   "location_zh": "第二部分（六月底到七月初）",
+   "text_en": "Alcyone, the third book of D'Annunzio's Laudi, was composed between 1899 and 1903 and published in 1903. Its 88 lyrics follow a single summer from June to September. The first section moves between Florence and the country around it; the second is set on the wild shore between the mouths of the Arno and the Serchio, at Marina di Pisa, Il Gombo and San Rossore, and the third in the pinewoods by the mouth of the Serchio. The pinewood behind Marina di Pisa is said to have inspired La pioggia nel pineto, the rain in the pinewood.",
+   "text_zh": "《阿尔库俄涅》是邓南遮《赞歌》的第三卷，写于 1899 至 1903 年，1903 年出版。全书 88 首抒情诗，写的是从六月到九月的一整个夏天。第一部分在佛罗伦萨和周围的乡间；第二部分的背景是阿尔诺河口与塞尔基奥河口之间荒野的海岸，也就是比萨海滨、贡博和圣罗索雷一带；第三部分在塞尔基奥河口的松林里。据说比萨海滨背后的那片松林，就是《松林中的雨》的来处。",
+   "highlight_en": [
+    "Marina di Pisa",
+    "mouths of the Arno and the Serchio"
+   ],
+   "highlight_zh": [
+    "比萨海滨",
+    "阿尔诺河口与塞尔基奥河口之间"
+   ],
+   "fact_source": "https://it.wikipedia.org/wiki/Alcyone ('pubblicata nel 1903, composta tra il 1899 e il 1903'; 'Alcyone comprende 88 liriche'; 'La seconda sezione … litorale tra le foci dell'Arno e del Serchio (Marina di Pisa, Il Gombo e San Rossore)') ; https://it.wikipedia.org/wiki/Marina_di_Pisa"
+  },
+  {
+   "id": "ir-bustan-1",
+   "book_id": "bustan",
+   "place_id": "ir-saadi-tomb",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "The Bustan, or Orchard, is Saadi's first work, a poem in rhyming couplets completed in 1257, the year he came home to Shiraz after nearly thirty years of travel, and dedicated to the Salghurid ruler. Its ten chapters, on justice, mercy, love, humility, contentment, devotion, education, gratitude, repentance and prayer, teach through a great store of anecdotes, some of them drawn from his own journeys. With the Gulistan, finished the next year, it is one of his two major works. The book has no single setting; the pin is his tomb in Shiraz.",
+   "text_zh": "《果园》是萨迪的第一部作品，一首用对句写成的长诗，1257 年完成，这一年他在外游历近三十年后回到故乡设拉子；诗题献给萨尔古尔王朝的君主。全诗十章，分别讲公正、仁慈、爱、谦逊、知足、虔敬、教育、感恩、忏悔和祈祷，道理都放在大量的小故事里，其中一些取自他自己的旅途见闻。它和第二年写成的《蔷薇园》并列为萨迪的两部代表作。书里没有固定的场景，图钉标在设拉子的萨迪墓。",
+   "highlight_en": [
+    "Shiraz"
+   ],
+   "highlight_zh": [
+    "设拉子"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Bustan_(book) ; https://en.wikipedia.org/wiki/Saadi_Shirazi ('After nearly 30 years of travel, Saadi returned to Shiraz in 1257'; 'Bustan (The Orchard) completed in 1257 and Gulistan (The Rose Garden) completed in 1258')"
+  },
+  {
+   "id": "ar-nunca-1",
+   "book_id": "nunca-mas",
+   "place_id": "ar-esma",
+   "location": "Chapter I, 'Clandestine Detention Centres'",
+   "location_zh": "第一章“秘密拘留中心”",
+   "text_en": "Nunca Más, Never Again, is the report of the National Commission on the Disappearance of Persons, which President Raúl Alfonsín set up in December 1983 to investigate the fate of those who disappeared under the military dictatorship of 1976–1983. Its members chose the novelist Ernesto Sabato to chair it, and on 20 September 1984 the commission handed the report to Alfonsín; it is also known as the Sabato Report. It records the disappearance of 8,961 people and describes some 340 secret detention centres, among them the Navy School of Mechanics, ESMA, where prisoners were held in the basement, third floor and attic of the Officers' Club. The report opened the way to the trial of the juntas and has been in print ever since.",
+   "text_zh": "《永不再》是阿根廷全国失踪者调查委员会的报告。1983 年 12 月，总统劳尔·阿方辛成立这个委员会，调查 1976 至 1983 年军政府统治期间失踪者的下落。委员们推举小说家埃内斯托·萨瓦托担任主席，1984 年 9 月 20 日委员会把报告交给阿方辛，所以它也叫“萨瓦托报告”。报告记录了 8961 人的失踪，描述了大约 340 处秘密拘留中心，其中就有海军机械学校，在那里，囚犯被关在军官俱乐部楼的地下室、三楼和阁楼。这份报告为审判军政府成员铺平了道路，出版以来一直在重印。",
+   "highlight_en": [
+    "Navy School of Mechanics, ESMA"
+   ],
+   "highlight_zh": [
+    "海军机械学校"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/National_Commission_on_the_Disappearance_of_Persons ; https://es.wikipedia.org/wiki/Nunca_más_(libro) ('fue el escritor Ernesto Sabato quien presidió la comisión que lo entregó el 20 de septiembre de 1984 al entonces presidente, Raúl Alfonsín') ; report text: http://www.desaparecidos.org/nuncamas/web/investig/articulo/nuncamas/nmas1d01.htm ('Los centros de detención, que en número aproximado de 340 …') and http://www.desaparecidos.org/nuncamas/web/ccd/e/esma01.htm"
+  },
+  {
+   "id": "pl-didactic-1",
+   "book_id": "great-didactic",
+   "place_id": "pl-leszno",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "The Great Didactic is the first of Comenius's large works on teaching and schools, often called the first great work of pedagogy. He wrote it in Czech between 1627 and 1638, most of that time as an exile in Leszno, where he had arrived in 1628, and later recast it in Latin; it was first printed, in Latin, in 1657. In 33 chapters it argues that everyone should be educated, boys and girls, rich and poor, in every town and village, and it lays out a ladder of schools from early childhood to university. The pin is the former church of the Bohemian Brethren in Leszno.",
+   "text_zh": "《大教学论》是夸美纽斯论教学和学校的第一部大书，常被称作教育学的第一部巨著。他在 1627 至 1638 年间用捷克语写成，其中大部分时间流亡在莱什诺，他是 1628 年到那里的；后来他把书改写成拉丁文，1657 年首次以拉丁文印行。全书 33 章，主张人人都应该受教育，不论男孩女孩、富人穷人，不论住在城市还是乡村，并且设计了一套从幼年到大学的学校阶梯。图钉标在莱什诺原波希米亚兄弟会的教堂。",
+   "highlight_en": [
+    "Leszno"
+   ],
+   "highlight_zh": [
+    "莱什诺"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Great_Didactic ; https://cs.wikipedia.org/wiki/Didactica_magna ('napsaný v letech 1627 – 1638 česky a poprvé vydaný latinsky roku 1657'; 33 kapitol) ; https://cs.wikipedia.org/wiki/Jan_Amos_Komenský ('odešel v roce 1628 … do polského Lešna … Napsal Velkou didaktiku, kterou později přepracoval do latinské podoby Didactica magna')"
+  }
+ ],
+ "existing_book_ids": {
+  "jp-tokyo": [
+   "inter-ice-age-4"
+  ],
+  "us-brooklyn": [
+   "fifth-season"
+  ],
+  "bd-shilaidaha": [
+   "home-and-the-world"
+  ],
+  "jp-genbaku-dome": [
+   "hiroshima-notes"
+  ],
+  "it-casa-di-dante": [
+   "de-vulgari-eloquentia"
+  ],
+  "ir-saadi-tomb": [
+   "bustan"
+  ]
+ },
+ "place_note_updates": {
+  "jp-tokyo": {
+   "add_en": "Kobo Abe's Inter Ice Age 4 is set at a computing institute in a near-future Tokyo that the sea will drown",
+   "add_zh": "安部公房的《第四间冰期》设定在不远的未来、终将被海水淹没的东京，主人公在一家计算技术研究所工作"
+  },
+  "us-brooklyn": {
+   "add_en": "N. K. Jemisin lives and works in Brooklyn; The Fifth Season, set on an invented continent, is pinned here",
+   "add_zh": "N. K. 杰米辛在布鲁克林生活和写作，她那部发生在虚构大陆上的《第五季》也挂在这里"
+  }
+ }
+}

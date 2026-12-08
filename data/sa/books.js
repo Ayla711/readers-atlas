@@ -165,5 +165,7 @@ window.RA_DATA.books = [
   { id: "episode-landscape-painter", title: "An Episode in the Life of a Landscape Painter", title_zh: "风景画家的片段人生", title_orig: "Un episodio en la vida del pintor viajero", author: "César Aira", author_zh: "塞萨尔·艾拉", year: "2000", orig_lang: "es", public_domain: false, source_url: null },
   { id: "how-i-became-a-nun", title: "How I Became a Nun", title_zh: "我如何成为修女", title_orig: "Cómo me hice monja", author: "César Aira", author_zh: "塞萨尔·艾拉", year: "1993", orig_lang: "es", public_domain: false, source_url: null },
   // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
-  { id: "story-of-a-shipwrecked-sailor", title: "The Story of a Shipwrecked Sailor", title_zh: "一个海难幸存者的故事", title_orig: "Relato de un náufrago", author: "Gabriel García Márquez", author_zh: "加夫列尔·加西亚·马尔克斯", year: "1970", orig_lang: "es", public_domain: false, source_url: null }
+  { id: "story-of-a-shipwrecked-sailor", title: "The Story of a Shipwrecked Sailor", title_zh: "一个海难幸存者的故事", title_orig: "Relato de un náufrago", author: "Gabriel García Márquez", author_zh: "加夫列尔·加西亚·马尔克斯", year: "1970", orig_lang: "es", public_domain: false, source_url: null },
+  // —— 12-08: gaps found in the check of 12-07 (tools/content/batches/add_batch4_1208.py) ——
+  { id: "nunca-mas", title: "Nunca Más (Never Again)", title_zh: "永不再", title_orig: "Nunca más", author: "Ernesto Sabato", author_zh: "埃内斯托·萨瓦托", year: "1984", orig_lang: "es", public_domain: false, source_url: null }
 ];

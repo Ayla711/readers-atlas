@@ -19,5 +19,7 @@ window.RA_DATA.books = [
   // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
   { id: "tadhkirat-al-awliya", title: "Memorial of the Saints", title_zh: "圣徒列传", title_orig: "تذکرةالاولیاء (Tadhkirat al-Awliyāʾ)", author: "Attar of Nishapur", author_zh: "阿塔", author_orig: "فریدالدین عطار نیشابوری", year: "c. 1200", orig_lang: "fa", public_domain: true, source_url: null },
   { id: "revival-of-the-religious-sciences", title: "The Revival of the Religious Sciences", title_zh: "圣学复苏", title_orig: "Iḥyāʾ ʿUlūm al-Dīn", author: "Al-Ghazali", author_zh: "安萨里", author_orig: "أبو حامد الغزالي", year: "c. 1096–1106", orig_lang: "ar", public_domain: true, source_url: null },
-  { id: "khayyam-treatise-on-algebra", title: "Treatise on Algebra", title_zh: "代数论", title_orig: "Risālah fi al-Jabr wa'l-Muqābala", author: "Omar Khayyam", author_zh: "欧玛尔·海亚姆", year: "c. 1070–1079", orig_lang: "ar", public_domain: true, source_url: null }
+  { id: "khayyam-treatise-on-algebra", title: "Treatise on Algebra", title_zh: "代数论", title_orig: "Risālah fi al-Jabr wa'l-Muqābala", author: "Omar Khayyam", author_zh: "欧玛尔·海亚姆", year: "c. 1070–1079", orig_lang: "ar", public_domain: true, source_url: null },
+  // —— 12-08: gaps found in the check of 12-07 (tools/content/batches/add_batch4_1208.py) ——
+  { id: "bustan", title: "Bustan (The Orchard)", title_zh: "果园", title_orig: "بوستان", author: "Saadi", author_zh: "萨迪", year: "1257", orig_lang: "fa", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/60471" }
 ];

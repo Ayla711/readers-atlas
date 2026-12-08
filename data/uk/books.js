@@ -317,5 +317,12 @@ window.RA_DATA.books = [
   { id: "keats-letters", title: "Letters of John Keats", title_zh: "济慈书信集", author: "John Keats", author_zh: "济慈", year: "written 1817–1820; first published 1848", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/35698" },
   { id: "johnsons-dictionary", title: "A Dictionary of the English Language", title_zh: "英语词典", author: "Samuel Johnson", author_zh: "约翰逊", year: "1755", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/5430" },
   { id: "areopagitica", title: "Areopagitica", title_zh: "论出版自由", author: "John Milton", author_zh: "弥尔顿", year: "1644", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/608" },
-  { id: "biographia-literaria", title: "Biographia Literaria", title_zh: "文学传记", author: "Samuel Taylor Coleridge", author_zh: "柯勒律治", year: "1817", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/6081" }
+  { id: "biographia-literaria", title: "Biographia Literaria", title_zh: "文学传记", author: "Samuel Taylor Coleridge", author_zh: "柯勒律治", year: "1817", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/6081" },
+  // —— 12-08: gaps found in the check of 12-07 (tools/content/batches/add_batch4_1208.py) ——
+  { id: "childhoods-end", title: "Childhood's End", title_zh: "童年的终结", author: "Arthur C. Clarke", author_zh: "阿瑟·克拉克", year: "1953", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "rendezvous-with-rama", title: "Rendezvous with Rama", title_zh: "与拉玛相会", author: "Arthur C. Clarke", author_zh: "阿瑟·克拉克", year: "1973", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "city-and-the-city", title: "The City & the City", title_zh: "城与城", author: "China Miéville", author_zh: "柴纳·米耶维", year: "2009", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "piranesi", title: "Piranesi", title_zh: "皮拉内西", author: "Susanna Clarke", author_zh: "苏珊娜·克拉克", year: "2020", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "last-chance-to-see", title: "Last Chance to See", title_zh: "消逝世界漫游指南", author: "Douglas Adams", author_zh: "道格拉斯·亚当斯", year: "1990", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "the-spectator", title: "The Spectator", title_zh: "旁观者", author: "Joseph Addison", author_zh: "约瑟夫·艾迪生", year: "1711–1712", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/12030" }
 ];

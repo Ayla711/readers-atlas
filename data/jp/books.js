@@ -104,5 +104,9 @@ window.RA_DATA.books = [
   { id: "sun-and-steel", title: "Sun and Steel", title_zh: "太阳与铁", title_orig: "太陽と鉄", author: "Yukio Mishima", author_zh: "三岛由纪夫", author_orig: "三島由紀夫", year: "1968", orig_lang: "ja", public_domain: false, source_url: null },
   { id: "diary-of-lady-murasaki", title: "The Diary of Lady Murasaki", title_zh: "紫式部日记", title_orig: "紫式部日記", author: "Murasaki Shikibu", author_zh: "紫式部", author_orig: "紫式部", year: "c. 1008–1010", orig_lang: "ja", public_domain: true, source_url: null },
   { id: "i-am-a-cat", title: "I Am a Cat", title_zh: "我是猫", title_orig: "吾輩は猫である", author: "Natsume Soseki", author_zh: "夏目漱石", author_orig: "夏目漱石", year: "1905–1906", orig_lang: "ja", public_domain: true, source_url: null },
-  { id: "jp-hiroshima-mon-amour", title: "Hiroshima mon amour", title_zh: "广岛之恋", title_orig: "Hiroshima mon amour", author: "Marguerite Duras", author_zh: "玛格丽特·杜拉斯", year: "1959", orig_lang: "fr", public_domain: false, source_url: null }
+  { id: "jp-hiroshima-mon-amour", title: "Hiroshima mon amour", title_zh: "广岛之恋", title_orig: "Hiroshima mon amour", author: "Marguerite Duras", author_zh: "玛格丽特·杜拉斯", year: "1959", orig_lang: "fr", public_domain: false, source_url: null },
+  // —— 12-08: gaps found in the check of 12-07 (tools/content/batches/add_batch4_1208.py) ——
+  { id: "inter-ice-age-4", title: "Inter Ice Age 4", title_zh: "第四间冰期", title_orig: "第四間氷期", author: "Kobo Abe", author_zh: "安部公房", author_orig: "安部公房", year: "1959", orig_lang: "ja", public_domain: false, source_url: null },
+  { id: "hiroshima-notes", title: "Hiroshima Notes", title_zh: "广岛札记", title_orig: "ヒロシマ・ノート", author: "Kenzaburo Oe", author_zh: "大江健三郎", author_orig: "大江健三郎", year: "1965", orig_lang: "ja", public_domain: false, source_url: null },
+  { id: "madame-de-sade", title: "Madame de Sade", title_zh: "萨德侯爵夫人", title_orig: "サド侯爵夫人", author: "Yukio Mishima", author_zh: "三岛由纪夫", author_orig: "三島由紀夫", year: "1965", orig_lang: "ja", public_domain: false, source_url: null }
 ];

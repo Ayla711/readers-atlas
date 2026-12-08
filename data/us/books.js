@@ -287,5 +287,12 @@ window.RA_DATA.books = [
   { id: "mules-and-men", title: "Mules and Men", title_zh: "骡子与人", author: "Zora Neale Hurston", author_zh: "佐拉·尼尔·赫斯顿", year: "1935", orig_lang: "en", public_domain: false, source_url: null },
   { id: "history-adams", title: "History of the United States of America During the Administrations of Thomas Jefferson and James Madison", title_zh: "杰斐逊与麦迪逊执政时期的美国史", author: "Henry Adams", author_zh: "亨利·亚当斯", author_orig: "Henry Adams", year: "1889–1891", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/70858" },
   { id: "what-to-the-slave", title: "What to the Slave Is the Fourth of July?", title_zh: "对奴隶来说，七月四日意味着什么？", author: "Frederick Douglass", author_zh: "弗雷德里克·道格拉斯", author_orig: "Frederick Douglass", year: "1852", orig_lang: "en", public_domain: true, source_url: null },
-  { id: "on-writing-king", title: "On Writing: A Memoir of the Craft", title_zh: "写作这回事", author: "Stephen King", author_zh: "斯蒂芬·金", author_orig: "Stephen King", year: "2000", orig_lang: "en", public_domain: false, source_url: null }
+  { id: "on-writing-king", title: "On Writing: A Memoir of the Craft", title_zh: "写作这回事", author: "Stephen King", author_zh: "斯蒂芬·金", author_orig: "Stephen King", year: "2000", orig_lang: "en", public_domain: false, source_url: null },
+  // —— 12-08: gaps found in the check of 12-07 (tools/content/batches/add_batch4_1208.py) ——
+  { id: "foundation", title: "Foundation", title_zh: "基地", author: "Isaac Asimov", author_zh: "艾萨克·阿西莫夫", year: "1951", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "i-robot", title: "I, Robot", title_zh: "我，机器人", author: "Isaac Asimov", author_zh: "艾萨克·阿西莫夫", year: "1950", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "stranger-in-a-strange-land", title: "Stranger in a Strange Land", title_zh: "异乡异客", author: "Robert A. Heinlein", author_zh: "罗伯特·海因莱因", year: "1961", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "martian-chronicles", title: "The Martian Chronicles", title_zh: "火星编年史", author: "Ray Bradbury", author_zh: "雷·布拉德伯里", year: "1950", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "stars-my-destination", title: "The Stars My Destination", title_zh: "群星，我的归宿", author: "Alfred Bester", author_zh: "阿尔弗雷德·贝斯特", year: "1956", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "fifth-season", title: "The Fifth Season", title_zh: "第五季", author: "N. K. Jemisin", author_zh: "N. K. 杰米辛", year: "2015", orig_lang: "en", public_domain: false, source_url: null }
 ];

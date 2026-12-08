@@ -8,5 +8,8 @@ window.RA_DATA.books = [
   { id: "ben-hur", title: "Ben-Hur: A Tale of the Christ", title_zh: "宾虚", author: "Lew Wallace", author_zh: "卢·华莱士", year: "1880", orig_lang: "en", public_domain: true, source_url: null, aliases: ["Ben-Hur", "Judah Ben-Hur"] },
   { id: "leaves-of-olives", title: "Leaves of Olives", title_zh: "橄榄叶", title_orig: "أوراق الزيتون", author: "Mahmoud Darwish", author_zh: "马哈茂德·达尔维什", year: "1964", orig_lang: "ar", public_domain: false, source_url: null, aliases: ["Awraq al-Zaytun", "Olive Leaves", "Identity Card", "Bitaqat Huwiyya"] },
   // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
-  { id: "minor-detail", title: "Minor Detail", title_zh: "微小细节", title_orig: "تفصيل ثانوي", author: "Adania Shibli", author_zh: "阿达尼亚·希布利", author_orig: "عدنية شبلي", year: "2017", orig_lang: "ar", public_domain: false, source_url: null }
+  { id: "minor-detail", title: "Minor Detail", title_zh: "微小细节", title_orig: "تفصيل ثانوي", author: "Adania Shibli", author_zh: "阿达尼亚·希布利", author_orig: "عدنية شبلي", year: "2017", orig_lang: "ar", public_domain: false, source_url: null },
+  // —— 12-08: gaps found in the check of 12-07 (tools/content/batches/add_batch4_1208.py) ——
+  { id: "orientalism", title: "Orientalism", title_zh: "东方学", author: "Edward Said", author_zh: "爱德华·萨义德", year: "1978", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "out-of-place", title: "Out of Place", title_zh: "格格不入", author: "Edward Said", author_zh: "爱德华·萨义德", year: "1999", orig_lang: "en", public_domain: false, source_url: null }
 ];

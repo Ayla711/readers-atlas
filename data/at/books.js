@@ -66,5 +66,7 @@ window.RA_DATA.books = [
   { id: "offending-the-audience", title: "Offending the Audience", title_zh: "骂观众", title_orig: "Publikumsbeschimpfung", author: "Peter Handke", author_zh: "彼得·汉德克", year: "1966", orig_lang: "de", public_domain: false, source_url: null },
   { id: "at-masse-und-macht", title: "Crowds and Power", title_zh: "群众与权力", title_orig: "Masse und Macht", author: "Elias Canetti", author_zh: "卡内蒂", year: "1960", orig_lang: "de", public_domain: false, source_url: null },
   { id: "at-gerettete-zunge", title: "The Tongue Set Free", title_zh: "获救之舌", title_orig: "Die gerettete Zunge", author: "Elias Canetti", author_zh: "卡内蒂", year: "1977", orig_lang: "de", public_domain: false, source_url: null },
-  { id: "at-ein-sportstueck", title: "Sports Play", title_zh: "体育剧", title_orig: "Ein Sportstück", author: "Elfriede Jelinek", author_zh: "耶利内克", year: "1998", orig_lang: "de", public_domain: false, source_url: null }
+  { id: "at-ein-sportstueck", title: "Sports Play", title_zh: "体育剧", title_orig: "Ein Sportstück", author: "Elfriede Jelinek", author_zh: "耶利内克", year: "1998", orig_lang: "de", public_domain: false, source_url: null },
+  // —— 12-08: gaps found in the check of 12-07 (tools/content/batches/add_batch4_1208.py) ——
+  { id: "at-juden-auf-wanderschaft", title: "The Wandering Jews", title_zh: "漫游的犹太人", title_orig: "Juden auf Wanderschaft", author: "Joseph Roth", author_zh: "约瑟夫·罗特", year: "1927", orig_lang: "de", public_domain: true, source_url: null }
 ];

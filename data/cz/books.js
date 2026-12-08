@@ -59,5 +59,7 @@ window.RA_DATA.books = [
   // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
   { id: "cz-dopisy-olze", title: "Letters to Olga", title_zh: "致奥尔加的信", title_orig: "Dopisy Olze", author: "Václav Havel", author_zh: "哈维尔", year: "1990", orig_lang: "cs", public_domain: false, source_url: null },
   { id: "cz-sama-laska", title: "Nothing but Love", title_zh: "全是爱", title_orig: "Samá láska", author: "Jaroslav Seifert", author_zh: "塞弗尔特", year: "1923", orig_lang: "cs", public_domain: false, source_url: null },
-  { id: "cz-orbis-pictus", title: "Orbis Pictus", title_zh: "图画中见到的世界", title_orig: "Orbis sensualium pictus", author: "John Amos Comenius", author_zh: "夸美纽斯", year: "1658", orig_lang: "la", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/28299" }
+  { id: "cz-orbis-pictus", title: "Orbis Pictus", title_zh: "图画中见到的世界", title_orig: "Orbis sensualium pictus", author: "John Amos Comenius", author_zh: "夸美纽斯", year: "1658", orig_lang: "la", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/28299" },
+  // —— 12-08: gaps found in the check of 12-07 (tools/content/batches/add_batch4_1208.py) ——
+  { id: "great-didactic", title: "The Great Didactic", title_zh: "大教学论", title_orig: "Didactica magna", author: "John Amos Comenius", author_zh: "夸美纽斯", year: "1657", orig_lang: "la", public_domain: true, source_url: null }
 ];

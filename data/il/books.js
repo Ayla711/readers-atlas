@@ -12,5 +12,7 @@ window.RA_DATA.books = [
   { id: "exodus-uris", title: "Exodus", title_zh: "出埃及记", author: "Leon Uris", author_zh: "利昂·尤里斯", year: "1958", orig_lang: "en", public_domain: false, source_url: null, aliases: ["Ari Ben Canaan", "Kitty Fremont", "Dov Landau", "Karen Hansen Clement"] },
   // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
   { id: "eichmann-in-jerusalem", title: "Eichmann in Jerusalem: A Report on the Banality of Evil", title_zh: "艾希曼在耶路撒冷", author: "Hannah Arendt", author_zh: "汉娜·阿伦特", year: "1963", orig_lang: "en", public_domain: false, source_url: null },
-  { id: "guide-for-the-perplexed", title: "The Guide for the Perplexed", title_zh: "迷途指津", title_orig: "دلالة الحائرين (Dalālat al-Ḥāʾirīn)", author: "Maimonides", author_zh: "迈蒙尼德", author_orig: "משה בן מימון", year: "c. 1185–1190", orig_lang: "ar", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/73584" }
+  { id: "guide-for-the-perplexed", title: "The Guide for the Perplexed", title_zh: "迷途指津", title_orig: "دلالة الحائرين (Dalālat al-Ḥāʾirīn)", author: "Maimonides", author_zh: "迈蒙尼德", author_orig: "משה בן מימון", year: "c. 1185–1190", orig_lang: "ar", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/73584" },
+  // —— 12-08: gaps found in the check of 12-07 (tools/content/batches/add_batch4_1208.py) ——
+  { id: "sapiens", title: "Sapiens: A Brief History of Humankind", title_zh: "人类简史", title_orig: "קיצור תולדות האנושות", author: "Yuval Noah Harari", author_zh: "尤瓦尔·赫拉利", year: "2011", orig_lang: "he", public_domain: false, source_url: null }
 ];
