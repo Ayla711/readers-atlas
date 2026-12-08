@@ -2812,3 +2812,43 @@ Please do not upload an updated image here without consultation with the Author.
 | Quebec City | Wilfredo Rodríguez (Wilfredor) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Frontenac_after_a_freezing_rain_day_in_Quebec_city.jpg) |
 | Algoma District, Ontario | Andre Carrotflower | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:20150708_-_06_-_Unorganized_North_Algoma_District,_Ont._-_%22Superlative_Superior%22.jpg) |
 | Cueva del Milodón | EgoExMachina | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Vista_exterior_boca_cueva_grande_-_2013-09-19.JPG) |
+| Pujiu Temple, Yongji | hwcmsb@126 | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) | [Commons](https://commons.wikimedia.org/wiki/File:Pujiu_Temple,_6_October_2017.jpg) |
+| Sonnenallee, Berlin | Leonhard Lenz | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:Sonnenallee_Berlin-Neuk%C3%B6lln_2020-06-26_01.jpg) |
+| Võisiku manor | Väino Valdmann | [CC BY-SA 3.0 ee](https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:V%C3%B5isiku_m%C3%B5isa_peahoone_1.jpg) |
+| Miðvágur | EileenSanda | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Midvagur_on_Vagar_Faroe_Islands_2011.JPG) |
+| Skálavík | EileenSanda | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Skalavik_Sandoy_Faroe_Islands_in_July_2012.JPG) |
+| Trouville-sur-Mer beach | Txllxt TxllxT | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Trouville-sur-Mer_-_Beach_at_Promenade_des_Planches_-_View_ENE.jpg) |
+| Château de Combourg | Patrbe | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Combourg_-_Fa%C3%A7ade_Sud-Ouest.jpg) |
+| Plancoët | Pymouss | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Planco%C3%ABt_-_Mairie.jpg) |
+| Montreuil-sur-Mer | V4nco | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Montreuil-sur-Mer_2560.jpg) |
+| Saint-Jean-du-Gard | Binnette | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Saint-Jean-du-Gard_-_Vue_de_Saint-Roman.jpg) |
+| Masevaux | ernst andre | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:L%27Eglise_saint_Martin_de_Masevaux_(_photo_prise_sur_la_passerelle)_-_panoramio.jpg) |
+| Saint-Thiébaut collegiate church, Thann | Thomas Bresson | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:2013-09-14_10-41-39-Collegiale_Saint-Thiebaut_de_Thann-PA00085696.jpg) |
+| Saint-Amarin | Rauenstein | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Saint-Amarin,_E_512.jpg) |
+| Thoor Ballylee, County Galway | Jerzy Strzelecki | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Thoor_Ballylee002(js).jpg) |
+| Ramsey | Simon Cobb | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:Ramsey_(2023-05-02)_18.jpg) |
+| Peel Castle | Finn Bjorklid | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Isle_of_Man_Peel_Castle.jpg) |
+| Rossano | Mboesch | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Rossano-von-s%C3%BCden.jpg) |
+| Uchiko, Ehime | アラツク | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Uchiko_town_hall.JPG) |
+| Sangenjaya and the Shuto Expressway | Aimaimyi | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Tokyo_Route_3_-00.jpg) |
+| Utsunomiya | Miyuki Meinaka | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Central_Utsunomiya,_southeast_side.jpg) |
+| Kodomari, Tsugaru | Yauchi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Tsugaru_Statue_Memorial_Hall_200921.jpg) |
+| Petit Socco, Tangier | Boubloub | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Morocco_Tangier_PetitSocco.jpg) |
+| Mana, Orhei | Gikü | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:MD.OR.Mana_-_Biserica_%E2%80%9E%C3%8En%C4%83l%C8%9Barea_Domnului%E2%80%9D_-_jun_2024_-_01.jpg) |
+| Atuona (Hiva Oa) | Sémhur | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:HivaOa_Atuona_20061110.JPG) |
+| Peñuelas | Ian Poellet | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Escuela_Daniel_Webster_-_Penuelas_Puerto_Rico.jpg) |
+| Río Grande de Loíza | Ligocsicnarf89 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Rio_Grande_de_Loiza_(2025).jpg) |
+| Santa Apolónia Station | Yair Haklai | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Exterior_of_Santa_Apol%C3%B3nia_train_station_(cropped).jpg) |
+| Rua Rodrigo da Fonseca | Philip Mallis | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Rua_Rodrigo_da_Fonseca_in_Lisbon,_Portugal_(55118638135).jpg) |
+| Viseu | User:Luso-Tuga (Pedrosimoes7 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Viseu-Vista.jpg) |
+| The Angara (mouth, at the Yenisei) | Ninara | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:4Y1A9115_(29324156381).jpg) |
+| Medicine Bow, Wyoming | Kvng | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Virginian_Hotel,_Medicine_Bow,_WY.jpg) |
+| Flagstaff, Arizona | Dakman111 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:Flagstaff_with_San_Fransisco_Peaks.jpg) |
+| Fargo, North Dakota | formulanone | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Downtown_Fargo_Aerial_-_Facing_Southeast_(51009704407).jpg) |
+| Billings, Montana | Quintin Soloviev | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Billings,_Montana_skyline_in_2024.jpg) |
+| Kuna, Idaho | Jeremy Reeder | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:MainStreetKunaIdaho.jpg) |
+| Leadville, Colorado | Daniel Schwen | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Leadville,_CO_4.jpg) |
+| Cathedral Basilica of Saint Francis of Assisi | Daniel Mayer (Mav) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Santa_Fe,_New_Mexico_in_October_2011_-_The_Cathedral_Basilica_of_Saint_Francis_of_Assisi.JPG) |
+| St. Louis | Sam valadi | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Gateway_Arch_-_St._Louis_-_Missouri_(17275578342).jpg) |
+| Buxton, Maine | Crispins C. Crispian | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Barn_in_Buxton,_Maine_(198_9835).jpg) |
+| Salem, Eastern Cape | A3alb | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Methodist_Church_1850_-_view_to_village_green._06.jpg) |
