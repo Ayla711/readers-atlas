@@ -294,5 +294,7 @@ window.RA_DATA.books = [
   { id: "stranger-in-a-strange-land", title: "Stranger in a Strange Land", title_zh: "异乡异客", author: "Robert A. Heinlein", author_zh: "罗伯特·海因莱因", year: "1961", orig_lang: "en", public_domain: false, source_url: null },
   { id: "martian-chronicles", title: "The Martian Chronicles", title_zh: "火星编年史", author: "Ray Bradbury", author_zh: "雷·布拉德伯里", year: "1950", orig_lang: "en", public_domain: false, source_url: null },
   { id: "stars-my-destination", title: "The Stars My Destination", title_zh: "群星，我的归宿", author: "Alfred Bester", author_zh: "阿尔弗雷德·贝斯特", year: "1956", orig_lang: "en", public_domain: false, source_url: null },
-  { id: "fifth-season", title: "The Fifth Season", title_zh: "第五季", author: "N. K. Jemisin", author_zh: "N. K. 杰米辛", year: "2015", orig_lang: "en", public_domain: false, source_url: null }
+  { id: "fifth-season", title: "The Fifth Season", title_zh: "第五季", author: "N. K. Jemisin", author_zh: "N. K. 杰米辛", year: "2015", orig_lang: "en", public_domain: false, source_url: null },
+  // —— 12-08: Project Hail Mary and the Arrival location (tools/content/batches/add_batch5_1208.py) ——
+  { id: "project-hail-mary", title: "Project Hail Mary", title_zh: "挽救计划", author: "Andy Weir", author_zh: "安迪·威尔", year: "2021", orig_lang: "en", public_domain: false, source_url: null }
 ];

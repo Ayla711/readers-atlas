@@ -1,0 +1,97 @@
+{
+ "books": [
+  {
+   "id": "project-hail-mary",
+   "title": "Project Hail Mary",
+   "title_zh": "挽救计划",
+   "author": "Andy Weir",
+   "author_zh": "安迪·威尔",
+   "year": "2021",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us"
+  }
+ ],
+ "places": [
+  {
+   "id": "us-livermore",
+   "country": "us",
+   "name": "Livermore, California (Andy Weir's home town)",
+   "name_zh": "加州利弗莫尔（安迪·威尔的家乡）",
+   "lat": 37.68194444,
+   "lon": -121.76805556,
+   "place_type": "pilgrimage",
+   "city": true,
+   "coord_source": "English Wikipedia 'Livermore, California', article coordinates",
+   "note_en": "A city in Alameda County, on the eastern edge of the San Francisco Bay Area, and the home of the Lawrence Livermore National Laboratory. Andy Weir was born in Davis in 1972 and grew up here: his father was a physicist at the laboratory and he went to Livermore High School. Project Hail Mary takes place aboard a spacecraft and on a near-future Earth with no single real setting, so it is pinned on the town where its author grew up. The picture shows downtown Livermore; the pin is the city",
+   "note_zh": "加州阿拉米达县的一座城市，在旧金山湾区东缘，劳伦斯利弗莫尔国家实验室就在这里。安迪·威尔 1972 年生在戴维斯，在利弗莫尔长大：父亲是这座实验室的物理学家，他上的是利弗莫尔高中。《挽救计划》的故事发生在一艘飞船上和不远的未来的地球上，没有一处固定的真实地点，所以挂在作者长大的这座城市。照片是利弗莫尔市中心；图钉标在这座城市",
+   "book_ids": [
+    "project-hail-mary"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Andy_Weir ('Weir was born on June 16, 1972, in Davis, California, and grew up in Livermore, California. His father, John Weir, was a physicist at Lawrence Livermore National Laboratory ... He attended Livermore High School.') ; https://en.wikipedia.org/wiki/Livermore,_California ('a city in Alameda County ... on the eastern edge of California's San Francisco Bay Area ... the home of the Lawrence Livermore National Laboratory') ; https://en.wikipedia.org/wiki/Project_Hail_Mary"
+  },
+  {
+   "id": "uk-durdle-door-hail-mary",
+   "country": "uk",
+   "name": "Durdle Door (a location of the film Project Hail Mary)",
+   "name_zh": "杜德尔门（电影《挽救计划》取景地）",
+   "lat": 50.62114,
+   "lon": -2.27699,
+   "place_type": "film_location",
+   "coord_source": "English Wikipedia 'Durdle Door', article coordinates",
+   "adaptation": {
+    "title": "Project Hail Mary",
+    "year": 2026,
+    "kind": "电影"
+   },
+   "scene_en": "A natural limestone arch on the Jurassic Coast near Lulworth in Dorset. The film of Andy Weir's novel was shot in the United Kingdom in 2024, most of it on sets at Shepperton Studios; Durdle Door was one of its outdoor locations, and Ryan Gosling was seen filming here in October 2024",
+   "scene_zh": "多塞特郡拉尔沃思附近侏罗纪海岸上的一座天然石灰岩拱门。安迪·威尔这部小说的电影 2024 年在英国拍摄，大部分在谢珀顿制片厂的布景里完成；杜德尔门是外景地之一，2024 年 10 月有人看到瑞恩·高斯林在这里拍摄",
+   "book_ids": [
+    "project-hail-mary"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Project_Hail_Mary_(film) ('Principal photography began in the United Kingdom on June 3, 2024, and wrapped on October 26. Most of the production took place at Shepperton Studios in Surrey ... Other locations included Durdle Door on the Jurassic Coast in Dorset, where Gosling was spotted filming in October 2024.') ; https://en.wikipedia.org/wiki/Durdle_Door ('a natural limestone arch on the Jurassic Coast near Lulworth in Dorset')"
+  },
+  {
+   "id": "ca-saint-fabien-arrival",
+   "country": "ca",
+   "name": "Saint-Fabien, Quebec (Montana in Arrival)",
+   "name_zh": "魁北克 · 圣法比安（《降临》里的蒙大拿）",
+   "lat": 48.3,
+   "lon": -68.87,
+   "place_type": "film_location",
+   "coord_source": "English Wikipedia 'Saint-Fabien, Quebec', article coordinates",
+   "adaptation": {
+    "title": "Arrival",
+    "year": 2016,
+    "kind": "电影"
+   },
+   "scene_en": "Denis Villeneuve's Arrival, based on Ted Chiang's 'Story of Your Life', was filmed mainly in and around Montreal, and this parish municipality in the Rimouski region stood in for Montana, where one of the alien craft hovers and the linguist Louise Banks is brought to learn how to speak with the visitors",
+   "scene_zh": "维伦纽瓦的《降临》改编自特德·姜的《你一生的故事》，主要在蒙特利尔一带拍摄；里穆斯基地区的这个教区市镇在片中充当蒙大拿：一艘外星飞船悬停在这里，语言学家露易丝·班克斯被带来学习怎样和来客交谈",
+   "book_ids": [
+    "stories-of-your-life"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Arrival_(film) ('based on the 1998 novella \"Story of Your Life\" by Ted Chiang'; 'Filming was done mainly in and around Montreal, Quebec, with Saint-Fabien serving as Montana.'; 'recruits Banks and physicist Ian Donnelly to study the craft above Montana') ; https://en.wikipedia.org/wiki/Saint-Fabien,_Quebec ('a parish municipality in the Canadian province of Quebec, located in the Rimouski-Neigette Regional County Municipality')"
+  }
+ ],
+ "lines": [
+  {
+   "id": "us-phm-1",
+   "book_id": "project-hail-mary",
+   "place_id": "us-livermore",
+   "location": "The novel as a whole",
+   "location_zh": "全书",
+   "text_en": "Project Hail Mary (2021) is a hard science fiction novel about Ryland Grace, a junior high school science teacher with a doctorate in molecular biology, who wakes up aboard a spacecraft with no memory of who he is or why he is there. Back on Earth, scientists had found the Sun dimming at a rate that would bring a catastrophic ice age within thirty years. The novel was a finalist for the 2022 Hugo Award for Best Novel, and a film starring Ryan Gosling was released in March 2026. Nothing in it is a real place to pin, so it is marked at Livermore, where Weir grew up, the son of a physicist at the Lawrence Livermore National Laboratory",
+   "text_zh": "《挽救计划》（2021）是一部硬科幻小说。主人公瑞兰德·格雷斯是初中科学老师，有分子生物学博士学位；他在一艘飞船上醒来，不记得自己是谁，也不记得为什么在这里。此前在地球上，科学家发现太阳正在变暗，照这个速度，三十年内就会出现灾难性的冰期。小说入围 2022 年雨果奖最佳长篇，瑞恩·高斯林主演的电影 2026 年 3 月上映。书里没有可以落图钉的真实地点，所以标在利弗莫尔：威尔在这里长大，父亲是劳伦斯利弗莫尔国家实验室的物理学家",
+   "highlight_en": [
+    "Livermore"
+   ],
+   "highlight_zh": [
+    "利弗莫尔"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Project_Hail_Mary ('a science teacher and former biologist named Ryland Grace, who wakes up aboard a spacecraft, afflicted with amnesia'; 'a junior high school teacher with a PhD in molecular biology'; 'the Sun dimming ... a catastrophic ice age within thirty years'; 'finalist for the 2022 Hugo Award for Best Novel'; 'released in cinemas on March 20, 2026') ; https://en.wikipedia.org/wiki/Andy_Weir ; Chinese title: Douban book search, 挽救计划 (安迪·威尔 / 耿辉 / 译林)"
+  }
+ ],
+ "existing_book_ids": {},
+ "place_note_updates": {}
+}
