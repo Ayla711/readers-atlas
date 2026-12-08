@@ -108,5 +108,15 @@ window.RA_DATA.books = [
   // —— 12-08: gaps found in the check of 12-07 (tools/content/batches/add_batch4_1208.py) ——
   { id: "inter-ice-age-4", title: "Inter Ice Age 4", title_zh: "第四间冰期", title_orig: "第四間氷期", author: "Kobo Abe", author_zh: "安部公房", author_orig: "安部公房", year: "1959", orig_lang: "ja", public_domain: false, source_url: null },
   { id: "hiroshima-notes", title: "Hiroshima Notes", title_zh: "广岛札记", title_orig: "ヒロシマ・ノート", author: "Kenzaburo Oe", author_zh: "大江健三郎", author_orig: "大江健三郎", year: "1965", orig_lang: "ja", public_domain: false, source_url: null },
-  { id: "madame-de-sade", title: "Madame de Sade", title_zh: "萨德侯爵夫人", title_orig: "サド侯爵夫人", author: "Yukio Mishima", author_zh: "三岛由纪夫", author_orig: "三島由紀夫", year: "1965", orig_lang: "ja", public_domain: false, source_url: null }
+  { id: "madame-de-sade", title: "Madame de Sade", title_zh: "萨德侯爵夫人", title_orig: "サド侯爵夫人", author: "Yukio Mishima", author_zh: "三岛由纪夫", author_orig: "三島由紀夫", year: "1965", orig_lang: "ja", public_domain: false, source_url: null },
+  // —— 12-08: comics and manga (tools/content/batches/add_batch7_1208.py) ——
+  { id: "doraemon", title: "Doraemon", title_zh: "哆啦A梦", title_orig: "ドラえもん", author: "Fujiko F. Fujio", author_zh: "藤子·F·不二雄", author_orig: "藤子・F・不二雄", year: "1969–1996", orig_lang: "ja", public_domain: false, source_url: null },
+  { id: "one-piece", title: "One Piece", title_zh: "海贼王", title_orig: "ONE PIECE", author: "Eiichiro Oda", author_zh: "尾田荣一郎", author_orig: "尾田栄一郎", year: "1997–", orig_lang: "ja", public_domain: false, source_url: null },
+  { id: "dragon-ball", title: "Dragon Ball", title_zh: "龙珠", title_orig: "ドラゴンボール", author: "Akira Toriyama", author_zh: "鸟山明", author_orig: "鳥山明", year: "1984–1995", orig_lang: "ja", public_domain: false, source_url: null },
+  { id: "slam-dunk", title: "Slam Dunk", title_zh: "灌篮高手", title_orig: "SLAM DUNK", author: "Takehiko Inoue", author_zh: "井上雄彦", author_orig: "井上雄彦", year: "1990–1996", orig_lang: "ja", public_domain: false, source_url: null },
+  { id: "jojos-bizarre-adventure", title: "JoJo's Bizarre Adventure", title_zh: "JoJo的奇妙冒险", title_orig: "ジョジョの奇妙な冒険", author: "Hirohiko Araki", author_zh: "荒木飞吕彦", author_orig: "荒木飛呂彦", year: "1987–", orig_lang: "ja", public_domain: false, source_url: null },
+  { id: "fist-of-the-north-star", title: "Fist of the North Star", title_zh: "北斗神拳", title_orig: "北斗の拳", author: "Buronson and Tetsuo Hara", author_zh: "武论尊、原哲夫", author_orig: "武論尊、原哲夫", year: "1983–1988", orig_lang: "ja", public_domain: false, source_url: null },
+  { id: "monster-urasawa", title: "Monster", title_zh: "怪物", title_orig: "MONSTER", author: "Naoki Urasawa", author_zh: "浦泽直树", author_orig: "浦沢直樹", year: "1994–2001", orig_lang: "ja", public_domain: false, source_url: null },
+  { id: "vagabond", title: "Vagabond", title_zh: "浪客行", title_orig: "バガボンド", author: "Takehiko Inoue", author_zh: "井上雄彦", author_orig: "井上雄彦", year: "1998–", orig_lang: "ja", public_domain: false, source_url: null },
+  { id: "astro-boy", title: "Astro Boy", title_zh: "铁臂阿童木", title_orig: "鉄腕アトム", author: "Osamu Tezuka", author_zh: "手冢治虫", author_orig: "手塚治虫", year: "1952–1968", orig_lang: "ja", public_domain: false, source_url: null }
 ];

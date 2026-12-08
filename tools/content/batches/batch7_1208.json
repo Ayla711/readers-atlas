@@ -1,0 +1,908 @@
+{
+ "books": [
+  {
+   "id": "watchmen",
+   "title": "Watchmen",
+   "title_zh": "守望者",
+   "author": "Alan Moore and Dave Gibbons",
+   "author_zh": "阿兰·摩尔、戴夫·吉本斯",
+   "year": "1986–1987",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us"
+  },
+  {
+   "id": "maus",
+   "title": "Maus",
+   "title_zh": "鼠族",
+   "author": "Art Spiegelman",
+   "author_zh": "阿特·斯皮格曼",
+   "year": "1980–1991",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us"
+  },
+  {
+   "id": "the-blue-lotus",
+   "title": "The Blue Lotus",
+   "title_zh": "蓝莲花",
+   "author": "Hergé",
+   "author_zh": "埃尔热",
+   "year": "1934–1935",
+   "orig_lang": "fr",
+   "public_domain": false,
+   "source_url": null,
+   "country": "be",
+   "title_orig": "Le Lotus bleu"
+  },
+  {
+   "id": "asterix",
+   "title": "Asterix",
+   "title_zh": "高卢英雄历险记",
+   "author": "René Goscinny and Albert Uderzo",
+   "author_zh": "勒内·戈西尼、阿尔贝·乌代尔佐",
+   "year": "1959–",
+   "orig_lang": "fr",
+   "public_domain": false,
+   "source_url": null,
+   "country": "fr",
+   "title_orig": "Astérix"
+  },
+  {
+   "id": "ballad-of-the-salty-sea",
+   "title": "The Ballad of the Salty Sea",
+   "title_zh": "咸海叙事曲",
+   "author": "Hugo Pratt",
+   "author_zh": "雨果·普拉特",
+   "year": "1967–1969",
+   "orig_lang": "it",
+   "public_domain": false,
+   "source_url": null,
+   "country": "it",
+   "title_orig": "Una ballata del mare salato"
+  },
+  {
+   "id": "peanuts",
+   "title": "Peanuts",
+   "title_zh": "花生漫画",
+   "author": "Charles M. Schulz",
+   "author_zh": "查尔斯·舒尔茨",
+   "year": "1950–2000",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us"
+  },
+  {
+   "id": "the-sandman-gaiman",
+   "title": "The Sandman",
+   "title_zh": "睡魔",
+   "author": "Neil Gaiman",
+   "author_zh": "尼尔·盖曼",
+   "year": "1989–1996",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "uk"
+  },
+  {
+   "id": "jimmy-corrigan",
+   "title": "Jimmy Corrigan, the Smartest Kid on Earth",
+   "title_zh": "吉米·科瑞根：地球上最聪明的小子",
+   "author": "Chris Ware",
+   "author_zh": "克里斯·韦尔",
+   "year": "2000",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us"
+  },
+  {
+   "id": "bone-jeff-smith",
+   "title": "Bone",
+   "title_zh": "骨头",
+   "author": "Jeff Smith",
+   "author_zh": "杰夫·史密斯",
+   "year": "1991–2004",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us"
+  },
+  {
+   "id": "fax-from-sarajevo",
+   "title": "Fax from Sarajevo",
+   "title_zh": "萨拉热窝传真",
+   "author": "Joe Kubert",
+   "author_zh": "乔·库伯特",
+   "year": "1996",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us"
+  },
+  {
+   "id": "my-favorite-thing-is-monsters",
+   "title": "My Favorite Thing Is Monsters",
+   "title_zh": "我最爱的是怪物",
+   "author": "Emil Ferris",
+   "author_zh": "埃米尔·费里斯",
+   "year": "2017",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us"
+  },
+  {
+   "id": "laguardia-okorafor",
+   "title": "LaGuardia",
+   "title_zh": "拉瓜迪亚",
+   "author": "Nnedi Okorafor and Tana Ford",
+   "author_zh": "恩内迪·奥科拉弗、塔纳·福特",
+   "year": "2018–2019",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us"
+  },
+  {
+   "id": "doraemon",
+   "title": "Doraemon",
+   "title_zh": "哆啦A梦",
+   "author": "Fujiko F. Fujio",
+   "author_zh": "藤子·F·不二雄",
+   "year": "1969–1996",
+   "orig_lang": "ja",
+   "public_domain": false,
+   "source_url": null,
+   "country": "jp",
+   "title_orig": "ドラえもん",
+   "author_orig": "藤子・F・不二雄"
+  },
+  {
+   "id": "one-piece",
+   "title": "One Piece",
+   "title_zh": "海贼王",
+   "author": "Eiichiro Oda",
+   "author_zh": "尾田荣一郎",
+   "year": "1997–",
+   "orig_lang": "ja",
+   "public_domain": false,
+   "source_url": null,
+   "country": "jp",
+   "title_orig": "ONE PIECE",
+   "author_orig": "尾田栄一郎"
+  },
+  {
+   "id": "dragon-ball",
+   "title": "Dragon Ball",
+   "title_zh": "龙珠",
+   "author": "Akira Toriyama",
+   "author_zh": "鸟山明",
+   "year": "1984–1995",
+   "orig_lang": "ja",
+   "public_domain": false,
+   "source_url": null,
+   "country": "jp",
+   "title_orig": "ドラゴンボール",
+   "author_orig": "鳥山明"
+  },
+  {
+   "id": "slam-dunk",
+   "title": "Slam Dunk",
+   "title_zh": "灌篮高手",
+   "author": "Takehiko Inoue",
+   "author_zh": "井上雄彦",
+   "year": "1990–1996",
+   "orig_lang": "ja",
+   "public_domain": false,
+   "source_url": null,
+   "country": "jp",
+   "title_orig": "SLAM DUNK",
+   "author_orig": "井上雄彦"
+  },
+  {
+   "id": "jojos-bizarre-adventure",
+   "title": "JoJo's Bizarre Adventure",
+   "title_zh": "JoJo的奇妙冒险",
+   "author": "Hirohiko Araki",
+   "author_zh": "荒木飞吕彦",
+   "year": "1987–",
+   "orig_lang": "ja",
+   "public_domain": false,
+   "source_url": null,
+   "country": "jp",
+   "title_orig": "ジョジョの奇妙な冒険",
+   "author_orig": "荒木飛呂彦"
+  },
+  {
+   "id": "fist-of-the-north-star",
+   "title": "Fist of the North Star",
+   "title_zh": "北斗神拳",
+   "author": "Buronson and Tetsuo Hara",
+   "author_zh": "武论尊、原哲夫",
+   "year": "1983–1988",
+   "orig_lang": "ja",
+   "public_domain": false,
+   "source_url": null,
+   "country": "jp",
+   "title_orig": "北斗の拳",
+   "author_orig": "武論尊、原哲夫"
+  },
+  {
+   "id": "monster-urasawa",
+   "title": "Monster",
+   "title_zh": "怪物",
+   "author": "Naoki Urasawa",
+   "author_zh": "浦泽直树",
+   "year": "1994–2001",
+   "orig_lang": "ja",
+   "public_domain": false,
+   "source_url": null,
+   "country": "jp",
+   "title_orig": "MONSTER",
+   "author_orig": "浦沢直樹"
+  },
+  {
+   "id": "vagabond",
+   "title": "Vagabond",
+   "title_zh": "浪客行",
+   "author": "Takehiko Inoue",
+   "author_zh": "井上雄彦",
+   "year": "1998–",
+   "orig_lang": "ja",
+   "public_domain": false,
+   "source_url": null,
+   "country": "jp",
+   "title_orig": "バガボンド",
+   "author_orig": "井上雄彦"
+  },
+  {
+   "id": "astro-boy",
+   "title": "Astro Boy",
+   "title_zh": "铁臂阿童木",
+   "author": "Osamu Tezuka",
+   "author_zh": "手冢治虫",
+   "year": "1952–1968",
+   "orig_lang": "ja",
+   "public_domain": false,
+   "source_url": null,
+   "country": "jp",
+   "title_orig": "鉄腕アトム",
+   "author_orig": "手塚治虫"
+  }
+ ],
+ "places": [
+  {
+   "id": "pl-sosnowiec-maus",
+   "country": "pl",
+   "name": "Sosnowiec (the Spiegelmans' town in Maus)",
+   "name_zh": "索斯诺维茨（《鼠族》里斯皮格曼一家的城市）",
+   "lat": 50.28333333,
+   "lon": 19.13333333,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Sosnowiec', article coordinates",
+   "note_en": "An industrial city in the Dąbrowa Basin of southern Poland. In Maus, Vladek Spiegelman marries into Anja's wealthy family in 1937 and moves to Sosnowiec to become a manufacturer; after the German invasion he comes back from a prisoner-of-war camp to find that Germany has annexed the town. The picture shows the square in front of the main railway station; the pin is the city",
+   "note_zh": "波兰南部栋布罗瓦盆地的一座工业城市。《鼠族》里，弗拉德克·斯皮格曼 1937 年娶了富家女安雅，搬到索斯诺维茨办工厂；德国入侵后他从战俘营回来，发现这座城已被德国吞并。照片是火车总站前的广场；图钉标在这座城市",
+   "fact_source": "https://en.wikipedia.org/wiki/Maus ('how he came to marry into Anja's wealthy family in 1937 and move to Sosnowiec to become a manufacturer'; 'After his release, he finds Germany has annexed Sosnowiec') ; https://en.wikipedia.org/wiki/Sosnowiec ('an industrial city county in the Dąbrowa Basin of southern Poland')",
+   "city": true
+  },
+  {
+   "id": "fr-erquy-asterix",
+   "country": "fr",
+   "name": "Erquy (said to be the model for Asterix's village)",
+   "name_zh": "埃尔基（相传是阿斯泰利克斯村子的原型）",
+   "lat": 48.6325,
+   "lon": -2.463,
+   "place_type": "prototype",
+   "coord_source": "English Wikipedia 'Erquy', article coordinates",
+   "note_en": "the unnamed coastal village of the Asterix albums, which holds out against Julius Caesar in Armorica in 50 BC. Erquy, a commune on the Penthièvre coast of Brittany, is rumoured to have inspired it; the albums never name the village. The picture shows Cap d'Erquy",
+   "note_zh": "《高卢英雄历险记》里那个没有名字的海边村子：公元前 50 年，它在阿莫里卡顶住了恺撒。相传它的原型是布列塔尼庞蒂耶夫尔海岸上的埃尔基；漫画里从没说过村子叫什么。照片是埃尔基角",
+   "fact_source": "https://en.wikipedia.org/wiki/Asterix ('The main setting for the series is an unnamed coastal village, rumoured to be inspired by Erquy in Armorica (present-day Brittany/Normandy), a province of Gaul (modern France), in the year 50 BC') ; https://en.wikipedia.org/wiki/Erquy ('a commune in the Côtes-d'Armor department of Brittany ... located in a cove of the Penthièvre coast bordered by cape Erquy')"
+  },
+  {
+   "id": "us-schulz-museum",
+   "country": "us",
+   "name": "Charles M. Schulz Museum, Santa Rosa",
+   "name_zh": "圣罗莎 · 查尔斯·舒尔茨博物馆",
+   "lat": 38.45999444,
+   "lon": -122.73504167,
+   "place_type": "pilgrimage",
+   "coord_source": "English Wikipedia 'Charles M. Schulz Museum and Research Center', article coordinates",
+   "note_en": "A museum of the work of Charles M. Schulz, the creator of Peanuts, in Santa Rosa, California. It opened on 17 August 2002, two years after his death. Schulz died at his home in Santa Rosa on 12 February 2000, the night before the last Peanuts strip appeared",
+   "note_zh": "加州圣罗莎的一座博物馆，收藏和展出《花生漫画》作者查尔斯·舒尔茨的作品，2002 年 8 月 17 日开馆，那时他已去世两年。2000 年 2 月 12 日舒尔茨在圣罗莎家中去世，第二天《花生漫画》刊出了最后一篇",
+   "fact_source": "https://en.wikipedia.org/wiki/Charles_M._Schulz_Museum_and_Research_Center ('a museum dedicated to the works of Charles M. Schulz, creator of the Peanuts comic strip. The museum opened on August 17, 2002, two years after Schulz died, and is in Santa Rosa') ; https://en.wikipedia.org/wiki/Peanuts ('Schulz died in his sleep in his Santa Rosa, California home on February 12, the night before the last strip')",
+   "book_ids": [
+    "peanuts"
+   ]
+  },
+  {
+   "id": "uk-portchester-gaiman",
+   "country": "uk",
+   "name": "Portchester (Neil Gaiman's birthplace)",
+   "name_zh": "波特切斯特（尼尔·盖曼的出生地）",
+   "lat": 50.842,
+   "lon": -1.12,
+   "place_type": "pilgrimage",
+   "coord_source": "English Wikipedia 'Portchester', article coordinates",
+   "note_en": "A village in Hampshire, four miles north-west of Portsmouth. Neil Gaiman was born here on 10 November 1960. The Sandman follows Dream, the lord of a realm of dreams, and has no single real setting, so it is pinned on its writer's birthplace. The picture shows the twelfth-century church inside Portchester Castle",
+   "note_zh": "汉普郡的一个村子，在朴次茅斯西北四英里。尼尔·盖曼 1960 年 11 月 10 日生在这里。《睡魔》写的是梦之国的主人“梦”，没有一处固定的真实地点，所以挂在作者的出生地。照片是波特切斯特城堡里那座十二世纪的教堂",
+   "fact_source": "https://en.wikipedia.org/wiki/Neil_Gaiman ('Neil Richard Gaiman was born on 10 November 1960 in Portchester, Hampshire') ; https://en.wikipedia.org/wiki/Portchester ('a village in the borough of Fareham in Hampshire, England. It is 4 miles (6.4 km) northwest of Portsmouth')",
+   "book_ids": [
+    "the-sandman-gaiman"
+   ]
+  },
+  {
+   "id": "us-columbus-ohio-bone",
+   "country": "us",
+   "name": "Columbus, Ohio (where Jeff Smith grew up)",
+   "name_zh": "俄亥俄州哥伦布（杰夫·史密斯长大的地方）",
+   "lat": 39.96222222,
+   "lon": -83.00055556,
+   "place_type": "pilgrimage",
+   "coord_source": "English Wikipedia 'Columbus, Ohio', article coordinates",
+   "note_en": "The capital of Ohio. Jeff Smith was born in McKees Rocks, Pennsylvania, in 1960 and grew up here; as a student at the Ohio State University he drew a strip called Thorn for the student newspaper, The Lantern, with some of the characters who later appeared in Bone. Bone is a fantasy with no real setting, so it is pinned on the city where its author grew up",
+   "note_zh": "俄亥俄州首府。杰夫·史密斯 1960 年生在宾夕法尼亚州的麦基斯罗克斯，在哥伦布长大；在俄亥俄州立大学读书时，他给校报 The Lantern 画过一个叫 Thorn 的连环画，里面有些角色后来进了 Bone。Bone 是一部奇幻漫画，没有真实的地点，所以挂在作者长大的这座城市",
+   "fact_source": "https://en.wikipedia.org/wiki/Jeff_Smith_(cartoonist) ('Smith was born on February 27, 1960, in McKees Rocks, Pennsylvania ... He grew up in Columbus, Ohio') ; https://en.wikipedia.org/wiki/Bone_(comics) ('While Smith attended the Ohio State University, he created a comic strip titled Thorn for the student newspaper, The Lantern, which included some of the characters who later featured in Bone')",
+   "book_ids": [
+    "bone-jeff-smith"
+   ],
+   "city": true
+  },
+  {
+   "id": "us-laguardia-airport",
+   "country": "us",
+   "name": "LaGuardia Airport, New York",
+   "name_zh": "纽约 · 拉瓜迪亚机场",
+   "lat": 40.775,
+   "lon": -73.875,
+   "place_type": "prototype",
+   "coord_source": "English Wikipedia 'LaGuardia Airport', article coordinates",
+   "note_en": "the airport that gave Nnedi Okorafor's comic LaGuardia its name and its starting point: the story was inspired by her own experience with security screening here. A civil airport in East Elmhurst, Queens, on Flushing Bay",
+   "note_zh": "恩内迪·奥科拉弗的漫画《拉瓜迪亚》的名字和起点：故事的灵感来自她自己在这座机场过安检的经历。机场在皇后区东埃尔姆赫斯特，临法拉盛湾",
+   "fact_source": "https://en.wikipedia.org/wiki/LaGuardia_(comics) ('The story was inspired by Okorafor's own experience with TSA at LaGuardia Airport') ; https://en.wikipedia.org/wiki/LaGuardia_Airport ('a civil airport in East Elmhurst, Queens, New York City ... bordering Flushing Bay')"
+  },
+  {
+   "id": "jp-takaoka-fujiko",
+   "country": "jp",
+   "name": "Takaoka (Fujiko F. Fujio's home town)",
+   "name_zh": "高冈（藤子·F·不二雄的家乡）",
+   "lat": 36.75405556,
+   "lon": 137.02566667,
+   "place_type": "pilgrimage",
+   "coord_source": "English Wikipedia 'Takaoka, Toyama', article coordinates",
+   "note_en": "A city in the north-west of Toyama Prefecture. Hiroshi Fujimoto, who signed his work Fujiko F. Fujio, was born here on 1 December 1933; it was at his elementary school in Takaoka that Motoo Abiko, his partner for decades, first saw him drawing in a notebook. The forty-five volumes of Doraemon are kept in the Takaoka Central Library. The picture shows the Great Buddha of Takaoka",
+   "note_zh": "富山县西北部的城市。藤本弘 1933 年 12 月 1 日生在这里，后来的笔名是藤子·F·不二雄；搭档了几十年的安孙子素雄，最早就是在高冈的小学里看见他在本子上画画。四十五卷《哆啦A梦》收藏在高冈市立中央图书馆。照片是高冈大佛",
+   "fact_source": "https://en.wikipedia.org/wiki/Fujiko_Fujio ('Fujimoto was born on December 1, 1933 ... Abiko transferred to Fujimoto's elementary school in Takaoka City and happened to see Fujimoto drawing in a notebook'; infobox: 'Fujimoto: in Takaoka, Toyama') ; https://en.wikipedia.org/wiki/Doraemon ('These volumes are collected in the Takaoka Central Library in Toyama, Japan, where Fujio was born') ; https://en.wikipedia.org/wiki/Takaoka,_Toyama ('a city in the northwestern portion of Toyama Prefecture')",
+   "book_ids": [
+    "doraemon"
+   ],
+   "city": true
+  },
+  {
+   "id": "jp-kumamoto-one-piece",
+   "country": "jp",
+   "name": "Kumamoto (Eiichiro Oda's home town, with the Luffy statue)",
+   "name_zh": "熊本（尾田荣一郎的家乡，立有路飞像）",
+   "lat": 32.80305556,
+   "lon": 130.70777778,
+   "place_type": "pilgrimage",
+   "coord_source": "English Wikipedia 'Kumamoto', article coordinates (the city; the statue stands in front of the prefectural government office)",
+   "note_en": "The capital of Kumamoto Prefecture on Kyushu, and the birthplace of Eiichiro Oda. To help the prefecture recover from the earthquakes of 2016, Oda helped set up ten statues of the Straw Hat Pirates around it; the first, of Luffy, was unveiled in front of the Kumamoto Prefectural Government Office on 30 November 2018. The picture shows the main building of the prefectural office; the pin is the city",
+   "note_zh": "九州熊本县的县厅所在地，尾田荣一郎的出生地。2016 年熊本地震之后，为了帮家乡恢复，尾田参与在县内各地立起十尊草帽海贼团的铜像；第一尊是路飞，2018 年 11 月 30 日在熊本县厅前揭幕。照片是县厅本馆；图钉标在这座城市",
+   "fact_source": "https://en.wikipedia.org/wiki/Eiichiro_Oda (infobox: 'birth_place = Kumamoto, Kumamoto Prefecture, Japan') ; https://en.wikipedia.org/wiki/One_Piece ('As part of an effort to help Kumamoto Prefecture recover from the 2016 earthquakes, Oda helped set up 10 statues of the Straw Hat Pirates around the prefecture. Luffy was the first statue to be unveiled in front of the Kumamoto Prefectural Government Office on November 30, 2018') ; https://en.wikipedia.org/wiki/Kumamoto ('the capital city of Kumamoto Prefecture on the island of Kyushu')",
+   "book_ids": [
+    "one-piece"
+   ],
+   "city": true
+  },
+  {
+   "id": "jp-kiyosu-toriyama",
+   "country": "jp",
+   "name": "Kiyosu (Akira Toriyama's birthplace)",
+   "name_zh": "清须（鸟山明的出生地）",
+   "lat": 35.19980556,
+   "lon": 136.85286111,
+   "place_type": "pilgrimage",
+   "coord_source": "English Wikipedia 'Kiyosu, Aichi', article coordinates",
+   "note_en": "A city in Aichi Prefecture, the birthplace of Akira Toriyama. Dragon Ball takes place in a world of its own, so it is pinned on the town its author came from. The picture shows the reconstructed keep of Kiyosu Castle and the bridge in front of it",
+   "note_zh": "爱知县的城市，鸟山明的出生地。《龙珠》的故事发生在它自己的世界里，所以挂在作者的家乡。照片是清洲城的模拟天守和城前的桥",
+   "fact_source": "https://en.wikipedia.org/wiki/Akira_Toriyama (infobox: 'birth_place = Kiyosu, Aichi, Japan') ; https://en.wikipedia.org/wiki/Kiyosu,_Aichi ('a city in Aichi Prefecture, Japan')",
+   "book_ids": [
+    "dragon-ball"
+   ]
+  },
+  {
+   "id": "jp-kamakurakokomae",
+   "country": "jp",
+   "name": "Kamakurakōkōmae Station and its level crossing (Slam Dunk)",
+   "name_zh": "镰仓高校前站和站旁的道口（《灌篮高手》）",
+   "lat": 35.30666667,
+   "lon": 139.50055556,
+   "place_type": "film_location",
+   "coord_source": "English Wikipedia 'Kamakurakōkōmae Station', article coordinates",
+   "note_en": "",
+   "note_zh": "",
+   "fact_source": "https://en.wikipedia.org/wiki/Kamakurak%C5%8Dk%C5%8Dmae_Station ('a railway station on the Enoshima Electric Railway (Enoden), located in the Koshigoe neighborhood of Kamakura, Kanagawa'; 'the railway crossing on the east side of the station is prominently featured in the theme song of Slam Dunk ... which attracted a lot of Taiwanese tourists to visit') ; https://en.wikipedia.org/wiki/Slam_Dunk_(manga) ('adapted into an anime television series by Toei Animation which aired from October 1993 to March 1996')",
+   "book_ids": [
+    "slam-dunk"
+   ],
+   "adaptation": {
+    "title": "Slam Dunk",
+    "year": 1993,
+    "kind": "电视动画"
+   },
+   "scene_en": "A station on the Enoshima Electric Railway in the Koshigoe district of Kamakura. The level crossing on its east side appears prominently in the opening theme of the Slam Dunk television anime, which Toei Animation broadcast from October 1993 to March 1996, and it has drawn many visitors since",
+   "scene_zh": "江之岛电铁在镰仓腰越的一站。车站东侧的平交道口在《灌篮高手》电视动画的片头里很显眼；这部动画由东映动画制作，1993 年 10 月到 1996 年 3 月播出，之后来这里的游客一直很多"
+  },
+  {
+   "id": "jp-sendai-jojo",
+   "country": "jp",
+   "name": "Sendai (the model for Morioh in JoJo's Bizarre Adventure)",
+   "name_zh": "仙台（《JoJo的奇妙冒险》里杜王町的原型）",
+   "lat": 38.26822222,
+   "lon": 140.86941667,
+   "place_type": "prototype",
+   "coord_source": "English Wikipedia 'Sendai', article coordinates",
+   "note_en": "Morioh, the fictional town of the fourth part of JoJo's Bizarre Adventure, Diamond Is Unbreakable. The manga places Morioh in 'S-City, M-Prefecture', modelled on a particular area of Sendai, the capital of Miyagi Prefecture and the home town of its author, Hirohiko Araki. The picture shows the Ichibanchō district in the centre of Sendai",
+   "note_zh": "《JoJo的奇妙冒险》第四部《不灭钻石》里的虚构小镇杜王町。漫画把杜王町放在“M 县 S 市”，原型是仙台的某一片街区；仙台是宫城县的县厅所在地，也是作者荒木飞吕彦的家乡。照片是仙台市中心的一番町",
+   "fact_source": "https://en.wikipedia.org/wiki/Diamond_Is_Unbreakable ('set in the fictional town of Morioh located in S-City, M-Prefecture, which is modeled after a specific area in Hirohiko Araki's hometown of Sendai, Miyagi Prefecture') ; https://en.wikipedia.org/wiki/Sendai ('the capital city of Miyagi Prefecture')",
+   "city": true
+  },
+  {
+   "id": "jp-saku-buronson",
+   "country": "jp",
+   "name": "Saku (Buronson's home town)",
+   "name_zh": "佐久（武论尊的家乡）",
+   "lat": 36.24880556,
+   "lon": 138.47694444,
+   "place_type": "pilgrimage",
+   "coord_source": "English Wikipedia 'Saku, Nagano', article coordinates",
+   "note_en": "A city in Nagano Prefecture. Buronson, who wrote Fist of the North Star, was born here on 16 June 1947, the youngest of six children in a farming family; in 2018 he started a free manga school at the Sakudaira Community Center. The manga is set on an Earth laid waste by nuclear war, so it is pinned on its writer's home town. The picture shows the old Nakagomi School in Saku",
+   "note_zh": "长野县的城市。《北斗神拳》的编剧武论尊 1947 年 6 月 16 日生在这里，家里务农，他是六个孩子里最小的；2018 年他在佐久平交流中心办起一所不收学费的漫画学校。漫画写的是核战之后的废土，所以挂在编剧的家乡。照片是佐久的旧中込学校",
+   "fact_source": "https://en.wikipedia.org/wiki/Buronson ('Buronson was born on June 16, 1947, in Saku, Nagano. He was the youngest of six children in a farming family ... The following year he started a manga school ... at the Sakudaira Community Center in Saku on April 15. Tuition is free') ; https://en.wikipedia.org/wiki/Saku,_Nagano ('a city located in Nagano Prefecture')",
+   "book_ids": [
+    "fist-of-the-north-star"
+   ]
+  },
+  {
+   "id": "de-duesseldorf-monster",
+   "country": "de",
+   "name": "Düsseldorf (Naoki Urasawa's Monster)",
+   "name_zh": "杜塞尔多夫（浦泽直树《怪物》）",
+   "lat": 51.2256,
+   "lon": 6.7767,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Düsseldorf', article coordinates",
+   "note_en": "The capital of North Rhine-Westphalia. Naoki Urasawa's manga Monster begins here: Kenzo Tenma is a gifted Japanese neurosurgeon at the Eisler Memorial Hospital in Düsseldorf, in what was then West Germany, and grows disillusioned with a hospital that puts influential patients first. The hospital is invented. The picture looks down the Königsallee; the pin is the city",
+   "note_zh": "北莱茵-威斯特法伦州首府。浦泽直树的漫画《怪物》从这里开始：天马贤三是个出色的日本脑外科医生，在当时还属西德的杜塞尔多夫艾斯勒纪念医院工作，眼看医院总把有权势的病人排在前面，渐渐心灰意冷。这家医院是虚构的。照片是俯瞰国王大道；图钉标在这座城市",
+   "fact_source": "https://en.wikipedia.org/wiki/Monster_(manga) ('Dr. Kenzo Tenma is a highly skilled Japanese neurosurgeon working at Eisler Memorial Hospital in Düsseldorf, West Germany ... he becomes disillusioned with the institution's practice of prioritizing politically influential patients over those in dire need') ; https://en.wikipedia.org/wiki/D%C3%BCsseldorf ('the capital city of North Rhine-Westphalia')",
+   "city": true
+  },
+  {
+   "id": "jp-sekigahara",
+   "country": "jp",
+   "name": "Sekigahara battlefield",
+   "name_zh": "关原古战场",
+   "lat": 35.3705,
+   "lon": 136.4616,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Battle of Sekigahara', article coordinates",
+   "note_en": "The site of the Battle of Sekigahara, fought on 21 October 1600 in what is now Gifu Prefecture. Takehiko Inoue's manga Vagabond starts here in the aftermath of the battle: two seventeen-year-olds who fought on the losing side, Takezō Shinmen and Matahachi Hon'iden, lie wounded on the field with survivor-hunters after them. Takezō later takes the name Miyamoto Musashi. The picture shows one of the marked positions on the battlefield",
+   "note_zh": "关原之战的战场，在今天的岐阜县，战事发生在 1600 年 10 月 21 日。井上雄彦的漫画《浪客行》就从战后的这片战场开始：两个站在败军一边的十七岁少年，新免武藏和本位田又八，带着伤躺在战场上，后面还有追杀残兵的人。武藏后来改名宫本武藏。照片是战场上一处标出的阵地旧址",
+   "fact_source": "https://en.wikipedia.org/wiki/Vagabond_(manga) ('The story starts in 1600, in the aftermath of the decisive Battle of Sekigahara. Two 17-year-old teenagers who joined the losing side, Takezō Shinmen and Matahachi Hon'iden, lie wounded in the battlefield and pursued by survivor hunters'; 'renames after his hometown, Musashi of Miyamoto') ; https://en.wikipedia.org/wiki/Battle_of_Sekigahara ('occurred on October 21, 1600 ... in what is now Gifu Prefecture')"
+  },
+  {
+   "id": "jp-takadanobaba-station",
+   "country": "jp",
+   "name": "Takadanobaba Station (Astro Boy)",
+   "name_zh": "高田马场站（《铁臂阿童木》）",
+   "lat": 35.71277778,
+   "lon": 139.70388889,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Takadanobaba Station', article coordinates",
+   "note_en": "A railway station in the Takadanobaba area of Tokyo's Shinjuku ward. The theme music of Astro Boy is played before each train leaves the Yamanote Line platform, in homage to the series, which is set in the Takadanobaba area. The picture shows the Waseda entrance",
+   "note_zh": "东京新宿区高田马场一带的火车站。《铁臂阿童木》的故事就放在高田马场一带，为了向它致敬，山手线站台每趟车发车前都会响起它的主题曲。照片是早稻田口",
+   "fact_source": "https://en.wikipedia.org/wiki/Takadanobaba_Station ('a railway station in the Takadanobaba area of Tokyo's Shinjuku ward'; 'The theme music from Astro Boy is played prior to each train departure from the Yamanote Line platform, a homage to the series being set in the Takadanobaba area')"
+  },
+  {
+   "id": "be-herge-museum",
+   "country": "be",
+   "name": "Hergé Museum, Louvain-la-Neuve",
+   "name_zh": "新鲁汶 · 埃尔热博物馆",
+   "lat": 50.6712,
+   "lon": 4.613,
+   "place_type": "pilgrimage",
+   "coord_source": "English Wikipedia 'Musée Hergé', article coordinates",
+   "note_en": "A museum in Louvain-la-Neuve devoted to the life and work of Georges Remi, who signed himself Hergé and created The Adventures of Tintin. It was designed by the French architect Christian de Portzamparc and opened in June 2009; its address, Rue Labrador 26, is Tintin's first home in the books. The Blue Lotus is pinned here and not on Shanghai, where its story is set",
+   "note_zh": "新鲁汶的一座博物馆，纪念乔治·雷米的生平和作品；他的笔名是埃尔热，《丁丁历险记》的作者。博物馆由法国建筑师克里斯蒂安·德·波尔藏帕克设计，2009 年 6 月开馆；门牌“拉布拉多街 26 号”正是书里丁丁最早的住址。《蓝莲花》的故事发生在上海，这里把它挂在博物馆",
+   "book_ids": [
+    "the-blue-lotus"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Mus%C3%A9e_Herg%C3%A9 ('a museum in Louvain-la-Neuve, Belgium, dedicated to the life and work of the cartoonist Georges Remi, who wrote under the pen name Hergé, creator of the series of comic albums The Adventures of Tintin'; 'Its address is \"Rue Labrador 26\", Tintin's first home in the books. It was designed by the French architect Christian de Portzamparc ... and opened in June 2009')"
+  }
+ ],
+ "lines": [
+  {
+   "id": "us-watchmen-1",
+   "book_id": "watchmen",
+   "place_id": "us-new-york",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Watchmen is a comic book series written by Alan Moore and drawn by Dave Gibbons, published monthly in 1986 and 1987 and then collected in one volume. Its story opens on 12 October 1985 in New York City, where detectives are looking into the murder of Edward Blake and the masked vigilante Rorschach starts an inquiry of his own; the plot that he uncovers is a plan to kill half the population of New York. Time magazine put the book on its list of the hundred best English-language novels published since 1923",
+   "text_zh": "《守望者》是阿兰·摩尔编剧、戴夫·吉本斯作画的漫画，1986 至 1987 年按月连载，随后出了合订本。故事从 1985 年 10 月 12 日的纽约开始：警探在查爱德华·布莱克的命案，蒙面的义警罗夏也自己查了起来；他查出来的，是一个要让纽约半数居民丧命的计划。《时代》周刊把它列进 1923 年以来一百部最佳英语小说",
+   "highlight_en": [
+    "New York City"
+   ],
+   "highlight_zh": [
+    "纽约"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Watchmen ('published monthly by DC Comics in 1986 and 1987 before being collected in a single-volume edition in 1987'; 'On October 12th, 1985, New York City detectives investigate the murder of Edward Blake'; 'killing half the population of New York'; 'recognized in Time's List of the 100 Best Novels as one of the best English language novels published since 1923')"
+  },
+  {
+   "id": "pl-maus-1",
+   "book_id": "maus",
+   "place_id": "pl-sosnowiec-maus",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Maus is a graphic novel by the American cartoonist Art Spiegelman, serialised from 1980 to 1991, in which he interviews his father Vladek about his life as a Polish Jew and a survivor of the Holocaust. Jews are drawn as mice, Germans as cats and Poles as pigs. Vladek's story begins in the mid-1930s; he marries Anja in 1937 and settles in Sosnowiec. In 1992 Maus became the first graphic novel to win a Pulitzer Prize",
+   "text_zh": "《鼠族》是美国漫画家阿特·斯皮格曼的图像小说，1980 至 1991 年连载。书里他采访父亲弗拉德克，听他讲一个波兰犹太人怎样从大屠杀里活下来。犹太人画成老鼠，德国人画成猫，波兰人画成猪。弗拉德克的故事从 1930 年代中期讲起，1937 年他和安雅结婚，在索斯诺维茨安了家。1992 年，《鼠族》成为第一部获普利策奖的图像小说",
+   "highlight_en": [
+    "Sosnowiec"
+   ],
+   "highlight_zh": [
+    "索斯诺维茨"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Maus ('serialized from 1980 to 1991. It depicts Spiegelman interviewing his father about his experiences as a Polish Jew and Holocaust survivor ... represents Jews as mice, Germans as cats, and Poles as pigs'; 'In 1992, it became the first graphic novel to win a Pulitzer Prize'; 'begins in the mid-1930s')"
+  },
+  {
+   "id": "pl-maus-2",
+   "book_id": "maus",
+   "place_id": "pl-auschwitz",
+   "location": "The arrest and Auschwitz",
+   "location_zh": "被捕与奥斯维辛",
+   "text_en": "In Maus, Vladek and Anja Spiegelman pay smugglers to get them out to Hungary, but it is a trick: the Gestapo arrest them on the train and take them to Auschwitz, where they are separated until after the war. Anja's diaries were the only record of what happened to her after that separation; Vladek admits to his son that he burned them after she killed herself",
+   "text_zh": "《鼠族》里，弗拉德克和安雅花钱找人偷渡去匈牙利，结果是个圈套：盖世太保在火车上抓了他们，送进奥斯维辛，两人从此分开，直到战后才重逢。安雅的日记是她和丈夫分开之后那段经历唯一的记录；弗拉德克向儿子承认，她自杀以后他把日记烧了",
+   "highlight_en": [
+    "Auschwitz"
+   ],
+   "highlight_zh": [
+    "奥斯维辛"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Maus ('The couple arrange with smugglers to escape to Hungary, but it is a trick—the Gestapo arrest them on the train ... and take them to Auschwitz, where they are separated until after the war'; 'the only record of what happened to her after her separation from Vladek at Auschwitz'; 'Vladek comes to admit that he burned them after she killed herself')"
+  },
+  {
+   "id": "be-blue-lotus-1",
+   "book_id": "the-blue-lotus",
+   "place_id": "be-herge-museum",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "The Blue Lotus is the fifth of Hergé's Adventures of Tintin, first serialised from August 1934 to October 1935. A visitor from Shanghai comes to find Tintin in India and is struck by a poisoned dart before he can finish his message; Tintin and his dog Snowy travel to Shanghai, where he survives several attempts on his life. In making it Hergé took new care over accuracy, much influenced by his close friend Zhang Chongren, a Chinese student in Belgium. Le Monde's list of the hundred books of the twentieth century includes it. It is pinned on the Hergé Museum",
+   "text_zh": "《蓝莲花》是埃尔热《丁丁历险记》的第五部，1934 年 8 月到 1935 年 10 月连载。一个从上海来的人到印度找丁丁，话没说完就中了毒镖；丁丁带着小狗白雪去了上海，在那里几次遭人暗算。画这一部时，埃尔热头一回下功夫查证，他的好友、在比利时留学的中国学生张充仁对他影响很大。《世界报》的二十世纪一百本书里有它。这部作品挂在埃尔热博物馆",
+   "highlight_en": [
+    "Hergé Museum"
+   ],
+   "highlight_zh": [
+    "埃尔热博物馆"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Blue_Lotus (infobox: 'origdate=9 August 1934 – 17 October 1935'; 'Tintin is approached by a visitor from Shanghai in China ... is hit by a dart dipped in Rajaijah ... Tintin and his Fox Terrier Snowy travel to Shanghai ... Surviving several attempts on his life'; 'Hergé exhibited a newfound emphasis on accuracy and documentation ... He was heavily influenced by his close friend Zhang Chongren, a Chinese student studying in Belgium') ; https://en.wikipedia.org/wiki/Le_Monde%27s_100_Books_of_the_Century"
+  },
+  {
+   "id": "fr-asterix-1",
+   "book_id": "asterix",
+   "place_id": "fr-erquy-asterix",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Asterix is a French series of comic albums about a Gaulish village that, thanks to a magic potion, resists Julius Caesar's army in the years after the Gallic Wars. It first appeared in the magazine Pilote on 29 October 1959, written by René Goscinny and drawn by Albert Uderzo; the first album, Asterix the Gaul, came out in 1961. The village has no name and is rumoured to be modelled on Erquy in Brittany",
+   "text_zh": "《高卢英雄历险记》是一套法国漫画：一个高卢村子靠着魔法药水，在高卢战争之后顶住了恺撒的军队。1959 年 10 月 29 日它在《领航员》杂志上首次亮相，勒内·戈西尼编剧，阿尔贝·乌代尔佐作画；第一本单行本《高卢英雄阿斯泰利克斯》1961 年出版。村子没有名字，相传原型是布列塔尼的埃尔基",
+   "highlight_en": [
+    "Erquy"
+   ],
+   "highlight_zh": [
+    "埃尔基"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Asterix ('a French comic album series about a Gaulish village which, thanks to a magic potion that enhances strength, resists the forces of Julius Caesar's Roman Republic Army in the time after the Gallic Wars'; 'debuting in the first issue on 29 October 1959. In 1961, the first book was put together, titled Asterix the Gaul')"
+  },
+  {
+   "id": "pg-corto-1",
+   "book_id": "ballad-of-the-salty-sea",
+   "place_id": "pg-bougainville",
+   "location": "The opening",
+   "location_zh": "开篇",
+   "text_en": "The Ballad of the Salty Sea is the first adventure of Corto Maltese, written and drawn by the Italian Hugo Pratt and first published between 1967 and 1969. It takes place in Melanesia between 1913 and 1915. On its first page the Pacific falls calm after a storm, and the Russian pirate Rasputin, sailing a Fijian catamaran, picks up two young castaways in a lifeboat off Bougainville Island. Le Monde's list of the hundred books of the twentieth century includes it",
+   "text_zh": "《咸海叙事曲》是科尔托·马尔特塞的第一次历险，意大利人雨果·普拉特编绘，1967 至 1969 年首次发表。故事发生在 1913 到 1915 年的美拉尼西亚。开篇时太平洋上风暴刚停，俄国海盗拉斯普京驾着一艘斐济双体船，在布干维尔岛外海捞起救生艇里两个年轻的落难者。《世界报》的二十世纪一百本书里有它",
+   "highlight_en": [
+    "Bougainville Island"
+   ],
+   "highlight_zh": [
+    "布干维尔岛"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Ballad_of_the_Salty_Sea ('the first episode of the adventures of Corto Maltese ... written and drawn by the Italian comic book creator Hugo Pratt. It was published for the first time between 1967 and 1969 ... It takes place in Melanesia (Western Oceania), shortly before World War I, between 1913 and 1915'; 'the Pacific Ocean becomes calm after a terrible storm. Russian pirate Rasputin sails aboard a Fijian catamaran ... two young unconscious castaways in a lifeboat, off Bougainville Island') ; https://en.wikipedia.org/wiki/Le_Monde%27s_100_Books_of_the_Century"
+  },
+  {
+   "id": "us-peanuts-1",
+   "book_id": "peanuts",
+   "place_id": "us-schulz-museum",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Peanuts is an American comic strip written and drawn by Charles M. Schulz. It ran from 2 October 1950 to 13 February 2000, 17,897 strips in all, and at the time of Schulz's death appeared in more than 2,600 newspapers. The museum of his work is in Santa Rosa, where he died",
+   "text_zh": "《花生漫画》是查尔斯·舒尔茨编绘的美国报纸连环画，从 1950 年 10 月 2 日连载到 2000 年 2 月 13 日，一共 17,897 篇；他去世时有两千六百多家报纸在登。纪念他的博物馆在圣罗莎，他也是在这里去世的",
+   "highlight_en": [
+    "Santa Rosa"
+   ],
+   "highlight_zh": [
+    "圣罗莎"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Peanuts ('The strip originally ran from October 2, 1950 to February 13, 2000 ... with 17,897 strips published in all ... At the time of Schulz's death in 2000, Peanuts ran in over 2,600 newspapers')"
+  },
+  {
+   "id": "us-peanuts-2",
+   "book_id": "peanuts",
+   "place_id": "saint-paul",
+   "location": "Li'l Folks, 1947–1950",
+   "location_zh": "前身 Li'l Folks，1947–1950",
+   "text_en": "Before Peanuts there was Li'l Folks, a weekly panel cartoon that Charles M. Schulz drew for the St. Paul Pioneer Press, his hometown newspaper, from 1947 to 1950. The name Charlie Brown first appeared in it, and so did a dog that looked much like the early Snoopy",
+   "text_zh": "《花生漫画》的前身叫 Li'l Folks，是查尔斯·舒尔茨 1947 到 1950 年给家乡报纸《圣保罗先锋报》画的每周单幅漫画。“查理·布朗”这个名字最早就出现在那里，还有一条很像早期史努比的狗",
+   "highlight_en": [
+    "St. Paul Pioneer Press"
+   ],
+   "highlight_zh": [
+    "《圣保罗先锋报》"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Peanuts ('Peanuts was originally titled Li'l Folks, a weekly panel cartoon that appeared in the St. Paul Pioneer Press (Schulz's hometown newspaper) from 1947 to 1950. Li'l Folks marked the first appearance of the name \"Charlie Brown\", also featuring a dog that looked much like the early 1950s version of Snoopy')"
+  },
+  {
+   "id": "uk-sandman-1",
+   "book_id": "the-sandman-gaiman",
+   "place_id": "uk-portchester-gaiman",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "The Sandman is a dark fantasy comic series written by Neil Gaiman for DC Comics, with many artists, which ran for 75 issues from January 1989 to March 1996. Its main character is Dream, also called Morpheus; the story is about how he is captured and afterwards learns that change is sometimes inevitable. It is pinned on Portchester, where Gaiman was born",
+   "text_zh": "《睡魔》是尼尔·盖曼为 DC 漫画写的黑暗奇幻系列，先后有多位画家执笔，从 1989 年 1 月到 1996 年 3 月共出了 75 期。主角是“梦”，又叫墨菲斯；故事讲他怎样被人囚禁，后来又怎样明白有些改变躲不过。这部作品挂在盖曼的出生地波特切斯特",
+   "highlight_en": [
+    "Portchester"
+   ],
+   "highlight_zh": [
+    "波特切斯特"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Sandman_(comic_book) ('a dark fantasy horror comic book series written by Neil Gaiman and published by DC Comics ... The original series ran for 75 issues from January 1989 to March 1996'; 'a story about how Morpheus, the Lord of Dreams, is captured and subsequently learns that sometimes change is inevitable')"
+  },
+  {
+   "id": "us-jimmy-corrigan-1",
+   "book_id": "jimmy-corrigan",
+   "place_id": "chicago",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Jimmy Corrigan, the Smartest Kid on Earth is a graphic novel by Chris Ware, published as a book in 2000 after starting in May 1992 as a weekly strip in the Chicago paper Newcity. Running through its present-day story is a long sequence set at the 1893 World's Columbian Exposition in Chicago, which follows Jimmy's grandfather as a lonely child living with an abusive father",
+   "text_zh": "《吉米·科瑞根：地球上最聪明的小子》是克里斯·韦尔的图像小说，1992 年 5 月起在芝加哥的周报 Newcity 上连载，2000 年成书。在当下的故事之间，穿插着一大段 1893 年芝加哥世界哥伦布博览会的往事：吉米的祖父那时还是个孤单的孩子，跟着一个虐待他的父亲过日子",
+   "highlight_en": [
+    "Chicago"
+   ],
+   "highlight_zh": [
+    "芝加哥"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Jimmy_Corrigan,_the_Smartest_Kid_on_Earth ('Pantheon Books released the book in 2000'; 'began as a weekly comic strip in May 1992 for the Chicago-area alternative weekly Newcity'; 'an extended historical sequence set during the 1893 World's Columbian Exposition in Chicago, following Jimmy's grandfather as a lonely child living with an abusive father')"
+  },
+  {
+   "id": "us-bone-1",
+   "book_id": "bone-jeff-smith",
+   "place_id": "us-columbus-ohio-bone",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Bone is an American fantasy comic written and drawn by Jeff Smith, serialised in 55 issues from 1991 to 2004 and mostly published by his own company, Cartoon Books. It mixes comedy with dark fantasy. Its world is invented, so the series is pinned on Columbus, where Smith grew up and first drew some of its characters for his university newspaper",
+   "text_zh": "Bone 是杰夫·史密斯编绘的美国奇幻漫画，1991 到 2004 年共出 55 期，大部分由他自己的公司 Cartoon Books 出版，喜剧和黑暗奇幻掺在一起。书里的世界是虚构的，所以挂在哥伦布：史密斯在这里长大，最早也是在这里的大学校报上画出其中几个角色",
+   "highlight_en": [
+    "Columbus"
+   ],
+   "highlight_zh": [
+    "哥伦布"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Bone_(comics) ('an American fantasy comic book limited series written and illustrated by Jeff Smith, originally serialized in 55 irregularly released issues from 1991 to 2004. The series is primarily self-published by Smith's company, Cartoon Books ... The series intertwines comedy and dark fantasy')"
+  },
+  {
+   "id": "ba-fax-1",
+   "book_id": "fax-from-sarajevo",
+   "place_id": "ba-sarajevo",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Fax from Sarajevo is a nonfiction graphic novel by the American comics artist Joe Kubert, published in 1996. It grew out of the faxes that his friend and agent Ervin Rustemagić sent during the siege of Sarajevo. Rustemagić and his family, whose home in the suburb of Dobrinja had been destroyed, were trapped in the city for a year and a half and reached the outside world by fax when they could",
+   "text_zh": "《萨拉热窝传真》是美国漫画家乔·库伯特的纪实图像小说，1996 年出版。它的底本是他的朋友、经纪人埃尔文·鲁斯特马吉奇在萨拉热窝围城期间发出的一份份传真。鲁斯特马吉奇一家在多布里尼亚郊区的房子被毁，在城里困了一年半，只能在能发的时候靠传真和外面联系",
+   "highlight_en": [
+    "Sarajevo"
+   ],
+   "highlight_zh": [
+    "萨拉热窝"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Fax_from_Sarajevo ('a nonfiction graphic novel by veteran American comic book artist Joe Kubert, published in 1996 ... originated as a series of faxes from European comics agent Ervin Rustemagić during the Serbian siege of Sarajevo ... whose home and possessions in the suburb of Dobrinja were destroyed, spent one-and-a-half years trapped in Sarajevo, communicating with the outside world via fax when they could')"
+  },
+  {
+   "id": "us-monsters-1",
+   "book_id": "my-favorite-thing-is-monsters",
+   "place_id": "chicago",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "My Favorite Thing Is Monsters is the two-volume first graphic novel of Emil Ferris. A young girl, Karen Reyes, investigates the death of her neighbour in the Chicago of the 1960s. Ferris began it after West Nile virus left her paralysed at forty; it draws on her own childhood in Chicago and her love of monsters and horror",
+   "text_zh": "《我最爱的是怪物》是埃米尔·费里斯的第一部图像小说，分两卷。小女孩卡伦·雷耶斯在 1960 年代的芝加哥追查邻居的死因。费里斯四十岁时染上西尼罗河病毒瘫痪，之后才动笔；书里用的是她自己在芝加哥的童年，和她对怪物、恐怖片的喜爱",
+   "highlight_en": [
+    "Chicago"
+   ],
+   "highlight_zh": [
+    "芝加哥"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/My_Favorite_Thing_Is_Monsters ('a two-volume debut graphic novel by American writer Emil Ferris. It portrays a young girl named Karen Reyes investigating the death of her neighbor in 1960s Chicago. Ferris started working on the novel after contracting West Nile virus and becoming paralyzed at age forty ... The work draws on Ferris's childhood growing up in Chicago and her love of monsters and horror media')"
+  },
+  {
+   "id": "us-laguardia-1",
+   "book_id": "laguardia-okorafor",
+   "place_id": "us-laguardia-airport",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "LaGuardia is a four-issue Africanfuturist comic by the Nigerian-American writer Nnedi Okorafor and the artist Tana Ford, published from December 2018 to March 2019. It is set in the same universe as Okorafor's Lagoon and Binti, and grew out of her own experience with airport security at LaGuardia Airport. The collected edition won both an Eisner Award and a Hugo Award in 2020",
+   "text_zh": "《拉瓜迪亚》是尼日利亚裔美国作家恩内迪·奥科拉弗和画家塔纳·福特的四期非洲未来主义漫画，2018 年 12 月到 2019 年 3 月出版，和她的《潟湖》《宾蒂》同属一个世界，起因是她自己在拉瓜迪亚机场过安检的经历。合订本 2020 年同时拿了艾斯纳奖和雨果奖",
+   "highlight_en": [
+    "LaGuardia Airport"
+   ],
+   "highlight_zh": [
+    "拉瓜迪亚机场"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/LaGuardia_(comics) ('a four-issue Africanfuturist comic book limited series by Nigerian-American writer Nnedi Okorafor and artist Tana Ford ... from December 2018–March 2019 ... takes place in the same universe as Okorafor's Lagoon and Binti trilogy ... In 2020, the collected trade won an Eisner Award and a Hugo Award')"
+  },
+  {
+   "id": "jp-doraemon-1",
+   "book_id": "doraemon",
+   "place_id": "jp-takaoka-fujiko",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Doraemon is a manga by Fujiko F. Fujio, first serialised in 1969; selected chapters fill forty-five volumes published from 1974 to 1996. An earless robot cat called Doraemon comes back from the twenty-second century to help a boy, Nobita Nobi, through his daily life. Nobita's neighbourhood in Tokyo's Nerima Ward is invented, so the series is pinned on Takaoka, where its author was born. It won the Tezuka Osamu Cultural Prize in 1997",
+   "text_zh": "《哆啦A梦》是藤子·F·不二雄的漫画，1969 年开始连载，选出的篇章编成四十五卷，1974 到 1996 年出版。没有耳朵的机器猫哆啦A梦从二十二世纪回来，帮男孩野比大雄过他的日子。大雄住的那片东京练马区街区是虚构的，所以这部作品挂在作者的出生地高冈。1997 年它获手冢治虫文化奖",
+   "highlight_en": [
+    "Takaoka"
+   ],
+   "highlight_zh": [
+    "高冈"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Doraemon ('First serialized in 1969, the manga's selected chapters were collected in 45 volumes published by Shogakukan from 1974 to 1996. The story revolves around an earless robotic cat named Doraemon, who travels back in time from the 22nd century to assist a boy named Nobita Nobi'; 'the fictional neighborhood in Nerima Ward, Tokyo where Nobita Nobi and his friends live'; 'the Tezuka Osamu Cultural Prize in 1997')"
+  },
+  {
+   "id": "jp-one-piece-1",
+   "book_id": "one-piece",
+   "place_id": "jp-kumamoto-one-piece",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "One Piece is a manga by Eiichiro Oda, serialised in Weekly Shōnen Jump since July 1997. It follows Monkey D. Luffy and his crew, the Straw Hats, in search of the treasure called the One Piece, which would make him King of the Pirates. Its seas are invented, so the series is pinned on Kumamoto, where Oda was born and where a statue of Luffy stands in front of the prefectural office",
+   "text_zh": "《海贼王》是尾田荣一郎的漫画，1997 年 7 月起在《周刊少年 Jump》连载。蒙奇·D·路飞带着草帽一伙出海，要找到名叫 One Piece 的大秘宝，当上海贼王。书里的海是虚构的，所以这部作品挂在熊本：尾田生在这里，县厅前立着路飞的铜像",
+   "highlight_en": [
+    "Kumamoto"
+   ],
+   "highlight_zh": [
+    "熊本"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/One_Piece ('a Japanese manga series written and illustrated by Eiichiro Oda. It follows the adventures of Monkey D. Luffy and his crew, the Straw Hats, as he searches for the legendary treasure known as the \"One Piece\" to become the next King of the Pirates. The manga has been serialized in Shueisha's manga magazine Weekly Shōnen Jump since July 1997')"
+  },
+  {
+   "id": "jp-dragon-ball-1",
+   "book_id": "dragon-ball",
+   "place_id": "jp-kiyosu-toriyama",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Dragon Ball is a manga by Akira Toriyama, serialised in Weekly Shōnen Jump from 1984 to 1995; its 519 chapters fill 42 volumes. It follows Son Goku from childhood to adulthood as he trains in martial arts and searches for the seven Dragon Balls, which summon a wish-granting dragon. Toriyama took his inspiration from the Chinese novel Journey to the West and from Hong Kong martial arts films. The world is invented, so the series is pinned on Kiyosu, where he was born",
+   "text_zh": "《龙珠》是鸟山明的漫画，1984 到 1995 年在《周刊少年 Jump》连载，519 话，合成 42 卷。孙悟空从小练武，四处寻找七颗能召出神龙、实现愿望的龙珠，一路长大成人。鸟山明的灵感来自中国小说《西游记》和香港功夫片。书里的世界是虚构的，所以挂在他的出生地清须",
+   "highlight_en": [
+    "Kiyosu"
+   ],
+   "highlight_zh": [
+    "清须"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Dragon_Ball_(manga) ('Originally serialized in Shueisha's manga magazine Weekly Shōnen Jump from 1984 to 1995, the 519 individual chapters were collected in 42 volumes. The story follows the adventures of Son Goku, from childhood to adulthood, as he trains in martial arts and explores the world in search of the Dragon Balls, seven magical orbs which summon a wish-granting dragon when gathered ... Dragon Ball was inspired by the Chinese novel Journey to the West and Hong Kong martial arts films')"
+  },
+  {
+   "id": "jp-slam-dunk-1",
+   "book_id": "slam-dunk",
+   "place_id": "jp-kamakurakokomae",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Slam Dunk is a manga by Takehiko Inoue, serialised in Weekly Shōnen Jump from October 1990 to June 1996 and collected in 31 volumes. Hanamichi Sakuragi, a brash and impulsive student, joins the basketball team of Shohoku High School in the Shōnan area. The Enoden level crossing beside Kamakurakōkōmae Station, on that coast, appears in the opening of the television anime",
+   "text_zh": "《灌篮高手》是井上雄彦的漫画，1990 年 10 月到 1996 年 6 月在《周刊少年 Jump》连载，共 31 卷。莽撞冲动的樱木花道进了湘南一带的湘北高中篮球队。同一片海岸上，镰仓高校前站旁的江之电道口出现在电视动画的片头里",
+   "highlight_en": [
+    "Kamakurakōkōmae Station"
+   ],
+   "highlight_zh": [
+    "镰仓高校前站"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Slam_Dunk_(manga) ('serialized in Shueisha's manga magazine Weekly Shōnen Jump from October 1990 to June 1996, with the chapters collected into 31 volumes. The story follows Hanamichi Sakuragi, a brash and impulsive high school student who joins a basketball team at Shohoku High School, located in the Shōnan area of Japan') ; https://en.wikipedia.org/wiki/Kamakurak%C5%8Dk%C5%8Dmae_Station"
+  },
+  {
+   "id": "jp-jojo-1",
+   "book_id": "jojos-bizarre-adventure",
+   "place_id": "jp-sendai-jojo",
+   "location": "Part 4, Diamond Is Unbreakable",
+   "location_zh": "第四部《不灭钻石》",
+   "text_en": "JoJo's Bizarre Adventure is a manga by Hirohiko Araki, serialised in Weekly Shōnen Jump from 1987 to 2004 and in Ultra Jump since 2005. It is divided into story arcs, each with a new hero nicknamed JoJo. In the fourth, set in 1999, Josuke Higashikata lives in the fictional Japanese town of Morioh, which Araki modelled on an area of his home town, Sendai",
+   "text_zh": "《JoJo的奇妙冒险》是荒木飞吕彦的漫画，1987 到 2004 年在《周刊少年 Jump》连载，2005 年起转到《Ultra Jump》。全书分成几部，每一部换一位外号叫 JoJo 的主角。第四部发生在 1999 年，东方仗助住在虚构的日本小镇杜王町，荒木是照着家乡仙台的一片街区画的",
+   "highlight_en": [
+    "Sendai"
+   ],
+   "highlight_zh": [
+    "仙台"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/JoJo%27s_Bizarre_Adventure ('originally serialized in Shueisha's manga magazine Weekly Shōnen Jump from 1987 to 2004, and was transferred to the monthly manga magazine Ultra Jump in 2005. The series is divided into a total of nine main story arcs, each following a new protagonist bearing the \"JoJo\" nickname'; 'In 1999 ... Josuke Higashikata, who lives in the fictional Japanese town of Morioh') ; https://en.wikipedia.org/wiki/Diamond_Is_Unbreakable"
+  },
+  {
+   "id": "jp-hokuto-1",
+   "book_id": "fist-of-the-north-star",
+   "place_id": "jp-saku-buronson",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Fist of the North Star is a manga written by Buronson and drawn by Tetsuo Hara, serialised in Weekly Shōnen Jump from 1983 to 1988 and collected in 27 volumes. On an Earth devastated by nuclear war, Kenshiro, heir to the deadly martial art Hokuto Shinken, kills his opponents by striking their vital points. There is no real place in it, so it is pinned on Saku, where Buronson was born",
+   "text_zh": "《北斗神拳》由武论尊编剧、原哲夫作画，1983 到 1988 年在《周刊少年 Jump》连载，共 27 卷。核战之后的地球上，拳四郎是致命拳法北斗神拳的传人，靠点中要害取人性命。书里没有真实的地点，所以挂在武论尊的出生地佐久",
+   "highlight_en": [
+    "Saku"
+   ],
+   "highlight_zh": [
+    "佐久"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Fist_of_the_North_Star ('written by Buronson and illustrated by Tetsuo Hara. It was serialized in Shueisha's manga magazine Weekly Shōnen Jump for 245 issues published from 1983 to 1988 and collected in 27 volumes ... Set on a post-apocalyptic Earth after a nuclear war, the story centers on a warrior named Kenshiro, the successor to a deadly martial art known as Hokuto Shinken, which gives him the ability to kill his opponents by striking their vital points')"
+  },
+  {
+   "id": "de-monster-1",
+   "book_id": "monster-urasawa",
+   "place_id": "de-duesseldorf-monster",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Monster is a manga by Naoki Urasawa, published in Big Comic Original from December 1994 to December 2001 and collected in 18 volumes. Kenzo Tenma, a Japanese neurosurgeon in Düsseldorf, sees his life come apart after he meets a former patient, Johan Liebert, who turns out to be a serial killer. It won the Grand Prize of the Tezuka Osamu Cultural Prize",
+   "text_zh": "《怪物》是浦泽直树的漫画，1994 年 12 月到 2001 年 12 月在《Big Comic Original》连载，共 18 卷。在杜塞尔多夫行医的日本脑外科医生天马贤三，重新遇上自己救过的病人约翰·李贝特之后，生活全盘崩塌；约翰是个连环杀手。这部作品获手冢治虫文化奖大奖",
+   "highlight_en": [
+    "Düsseldorf"
+   ],
+   "highlight_zh": [
+    "杜塞尔多夫"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Monster_(manga) ('published by Shogakukan in its manga magazine Big Comic Original between December 1994 and December 2001, with its chapters collected in 18 volumes. The story follows Kenzo Tenma, a Japanese neurosurgeon in Düsseldorf, Germany, whose life unravels after encountering Johan Liebert, a former patient. Johan is a sociopathic serial killer') ; https://en.wikipedia.org/wiki/Tezuka_Osamu_Cultural_Prize ('Grand Prize: Naoki Urasawa for Monster')"
+  },
+  {
+   "id": "jp-vagabond-1",
+   "book_id": "vagabond",
+   "place_id": "jp-sekigahara",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Vagabond is a manga by Takehiko Inoue, serialised in the magazine Morning since September 1998 and on hiatus since May 2015, with 37 volumes collected. Based on Eiji Yoshikawa's novel Musashi, it is a fictionalised life of the swordsman Miyamoto Musashi, and it begins in 1600 on the battlefield of Sekigahara. It won the Grand Prize of the Tezuka Osamu Cultural Prize in 2002",
+   "text_zh": "《浪客行》是井上雄彦的漫画，1998 年 9 月起在《Morning》连载，2015 年 5 月起休刊，已出 37 卷。它以吉川英治的小说《宫本武藏》为底本，把剑客宫本武藏的一生重新讲了一遍，故事从 1600 年的关原战场开始。2002 年获手冢治虫文化奖大奖",
+   "highlight_en": [
+    "Sekigahara"
+   ],
+   "highlight_zh": [
+    "关原"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Vagabond_(manga) ('Based on Eiji Yoshikawa's novel Musashi, the story is a fictionalized account of the life of the Japanese swordsman, Miyamoto Musashi. It has been serialized in Kodansha's manga magazine Morning since September 1998, with its chapters collected in 37 volumes ... on indefinite hiatus since May 2015'; 'the Grand Prize of the sixth Tezuka Osamu Cultural Prize in 2002')"
+  },
+  {
+   "id": "jp-astro-boy-1",
+   "book_id": "astro-boy",
+   "place_id": "jp-takadanobaba-station",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Astro Boy is a manga by Osamu Tezuka, serialised in the magazine Shōnen from 1952 to 1968; its 112 chapters fill 23 volumes. Astro is an android boy with human feelings, built by the scientist Umataro Tenma in the likeness of his son Tobio, who died in an accident; sold to a robot circus, he is rescued by Professor Ochanomizu. The series is set in the Takadanobaba area of Tokyo, and its theme tune plays at Takadanobaba Station today",
+   "text_zh": "《铁臂阿童木》是手冢治虫的漫画，1952 到 1968 年在《少年》杂志连载，112 话，合成 23 卷。阿童木是个有人类感情的机器人男孩，科学家天马博士照着车祸身亡的儿子飞雄造出了他；他被卖到机器人马戏团，后来由御茶水博士救了出来。故事放在东京的高田马场一带，如今高田马场站还在放它的主题曲",
+   "highlight_en": [
+    "Takadanobaba Station"
+   ],
+   "highlight_zh": [
+    "高田马场站"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Astro_Boy ('a Japanese manga series written and illustrated by Osamu Tezuka. It was serialized in Kobunsha's Shōnen from 1952 to 1968, with its 112 chapters collected in 23 volumes ... an android young boy with human emotions who is created by scientist Umataro Tenma in the likeness of his son Tobio after the latter's death in an accident. Eventually, Astro is sold to a robot circus run by ringleader Hamegg, but is saved from his servitude by Professor Ochanomizu') ; https://en.wikipedia.org/wiki/Takadanobaba_Station"
+  }
+ ],
+ "existing_book_ids": {
+  "us-new-york": [
+   "watchmen"
+  ]
+ },
+ "place_note_updates": {
+  "us-new-york": {
+   "add_en": "Watchmen, the comic by Alan Moore and Dave Gibbons, opens on 12 October 1985 with New York detectives investigating a murder",
+   "add_zh": "阿兰·摩尔和戴夫·吉本斯的漫画《守望者》，从 1985 年 10 月 12 日纽约警探调查一桩命案开始"
+  }
+ }
+}

@@ -298,5 +298,14 @@ window.RA_DATA.books = [
   // —— 12-08: Project Hail Mary and the Arrival location (tools/content/batches/add_batch5_1208.py) ——
   { id: "project-hail-mary", title: "Project Hail Mary", title_zh: "挽救计划", author: "Andy Weir", author_zh: "安迪·威尔", year: "2021", orig_lang: "en", public_domain: false, source_url: null },
   // —— 12-08: 84, Charing Cross Road (tools/content/batches/add_batch6_1208.py) ——
-  { id: "84-charing-cross-road", title: "84, Charing Cross Road", title_zh: "查令十字街84号", author: "Helene Hanff", author_zh: "海伦·汉芙", year: "1970", orig_lang: "en", public_domain: false, source_url: null }
+  { id: "84-charing-cross-road", title: "84, Charing Cross Road", title_zh: "查令十字街84号", author: "Helene Hanff", author_zh: "海伦·汉芙", year: "1970", orig_lang: "en", public_domain: false, source_url: null },
+  // —— 12-08: comics and manga (tools/content/batches/add_batch7_1208.py) ——
+  { id: "watchmen", title: "Watchmen", title_zh: "守望者", author: "Alan Moore and Dave Gibbons", author_zh: "阿兰·摩尔、戴夫·吉本斯", year: "1986–1987", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "maus", title: "Maus", title_zh: "鼠族", author: "Art Spiegelman", author_zh: "阿特·斯皮格曼", year: "1980–1991", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "peanuts", title: "Peanuts", title_zh: "花生漫画", author: "Charles M. Schulz", author_zh: "查尔斯·舒尔茨", year: "1950–2000", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "jimmy-corrigan", title: "Jimmy Corrigan, the Smartest Kid on Earth", title_zh: "吉米·科瑞根：地球上最聪明的小子", author: "Chris Ware", author_zh: "克里斯·韦尔", year: "2000", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "bone-jeff-smith", title: "Bone", title_zh: "骨头", author: "Jeff Smith", author_zh: "杰夫·史密斯", year: "1991–2004", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "fax-from-sarajevo", title: "Fax from Sarajevo", title_zh: "萨拉热窝传真", author: "Joe Kubert", author_zh: "乔·库伯特", year: "1996", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "my-favorite-thing-is-monsters", title: "My Favorite Thing Is Monsters", title_zh: "我最爱的是怪物", author: "Emil Ferris", author_zh: "埃米尔·费里斯", year: "2017", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "laguardia-okorafor", title: "LaGuardia", title_zh: "拉瓜迪亚", author: "Nnedi Okorafor and Tana Ford", author_zh: "恩内迪·奥科拉弗、塔纳·福特", year: "2018–2019", orig_lang: "en", public_domain: false, source_url: null }
 ];
