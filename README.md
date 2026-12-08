@@ -6,7 +6,7 @@ The Reader's Atlas is a literary map of the world. Every marker is a real place 
 
 **Live site:** https://ayla711.github.io/readers-atlas/
 
-![The Reader's Atlas: a globe with excerpt cards pinned to Alexandria, Stonehenge, Konya and Essaka, beside a shelf of favourite books](docs/images/cover.jpg)
+![The Reader's Atlas: a globe with excerpt cards pinned to Alexandria, Stonehenge, Konya and Essaka, against a wall of bookshelves, one shelf of favourite books picked out](docs/images/cover.jpg)
 
 | Books | Excerpts | Places | Countries and territories |
 |---:|---:|---:|---:|
