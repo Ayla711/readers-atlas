@@ -21,12 +21,16 @@
   const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   const $ = (sel) => document.querySelector(sel);
   const visible = (el) => { if (!el) return false; const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
-  // several things ringed as one (the two tabs): a stand-in that answers with the box around them all
-  const together = (...els) => {
-    els = els.filter(visible);
-    if (!els.length) return null;
+  // several things ringed as one (the two tabs): a stand-in that answers with the box around them all. It is given
+  // ways to find the things, not the things, and looks them up each time it is asked: the page may draw itself again
+  // under a step (the reader's records arriving), and a thing that has left the page answers with a box at the top
+  // left corner, so the ring ran from there to the tab (12-08, My travels, signed in)
+  const together = (...find) => {
+    const els = () => find.map((f) => f()).filter(visible);
+    if (!els().length) return null;
     return { getBoundingClientRect() {
-      const rs = els.map((e) => e.getBoundingClientRect());
+      const rs = els().map((e) => e.getBoundingClientRect());
+      if (!rs.length) return { left: 0, top: 0, right: 0, bottom: 0, width: 0, height: 0 };
       const left = Math.min(...rs.map((r) => r.left)), top = Math.min(...rs.map((r) => r.top));
       const right = Math.max(...rs.map((r) => r.right)), bottom = Math.max(...rs.map((r) => r.bottom));
       return { left, top, right, bottom, width: right - left, height: bottom - top };
@@ -168,9 +172,9 @@
     { key: "search", target: () => $("#search-input"), side: ["bottom", "left"] },
     // signed out: the one card about signing in, over the two tabs and the sign-in card
     { key: "signIn", route: "#/reading", when: signedOut,
-      target: () => together(tab("travel"), tab("reading"), $("#reader .acct-card")), side: ["left", "bottom"], pad: 6 },
+      target: () => together(() => tab("travel"), () => tab("reading"), () => $("#reader .acct-card")), side: ["left", "bottom"], pad: 6 },
     // signed in: their travels, then their account
-    { key: "travels", route: "#/travel", when: () => !signedOut(), target: () => together(tab("travel"), $("#reader .tstats")), side: ["left", "bottom"] },
+    { key: "travels", route: "#/travel", when: () => !signedOut(), target: () => together(() => tab("travel"), () => $("#reader .tstats")), side: ["left", "bottom"] },
     { key: "account", route: "#/travel", when: () => !signedOut(), target: () => $("#account-btn"), side: ["bottom", "left"], pad: 5 },
     // the last card points at the real ? button: the world page keeps the panel tucked away, so it is opened first
     // (12-08: the card used to sit in the middle and speak of a ? that was not on the screen)
