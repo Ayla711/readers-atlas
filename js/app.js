@@ -2213,14 +2213,17 @@
       ${related}`), keepScroll);
     hydratePhotos(reader);
   }
-  // a freely licensed photo after the place's introduction; the credit line is a licence requirement
+  // a freely licensed photo after the place's introduction; the credit line is a licence requirement.
+  // A busy place (a cemetery with many writers' graves) may carry more photos in photos_more, each with its own caption.
   function photoHTML(p) {
-    const ph = p.photo;
-    if (!ph) return "";
-    const alt = zh() ? ph.alt_zh : ph.alt_en;
+    if (!p.photo) return "";
+    return [p.photo, ...(p.photos_more || [])].map(figureHTML).join("");
+  }
+  function figureHTML(ph) {
+    const alt = zh() ? ph.alt_zh : ph.alt_en, cap = zh() ? ph.caption_zh : ph.caption_en;
     return `<figure class="place-photo">
-        <img src="${esc(ph.file)}" alt="${esc(alt)}" width="${ph.width}" height="${ph.height}" decoding="async">
-        <figcaption>${T().photoCredit} <a href="${esc(ph.source)}" target="_blank" rel="noopener">${esc(ph.author)}</a> · <a href="${esc(ph.license_url)}" target="_blank" rel="noopener">${esc(ph.license)}</a>${ph.cropped ? ` · ${T().photoCropped}` : ""}</figcaption>
+        <img src="${esc(ph.file)}" alt="${esc(alt)}" width="${ph.width}" height="${ph.height}" loading="lazy" decoding="async">
+        <figcaption>${cap ? `<span class="place-photo-cap">${esc(cap)}</span>` : ""}${T().photoCredit} <a href="${esc(ph.source)}" target="_blank" rel="noopener">${esc(ph.author)}</a> · <a href="${esc(ph.license_url)}" target="_blank" rel="noopener">${esc(ph.license)}</a>${ph.cropped ? ` · ${T().photoCropped}` : ""}</figcaption>
       </figure>`;
   }
   function authorRow(a) {

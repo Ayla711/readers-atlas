@@ -248,6 +248,7 @@ body.lang-zh .country-label .cl-counts { font-style: normal; }
 .place-photo figcaption { margin-top: 6px; font: 400 10.5px/1.4 var(--font-mono); color: var(--ink-soft); }
 .place-photo figcaption a { color: inherit; text-decoration: underline; text-decoration-color: var(--paper-line); text-underline-offset: 2px; }
 .place-photo figcaption a:hover { color: var(--ink); }
+.place-photo-cap { display: block; margin-bottom: 2px; font: 500 12px/1.4 var(--font-ui); color: var(--ink); }
 .focus-chip {
   display: inline-flex; align-items: center; gap: 10px; margin-top: 10px; padding: 5px 6px 5px 10px; pointer-events: auto;
   background: var(--paper-raised); border: 1px solid var(--paper-line); border-radius: var(--radius-pill); box-shadow: var(--shadow-card);

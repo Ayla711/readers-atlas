@@ -113,10 +113,16 @@ let photos = 0;
 for (const p of places) {
   if (!p.photo) continue;
   photos++;
-  const ph = p.photo, label = `place ${p.id} photo`;
-  need(ph, ["file", "author", "license", "license_url", "source", "alt_en", "alt_zh"], label);
-  if (ph.license && !PHOTO_LICENSE.test(ph.license)) err(`${label}: licence "${ph.license}" is not on the allowed list`);
-  if (ph.file && !fs.existsSync(path.join(__dirname, "..", ph.file))) err(`${label}: file ${ph.file} is missing`);
+  const extra = p.photos_more || [];
+  if (!Array.isArray(extra)) { err(`place ${p.id}: photos_more must be a list`); continue; }
+  photos += extra.length;
+  [p.photo, ...extra].forEach((ph, i) => {
+    const label = i ? `place ${p.id} photos_more[${i - 1}]` : `place ${p.id} photo`;
+    need(ph, ["file", "author", "license", "license_url", "source", "alt_en", "alt_zh"].concat(i ? ["caption_en", "caption_zh"] : []), label);
+    if (ph.license && !PHOTO_LICENSE.test(ph.license)) err(`${label}: licence "${ph.license}" is not on the allowed list`);
+    if (ph.file && !fs.existsSync(path.join(__dirname, "..", ph.file))) err(`${label}: file ${ph.file} is missing`);
+    if (ph.width && ph.height && ph.width < ph.height) err(`${label}: portrait images are not used`);
+  });
 }
 const placeRegion = {};
 for (const p of places) {
