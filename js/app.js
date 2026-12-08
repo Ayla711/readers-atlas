@@ -1622,7 +1622,18 @@
     if (panelOpen === open) return;
     panelOpen = open;
     dropChrome();
-    setTimeout(() => { dropChrome(); regionLayoutDone = false; if (gLabels.style.display !== "none") scheduleRegionLayout(); }, 500); // after the slide
+    setTimeout(() => {                                             // after the slide
+      dropChrome(); regionLayoutDone = false; if (gLabels.style.display !== "none") scheduleRegionLayout();
+      // the cover title sits in the middle of the map, so it has moved with the panel: the country names are set
+      // out again around where it is now (12-08: names lay under the title once the panel closed after the tour)
+      if (coverOn) placeCountryLabels();
+    }, 500);
+    // and once more when the title itself has stopped (a busy page can start its slide late)
+    const cover = document.querySelector(".cover");
+    if (cover && !cover.dataset.watched) {
+      cover.dataset.watched = "1";
+      cover.addEventListener("transitionend", (e) => { if (e.target === cover && e.propertyName === "right" && coverOn) { coverCache = null; placeCountryLabels(); } });
+    }
     document.body.classList.toggle("panel-closed", !open);
     document.getElementById("panel-open").setAttribute("aria-expanded", String(open));
     regionLayoutDone = false; // the free space for region names changed
