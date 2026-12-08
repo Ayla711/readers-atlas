@@ -296,5 +296,7 @@ window.RA_DATA.books = [
   { id: "stars-my-destination", title: "The Stars My Destination", title_zh: "群星，我的归宿", author: "Alfred Bester", author_zh: "阿尔弗雷德·贝斯特", year: "1956", orig_lang: "en", public_domain: false, source_url: null },
   { id: "fifth-season", title: "The Fifth Season", title_zh: "第五季", author: "N. K. Jemisin", author_zh: "N. K. 杰米辛", year: "2015", orig_lang: "en", public_domain: false, source_url: null },
   // —— 12-08: Project Hail Mary and the Arrival location (tools/content/batches/add_batch5_1208.py) ——
-  { id: "project-hail-mary", title: "Project Hail Mary", title_zh: "挽救计划", author: "Andy Weir", author_zh: "安迪·威尔", year: "2021", orig_lang: "en", public_domain: false, source_url: null }
+  { id: "project-hail-mary", title: "Project Hail Mary", title_zh: "挽救计划", author: "Andy Weir", author_zh: "安迪·威尔", year: "2021", orig_lang: "en", public_domain: false, source_url: null },
+  // —— 12-08: 84, Charing Cross Road (tools/content/batches/add_batch6_1208.py) ——
+  { id: "84-charing-cross-road", title: "84, Charing Cross Road", title_zh: "查令十字街84号", author: "Helene Hanff", author_zh: "海伦·汉芙", year: "1970", orig_lang: "en", public_domain: false, source_url: null }
 ];

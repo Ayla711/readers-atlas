@@ -1,0 +1,21 @@
+{
+ "books": [
+  {"id": "84-charing-cross-road", "title": "84, Charing Cross Road", "title_zh": "查令十字街84号", "author": "Helene Hanff", "author_zh": "海伦·汉芙", "year": "1970", "orig_lang": "en", "public_domain": false, "source_url": null, "country": "us"}
+ ],
+ "places": [
+  {"id": "uk-84-charing-cross-road", "country": "uk", "name": "84 Charing Cross Road (site of Marks & Co)", "name_zh": "查令十字街 84 号（马克斯书店旧址）", "lat": 51.51361111, "lon": -0.12916667, "place_type": "original",
+   "coord_source": "English Wikipedia 'Marks & Co', article coordinates",
+   "note_en": "Marks & Co was an antiquarian bookshop at this address, founded in the 1920s by Benjamin Marks and Mark Cohen. From 1949 the New York writer Helene Hanff ordered books from it by post, and her letters to and from Frank Doel, its chief buyer, and other members of the staff became 84, Charing Cross Road (1970). Doel died in December 1968 and the shop closed in December 1970; Hanff first saw it, empty, in the summer of 1971. The building still stands, and a round brass plaque on the street front marks the site. The premises have since held other shops and restaurants; the main picture was taken in 2009",
+   "note_zh": "马克斯书店（Marks & Co）是开在这个地址的一家古旧书店，1920 年代由本杰明·马克斯和马克·科恩创办。纽约作家海伦·汉芙从 1949 年起写信向它邮购书，她和书店首席采购弗兰克·多尔以及其他店员之间的往来信件，后来成了《查令十字街84号》（1970）。多尔 1968 年 12 月去世，书店 1970 年 12 月关门；汉芙到 1971 年夏天才第一次来到这里，店里已经空了。楼还在，临街一侧有一块圆形铜牌标出原址。店面后来换过别的商店和餐馆；主图摄于 2009 年",
+   "fact_source": "https://en.wikipedia.org/wiki/Marks_%26_Co ('an antiquarian bookshop at 84 Charing Cross Road, London. The shop was founded in the 1920s by Benjamin Marks and Mark Cohen ... Marks & Co closed in 1970') ; https://en.wikipedia.org/wiki/84,_Charing_Cross_Road ('She first contacted the shop in 1949'; 'Doel died in December 1968 ... the bookshop eventually closed in December 1970. Hanff did finally visit Charing Cross Road and the empty shop in the summer of 1971'; 'The five-story building ... still exists. A circular brass plaque on a pilaster on the street frontage acknowledges the story and marks the site')"}
+ ],
+ "lines": [
+  {"id": "uk-hanff-1", "book_id": "84-charing-cross-road", "place_id": "uk-84-charing-cross-road", "location": "The book as a whole", "location_zh": "全书",
+   "text_en": "84, Charing Cross Road (1970) is made of letters. Helene Hanff, a writer in New York, could not find the obscure classics and British literature she wanted, saw an advertisement for Marks & Co in the Saturday Review of Literature, and wrote to the shop in 1949. Frank Doel, the chief buyer, answered, and the correspondence ran for twenty years. It turned into a friendship with Doel and the rest of the staff: Christmas packages, birthday presents, and food parcels sent from New York during Britain's post-war shortages. The letters range from the sermons of John Donne to how to make Yorkshire pudding. Hanff kept putting off the journey to London until it was too late: Doel died in December 1968, and she saw the empty shop only in 1971",
+   "text_zh": "《查令十字街84号》（1970）是一本由信件组成的书。纽约作家海伦·汉芙在当地买不到她想要的冷门经典和英国文学，在《星期六文学评论》上看到马克斯书店的广告，1949 年写信过去。回信的是首席采购弗兰克·多尔，这场通信持续了二十年，也变成了她和多尔以及全店店员的友谊：圣诞包裹、生日礼物，还有英国战后物资短缺时从纽约寄来的食品。信里谈的东西从约翰·多恩的布道文到约克郡布丁的做法都有。汉芙一再推迟去伦敦的行程，终于来不及：多尔 1968 年 12 月去世，她到 1971 年才看到已经空了的书店",
+   "highlight_en": ["Marks & Co"], "highlight_zh": ["马克斯书店"],
+   "fact_source": "https://en.wikipedia.org/wiki/84,_Charing_Cross_Road ('an epistolary memoir composed of letters from the twenty-year correspondence between the author and Frank Doel, chief buyer for Marks & Co'; 'in search of obscure classics and British literature titles that she had been unable to find in New York City when she noticed an ad for Marks & Co in the Saturday Review of Literature. She first contacted the shop in 1949'; 'an exchange of Christmas packages, birthday gifts and food parcels to help with the post-World War II food shortages in Britain'; 'the sermons of John Donne, how to make Yorkshire Pudding'; 'Hanff postponed visiting her English friends until too late; Doel died in December 1968') ; Chinese title and author name: the owner's choice 查令十字街84号 (zh.wikipedia has 查令十字路84号); author name zh.wikipedia, 海伦·汉芙"}
+ ],
+ "existing_book_ids": {},
+ "place_note_updates": {}
+}
