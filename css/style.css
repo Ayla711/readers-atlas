@@ -1032,6 +1032,8 @@ img.is-missing { visibility: hidden; }
 :lang(zh) .tour-kicker { font-size: 12px; letter-spacing: 0.04em; }
 .tour-card h2 { margin: 0 0 6px; font-family: var(--font-display); font-weight: 700; font-size: 19px; line-height: 1.25; color: var(--ink-title); }
 .tour-card #tour-body { margin: 0 0 14px; font-size: 13.5px; line-height: 1.55; color: var(--ink-body); }
+/* the ? button named in the words of a card, drawn as the button itself (the one beside the language button) */
+.tour-key { display: inline-block; box-sizing: border-box; width: 22px; height: 20px; margin: 0 3px; border: 1px solid var(--border-core); border-radius: var(--radius-tool); background: var(--paper-raised); font-size: 11px; font-weight: 600; line-height: 18px; text-align: center; color: var(--ink); vertical-align: 1px; }
 .tour-actions { display: flex; align-items: center; gap: 8px; }
 .tour-actions .tour-gap { flex: 1; }
 .tour-actions .ghost, .tour-actions .dark { height: 32px; padding: 4px 14px 0; font-size: 12.5px; }

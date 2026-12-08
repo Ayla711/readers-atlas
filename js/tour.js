@@ -38,6 +38,7 @@
   // key, route and side may be functions: the words and the pages depend on who is reading (signed out, My travels
   // and My books are a sign-in card; signed in, the reader's own pages) and on the book picked up on the way.
   // when: the step is shown only if this says so. enter / leave: run as the step opens and closes.
+  // shown: run once the ring and the card are up.
   const signedOut = () => !!(CLOUD && CLOUD.gated && !CLOUD.user());
   const tab = (v) => $(`.tabs .tab[data-view="${v}"]`);
   const PLACE = "#/place/westminster-bridge";
@@ -93,22 +94,61 @@
     takeSample();
   }
   // a flag planted on the place's marker, one kind after another (wishlist, trip, been), while the step is open;
-  // nothing is put on any list, and the flag comes down as the step ends
-  let flagRun = 0, flagDown = null;
+  // nothing is put on any list, and the flag comes down as the step ends.
+  // 12-08, after testing: (1) the ring is drawn around the marker with room for a flag at full height (flagRoom), not
+  // around the marker as it stands: it used to shrink and grow each time a flag was swapped, and the card and arrow
+  // twitched with it; (2) the planting starts once the ring has arrived (the step's `shown`), not while the card is
+  // still hidden; (3) a reader who already has a flag on this place saw no planting at all: their flag now steps
+  // aside for the step and is put back as it ends; (4) should the page take the shown flag down (flags are matched
+  // to the lists again whenever a country's records arrive), the next one goes up at once.
+  const SPOT = '#map .marker[data-id="westminster-bridge"]';
+  const FLAG_BOX = [[3, -26.5], [23.5, -1]];                       // a flag at full height, in the marker's own units (js/app.js, FLAG_ART)
+  function flagRoom() {                                             // looks the marker up each time: the page may have drawn it again
+    if (!$(SPOT)) return null;
+    return { closest: () => null, getBoundingClientRect() {
+      const g = $(SPOT);
+      if (!g) return { left: 0, top: 0, right: 0, bottom: 0, width: 0, height: 0 };
+      let left = Infinity, top = Infinity, right = -Infinity, bottom = -Infinity;
+      const add = (x, y) => { left = Math.min(left, x); right = Math.max(right, x); top = Math.min(top, y); bottom = Math.max(bottom, y); };
+      for (const c of g.children) {
+        if (c.classList.contains("m-flag")) continue;
+        const r = c.getBoundingClientRect();
+        if (r.width || r.height) { add(r.left, r.top); add(r.right, r.bottom); }
+      }
+      const m = g.getScreenCTM && g.getScreenCTM();
+      if (m) for (const [x, y] of FLAG_BOX) add(m.a * x + m.c * y + m.e, m.b * x + m.d * y + m.f);
+      if (left === Infinity) return { left: 0, top: 0, right: 0, bottom: 0, width: 0, height: 0 };
+      return { left, top, right, bottom, width: right - left, height: bottom - top };
+    } };
+  }
+  let flagRun = 0, flagDown = null, ownFlag = null;
   function plantFlags() {
-    const run = ++flagRun;
+    const run = ++flagRun, on = () => run === flagRun;
     (async () => {
-      for (let k = 0; run === flagRun; k = (k + 1) % 3) {
-        for (let n = 0; n < 40 && run === flagRun && !(window.RA_FLAGS && $('#map .marker[data-id="westminster-bridge"]')); n++) await wait(100);
-        if (run !== flagRun || !window.RA_FLAGS) return;
+      await wait(reduce ? 0 : 320);                                           // the ring lands first, then the flag goes up inside it
+      for (let k = 0; on(); k = (k + 1) % 3) {
+        let g = null;
+        for (let n = 0; n < 40 && on() && !(window.RA_FLAGS && (g = $(SPOT))); n++) await wait(100);
+        if (!on() || !window.RA_FLAGS || !g) return;
         if (flagDown) flagDown();
+        const own = g.querySelector(".m-flag:not(.is-demo)");
+        if (own) { ownFlag = own; own.remove(); }
         flagDown = RA_FLAGS.demo("westminster-bridge", ["wish", "trip", "been"][k]);
-        if (!flagDown) return;                                            // the reader's own flag is there: leave it be
-        await wait(reduce ? 2000 : 1600);
+        if (!flagDown) return;
+        for (let t = 0; t < (reduce ? 2000 : 1700) && on() && g.querySelector(".m-flag.is-demo"); t += 100) await wait(100);
       }
     })();
   }
-  function pullFlags() { flagRun++; if (flagDown) flagDown(); flagDown = null; }
+  function pullFlags() {
+    flagRun++;
+    if (flagDown) flagDown();
+    flagDown = null;
+    if (ownFlag) {                                                            // the reader's own flag back where it stood
+      const g = $(SPOT);
+      if (g && !g.querySelector(".m-flag")) { g.insertBefore(ownFlag, g.querySelector(".m-shape")); g.classList.add("has-flag"); }
+      ownFlag = null;
+    }
+  }
   // The order: first everything the atlas does, shown on the real pages (a place, its lines, a flag, a book, the
   // shelf); then, once, where it is all kept: signed out, one closing card about signing in; signed in, their travels
   // and their account.
@@ -119,7 +159,7 @@
     { key: "spot", route: PLACE, target: () => $('#map .marker[data-id="westminster-bridge"]'), side: ["right", "left", "bottom"], pad: 8 },
     { key: "lines", route: PLACE, target: () => $("#reader .quote"), side: ["left", "bottom"] },
     { key: "keep", route: PLACE, target: () => $("#reader .actions"), side: ["left", "top"] },
-    { key: "flag", route: PLACE, target: () => $('#map .marker[data-id="westminster-bridge"]'), side: ["right", "left", "bottom"], pad: 16, enter: plantFlags, leave: pullFlags },
+    { key: "flag", route: PLACE, target: flagRoom, side: ["right", "left", "bottom"], pad: 12, shown: plantFlags, leave: pullFlags },
     { key: "bookLink", route: PLACE, target: pickBook, side: ["left", "bottom"], pad: 4 },
     { key: "fave", route: () => `#/book/${demo.id}`, target: () => $("#reader [data-fave]"), side: ["left", "bottom"], pad: 5 },
     { key: "shelf", route: "#/reading", enter: putSample, leave: (to) => { if (!to || to.key !== "open") takeSample(); },
@@ -132,7 +172,9 @@
     // signed in: their travels, then their account
     { key: "travels", route: "#/travel", when: () => !signedOut(), target: () => together(tab("travel"), $("#reader .tstats")), side: ["left", "bottom"] },
     { key: "account", route: "#/travel", when: () => !signedOut(), target: () => $("#account-btn"), side: ["bottom", "left"], pad: 5 },
-    { key: "end", route: "" },
+    // the last card points at the real ? button: the world page keeps the panel tucked away, so it is opened first
+    // (12-08: the card used to sit in the middle and speak of a ? that was not on the screen)
+    { key: "end", route: "", panel: true, target: () => $("#tour-btn"), side: ["left", "bottom"], pad: 5 },
   ];
   const applies = (s) => !s.when || s.when();
 
@@ -281,8 +323,10 @@
     if (step.route !== undefined) go(typeof step.route === "function" ? step.route() : step.route);
     if (step.enter) { await until(() => (step.route === "#/reading" ? $("#reader h2") : document.body), 4000); await wait(250); await step.enter(); }
     if (step.panel === false && !document.body.classList.contains("panel-closed")) { const c = $("#panel-close"); if (c) c.click(); await wait(reduce ? 0 : 420); }
+    if (step.panel === true && document.body.classList.contains("panel-closed")) { const o = $("#panel-open"); if (o) o.click(); await wait(reduce ? 0 : 420); }
     target = step.target ? await until(step.target, 6000) : null;
-    if (step.target && !target) { busy = false; return show(i + dir); }        // the thing is not on this page (a narrow screen, missing data): pass over it
+    const edge = i + dir < 0 || i + dir >= STEPS.length;                       // nowhere to pass on to: the card then sits in the middle
+    if (step.target && !target && !edge) { busy = false; return show(i + dir); }        // the thing is not on this page (a narrow screen, missing data): pass over it
     if (target && target.closest && target.closest("#reader")) { intoView(target); await wait(60); }
     if (target) await settled(target);                                         // the panel may still be sliding open
     square();
@@ -291,7 +335,13 @@
     const counted = STEPS.slice(1, -1).filter(applies), w = t[typeof step.key === "function" ? step.key() : step.key];
     root.querySelector(".tour-kicker").textContent = i === 0 || i === STEPS.length - 1 ? t.kicker : t.count(counted.indexOf(step) + 1, counted.length);
     root.querySelector("#tour-title").textContent = w.title;
-    root.querySelector("#tour-body").textContent = w.body;
+    // {?} in the words is drawn as the ? button itself, so it is not read as a question mark (12-08)
+    const body = root.querySelector("#tour-body");
+    body.textContent = "";
+    w.body.split("{?}").forEach((part, n) => {
+      if (n) { const key = document.createElement("span"); key.className = "tour-key"; key.textContent = "?"; body.append(key); }
+      body.append(part);
+    });
     const skip = root.querySelector(".tour-skip"), back = root.querySelector(".tour-back"), next = root.querySelector(".tour-next");
     skip.textContent = t.skip; skip.hidden = i === STEPS.length - 1;
     back.textContent = t.back; back.hidden = i < 2;
@@ -301,6 +351,7 @@
     ink.classList.remove("is-drawn"); void ink.getBoundingClientRect(); ink.classList.add("is-drawn");   // the arrow is drawn afresh each step
     next.focus({ preventScroll: true });
     busy = false;
+    if (step.shown) step.shown();
   }
 
   function start() {
