@@ -129,5 +129,7 @@ window.RA_DATA.books = [
   { id: "de-der-wendepunkt", title: "The Turning Point", title_zh: "转折点", title_orig: "Der Wendepunkt", author: "Klaus Mann", author_zh: "克劳斯·曼", author_orig: "Klaus Mann", year: "1942", orig_lang: "en", public_domain: false, source_url: null },
   { id: "hamburg-dramaturgy", title: "Hamburg Dramaturgy", title_zh: "汉堡剧评", title_orig: "Hamburgische Dramaturgie", author: "Gotthold Ephraim Lessing", author_zh: "戈特霍尔德·埃弗莱姆·莱辛", author_orig: "Gotthold Ephraim Lessing", year: "1767–1769", orig_lang: "de", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/10055" },
   { id: "theory-of-colours", title: "Theory of Colours", title_zh: "颜色论", title_orig: "Zur Farbenlehre", author: "Johann Wolfgang von Goethe", author_zh: "歌德", author_orig: "Johann Wolfgang von Goethe", year: "1810", orig_lang: "de", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/50572" },
-  { id: "herz-auf-taille", title: "Heart on the Waistline", title_zh: "腰间的心", title_orig: "Herz auf Taille", author: "Erich Kästner", author_zh: "埃里希·凯斯特纳", author_orig: "Erich Kästner", year: "1928", orig_lang: "de", public_domain: false, source_url: null }
+  { id: "herz-auf-taille", title: "Heart on the Waistline", title_zh: "腰间的心", title_orig: "Herz auf Taille", author: "Erich Kästner", author_zh: "埃里希·凯斯特纳", author_orig: "Erich Kästner", year: "1928", orig_lang: "de", public_domain: false, source_url: null },
+  // —— 12-08: memoirs and letters (tools/content/batches/add_batch8_1208.py) ——
+  { id: "storm-of-steel", title: "Storm of Steel", title_zh: "钢铁风暴", title_orig: "In Stahlgewittern", author: "Ernst Jünger", author_zh: "恩斯特·云格尔", year: "1920", orig_lang: "de", public_domain: false, source_url: null }
 ];

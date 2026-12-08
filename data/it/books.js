@@ -117,5 +117,7 @@ window.RA_DATA.books = [
   { id: "de-vulgari-eloquentia", title: "De vulgari eloquentia (On Eloquence in the Vernacular)", title_zh: "论俗语", title_orig: "De vulgari eloquentia", author: "Dante Alighieri", author_zh: "但丁", author_orig: "Dante Alighieri", year: "c. 1302–1305", orig_lang: "la", public_domain: true, source_url: null },
   { id: "alcyone", title: "Alcyone", title_zh: "阿尔库俄涅", title_orig: "Alcyone", author: "Gabriele D'Annunzio", author_zh: "加布里埃莱·邓南遮", author_orig: "Gabriele D'Annunzio", year: "1903", orig_lang: "it", public_domain: true, source_url: null },
   // —— 12-08: comics and manga (tools/content/batches/add_batch7_1208.py) ——
-  { id: "ballad-of-the-salty-sea", title: "The Ballad of the Salty Sea", title_zh: "咸海叙事曲", title_orig: "Una ballata del mare salato", author: "Hugo Pratt", author_zh: "雨果·普拉特", year: "1967–1969", orig_lang: "it", public_domain: false, source_url: null }
+  { id: "ballad-of-the-salty-sea", title: "The Ballad of the Salty Sea", title_zh: "咸海叙事曲", title_orig: "Una ballata del mare salato", author: "Hugo Pratt", author_zh: "雨果·普拉特", year: "1967–1969", orig_lang: "it", public_domain: false, source_url: null },
+  // —— 12-08: memoirs and letters (tools/content/batches/add_batch8_1208.py) ——
+  { id: "histoire-de-ma-vie", title: "History of My Life", title_zh: "我的一生", title_orig: "Histoire de ma vie", author: "Giacomo Casanova", author_zh: "贾科莫·卡萨诺瓦", year: "1789–1798", orig_lang: "fr", public_domain: true, source_url: null }
 ];

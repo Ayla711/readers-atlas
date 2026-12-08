@@ -1,0 +1,702 @@
+{
+ "books": [
+  {
+   "id": "night-wiesel",
+   "title": "Night",
+   "title_zh": "夜",
+   "author": "Elie Wiesel",
+   "author_zh": "埃利·威塞尔",
+   "year": "1956",
+   "orig_lang": "yi",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us"
+  },
+  {
+   "id": "i-know-why-the-caged-bird-sings",
+   "title": "I Know Why the Caged Bird Sings",
+   "title_zh": "我知道笼中鸟为何歌唱",
+   "author": "Maya Angelou",
+   "author_zh": "玛雅·安吉罗",
+   "year": "1969",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us"
+  },
+  {
+   "id": "good-bye-to-all-that",
+   "title": "Good-Bye to All That",
+   "title_zh": "向一切告别",
+   "author": "Robert Graves",
+   "author_zh": "罗伯特·格雷夫斯",
+   "year": "1929",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "uk"
+  },
+  {
+   "id": "autobiography-of-alice-b-toklas",
+   "title": "The Autobiography of Alice B. Toklas",
+   "title_zh": "艾丽斯·B·托克拉斯自传",
+   "author": "Gertrude Stein",
+   "author_zh": "格特鲁德·斯泰因",
+   "year": "1933",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us"
+  },
+  {
+   "id": "up-from-slavery",
+   "title": "Up from Slavery",
+   "title_zh": "超越奴役",
+   "author": "Booker T. Washington",
+   "author_zh": "布克·T·华盛顿",
+   "year": "1901",
+   "orig_lang": "en",
+   "public_domain": true,
+   "source_url": null,
+   "country": "us"
+  },
+  {
+   "id": "twelve-years-a-slave",
+   "title": "Twelve Years a Slave",
+   "title_zh": "为奴十二年",
+   "author": "Solomon Northup",
+   "author_zh": "所罗门·诺瑟普",
+   "year": "1853",
+   "orig_lang": "en",
+   "public_domain": true,
+   "source_url": null,
+   "country": "us"
+  },
+  {
+   "id": "my-early-life",
+   "title": "My Early Life",
+   "title_zh": "我的早年生活",
+   "author": "Winston Churchill",
+   "author_zh": "温斯顿·丘吉尔",
+   "year": "1930",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "uk"
+  },
+  {
+   "id": "histoire-de-ma-vie",
+   "title": "History of My Life",
+   "title_zh": "我的一生",
+   "author": "Giacomo Casanova",
+   "author_zh": "贾科莫·卡萨诺瓦",
+   "year": "1789–1798",
+   "orig_lang": "fr",
+   "public_domain": true,
+   "source_url": null,
+   "country": "it",
+   "title_orig": "Histoire de ma vie"
+  },
+  {
+   "id": "storm-of-steel",
+   "title": "Storm of Steel",
+   "title_zh": "钢铁风暴",
+   "author": "Ernst Jünger",
+   "author_zh": "恩斯特·云格尔",
+   "year": "1920",
+   "orig_lang": "de",
+   "public_domain": false,
+   "source_url": null,
+   "country": "de",
+   "title_orig": "In Stahlgewittern"
+  },
+  {
+   "id": "diving-bell-and-the-butterfly",
+   "title": "The Diving Bell and the Butterfly",
+   "title_zh": "潜水钟与蝴蝶",
+   "author": "Jean-Dominique Bauby",
+   "author_zh": "让-多米尼克·鲍比",
+   "year": "1997",
+   "orig_lang": "fr",
+   "public_domain": false,
+   "source_url": null,
+   "country": "fr",
+   "title_orig": "Le Scaphandre et le Papillon"
+  },
+  {
+   "id": "this-boys-life",
+   "title": "This Boy's Life",
+   "title_zh": "这个男孩的一生",
+   "author": "Tobias Wolff",
+   "author_zh": "托拜厄斯·沃尔夫",
+   "year": "1989",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us"
+  },
+  {
+   "id": "dispatches-herr",
+   "title": "Dispatches",
+   "title_zh": "战地快讯",
+   "author": "Michael Herr",
+   "author_zh": "迈克尔·赫尔",
+   "year": "1977",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "us"
+  },
+  {
+   "id": "autobiography-of-a-yogi",
+   "title": "Autobiography of a Yogi",
+   "title_zh": "一个瑜伽行者的自传",
+   "author": "Paramahansa Yogananda",
+   "author_zh": "帕拉宏撒·尤迦南达",
+   "year": "1946",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "in"
+  },
+  {
+   "id": "black-lamb-and-grey-falcon",
+   "title": "Black Lamb and Grey Falcon",
+   "title_zh": "黑羊与灰鹰",
+   "author": "Rebecca West",
+   "author_zh": "丽贝卡·韦斯特",
+   "year": "1941",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "uk"
+  },
+  {
+   "id": "down-and-out-in-paris-and-london",
+   "title": "Down and Out in Paris and London",
+   "title_zh": "巴黎伦敦落魄记",
+   "author": "George Orwell",
+   "author_zh": "乔治·奥威尔",
+   "year": "1933",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "uk"
+  },
+  {
+   "id": "road-to-wigan-pier",
+   "title": "The Road to Wigan Pier",
+   "title_zh": "通往威根码头之路",
+   "author": "George Orwell",
+   "author_zh": "乔治·奥威尔",
+   "year": "1937",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "uk"
+  },
+  {
+   "id": "letters-of-madame-de-sevigne",
+   "title": "Letters of Madame de Sévigné",
+   "title_zh": "塞维涅夫人书信集",
+   "author": "Madame de Sévigné",
+   "author_zh": "塞维涅夫人",
+   "year": "1725",
+   "orig_lang": "fr",
+   "public_domain": true,
+   "source_url": null,
+   "country": "fr",
+   "title_orig": "Lettres"
+  }
+ ],
+ "places": [
+  {
+   "id": "us-stamps-arkansas",
+   "country": "us",
+   "name": "Stamps, Arkansas (Maya Angelou's childhood)",
+   "name_zh": "阿肯色州斯坦普斯（玛雅·安吉罗的童年）",
+   "lat": 33.35805556,
+   "lon": -93.50027778,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Stamps, Arkansas', article coordinates",
+   "note_en": "A small city in Lafayette County, Arkansas. I Know Why the Caged Bird Sings begins when three-year-old Maya and her older brother are sent here to live with their grandmother. The picture shows the old Bodcaw Bank building in Stamps",
+   "note_zh": "阿肯色州拉斐特县的小城。《我知道笼中鸟为何歌唱》一开头，三岁的玛雅和哥哥就被送到这里跟祖母过。照片是斯坦普斯的旧博德考银行楼",
+   "fact_source": "https://en.wikipedia.org/wiki/I_Know_Why_the_Caged_Bird_Sings ('The book begins when three-year-old Maya and her older brother are sent to Stamps, Arkansas, to live with their grandmother') ; https://en.wikipedia.org/wiki/Stamps,_Arkansas ('a city in Lafayette County, Arkansas')"
+  },
+  {
+   "id": "fr-bazentin-graves",
+   "country": "fr",
+   "name": "Bazentin (where Robert Graves was wounded on the Somme)",
+   "name_zh": "巴藏坦（格雷夫斯在索姆河负伤的地方）",
+   "lat": 50.031,
+   "lon": 2.7639,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Bazentin', article coordinates",
+   "note_en": "A commune in the Somme department. On 20 July 1916, during the Somme offensive, Robert Graves was wounded while leading his men through the cemetery at Bazentin-le-Petit church; the wound looked so grave that the army reported him dead to his family. He tells it in Good-Bye to All That. The picture shows the commune's church today",
+   "note_zh": "索姆省的一个市镇。1916 年 7 月 20 日索姆河战役中，罗伯特·格雷夫斯带着部下穿过小巴藏坦教堂旁的墓地时负了伤，伤势看上去太重，军方向他家里报了阵亡。这件事他写进了《向一切告别》。照片是这个市镇今天的教堂",
+   "fact_source": "https://en.wikipedia.org/wiki/Good-Bye_to_All_That ('In the Somme engagement, Graves was wounded while leading his men through the cemetery at Bazentin-le-petit church on 20 July 1916. The wound initially appeared so severe that military authorities erroneously reported to his family that he had died') ; https://en.wikipedia.org/wiki/Bazentin ('a commune in the Somme department')"
+  },
+  {
+   "id": "fr-27-rue-de-fleurus",
+   "country": "fr",
+   "name": "27 rue de Fleurus, Paris (Gertrude Stein and Alice B. Toklas)",
+   "name_zh": "巴黎 · 弗勒吕斯街 27 号（斯泰因和托克拉斯的家）",
+   "lat": 48.8469,
+   "lon": 2.3293,
+   "place_type": "original",
+   "coord_source": "English Wikipedia '27 rue de Fleurus', article coordinates",
+   "note_en": "The home of the American writer Gertrude Stein and her partner Alice B. Toklas from 1903 to 1938, in the 6th arrondissement on the Left Bank, and a renowned Saturday-evening gathering place for avant-garde artists and writers, Picasso among them. The Autobiography of Alice B. Toklas tells of their household in Paris. The picture shows the rue de Fleurus, not number 27 itself",
+   "note_zh": "美国作家格特鲁德·斯泰因和伴侣艾丽斯·B·托克拉斯 1903 到 1938 年的家，在左岸第六区；每逢周六晚上，先锋派的画家和作家都往这里聚，毕加索也在其中。《艾丽斯·B·托克拉斯自传》写的就是她们在巴黎的这个家。照片是弗勒吕斯街，不是 27 号本身",
+   "fact_source": "https://en.wikipedia.org/wiki/27_rue_de_Fleurus ('the home of the American writer Gertrude Stein and her partner Alice B. Toklas from 1903 to 1938. It is in the 6th arrondissement of Paris on the Left Bank ... a renowned Saturday evening gathering place for avant-garde artists and writers, notably Pablo Picasso') ; https://en.wikipedia.org/wiki/The_Autobiography_of_Alice_B._Toklas ('Alice writes about the important role of Hélène, Gertrude's housemaid, in their household in Paris')"
+  },
+  {
+   "id": "us-tuskegee-university",
+   "country": "us",
+   "name": "Tuskegee University (Booker T. Washington)",
+   "name_zh": "塔斯基吉大学（布克·T·华盛顿）",
+   "lat": 32.43027778,
+   "lon": -85.70777778,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Tuskegee University', article coordinates",
+   "note_en": "A historically black university in Tuskegee, Alabama, formerly the Tuskegee Institute. Booker T. Washington's autobiography Up from Slavery dwells above all on his work in establishing vocational schools such as this one. The picture, from the early twentieth century, shows The Oaks, his home on the campus",
+   "note_zh": "阿拉巴马州塔斯基吉的一所传统黑人大学，原名塔斯基吉学院。布克·T·华盛顿的自传《超越奴役》着墨最多的，就是他创办这类职业学校的工作。照片摄于二十世纪初，是他在校园里的住宅“橡树居”",
+   "fact_source": "https://en.wikipedia.org/wiki/Up_from_Slavery ('His book especially focuses on his work establishing vocational schools like the Tuskegee Institute in Alabama') ; https://en.wikipedia.org/wiki/Tuskegee_University ('formerly known as the Tuskegee Institute ... a private, historically black land-grant university in Tuskegee, Alabama')"
+  },
+  {
+   "id": "us-saratoga-springs",
+   "country": "us",
+   "name": "Saratoga Springs (Solomon Northup's home town)",
+   "name_zh": "萨拉托加斯普林斯（所罗门·诺瑟普的家）",
+   "lat": 43.08305556,
+   "lon": -73.78444444,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Saratoga Springs, New York', article coordinates",
+   "note_en": "A city in Saratoga County, New York, named for its mineral springs. Twelve Years a Slave begins here: in his home town Solomon Northup, a free man, a skilled carpenter and violinist, is approached by two circus promoters who offer him brief, well-paid work as a musician. The picture shows Broadway and City Hall",
+   "note_zh": "纽约州萨拉托加县的城市，因矿泉得名。《为奴十二年》从这里开始：所罗门·诺瑟普是自由人，木匠活和小提琴都拿得出手，在家乡被两个马戏班的经纪人找上，说有一份为期不长、报酬很高的乐师差事。照片是百老汇大街和市政厅",
+   "fact_source": "https://en.wikipedia.org/wiki/Twelve_Years_a_Slave ('In his home town of Saratoga Springs, New York, Solomon Northup, a free negro and a skilled carpenter and violinist, was approached by two circus promoters, Brown and Hamilton. They offered him a brief, high-paying job as a musician') ; https://en.wikipedia.org/wiki/Saratoga_Springs,_New_York ('a city in Saratoga County, New York ... The name reflects the presence of mineral springs in the area')",
+   "city": true
+  },
+  {
+   "id": "uk-harrow-school",
+   "country": "uk",
+   "name": "Harrow School (Winston Churchill's schooldays)",
+   "name_zh": "哈罗公学（丘吉尔的学生时代）",
+   "lat": 51.5725,
+   "lon": -0.335,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Harrow School', article coordinates",
+   "note_en": "A boarding school for boys at Harrow on the Hill, London, founded in 1572. My Early Life begins with Churchill's childhood and schooldays; after Harrow he went on to the Royal Military College, Sandhurst, and became a cavalry officer. The picture shows the Old Schools",
+   "note_zh": "伦敦哈罗山上的男子寄宿学校，1572 年创办。《我的早年生活》从丘吉尔的童年和学生时代写起；从哈罗毕业后，他进了桑赫斯特皇家军事学院，当上骑兵军官。照片是校内的“老校舍”",
+   "fact_source": "https://en.wikipedia.org/wiki/My_Early_Life ('The book begins by describing Churchill's childhood and schooldays'; 'After Harrow School he attended the Royal Military College, Sandhurst, and became a cavalry officer') ; https://en.wikipedia.org/wiki/Harrow_School ('a public school for boys providing boarding school facilities in Harrow on the Hill, London. The school was founded in 1572')"
+  },
+  {
+   "id": "cz-duchcov-casanova",
+   "country": "cz",
+   "name": "Duchcov Chateau (Dux), where Casanova died",
+   "name_zh": "杜赫佐夫城堡（卡萨诺瓦去世的地方）",
+   "lat": 50.60222222,
+   "lon": 13.74416667,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Duchcov Chateau', article coordinates",
+   "note_en": "A manor house in Duchcov, in German Dux, in the Ústí nad Labem Region of the Czech Republic, now a museum. In May 1798 Casanova was alone here, foresaw his death and sent for his family in Dresden; after he died, his niece's husband carried the manuscript of his memoirs back to Dresden",
+   "note_zh": "捷克乌斯季州杜赫佐夫（德语叫杜克斯）的一座府邸，现为博物馆。1798 年 5 月，卡萨诺瓦独自在这里，自知不久于人世，叫住在德累斯顿的家人来陪他；他死后，侄女的丈夫把回忆录手稿带回了德累斯顿",
+   "fact_source": "https://en.wikipedia.org/wiki/Histoire_de_ma_vie ('In May 1798, Casanova was alone in Dux. He foresaw his death and asked for members of his family currently residing in Dresden to come and support him in his last moments. Carlo Angiolini, the husband of Casanova's niece, traveled without delay from Dresden to Dux. After Casanova's death, he returned to Dresden with the manuscript') ; https://en.wikipedia.org/wiki/Duchcov_Chateau ('German: Schloss Dux ... a manor house in Duchcov in the Ústí nad Labem Region of the Czech Republic ... Today the chateau houses a museum')"
+  },
+  {
+   "id": "fr-guillemont-juenger",
+   "country": "fr",
+   "name": "Guillemont (Ernst Jünger on the Somme)",
+   "name_zh": "吉耶蒙（云格尔在索姆河）",
+   "lat": 50.0144,
+   "lon": 2.8258,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Guillemont', article coordinates",
+   "note_en": "A rural commune in the Somme department, about thirteen kilometres east of Albert. In August 1916, with the Battle of the Somme under way, Ernst Jünger's platoon took up a front-line position in a defile near the obliterated remains of the village, which had been shelled until almost nothing was left. He describes it in Storm of Steel. The picture is a British official photograph of 1916 showing what had been the high street",
+   "note_zh": "索姆省的一个乡村市镇，在阿尔贝以东约十三公里。1916 年 8 月索姆河战役正酣，恩斯特·云格尔的排进驻村子废墟附近一条洼路里的前沿阵地；村子被炮火轰得几乎什么都不剩。他把这一段写进了《钢铁风暴》。照片是 1916 年英国官方拍的，原来的村中大街",
+   "fact_source": "https://en.wikipedia.org/wiki/Storm_of_Steel ('In 1916, with the Battle of the Somme underway, Jünger's regiment moved to Combles in August his platoon took up a front line position in a defile near the obliterated remains of the village of Guillemont which had been shelled until it consisted of little mo[re]') ; https://en.wikipedia.org/wiki/Guillemont ('a rural commune approximately 13 km (8 mi) east of Albert in the Somme department')"
+  },
+  {
+   "id": "fr-berck-sur-mer",
+   "country": "fr",
+   "name": "Berck-sur-Mer (The Diving Bell and the Butterfly)",
+   "name_zh": "滨海贝尔克（《潜水钟与蝴蝶》）",
+   "lat": 50.4089,
+   "lon": 1.5933,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Berck', article coordinates",
+   "note_en": "A commune on the coast of the Pas-de-Calais. Jean-Dominique Bauby was in hospital here with locked-in syndrome; The Diving Bell and the Butterfly records his days in it: being bathed, receiving visitors, playing on the beach with his family. The picture shows the Authie bay south of the town",
+   "note_zh": "加来海峡省海边的市镇。让-多米尼克·鲍比患闭锁综合征后就住在这里的医院；《潜水钟与蝴蝶》记下了他在这里的日常：洗澡，见来看他的人，和家人到海滩上去。照片是镇南面的欧蒂湾",
+   "fact_source": "https://en.wikipedia.org/wiki/The_Diving_Bell_and_the_Butterfly ('The book also chronicles everyday events for a person with locked-in syndrome. These events include playing at the beach with his family, getting a bath, and meeting visitors while in hospital at Berck-sur-Mer') ; https://en.wikipedia.org/wiki/Berck ('sometimes referred to as Berck-sur-Mer ... a commune in the northern French department of Pas-de-Calais')"
+  },
+  {
+   "id": "us-concrete-washington",
+   "country": "us",
+   "name": "Concrete, Washington (This Boy's Life)",
+   "name_zh": "华盛顿州康克里特（《这个男孩的一生》）",
+   "lat": 48.53805556,
+   "lon": -121.74777778,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Concrete, Washington', article coordinates",
+   "note_en": "A town in Skagit County, Washington, near the northern Cascade Mountains. In the story of Tobias Wolff's This Boy's Life, his mother's suitor Dwight brings the two of them from Seattle to his home here. The picture shows South Superior Avenue passing beneath the high school",
+   "note_zh": "华盛顿州斯卡吉特县的小镇，靠近北喀斯喀特山。托拜厄斯·沃尔夫《这个男孩的一生》的故事里，追求他母亲的德怀特把母子俩从西雅图带到了自己在这里的家。照片是从高中楼下穿过的南苏必利尔大道",
+   "fact_source": "https://en.wikipedia.org/wiki/This_Boy%27s_Life ('based on the eponymous memoir by author Tobias Wolff'; 'adapted from Tobias Wolff's 1989 memoir'; 'Dwight brings Caroline and Jack to his home in Concrete, a small town near the northern Cascade Mountains') ; https://en.wikipedia.org/wiki/Concrete,_Washington ('a town in north-central Skagit County, Washington')"
+  },
+  {
+   "id": "vn-khe-sanh",
+   "country": "vn",
+   "name": "Khe Sanh Combat Base",
+   "name_zh": "溪山作战基地",
+   "lat": 16.6542,
+   "lon": 106.72423,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Khe Sanh Combat Base', article coordinates",
+   "note_en": "A United States Marine Corps outpost south of the Demilitarized Zone in Quang Tri province during the Vietnam War, also known as Ta Con. Michael Herr went there as a correspondent during the Tet Offensive, and 'Khe Sanh', first printed in Esquire in September 1969, is one of the six narratives of Dispatches. The picture shows what is left of the airstrip",
+   "note_zh": "越战期间美国海军陆战队在广治省非军事区以南的一处据点，又叫塔昆。春节攻势期间，迈克尔·赫尔以记者身份到过这里；《溪山》一篇最早登在 1969 年 9 月的《时尚先生》上，是《战地快讯》六篇中的一篇。照片是机场跑道留下的部分",
+   "fact_source": "https://en.wikipedia.org/wiki/Dispatches_(book) ('Khe Sanh (Esquire, September 1, 1969)'; 'Two months after his arrival the Tet Offensive began, and Herr accompanied units to Cần Thơ, Huế Khe Sanh and other theaters in the war') ; https://en.wikipedia.org/wiki/Khe_Sanh_Combat_Base ('also known as Ta Con ... a United States Marine Corps outpost south of the Vietnamese Demilitarized Zone (DMZ) in Quang Tri province used during the Vietnam War')"
+  },
+  {
+   "id": "us-encinitas-yogananda",
+   "country": "us",
+   "name": "Swami's, Encinitas (where Yogananda wrote Autobiography of a Yogi)",
+   "name_zh": "恩西尼塔斯 · 斯瓦米海滩（尤迦南达写《一个瑜伽行者的自传》的地方）",
+   "lat": 33.03463,
+   "lon": -117.292173,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Swami's', article coordinates",
+   "note_en": "A beach and surfing spot in Encinitas, California, named after Swami Paramahansa Yogananda: the grounds and hermitage of the Self-Realization Fellowship ashram stand on the point above it, and he wrote Autobiography of a Yogi in that hermitage. The picture is taken from the ashram grounds, looking out to sea",
+   "note_zh": "加州恩西尼塔斯的一处海滩和冲浪点，名字取自帕拉宏撒·尤迦南达：自悟会修道院的园子和静修屋就在海滩上方的岬角上，《一个瑜伽行者的自传》就是他在那间静修屋里写的。照片是从修道院的园子里望向大海",
+   "fact_source": "https://en.wikipedia.org/wiki/Swami%27s ('Swami's was named after Swami Paramahansa Yogananda, because the grounds and hermitage of the Self-Realization Fellowship ashram ...') ; https://en.wikipedia.org/wiki/Autobiography_of_a_Yogi (caption: 'Looking north along Swami's beach in Encinitas, showing part of the Self Realization Fellowship's ashram on the point, including (on the left) the hermitage where Yogananda wrote Autobiography of a Yogi')"
+  },
+  {
+   "id": "fr-rue-du-pot-de-fer",
+   "country": "fr",
+   "name": "Rue du Pot de Fer, Paris (Orwell's lodgings)",
+   "name_zh": "巴黎 · 铁罐街（奥威尔的住处）",
+   "lat": 48.8428892,
+   "lon": 2.3485564,
+   "place_type": "original",
+   "coord_source": "French Wikipedia 'Rue du Pot-de-Fer', article coordinates",
+   "note_en": "A street in the 5th arrondissement, in the Latin Quarter. In the spring of 1928 George Orwell moved to Paris and lived at number 6; the first part of Down and Out in Paris and London is his account of near-destitution in the city",
+   "note_zh": "巴黎第五区拉丁区的一条街。1928 年春天乔治·奥威尔搬到巴黎，住在 6 号；《巴黎伦敦落魄记》的前半部写的就是他在这座城市里穷到几乎走投无路的日子",
+   "fact_source": "https://en.wikipedia.org/wiki/Down_and_Out_in_Paris_and_London ('In spring of 1928 he moved to Paris and lived at 6 Rue du Pot de Fer in the Latin Quarter'; 'The first part is an account of living in near-extreme poverty and destitution in Paris') ; https://fr.wikipedia.org/wiki/Rue_du_Pot-de-Fer ('une voie du 5e arrondissement de Paris')"
+  },
+  {
+   "id": "uk-wigan-pier",
+   "country": "uk",
+   "name": "Wigan Pier",
+   "name_zh": "威根码头",
+   "lat": 53.54111111,
+   "lon": -2.63861111,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Wigan Pier', article coordinates",
+   "note_en": "An area around the Leeds and Liverpool Canal in Wigan, Greater Manchester. The name is a joke: it suggests a seaside pleasure pier, and Wigan is an inland industrial town. From 31 January to 30 March 1936 George Orwell lived in Wigan, Barnsley and Sheffield researching The Road to Wigan Pier. The picture shows a canalside pub named The Orwell",
+   "note_zh": "大曼彻斯特郡威根市利兹—利物浦运河边的一片地方。名字本身是个玩笑：听上去像海边的游乐栈桥，而威根是座内陆工业城。1936 年 1 月 31 日到 3 月 30 日，乔治·奥威尔住在威根、巴恩斯利和谢菲尔德，为《通往威根码头之路》做调查。照片是运河边一家叫“奥威尔”的酒馆",
+   "fact_source": "https://en.wikipedia.org/wiki/Wigan_Pier ('an area around the Leeds and Liverpool Canal in Wigan, Greater Manchester ... The name has humorous or ironic connotations since it conjures an image of a seaside pleasure pier, whereas Wigan is inland and a traditionally industrial town') ; https://en.wikipedia.org/wiki/The_Road_to_Wigan_Pier ('In the period from 31 January to 30 March 1936, Orwell lived in Wigan, Barnsley and Sheffield researching the book')"
+  },
+  {
+   "id": "fr-rochers-sevigne",
+   "country": "fr",
+   "name": "Château des Rochers-Sévigné",
+   "name_zh": "罗谢-塞维涅城堡",
+   "lat": 48.08074,
+   "lon": -1.16892,
+   "place_type": "original",
+   "coord_source": "English Wikipedia 'Château des Rochers-Sévigné', article coordinates",
+   "note_en": "A fifteenth-century Gothic manor house near Vitré in Ille-et-Vilaine, once the Breton residence of Madame de Sévigné. She came here with her husband almost immediately after their marriage in 1644, her son Charles was born here in 1648, and she was to immortalise the house in her letters. The picture is an aerial view",
+   "note_zh": "伊勒-维莱讷省维特雷附近的一座十五世纪哥特式庄园，塞维涅夫人在布列塔尼的住所。1644 年成婚后，她几乎立刻随丈夫来到这里；1648 年儿子夏尔在这里出生；这座房子后来因她的书信而不朽。照片是航拍",
+   "fact_source": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_des_Rochers-S%C3%A9vign%C3%A9 ('a former Breton residence of Madame de Sévigné, is a 15th-century Gothic manor house located near Vitré in Ille-et-Vilaine') ; https://en.wikipedia.org/wiki/Madame_de_S%C3%A9vign%C3%A9 ('The marriage took place on 4 August 1644, and the couple went almost immediately to the Sévigné manor house of Les Rochers, near Vitré (which she was to immortalize in her letters) ... a son, Charles, at Les Rochers on 12 March 1648')"
+  }
+ ],
+ "lines": [
+  {
+   "id": "pl-night-1",
+   "book_id": "night-wiesel",
+   "place_id": "pl-auschwitz",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "Night is Elie Wiesel's memoir of 1956, based on what he and his father went through in the Nazi concentration camps at Auschwitz and Buchenwald in 1944 and 1945. It begins in the ghetto the Nazis set up in his home town, Sighet, and follows him from camp to camp; he writes of losing his faith, and of the way father and son changed places as his father sank and the teenage boy became the one who looked after him",
+   "text_zh": "《夜》是埃利·威塞尔 1956 年的回忆录，写他和父亲 1944 到 1945 年在奥斯维辛、布痕瓦尔德两座纳粹集中营里的经历。书从纳粹在他家乡锡盖特设的隔都写起，跟着他从一座营到另一座营；他写自己怎样失去信仰，也写父子怎样颠倒了位置：父亲一天天垮下去，十几岁的他成了照顾人的那一个",
+   "highlight_en": [
+    "Auschwitz"
+   ],
+   "highlight_zh": [
+    "奥斯维辛"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Night_(memoir) ('a 1956 memoir by Elie Wiesel based on his Holocaust experiences with his father in the Nazi concentration camps at Auschwitz and Buchenwald in 1944–1945'; 'recounting his experiences from the Nazi-established ghetto in his hometown of Sighet, Romania, to his migration through multiple concentration camps. The typical parent–child relationship is inverted as his father dwindled in the camps to a helpless state while Wiesel himself became his teenaged caregiver')"
+  },
+  {
+   "id": "de-night-1",
+   "book_id": "night-wiesel",
+   "place_id": "de-buchenwald",
+   "location": "Buchenwald",
+   "location_zh": "布痕瓦尔德",
+   "text_en": "Buchenwald is the second of the two camps in Elie Wiesel's Night: the memoir is based on his experiences with his father at Auschwitz and at Buchenwald in 1944 and 1945, towards the end of the war in Europe",
+   "text_zh": "布痕瓦尔德是埃利·威塞尔《夜》里的第二座集中营：这本回忆录写的是 1944 到 1945 年、欧洲战事将近结束时，他和父亲在奥斯维辛和布痕瓦尔德的经历",
+   "highlight_en": [
+    "Buchenwald"
+   ],
+   "highlight_zh": [
+    "布痕瓦尔德"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Night_(memoir) ('based on his Holocaust experiences with his father in the Nazi concentration camps at Auschwitz and Buchenwald in 1944–1945, toward the end of the Second World War in Europe')"
+  },
+  {
+   "id": "us-caged-bird-1",
+   "book_id": "i-know-why-the-caged-bird-sings",
+   "place_id": "us-stamps-arkansas",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "I Know Why the Caged Bird Sings (1969) is the first of Maya Angelou's seven volumes of autobiography. It begins when three-year-old Maya and her older brother are sent to Stamps, Arkansas, to live with their grandmother, and ends when Maya becomes a mother at sixteen. It is a coming-of-age story of how strength of character and a love of literature helped her to overcome racism and trauma",
+   "text_zh": "《我知道笼中鸟为何歌唱》（1969）是玛雅·安吉罗七卷自传的第一卷。书从三岁的玛雅和哥哥被送到阿肯色州斯坦普斯跟祖母生活写起，写到她十六岁做了母亲为止。这是一个成长故事：靠着性格里的那股劲和对文学的爱，她挺过了种族歧视和创伤",
+   "highlight_en": [
+    "Stamps, Arkansas"
+   ],
+   "highlight_zh": [
+    "斯坦普斯"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/I_Know_Why_the_Caged_Bird_Sings ('a 1969 autobiography describing the young and early years of American writer and poet Maya Angelou. The first in a seven-volume series, it is a coming-of-age story that illustrates how strength of character and a love of literature helped her to overcome racism and trauma. The book begins when three-year-old Maya and her older brother are sent to Stamps, Arkansas, to live with their grandmother and ends when Maya becomes a mother at the age of 16')"
+  },
+  {
+   "id": "fr-graves-1",
+   "book_id": "good-bye-to-all-that",
+   "place_id": "fr-bazentin-graves",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "Good-Bye to All That is Robert Graves's autobiography, first published in 1929, when he was thirty-four; he called it his bitter leave-taking of England. It gives a detailed account of trench warfare: the incompetence of the Battle of Loos, with its gas, and the bitter fighting in the first phase of the Somme offensive, where he was wounded at Bazentin on 20 July 1916",
+   "text_zh": "《向一切告别》是罗伯特·格雷夫斯的自传，1929 年初版，那年他三十四岁；他说这是自己同英国“苦涩的诀别”。书里细写了堑壕战：洛斯战役指挥之无能、毒气的使用，还有索姆河攻势头一阶段的苦战；1916 年 7 月 20 日他就在巴藏坦负了伤",
+   "highlight_en": [
+    "Bazentin"
+   ],
+   "highlight_zh": [
+    "巴藏坦"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Good-Bye_to_All_That ('an autobiography by Robert Graves which first appeared in 1929, when the author was 34 years old. \"It was my bitter leave-taking of England,\" he wrote'; 'provides a detailed description of trench warfare, including the tragic incompetence of the Battle of Loos, including the use of gas, and the bitter fighting in the first phase of the Somme Offensive')"
+  },
+  {
+   "id": "fr-toklas-1",
+   "book_id": "autobiography-of-alice-b-toklas",
+   "place_id": "fr-27-rue-de-fleurus",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "The Autobiography of Alice B. Toklas is a book by Gertrude Stein, written in October and November 1932 and published in 1933, in the form of an autobiography by her life partner. Toklas, as narrator, tells how she was born into an affluent family in San Francisco and decided to move to Paris in 1907; from there the book is about the household she and Stein kept at 27 rue de Fleurus and the painters who came to it. Modern Library ranked it among the twenty greatest English-language nonfiction books of the century",
+   "text_zh": "《艾丽斯·B·托克拉斯自传》其实是格特鲁德·斯泰因写的，1932 年 10 月、11 月动笔，1933 年出版，借的是她终身伴侣的口吻。叙述者托克拉斯讲自己生在旧金山一个富裕人家，1907 年决定搬去巴黎；此后写的就是她和斯泰因在弗勒吕斯街 27 号的家，以及进出这个家的画家们。现代文库把它排进二十世纪英语非虚构作品的前二十",
+   "highlight_en": [
+    "27 rue de Fleurus"
+   ],
+   "highlight_zh": [
+    "弗勒吕斯街 27 号"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Autobiography_of_Alice_B._Toklas ('a book by Gertrude Stein, written in October and November 1932 and published in 1933. It employs the form of an autobiography authored by Alice B. Toklas, Stein's life partner. In 1998, Modern Library ranked it as one of the 20 greatest English-language nonfiction books of the 20th century'; 'she was born into an affluent family in San Francisco ... decided to move to Paris in 1907') ; https://en.wikipedia.org/wiki/27_rue_de_Fleurus"
+  },
+  {
+   "id": "us-up-from-slavery-1",
+   "book_id": "up-from-slavery",
+   "place_id": "us-tuskegee-university",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "Up from Slavery is the autobiography of the American educator Booker T. Washington (1856–1915), written in 1901. It describes his life as an enslaved child during the Civil War and the obstacles he overcame to get an education at the new Hampton Institute, and it dwells on his work in founding vocational schools such as the Tuskegee Institute in Alabama. It became a best-seller",
+   "text_zh": "《超越奴役》是美国教育家布克·T·华盛顿（1856–1915）的自传，写于 1901 年。书里写他南北战争期间还是奴隶的童年，写他怎样克服重重阻碍进了新办的汉普顿学院读书，写得最多的是他创办阿拉巴马州塔斯基吉学院这类职业学校的经过。此书一出就成了畅销书",
+   "highlight_en": [
+    "Tuskegee Institute"
+   ],
+   "highlight_zh": [
+    "塔斯基吉学院"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Up_from_Slavery ('an autobiography by an American educator Booker T. Washington (1856–1915), written in 1901 ... describes his experience of working as an enslaved person during the Civil War ... the obstacles he overcame to obtain an education at the new Hampton Institute ... Up from Slavery became a best-seller')"
+  },
+  {
+   "id": "us-twelve-years-1",
+   "book_id": "twelve-years-a-slave",
+   "place_id": "us-saratoga-springs",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "Twelve Years a Slave is the memoir of Solomon Northup, published in 1853 as told to and edited by David Wilson. Northup, a Black man born free in New York State, was lured from Saratoga Springs to Washington with the promise of work, then kidnapped and sold into slavery in the Deep South. He was held for twelve years in Louisiana before he managed to get word to friends and family in New York, who secured his release",
+   "text_zh": "《为奴十二年》是所罗门·诺瑟普的回忆录，1853 年出版，由他口述、戴维·威尔逊整理。诺瑟普是生而自由的纽约州黑人，被人以找活干为名从萨拉托加斯普林斯骗到华盛顿，随后遭绑架，卖到南方腹地为奴。他在路易斯安那被奴役了十二年，才设法把消息带给纽约的亲友，由他们救了出来",
+   "highlight_en": [
+    "Saratoga Springs"
+   ],
+   "highlight_zh": [
+    "萨拉托加斯普林斯"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Twelve_Years_a_Slave ('an 1853 memoir and slave narrative by Solomon Northup as told to and edited by David Wilson. Northup, a Black man who was born free ... was lured to go to Washington, D.C. for promised work, but instead he was kidnapped and sold into slavery in the Deep South. He was in bondage for 12 years in Louisiana before he was able to secretly get information to friends and family in New York, who in turn secured his release')"
+  },
+  {
+   "id": "uk-early-life-1",
+   "book_id": "my-early-life",
+   "place_id": "uk-harrow-school",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "My Early Life is Winston Churchill's autobiography of 1930, running from his birth in 1874 to about 1902. It begins with his childhood and schooldays, including his large collection of toy soldiers; after Harrow School he attended the Royal Military College, Sandhurst, and became a cavalry officer. He was saddened by the early death of his father, with whom he never had the chance of an adult relationship",
+   "text_zh": "《我的早年生活》是丘吉尔 1930 年的自传，从 1874 年出生写到 1902 年前后。书从童年和学生时代讲起，包括他那一大堆玩具兵；从哈罗公学出来后，他进了桑赫斯特皇家军事学院，成了骑兵军官。父亲早逝让他伤心，他始终没有机会以一个成年人的身份和父亲相处",
+   "highlight_en": [
+    "Harrow School"
+   ],
+   "highlight_zh": [
+    "哈罗公学"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/My_Early_Life ('a 1930 book by Winston Churchill. It is an autobiography from his birth in 1874 to around 1902'; 'He describes his large collection of toy soldiers'; 'He was saddened by the early death of his father, not having the opportunity to have an adult relationship with him. After Harrow School he attended the Royal Military College, Sandhurst, and became a cavalry officer')"
+  },
+  {
+   "id": "cz-casanova-1",
+   "book_id": "histoire-de-ma-vie",
+   "place_id": "cz-duchcov-casanova",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "Histoire de ma vie is Casanova's memoir, twelve volumes and about 3,500 pages covering his life from his birth to 1774. He is said to have written the first chapters in 1789, during a serious illness. The manuscript was with him at Dux when he died in 1798 and was carried from there to Dresden by his niece's husband",
+   "text_zh": "《我的一生》是卡萨诺瓦的回忆录，十二卷，约三千五百页，从出生写到 1774 年。据说头几章是 1789 年他大病时写的。1798 年他在杜克斯去世时手稿就在身边，后来由侄女的丈夫从这里带去了德累斯顿",
+   "highlight_en": [
+    "Dux"
+   ],
+   "highlight_zh": [
+    "杜克斯"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Histoire_de_ma_vie ('The book comprises 12 volumes and approximately 3,500 pages (1.2 million words) covering Casanova's life from his birth to 1774'; 'Casanova allegedly wrote the first chapters of the book in 1789, during a profound illness')"
+  },
+  {
+   "id": "fr-storm-of-steel-1",
+   "book_id": "storm-of-steel",
+   "place_id": "fr-guillemont-juenger",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "Storm of Steel is the German officer Ernst Jünger's memoir of the Western Front from December 1914 to August 1918, first printed privately in 1920. It is a graphic account of trench warfare. It begins with Jünger entering the line as a private in Champagne; in August 1916 his platoon held a position by the ruins of Guillemont on the Somme",
+   "text_zh": "《钢铁风暴》是德国军官恩斯特·云格尔的西线回忆录，从 1914 年 12 月写到 1918 年 8 月，1920 年自费初印。书里把堑壕战写得毫不遮掩。开头他还是个列兵，在香槟地区进入阵地；1916 年 8 月，他的排守在索姆河吉耶蒙村废墟旁的阵地上",
+   "highlight_en": [
+    "Guillemont"
+   ],
+   "highlight_zh": [
+    "吉耶蒙"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Storm_of_Steel ('the memoir of German officer Ernst Jünger's experiences on the Western Front during the First World War from December 1914 to August 1918. The book is a graphic account of trench warfare ... originally printed privately in 1920'; 'begins with Jünger, as a private, entering the line with the 73rd Hanoverian Regiment in Champagne')"
+  },
+  {
+   "id": "fr-diving-bell-1",
+   "book_id": "diving-bell-and-the-butterfly",
+   "place_id": "fr-berck-sur-mer",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "The Diving Bell and the Butterfly is the memoir of the journalist Jean-Dominique Bauby, describing his life before and after a massive stroke left him with locked-in syndrome. The French edition appeared on 7 March 1997 and sold 25,000 copies that day. Much of it is set in the hospital at Berck-sur-Mer. Bauby died of pneumonia on 9 March 1997, two days after the book came out",
+   "text_zh": "《潜水钟与蝴蝶》是记者让-多米尼克·鲍比的回忆录，写他严重中风、患上闭锁综合征前后的生活。法文版 1997 年 3 月 7 日出版，当天卖出两万五千册。书里许多篇幅写的是滨海贝尔克的那家医院。1997 年 3 月 9 日，书出版两天后，鲍比死于肺炎",
+   "highlight_en": [
+    "Berck-sur-Mer"
+   ],
+   "highlight_zh": [
+    "滨海贝尔克"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Diving_Bell_and_the_Butterfly ('a memoir by journalist Jean-Dominique Bauby. It describes his life before and after a massive stroke left him with locked-in syndrome. The French edition of the book was published on March 7, 1997. It sold the first 25,000 copies on the day of publication'; 'On March 9, 1997, two days after the book was published, Bauby died of pneumonia')"
+  },
+  {
+   "id": "us-this-boys-life-1",
+   "book_id": "this-boys-life",
+   "place_id": "us-concrete-washington",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "This Boy's Life is Tobias Wolff's memoir of 1989, filmed in 1993. In 1957 the young Tobias and his restless mother arrive in Salt Lake City looking for a fresh start, then move on to Seattle; his mother's new suitor, Dwight, takes them to his home in Concrete, a small town near the northern Cascades. The facts here come from the article on the film, which follows the memoir",
+   "text_zh": "《这个男孩的一生》是托拜厄斯·沃尔夫 1989 年的回忆录，1993 年拍成电影。1957 年，少年托拜厄斯跟着不肯安定的母亲到盐湖城想重新开始，后来又去了西雅图；母亲的新追求者德怀特把他们带到自己的家，北喀斯喀特山附近的小镇康克里特。这里的情节取自电影条目，电影是照回忆录拍的",
+   "highlight_en": [
+    "Concrete"
+   ],
+   "highlight_zh": [
+    "康克里特"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/This_Boy%27s_Life ('a 1993 American biographical coming-of-age drama film ... based on the eponymous memoir by author Tobias Wolff'; 'In 1957, young Tobias Wolff and his nomadic, free-spirited mother Caroline arrive in Salt Lake City in search of a fresh start ... moves Toby to Seattle instead'; 'Dwight brings Caroline and Jack to his home in Concrete, a small town near the northern Cascade Mountains')"
+  },
+  {
+   "id": "vn-dispatches-1",
+   "book_id": "dispatches-herr",
+   "place_id": "vn-khe-sanh",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "Dispatches is a book of six narratives by Michael Herr, first printed in magazines and collected in 1977, an early example of the New Journalism. Herr arrived in Vietnam as a correspondent in November 1967, aged twenty-seven; two months later the Tet Offensive began, and he went with units to Cần Thơ, Huế, Khe Sanh and other theatres of the war. He returned to New York in October 1968",
+   "text_zh": "《战地快讯》收了迈克尔·赫尔的六篇纪实，原先登在杂志上，1977 年结集，是“新新闻主义”的早期代表作。1967 年 11 月，二十七岁的赫尔以记者身份到了越南；两个月后春节攻势打响，他跟着部队去了芹苴、顺化、溪山和别的战场。1968 年 10 月他回到纽约",
+   "highlight_en": [
+    "Khe Sanh"
+   ],
+   "highlight_zh": [
+    "溪山"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Dispatches_(book) ('a book comprising six narratives by Michael Herr, each of which originally appeared in periodicals and were first collected in 1977 ... An early example of the New Journalism'; 'He arrived there in November 1967, age 27 ... Two months after his arrival the Tet Offensive began, and Herr accompanied units to Cần Thơ, Huế Khe Sanh and other theaters in the war ... In October 1968 he returned to New York')"
+  },
+  {
+   "id": "us-yogi-1",
+   "book_id": "autobiography-of-a-yogi",
+   "place_id": "us-encinitas-yogananda",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "Autobiography of a Yogi by Paramahansa Yogananda was published in 1946. It recounts his life, his search for his guru, and his teachings on Kriya Yoga; he was born Mukunda Lal Ghosh in Gorakhpur, India, into a Bengali Hindu family. It has been translated into more than fifty languages. He wrote it in the hermitage above Swami's beach in Encinitas",
+   "text_zh": "帕拉宏撒·尤迦南达的《一个瑜伽行者的自传》1946 年出版，讲他的一生、他寻找上师的经过和他传授的克利亚瑜伽；他本名穆昆达·拉尔·高希，生在印度戈勒克布尔一个孟加拉印度教家庭。这本书已有五十多种语言的译本。书是他在恩西尼塔斯海滩上方的静修屋里写的",
+   "highlight_en": [
+    "Encinitas"
+   ],
+   "highlight_zh": [
+    "恩西尼塔斯"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Autobiography_of_a_Yogi ('a spiritual classic published in 1946. It recounts Yogananda's life, his search for his guru, and his teachings on Kriya Yoga ... translated into over fifty languages'; 'born as Mukunda Lal Ghosh in Gorakhpur, India, into a Bengali Hindu family')"
+  },
+  {
+   "id": "ba-black-lamb-1",
+   "book_id": "black-lamb-and-grey-falcon",
+   "place_id": "ba-sarajevo",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "Black Lamb and Grey Falcon: A Journey Through Yugoslavia is a travel book by Rebecca West, published in two volumes in 1941 and more than 1,100 pages long. It is built on the six-week journey she and her husband made through Yugoslavia in 1937, through Croatia, Dalmatia, Herzegovina, Bosnia, Serbia, Macedonia and Montenegro, and it gives a graphic account of the setting of the assassination of Archduke Franz Ferdinand, which took place in Sarajevo. Her aim was to show the past side by side with the present it created",
+   "text_zh": "《黑羊与灰鹰：南斯拉夫之旅》是丽贝卡·韦斯特的游记，1941 年分两卷出版，一千一百多页。底子是 1937 年她和丈夫在南斯拉夫走的六个星期，途经克罗地亚、达尔马提亚、黑塞哥维那、波斯尼亚、塞尔维亚、马其顿和黑山；发生在萨拉热窝的弗朗茨·斐迪南大公遇刺一事，书里把来龙去脉写得很细。她说自己要做的，是把过去和它造就的现在并排摆出来",
+   "highlight_en": [
+    "Sarajevo"
+   ],
+   "highlight_zh": [
+    "萨拉热窝"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Black_Lamb_and_Grey_Falcon ('a travel book written by Dame Rebecca West, published in 1941 in two volumes ... over 1,100 pages in modern editions ... during West's six-week trip to Yugoslavia in 1937. West's objective was \"to show the past side by side with the present it created\"'; 'travelled to Croatia, Dalmatia, Herzegovina, Bosnia, Serbia, Macedonia and Montenegro. It provides a graphic account of the context of the assassination of Archduke Franz Ferdinand')"
+  },
+  {
+   "id": "fr-down-and-out-1",
+   "book_id": "down-and-out-in-paris-and-london",
+   "place_id": "fr-rue-du-pot-de-fer",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "Down and Out in Paris and London, published in 1933, is George Orwell's first full-length work: a memoir in two parts on poverty in the two cities. The first part is an account of living in near-extreme poverty in Paris and of casual labour in restaurant kitchens. Orwell had moved to Paris in the spring of 1928 and lived at 6 Rue du Pot de Fer in the Latin Quarter",
+   "text_zh": "《巴黎伦敦落魄记》1933 年出版，是乔治·奥威尔的第一部长篇作品：一本分成两部分的回忆录，写这两座城市里的穷。前一部分写他在巴黎穷到极点的日子，和在餐馆后厨打零工的经历。奥威尔 1928 年春天搬到巴黎，住在拉丁区的铁罐街 6 号",
+   "highlight_en": [
+    "Rue du Pot de Fer"
+   ],
+   "highlight_zh": [
+    "铁罐街"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Down_and_Out_in_Paris_and_London ('the first full-length work by the English author George Orwell, published in 1933. It is a memoir in two parts on the theme of poverty in the two cities ... The first part is an account of living in near-extreme poverty and destitution in Paris and the experience of casual labour in restaurant kitchens')"
+  },
+  {
+   "id": "uk-wigan-pier-1",
+   "book_id": "road-to-wigan-pier",
+   "place_id": "uk-wigan-pier",
+   "location": "The book as a whole",
+   "location_zh": "全书",
+   "text_en": "The Road to Wigan Pier is George Orwell's fifth book, first published in 1937. Its first half documents his investigation of the bleak living conditions of the working class in the industrial towns of Lancashire and Yorkshire; its second half is a long essay on his own middle-class upbringing and the growth of his political conscience. He spent two months of 1936 living in Wigan, Barnsley and Sheffield to research it",
+   "text_zh": "《通往威根码头之路》是乔治·奥威尔的第五本书，1937 年初版。前半部记录他对兰开夏和约克郡工业城镇里工人阶级艰难生活的调查；后半部是一篇长文，谈自己中产阶级的出身和政治良知的形成。为了写它，1936 年他在威根、巴恩斯利和谢菲尔德住了两个月",
+   "highlight_en": [
+    "Wigan"
+   ],
+   "highlight_zh": [
+    "威根"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Road_to_Wigan_Pier ('the fifth book by the English writer George Orwell, first published in 1937. Its first half documents his sociological investigations of the bleak living conditions among the working class in Lancashire and Yorkshire in the industrial areas of Northern England ... Its second half is a long essay on his middle-class upbringing, and the development of his political conscience')"
+  },
+  {
+   "id": "fr-sevigne-1",
+   "book_id": "letters-of-madame-de-sevigne",
+   "place_id": "fr-rochers-sevigne",
+   "location": "The letters as a whole",
+   "location_zh": "全部书信",
+   "text_en": "Marie de Rabutin-Chantal, marquise de Sévigné (1626–1696), is remembered for her letters. Most of them, celebrated for their wit and vividness, were written to her daughter, Françoise-Marguerite; a first edition of twenty-eight letters or parts of letters appeared in 1725. Les Rochers, the Sévigné manor near Vitré, is one of the places her letters made famous",
+   "text_zh": "玛丽·德·拉比坦-尚塔尔，塞维涅侯爵夫人（1626–1696），以书信传世。她的信机智生动，大多是写给女儿弗朗索瓦丝-玛格丽特的；第一个版本 1725 年出版，收了二十八封信或信的片段。维特雷附近的罗谢庄园是塞维涅家的产业，也是因她的信而出名的地方之一",
+   "highlight_en": [
+    "Les Rochers"
+   ],
+   "highlight_zh": [
+    "罗谢庄园"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Madame_de_S%C3%A9vign%C3%A9 ('5 February 1626 – 17 April 1696 ... a French aristocrat, remembered for her letter-writing. Most of her letters, celebrated for their wit and vividness, were addressed to her daughter, Françoise-Marguerite de Sévigné'; '[an] edition, containing twenty-eight letters or portions of letters, was published in 1725')"
+  }
+ ],
+ "existing_book_ids": {},
+ "place_note_updates": {}
+}

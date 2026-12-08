@@ -326,5 +326,11 @@ window.RA_DATA.books = [
   { id: "last-chance-to-see", title: "Last Chance to See", title_zh: "消逝世界漫游指南", author: "Douglas Adams", author_zh: "道格拉斯·亚当斯", year: "1990", orig_lang: "en", public_domain: false, source_url: null },
   { id: "the-spectator", title: "The Spectator", title_zh: "旁观者", author: "Joseph Addison", author_zh: "约瑟夫·艾迪生", year: "1711–1712", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/12030" },
   // —— 12-08: comics and manga (tools/content/batches/add_batch7_1208.py) ——
-  { id: "the-sandman-gaiman", title: "The Sandman", title_zh: "睡魔", author: "Neil Gaiman", author_zh: "尼尔·盖曼", year: "1989–1996", orig_lang: "en", public_domain: false, source_url: null }
+  { id: "the-sandman-gaiman", title: "The Sandman", title_zh: "睡魔", author: "Neil Gaiman", author_zh: "尼尔·盖曼", year: "1989–1996", orig_lang: "en", public_domain: false, source_url: null },
+  // —— 12-08: memoirs and letters (tools/content/batches/add_batch8_1208.py) ——
+  { id: "good-bye-to-all-that", title: "Good-Bye to All That", title_zh: "向一切告别", author: "Robert Graves", author_zh: "罗伯特·格雷夫斯", year: "1929", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "my-early-life", title: "My Early Life", title_zh: "我的早年生活", author: "Winston Churchill", author_zh: "温斯顿·丘吉尔", year: "1930", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "black-lamb-and-grey-falcon", title: "Black Lamb and Grey Falcon", title_zh: "黑羊与灰鹰", author: "Rebecca West", author_zh: "丽贝卡·韦斯特", year: "1941", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "down-and-out-in-paris-and-london", title: "Down and Out in Paris and London", title_zh: "巴黎伦敦落魄记", author: "George Orwell", author_zh: "乔治·奥威尔", year: "1933", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "road-to-wigan-pier", title: "The Road to Wigan Pier", title_zh: "通往威根码头之路", author: "George Orwell", author_zh: "乔治·奥威尔", year: "1937", orig_lang: "en", public_domain: false, source_url: null }
 ];

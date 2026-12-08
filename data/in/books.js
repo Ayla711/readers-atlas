@@ -24,5 +24,7 @@ window.RA_DATA.books = [
   { id: "algebra-of-infinite-justice", title: "The Algebra of Infinite Justice", title_zh: "无限正义的代数", author: "Arundhati Roy", author_zh: "阿兰达蒂·洛伊", year: "2001", orig_lang: "en", public_domain: false, source_url: null },
   { id: "in-india-song", title: "India Song", title_zh: "印度之歌", title_orig: "India Song", author: "Marguerite Duras", author_zh: "玛格丽特·杜拉斯", year: "1973", orig_lang: "fr", public_domain: false, source_url: null },
   // —— 12-08: gaps found in the check of 12-07 (tools/content/batches/add_batch4_1208.py) ——
-  { id: "home-and-the-world", title: "The Home and the World", title_zh: "家庭与世界", title_orig: "ঘরে বাইরে", author: "Rabindranath Tagore", author_zh: "罗宾德拉纳特·泰戈尔", year: "1916", orig_lang: "bn", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/7166" }
+  { id: "home-and-the-world", title: "The Home and the World", title_zh: "家庭与世界", title_orig: "ঘরে বাইরে", author: "Rabindranath Tagore", author_zh: "罗宾德拉纳特·泰戈尔", year: "1916", orig_lang: "bn", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/7166" },
+  // —— 12-08: memoirs and letters (tools/content/batches/add_batch8_1208.py) ——
+  { id: "autobiography-of-a-yogi", title: "Autobiography of a Yogi", title_zh: "一个瑜伽行者的自传", author: "Paramahansa Yogananda", author_zh: "帕拉宏撒·尤迦南达", year: "1946", orig_lang: "en", public_domain: false, source_url: null }
 ];

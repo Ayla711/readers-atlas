@@ -144,5 +144,8 @@ window.RA_DATA.books = [
   { id: "fr-discourse-on-inequality", title: "Discourse on Inequality", title_zh: "论人类不平等的起源和基础", title_orig: "Discours sur l'origine et les fondements de l'inégalité parmi les hommes", author: "Jean-Jacques Rousseau", author_zh: "让-雅克·卢梭", author_orig: "Jean-Jacques Rousseau", year: "1755", orig_lang: "fr", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/11136" },
   { id: "fr-carmen", title: "Carmen", title_zh: "卡门", title_orig: "Carmen", author: "Prosper Mérimée", author_zh: "普罗斯佩·梅里美", author_orig: "Prosper Mérimée", year: "1845", orig_lang: "fr", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/2465" },
   // —— 12-08: comics and manga (tools/content/batches/add_batch7_1208.py) ——
-  { id: "asterix", title: "Asterix", title_zh: "高卢英雄历险记", title_orig: "Astérix", author: "René Goscinny and Albert Uderzo", author_zh: "勒内·戈西尼、阿尔贝·乌代尔佐", year: "1959–", orig_lang: "fr", public_domain: false, source_url: null }
+  { id: "asterix", title: "Asterix", title_zh: "高卢英雄历险记", title_orig: "Astérix", author: "René Goscinny and Albert Uderzo", author_zh: "勒内·戈西尼、阿尔贝·乌代尔佐", year: "1959–", orig_lang: "fr", public_domain: false, source_url: null },
+  // —— 12-08: memoirs and letters (tools/content/batches/add_batch8_1208.py) ——
+  { id: "diving-bell-and-the-butterfly", title: "The Diving Bell and the Butterfly", title_zh: "潜水钟与蝴蝶", title_orig: "Le Scaphandre et le Papillon", author: "Jean-Dominique Bauby", author_zh: "让-多米尼克·鲍比", year: "1997", orig_lang: "fr", public_domain: false, source_url: null },
+  { id: "letters-of-madame-de-sevigne", title: "Letters of Madame de Sévigné", title_zh: "塞维涅夫人书信集", title_orig: "Lettres", author: "Madame de Sévigné", author_zh: "塞维涅夫人", year: "1725", orig_lang: "fr", public_domain: true, source_url: null }
 ];

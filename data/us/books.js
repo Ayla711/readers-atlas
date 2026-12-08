@@ -307,5 +307,13 @@ window.RA_DATA.books = [
   { id: "bone-jeff-smith", title: "Bone", title_zh: "骨头", author: "Jeff Smith", author_zh: "杰夫·史密斯", year: "1991–2004", orig_lang: "en", public_domain: false, source_url: null },
   { id: "fax-from-sarajevo", title: "Fax from Sarajevo", title_zh: "萨拉热窝传真", author: "Joe Kubert", author_zh: "乔·库伯特", year: "1996", orig_lang: "en", public_domain: false, source_url: null },
   { id: "my-favorite-thing-is-monsters", title: "My Favorite Thing Is Monsters", title_zh: "我最爱的是怪物", author: "Emil Ferris", author_zh: "埃米尔·费里斯", year: "2017", orig_lang: "en", public_domain: false, source_url: null },
-  { id: "laguardia-okorafor", title: "LaGuardia", title_zh: "拉瓜迪亚", author: "Nnedi Okorafor and Tana Ford", author_zh: "恩内迪·奥科拉弗、塔纳·福特", year: "2018–2019", orig_lang: "en", public_domain: false, source_url: null }
+  { id: "laguardia-okorafor", title: "LaGuardia", title_zh: "拉瓜迪亚", author: "Nnedi Okorafor and Tana Ford", author_zh: "恩内迪·奥科拉弗、塔纳·福特", year: "2018–2019", orig_lang: "en", public_domain: false, source_url: null },
+  // —— 12-08: memoirs and letters (tools/content/batches/add_batch8_1208.py) ——
+  { id: "night-wiesel", title: "Night", title_zh: "夜", author: "Elie Wiesel", author_zh: "埃利·威塞尔", year: "1956", orig_lang: "yi", public_domain: false, source_url: null },
+  { id: "i-know-why-the-caged-bird-sings", title: "I Know Why the Caged Bird Sings", title_zh: "我知道笼中鸟为何歌唱", author: "Maya Angelou", author_zh: "玛雅·安吉罗", year: "1969", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "autobiography-of-alice-b-toklas", title: "The Autobiography of Alice B. Toklas", title_zh: "艾丽斯·B·托克拉斯自传", author: "Gertrude Stein", author_zh: "格特鲁德·斯泰因", year: "1933", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "up-from-slavery", title: "Up from Slavery", title_zh: "超越奴役", author: "Booker T. Washington", author_zh: "布克·T·华盛顿", year: "1901", orig_lang: "en", public_domain: true, source_url: null },
+  { id: "twelve-years-a-slave", title: "Twelve Years a Slave", title_zh: "为奴十二年", author: "Solomon Northup", author_zh: "所罗门·诺瑟普", year: "1853", orig_lang: "en", public_domain: true, source_url: null },
+  { id: "this-boys-life", title: "This Boy's Life", title_zh: "这个男孩的一生", author: "Tobias Wolff", author_zh: "托拜厄斯·沃尔夫", year: "1989", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "dispatches-herr", title: "Dispatches", title_zh: "战地快讯", author: "Michael Herr", author_zh: "迈克尔·赫尔", year: "1977", orig_lang: "en", public_domain: false, source_url: null }
 ];
