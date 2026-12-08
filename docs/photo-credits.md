@@ -2701,3 +2701,57 @@ Please do not upload an updated image here without consultation with the Author.
 | Saint-Fabien, Quebec (Montana in Arrival) | Hayden Soloviev | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Saint-Fabien,_Qu%C3%A9bec,_Canada_2.jpg) |
 | Livermore, California (Andy Weir's home town) | LPS.1 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:Downtown_Livermore_California.jpg) |
 | Durdle Door (a location of the film Project Hail Mary) | Saffron Blaze | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Durdle_Door_Overview.jpg) |
+| London | Dronepicr | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:London_Tower_Bridge_22.jpg) |
+| Oxford | Julian Herzog | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Sheldonian_Theatre_Oxford_2023_03.jpg) |
+| St Paul's Cathedral | Fred Romero | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:London_-_St_Paul%27s_Cathedral_(1).jpg) |
+| Dover | Bill Boaden | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Dover_Harbour_-_geograph.org.uk_-_3029175.jpg) |
+| River Cam at King's College | Len Williams | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:The_Cam_at_King%27s_College_-_geograph.org.uk_-_2830033.jpg) |
+| Soho | Martyn Pattison | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Soho_Square_gardens_-_geograph.org.uk_-_6481090.jpg) |
+| Canterbury Cathedral | Hans Musil | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Canterbury_Cathedral_-_Portal_Nave_Cross-spire.jpeg) |
+| Tower of London | Bob Collowan | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Tower_of_London_viewed_from_the_River_Thames.jpg) |
+| Paddington Station | Shadowssettle | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Platforms_7_%26_8_and_Roof_looking_in,_Paddington_Station.jpg) |
+| Inverness | Lucas Kendall | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Inverness.jpg) |
+| Edinburgh | Daniel Kraft | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Edinburgh_cannon_and_old_town_20211020.jpg) |
+| Baker Street | Robin Stott | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:218-226_Baker_Street,_Marylebone,_London_-_geograph.org.uk_-_6400260.jpg) |
+| Ludlow | Fabian Musto | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Ludlow_Castle_%5E_Dinham_Bridge_(Ludlow)_-_geograph.org.uk_-_6394718.jpg) |
+| Belfast | Chris Thomas-Atkin | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Belfast_City_Hall_-_geograph.org.uk_-_6450988.jpg) |
+| Brighton | Gareth James | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:The_Royal_Pavilion,_Brighton_-_geograph.org.uk_-_4804471.jpg) |
+| Dartmoor | Own Herby talk thyme | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Saddle_tor_evening.jpg) |
+| Iffley Lock | David Hallam-Jones | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Iffley_Lock,_South_Oxford_-_geograph.org.uk_-_3588261.jpg) |
+| Grantchester | Peter Trimming | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:St.Mary_%5E_St.Andrew,_Grantchester,_Cambridgeshire_-_geograph.org.uk_-_3779309.jpg) |
+| King's Cross Station | ell brown | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:London_King%27s_Cross_Station_2015-08-23.jpg) |
+| Salisbury | Chauhan.shweta14 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Salisbury_Cathedral_view_from_West_walk.jpg) |
+| Holy Trinity Church, Clapham Common | Marta.i.sousa | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Holy_Trinity_Church,_Clapham_Common.jpg) |
+| Doncaster | Mtaylor848 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Danum_Hotel,_High_Street,_Doncaster_(17th_February_2024).jpg) |
+| Kensington Gardens | Diego Delso | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Jardines_de_Kensington,_Londres,_Inglaterra,_2022-11-25,_DD_14.jpg) |
+| London Bridge | oyxman | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) | [Commons](https://commons.wikimedia.org/wiki/File:London_Bridge_from_South_bank.jpg) |
+| Pudding Lane and the Monument | It's No Game | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:The_Monument_and_Pudding_Lane_(29579325883).jpg) |
+| Covent Garden | Dietmar Rabich | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:London,_Covent_Garden_--_2016_--_4878.jpg) |
+| Whitechapel | TheFrog001 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:New_Whitechapel_entrance_building,_August_2021_02.jpg) |
+| Bristol harbour | Kevin Pearson | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:View_of_Floating_Harbour_in_Bristol_-_geograph.org.uk_-_6961563.jpg) |
+| Ely Place, Holborn | Marathon | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:The_entrance_to_Ely_Place,_Holborn_-_geograph.org.uk_-_3053519.jpg) |
+| Dunsinane Hill | BillC | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Dunsinane_Hill.jpg) |
+| Scottish Highlands | JavierOlivares | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Glen_Coe,_Scottish_Hightlands.jpg) |
+| Westminster Bridge | Secretlondon | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Westminster_bridge_from_St_Thomas%27.jpg) |
+| Tintern Abbey | Kaiho | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Tintern_Abbey_from_distance.JPG) |
+| The Cobb, Lyme Regis | Philip Halling | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:The_Cobb,_Lyme_Regis_-_geograph.org.uk_-_2891521.jpg) |
+| Lincoln's Inn | Ethan Doyle White | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Exterior_of_Lincoln%27s_Inn_Great_Hall.jpg) |
+| Whitby Abbey | Juliet220 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Whitby_Abbey_ruins,_Yorkshire.jpg) |
+| Westminster · Big Ben | Marcin Nowak marcin | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:Parliament_and_Big_Ben_(Unsplash).jpg) |
+| Lindisfarne (Holy Island) | Bill Henderson | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:The_Ruins_of_Lindisfarne_Priory_-_geograph.org.uk_-_3640575.jpg) |
+| Bamburgh Castle | mattbuck (category) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Bamburgh_MMB_55_Bamburgh_Castle.jpg) |
+| Erewash valley near Cossall | Aethonatic | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:Erewash_Canal_(25)_-_1_May_2026.jpg) |
+| Bredon Hill | Simon Burchell | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Kemerton_Camp,_Bredon_Hill_03.jpg) |
+| Wenlock Edge | Dpaajones | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Eaton_under_Heywood_2012.JPG) |
+| Clun | Philip Pankhurst | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:The_Square,_Clun_-_geograph.org.uk_-_5167826.jpg) |
+| Giant's Causeway | Chmee2 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_(14).JPG) |
+| Box Hill | Barry Shimmon | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Box_Hill_-_geograph.org.uk_-_864037.jpg) |
+| Bath | Diliff | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Bathwick_Hill,_Bath,_Somerset,_UK_-_Diliff.jpg) |
+| Beechen Cliff, Bath | en:User:Erebus555 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Bath_Abbey_from_Beechen_Cliff_July_2007.jpg) |
+| The Pump Room, Bath | Christophe.Finot | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5) | [Commons](https://commons.wikimedia.org/wiki/File:Bath_Pump_Room_exterior.jpg) |
+| Rochester Castle | Clem Rutter, Rochester, Kent | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Rochester_Castle_Keep_and_Bailey_0038stcp.JPG) |
+| Great Yarmouth | Romazur | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Great_Yarmouth_Regent_Road.jpg) |
+| Blackmore Vale | Marilyn Peddle, North Dorset, England | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Blackmore_Vale_seen_from_Hambledon_Hill_20061118.jpg) |
+| Stonehenge | DeFacto | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Stonehenge_2016.jpg) |
+| Erraid | Zoe Shuttleworth | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Erraid_David_Balfour%27s_Bay.jpg) |
+| South Queensferry | Colin Smith | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:South_Queensferry_-_geograph.org.uk_-_6611521.jpg) |
