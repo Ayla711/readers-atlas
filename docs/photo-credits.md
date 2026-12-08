@@ -2889,3 +2889,8 @@ Please do not upload an updated image here without consultation with the Author.
 | Grouard, Lesser Slave Lake | SusyQ10k | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Lesser_Slave_Lake_shoreline.JPG) |
 | Site of Tazmamart prison | Bjørn Christian Tørrissen | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:The_Town_Rich_in_Morocco_2011.jpg) |
 | Mălăiești | Clay Gilliland | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Along_the_Dniester_River_(14942562199).jpg) |
+| Site of the Academy of Music | Attributed to Peter F. Weil; J. Paul Getty Museum | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Commons](https://www.getty.edu/art/collection/object/107BA7) |
+| Ingalls homesite near Independence | Sheila Scarborough | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://www.flickr.com/photos/22028494@N03/5492002830) |
+| Ixopo, KwaZulu-Natal | Robert Maidment-Wilson | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:SAR_Class_NG_G11_NG55_(2-6-0%2B0-6-2).JPG) |
+| Matawhero, Poverty Bay | ECMoT | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Matawhero_Station.jpg) |
+| Jarvisfield, Burdekin | Willem van Aken, CSIRO | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_4293_Sugar_cane_burn_prior_to_harvesting_at_Frank_Balettas_farm_Brandon_near_Ayr_Burdekin_Irrigation_Area_SE_of_Townsville_QLD.jpg) |
