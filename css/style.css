@@ -1062,6 +1062,11 @@ img.is-missing { visibility: hidden; }
 .reader h3.count-head { display: flex; justify-content: space-between; align-items: baseline; }
 .count-head span { font: 400 11px var(--font-mono); letter-spacing: 0; color: var(--ink-soft); }
 .country-sheets { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 12px; margin: 10px 0 20px; padding: 0; }
+/* the sheets alternate like a chessboard, whatever order the countries come in: a greenish sheet (the wash of the
+   first one) on one diagonal, a yellowish one on the other. This overrides the country's own map wash, which the
+   list used before and which stopped alternating once the order changed (12-08). */
+.country-sheets > li:nth-child(4n+1) > .country-sheet, .country-sheets > li:nth-child(4n) > .country-sheet { --portrait-wash: var(--wash-aqua) !important; }
+.country-sheets > li:nth-child(4n+2) > .country-sheet, .country-sheets > li:nth-child(4n+3) > .country-sheet { --portrait-wash: var(--wash-rose) !important; }
 .country-sheet { position: relative; display: grid; align-content: end; gap: 1px; width: 100%; min-height: 116px; padding: 40px 12px 11px; border: 0; background: none; text-align: left; cursor: pointer; content-visibility: auto; contain-intrinsic-size: auto 116px; }
 .country-sheet .portrait-sheet { inset: -5px; transition: filter .12s; }
 .country-sheet:hover .portrait-sheet, .country-sheet:focus-visible .portrait-sheet { filter: url(#parchment) drop-shadow(0 3px 6px rgba(74, 48, 43, 0.28)); }
