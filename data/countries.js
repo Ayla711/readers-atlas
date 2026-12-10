@@ -66,9 +66,9 @@ window.RA_COUNTRIES = [
    "at"
   ],
   "stats": {
-   "books": 290,
-   "places": 341,
-   "lines": 359
+   "books": 289,
+   "places": 340,
+   "lines": 358
   },
   "tint": "--wash-rose"
  },
@@ -115,9 +115,9 @@ window.RA_COUNTRIES = [
    "in"
   ],
   "stats": {
-   "books": 290,
-   "places": 267,
-   "lines": 332
+   "books": 291,
+   "places": 268,
+   "lines": 333
   },
   "tint": "--wash-aqua"
  },

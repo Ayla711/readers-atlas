@@ -524,23 +524,6 @@
    "fact_source": "https://en.wikipedia.org/wiki/Mus%C3%A9e_Herg%C3%A9 ('a museum in Louvain-la-Neuve, Belgium, dedicated to the life and work of the cartoonist Georges Remi, who wrote under the pen name Hergé, creator of the series of comic albums The Adventures of Tintin'; 'Its address is \"Rue Labrador 26\", Tintin's first home in the books. It was designed by the French architect Christian de Portzamparc ... and opened in June 2009')"
   },
   {
-   "id": "uk-northampton-alan-moore",
-   "country": "uk",
-   "name": "Northampton (Alan Moore's home town)",
-   "name_zh": "北安普敦（阿兰·摩尔的家乡）",
-   "lat": 52.2303748,
-   "lon": -0.8937527,
-   "place_type": "pilgrimage",
-   "coord_source": "English Wikipedia 'Northampton', article coordinates",
-   "city": true,
-   "book_ids": [
-    "watchmen"
-   ],
-   "note_en": "The county town of Northamptonshire, on the River Nene. Alan Moore, who wrote Watchmen, was born here and has spent his whole life in the town; he has said that his stories draw heavily on his experience of living here, and his novel Jerusalem (2016) is set in it. Watchmen itself takes place in an alternative New York of 1985, so it is pinned on its writer's town and not on that city. The picture shows All Saints' Church in the town centre",
-   "note_zh": "北安普敦郡的郡治，在宁河边。《守望者》的编剧阿兰·摩尔生在这里，一辈子都住在这座城里；他说过自己的故事很多取自在这里的生活，他的长篇小说《耶路撒冷》（2016）写的就是这座城。《守望者》的故事发生在另一个 1985 年的纽约，这里不把它挂在纽约，而是挂在编剧的家乡。照片是市中心的诸圣教堂",
-   "fact_source": "https://en.wikipedia.org/wiki/Alan_Moore (infobox: 'birth_place = Northampton, England'; 'In 2016, he published Jerusalem: a 1,266-page experimental novel set in his hometown of Northampton'; 'He has lived a significant portion of his life in Northampton, England, and he has said in various interviews that his stories draw heavily from his experiences living there'; caption: 'the town where Moore has spent his entire life') ; https://en.wikipedia.org/wiki/Northampton ('the county town of Northamptonshire ... situated on the River Nene')"
-  },
-  {
    "id": "us-jackson-park-chicago",
    "country": "us",
    "name": "Jackson Park, Chicago (site of the 1893 World's Columbian Exposition)",
@@ -565,24 +548,36 @@
    "note_en": "An art museum in Grant Park, founded in 1879. It appears in Emil Ferris's graphic novel My Favorite Thing Is Monsters: her parents were both artists, and as a child growing up in Chicago's Uptown she often came here with them. The picture shows the main building from Michigan Avenue",
    "note_zh": "格兰特公园里的美术馆，1879 年创办。埃米尔·费里斯的图像小说《我最爱的是怪物》里就有它：她的父母都是画家，她在芝加哥上城区长大，小时候常跟着他们来这里。照片是从密歇根大道看主楼",
    "fact_source": "https://en.wikipedia.org/wiki/My_Favorite_Thing_Is_Monsters ('The graphic novel is set in Chicago during the late 1960s, and Ferris grew up in Chicago's Uptown neighborhood. Her parents were both artists, and she would often visit the Art Institute of Chicago, which is featured in the graphic novel, with them') ; https://en.wikipedia.org/wiki/Art_Institute_of_Chicago ('an art museum in Grant Park, Chicago ... Founded in 1879')"
+  },
+  {
+   "id": "us-40th-street-seventh-avenue",
+   "country": "us",
+   "name": "West 40th Street and Seventh Avenue, Manhattan (Watchmen)",
+   "name_zh": "曼哈顿 · 西 40 街和第七大道路口（《守望者》）",
+   "lat": 40.7548,
+   "lon": -73.9877,
+   "place_type": "original",
+   "note_en": "The corner of West 40th Street and Seventh Avenue in Midtown Manhattan. In chapter 5 of Watchmen, Rorschach tells Moloch to leave him a note in the trash can opposite the Gunga Diner, at 40th and 7th. Bernard's newsstand, the Gunga Diner and the Utopia cinema all stand at this corner in the comic; at the end of chapter 11 many of the supporting characters converge here, and chapter 12 opens on the dead lying here. The picture looks along 40th Street from Seventh Avenue, in May 2023",
+   "note_zh": "曼哈顿中城，西 40 街和第七大道的交叉口。《守望者》第五章里，罗夏对摩洛克说，有事就把纸条留在“甘加餐馆对面的垃圾桶”里，就在 40 街和第七大道。漫画里伯纳德的报摊、甘加餐馆和乌托邦影院都在这个街口；第十一章末，一群配角在这里不期而遇，第十二章开头写的就是倒在这里的死者。照片是 2023 年 5 月从第七大道看 40 街",
+   "fact_source": "http://www.readingwatchmen.com/2012/05/watchmen-chapter-v-page-6.html (Chapter V, page 6, panel 3: 'The manner in which Rorschach can be contacted – leaving a note in the trash can opposite the Gunga Diner') ; https://scrapsfromtheloft.com/movies/watchmen-chapter-one-transcript/ (Rorschach: 'contact me by leaving note, trash can opposite Gunga Diner, at 40th and 7th') ; https://ia601902.us.archive.org/32/items/AnnotatedWatchmen/Annotated%20Watchmen.pdf (fan annotations: 'the newsstand corner of 40th and 7th'; 'The Diner is across from the Utopia'; 'Bernard the newsvendor'; chapter 12, page 4: 'Mass death and spattered blood at the Gunga Diner') ; https://chocelot.blogspot.com/2024/01/neighborhood-watchmen-street-where-it.html ('The last few pages of issue #11 show many of the series' supporting characters converging by chance at that intersection'; 'The first few pages of issue #12 describe the aftermath')"
   }
  ],
  "lines": [
   {
-   "id": "uk-watchmen-1",
+   "id": "us-watchmen-1",
    "book_id": "watchmen",
-   "place_id": "uk-northampton-alan-moore",
+   "place_id": "us-40th-street-seventh-avenue",
    "location": "The work as a whole",
    "location_zh": "全书",
-   "text_en": "Watchmen is a comic book series written by Alan Moore and drawn by Dave Gibbons, published monthly in 1986 and 1987 and then collected in one volume. Its story opens on 12 October 1985 in New York City, where detectives are looking into the murder of Edward Blake and the masked vigilante Rorschach starts an inquiry of his own; the plot that he uncovers is a plan to kill half the population of New York. Time magazine put the book on its list of the hundred best English-language novels published since 1923. It is pinned on Northampton, the home town of its writer",
-   "text_zh": "《守望者》是阿兰·摩尔编剧、戴夫·吉本斯作画的漫画，1986 至 1987 年按月连载，随后出了合订本。故事从 1985 年 10 月 12 日的纽约开始：警探在查爱德华·布莱克的命案，蒙面的义警罗夏也自己查了起来；他查出来的，是一个要让纽约半数居民丧命的计划。《时代》周刊把它列进 1923 年以来一百部最佳英语小说。这部作品挂在编剧的家乡北安普敦",
+   "text_en": "Watchmen is a comic book series written by Alan Moore and drawn by Dave Gibbons, published monthly in 1986 and 1987 and then collected in one volume. Its story opens on 12 October 1985 in New York City, where detectives are looking into the murder of Edward Blake and the masked vigilante Rorschach starts an inquiry of his own; the plot that he uncovers is a plan to kill half the population of New York. Time magazine put the book on its list of the hundred best English-language novels published since 1923. It is pinned on the corner of 40th Street and Seventh Avenue, where the newsstand and the Gunga Diner of the story stand",
+   "text_zh": "《守望者》是阿兰·摩尔编剧、戴夫·吉本斯作画的漫画，1986 至 1987 年按月连载，随后出了合订本。故事从 1985 年 10 月 12 日的纽约开始：警探在查爱德华·布莱克的命案，蒙面的义警罗夏也自己查了起来；他查出来的，是一个要让纽约半数居民丧命的计划。《时代》周刊把它列进 1923 年以来一百部最佳英语小说。这部作品挂在故事里报摊和甘加餐馆所在的街口：40 街和第七大道",
    "highlight_en": [
-    "Northampton"
+    "40th Street and Seventh Avenue"
    ],
    "highlight_zh": [
-    "北安普敦"
+    "40 街和第七大道"
    ],
-   "fact_source": "https://en.wikipedia.org/wiki/Watchmen ('published monthly by DC Comics in 1986 and 1987 before being collected in a single-volume edition in 1987'; 'On October 12th, 1985, New York City detectives investigate the murder of Edward Blake'; 'killing half the population of New York'; 'recognized in Time's List of the 100 Best Novels as one of the best English language novels published since 1923') ; https://en.wikipedia.org/wiki/Alan_Moore"
+   "fact_source": "https://en.wikipedia.org/wiki/Watchmen ('published monthly by DC Comics in 1986 and 1987 before being collected in a single-volume edition in 1987'; 'On October 12th, 1985, New York City detectives investigate the murder of Edward Blake'; 'killing half the population of New York'; 'recognized in Time's List of the 100 Best Novels as one of the best English language novels published since 1923') ; http://www.readingwatchmen.com/2012/05/watchmen-chapter-v-page-6.html (Chapter V, page 6, panel 3: 'The manner in which Rorschach can be contacted – leaving a note in the trash can opposite the Gunga Diner') ; https://scrapsfromtheloft.com/movies/watchmen-chapter-one-transcript/ (Rorschach: 'contact me by leaving note, trash can opposite Gunga Diner, at 40th and 7th') ; https://ia601902.us.archive.org/32/items/AnnotatedWatchmen/Annotated%20Watchmen.pdf (fan annotations: 'the newsstand corner of 40th and 7th'; 'The Diner is across from the Utopia'; 'Bernard the newsvendor'; chapter 12, page 4: 'Mass death and spattered blood at the Gunga Diner') ; https://chocelot.blogspot.com/2024/01/neighborhood-watchmen-street-where-it.html ('The last few pages of issue #11 show many of the series' supporting characters converging by chance at that intersection'; 'The first few pages of issue #12 describe the aftermath')"
   },
   {
    "id": "pl-maus-1",
