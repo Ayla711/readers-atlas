@@ -2038,7 +2038,7 @@
     // every writer with a book on this country's map, counted as the count line counts its books
     const m = mounted.get(c.code);
     const all = new Set([...m.data.lines.map((l) => l.book_id), ...m.data.places.flatMap((x) => x.book_ids || [])].map((id) => books.get(id)).filter(Boolean).map((x) => slug(x.author))).size;
-    return `<section class="portrait"${c.tint ? ` style="--portrait-wash: var(${c.tint})"` : ""}>
+    return `<section class="portrait"${sheetWash(c) ? ` style="--portrait-wash: var(${sheetWash(c)})"` : ""}>
           <div class="portrait-sheet">${p.emblem ? `<svg class="portrait-emblem" viewBox="0 0 200 230" aria-hidden="true" data-emblem="${c.code}">${(window.RA_EMBLEMS || {})[c.code] || ""}</svg>` : ""}</div>
           <p class="eyebrow">${flagImg(c.code)}${t.portraitTitle}</p>
           <dl>
@@ -2062,7 +2062,7 @@
     const seen = new Set(), ws = [];
     for (const b of bs) { const a = authors.get(slug(b.author)); if (a && !seen.has(a.id)) { seen.add(a.id); ws.push(a); } }
     const writers = ws.slice(0, 4).map((a, i, l) => `<span class="portrait-w"><button class="portrait-link" data-author="${a.id}">${esc(authorName(a))}</button>${i < l.length - 1 ? `<span class="portrait-sep" aria-hidden="true">&nbsp;·</span>` : ""}</span>`).join(" ");
-    return `<section class="portrait"${c.tint ? ` style="--portrait-wash: var(${c.tint})"` : ""}>
+    return `<section class="portrait"${sheetWash(c) ? ` style="--portrait-wash: var(${sheetWash(c)})"` : ""}>
           <div class="portrait-sheet">${v ? `<svg class="portrait-emblem" viewBox="0 0 200 230" aria-hidden="true" data-emblem="${c.code}">${(window.RA_EMBLEMS || {})[c.code] || ""}</svg>` : ""}</div>
           <p class="eyebrow">${flagImg(c.code)}${t.portraitTitle}</p>
           <dl>
@@ -2107,15 +2107,29 @@
   // first (then most places, then most excerpts), counted when the site is built (data/countries.js "stats"), so the list is whole
   // before any country has loaded. Inside a country: that country's regions, ordered the same way (most books first, regions
   // with none last, then by name), counted from the places loaded for that country.
-  function introCountries(t) {
+  // The open countries in the world page's order: most books first, then most places, then most excerpts, then by name.
+  // Each one's sheet takes its wash from its place in that order, like a chessboard two to a row (yellowish, greenish;
+  // the next row the other way round), and its page's sheet takes the same wash, so the two always match whatever
+  // the order becomes (12-09). Worked out once per language (the names break ties), then looked up.
+  let orderCache = null;
+  function countryOrder() {
+    const lang = zh() ? "zh" : "en";
+    if (orderCache && orderCache.lang === lang) return orderCache.list;
     const list = OPEN.filter((c) => c.stats).sort((a, b) => b.stats.books - a.stats.books || b.stats.places - a.stats.places || b.stats.lines - a.stats.lines || countryLabel(a).localeCompare(countryLabel(b)));
+    const wash = new Map(list.map((c, i) => [c.code, i % 4 === 0 || i % 4 === 3 ? "--wash-rose" : "--wash-aqua"]));
+    orderCache = { lang, list, wash };
+    return list;
+  }
+  function sheetWash(c) { countryOrder(); return orderCache.wash.get(c.code) || c.tint; }
+  function introCountries(t) {
+    const list = countryOrder();
     // each country is a small sheet of parchment in its own wash, two to a row: flag, name, books and places, with the
     // landmark from its literary portrait behind it. On these sheets the landmark is a small picture painted once from
     // the drawing (images/emblems/<code>.webp, tools/emblems/thumbs.py): two hundred filtered drawings on one page were
     // slow to fetch and slow to paint (12-06). The browser fetches each picture as its sheet nears the screen.
     const P0 = window.RA_PORTRAITS || {}, S0 = window.RA_SHEET_EMBLEMS || {};   // S0: a drawing for the sheet only, where there is no portrait yet (data/sheet-emblems.js)
     return `<h3 class="count-head">${t.introCountries}<span>${list.length}</span></h3>
-        <ul class="country-sheets">${list.map((c) => { const v = (P0[c.code] && P0[c.code].emblem) || S0[c.code]; return `<li><button class="country-sheet" data-country="${c.code}"${v ? ` data-emblem-v="${esc(v)}"` : ""}${c.tint ? ` style="--portrait-wash: var(${c.tint})"` : ""}>
+        <ul class="country-sheets">${list.map((c) => { const v = (P0[c.code] && P0[c.code].emblem) || S0[c.code]; return `<li><button class="country-sheet" data-country="${c.code}"${v ? ` data-emblem-v="${esc(v)}"` : ""}${sheetWash(c) ? ` style="--portrait-wash: var(${sheetWash(c)})"` : ""}>
             <span class="portrait-sheet">${v ? `<img class="cs-emblem" src="images/emblems/${c.code}.webp?v=${encodeURIComponent(v)}" alt="" width="145" height="128" loading="lazy" decoding="async">` : ""}</span>
             <span class="cs-flag">${flagImg(c.code)}</span><span class="cs-name">${esc(countryLabel(c))}</span>${t.countryCounts(c.stats.books, c.stats.places).split(" · ").map((x) => `<span class="cs-n">${x}</span>`).join("")}</button></li>`; }).join("")}</ul>`;
   }
