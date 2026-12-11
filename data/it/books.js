@@ -119,5 +119,5 @@ window.RA_DATA.books = [
   // —— 12-08: comics and manga (tools/content/batches/add_batch7_1208.py) ——
   { id: "ballad-of-the-salty-sea", title: "The Ballad of the Salty Sea", title_zh: "咸海叙事曲", title_orig: "Una ballata del mare salato", author: "Hugo Pratt", author_zh: "雨果·普拉特", year: "1967–1969", orig_lang: "it", public_domain: false, source_url: null },
   // —— 12-08: memoirs and letters (tools/content/batches/add_batch8_1208.py) ——
-  { id: "histoire-de-ma-vie", title: "History of My Life", title_zh: "我的一生", title_orig: "Histoire de ma vie", author: "Giacomo Casanova", author_zh: "贾科莫·卡萨诺瓦", year: "1789–1798", orig_lang: "fr", public_domain: true, source_url: null }
+  { id: "histoire-de-ma-vie", title: "History of My Life", title_zh: "我的一生", title_orig: "Histoire de ma vie", author: "Giacomo Casanova", author_zh: "贾科莫·卡萨诺瓦", year: "1789–1798", orig_lang: "fr", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/2981", orig_note: "Casanova wrote his memoirs in French. The excerpt is from Arthur Machen's English translation (1894); the French original is not given here." }
 ];

@@ -134,5 +134,7 @@ window.RA_DATA.books = [
   { id: "cursed-days", title: "Cursed Days", title_zh: "该死的日子", title_orig: "Окаянные дни", author: "Ivan Bunin", author_zh: "伊万·蒲宁", author_orig: "Иван Бунин", year: "1925–1926", orig_lang: "ru", public_domain: true, source_url: null },
   { id: "kingdom-of-god-within-you", title: "The Kingdom of God Is Within You", title_zh: "天国在你们心中", title_orig: "Царство Божие внутри вас", author: "Leo Tolstoy", author_zh: "列夫·托尔斯泰", author_orig: "Лев Толстой", year: "1894", orig_lang: "ru", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/4602" },
   { id: "tolstoy-confession", title: "A Confession", title_zh: "忏悔录", title_orig: "Исповедь", author: "Leo Tolstoy", author_zh: "列夫·托尔斯泰", author_orig: "Лев Толстой", year: "1879–1880 (written); 1884 (Geneva)", orig_lang: "ru", public_domain: true, source_url: null },
-  { id: "frigate-pallada", title: "The Frigate Pallada", title_zh: "巴拉达号三桅战舰", title_orig: "Фрегат «Паллада»", author: "Ivan Goncharov", author_zh: "伊万·冈察洛夫", author_orig: "Иван Гончаров", year: "1858 (serialised from 1855)", orig_lang: "ru", public_domain: true, source_url: null }
+  { id: "frigate-pallada", title: "The Frigate Pallada", title_zh: "巴拉达号三桅战舰", title_orig: "Фрегат «Паллада»", author: "Ivan Goncharov", author_zh: "伊万·冈察洛夫", author_orig: "Иван Гончаров", year: "1858 (serialised from 1855)", orig_lang: "ru", public_domain: true, source_url: null },
+  // —— 12-11: books named in place notes; excerpts for batch-8 books ——
+  { id: "piskaryovskoye-epitaph", title: "Epitaph at the Piskaryovskoye Memorial Cemetery", title_zh: "皮斯卡廖夫公墓碑文", author: "Olga Berggolts", author_zh: "奥尔加·别尔戈利茨", year: "1960", orig_lang: "ru", public_domain: false, source_url: null }
 ];

@@ -312,8 +312,12 @@ window.RA_DATA.books = [
   { id: "night-wiesel", title: "Night", title_zh: "夜", author: "Elie Wiesel", author_zh: "埃利·威塞尔", year: "1956", orig_lang: "yi", public_domain: false, source_url: null },
   { id: "i-know-why-the-caged-bird-sings", title: "I Know Why the Caged Bird Sings", title_zh: "我知道笼中鸟为何歌唱", author: "Maya Angelou", author_zh: "玛雅·安吉罗", year: "1969", orig_lang: "en", public_domain: false, source_url: null },
   { id: "autobiography-of-alice-b-toklas", title: "The Autobiography of Alice B. Toklas", title_zh: "艾丽斯·B·托克拉斯自传", author: "Gertrude Stein", author_zh: "格特鲁德·斯泰因", year: "1933", orig_lang: "en", public_domain: false, source_url: null },
-  { id: "up-from-slavery", title: "Up from Slavery", title_zh: "超越奴役", author: "Booker T. Washington", author_zh: "布克·T·华盛顿", year: "1901", orig_lang: "en", public_domain: true, source_url: null },
-  { id: "twelve-years-a-slave", title: "Twelve Years a Slave", title_zh: "为奴十二年", author: "Solomon Northup", author_zh: "所罗门·诺瑟普", year: "1853", orig_lang: "en", public_domain: true, source_url: null },
+  { id: "up-from-slavery", title: "Up from Slavery", title_zh: "超越奴役", author: "Booker T. Washington", author_zh: "布克·T·华盛顿", year: "1901", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/2376" },
+  { id: "twelve-years-a-slave", title: "Twelve Years a Slave", title_zh: "为奴十二年", author: "Solomon Northup", author_zh: "所罗门·诺瑟普", year: "1853", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/45631" },
   { id: "this-boys-life", title: "This Boy's Life", title_zh: "这个男孩的一生", author: "Tobias Wolff", author_zh: "托拜厄斯·沃尔夫", year: "1989", orig_lang: "en", public_domain: false, source_url: null },
-  { id: "dispatches-herr", title: "Dispatches", title_zh: "战地快讯", author: "Michael Herr", author_zh: "迈克尔·赫尔", year: "1977", orig_lang: "en", public_domain: false, source_url: null }
+  { id: "dispatches-herr", title: "Dispatches", title_zh: "战地快讯", author: "Michael Herr", author_zh: "迈克尔·赫尔", year: "1977", orig_lang: "en", public_domain: false, source_url: null },
+  // —— 12-11: books named in place notes; excerpts for batch-8 books ——
+  { id: "uncle-remus", title: "Uncle Remus, His Songs and His Sayings", title_zh: "雷木斯大叔", author: "Joel Chandler Harris", author_zh: "乔尔·钱德勒·哈里斯", year: "1881", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/2306", aliases: ["Uncle Remus", "Br'er Rabbit"] },
+  { id: "riprap", title: "Riprap", title_zh: "砌石", author: "Gary Snyder", author_zh: "加里·斯奈德", year: "1959", orig_lang: "en", public_domain: false, source_url: null },
+  { id: "the-rules-of-attraction", title: "The Rules of Attraction", title_zh: "吸引力法则", author: "Bret Easton Ellis", author_zh: "布雷特·伊斯顿·埃利斯", year: "1987", orig_lang: "en", public_domain: false, source_url: null }
 ];

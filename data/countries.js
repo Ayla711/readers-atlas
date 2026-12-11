@@ -66,9 +66,9 @@ window.RA_COUNTRIES = [
    "at"
   ],
   "stats": {
-   "books": 290,
+   "books": 291,
    "places": 341,
-   "lines": 359
+   "lines": 361
   },
   "tint": "--wash-rose"
  },
@@ -115,9 +115,9 @@ window.RA_COUNTRIES = [
    "in"
   ],
   "stats": {
-   "books": 291,
-   "places": 268,
-   "lines": 333
+   "books": 294,
+   "places": 269,
+   "lines": 338
   },
   "tint": "--wash-aqua"
  },
@@ -244,7 +244,7 @@ window.RA_COUNTRIES = [
   "stats": {
    "books": 151,
    "places": 144,
-   "lines": 183
+   "lines": 184
   },
   "tint": "--wash-aqua"
  },
@@ -416,9 +416,9 @@ window.RA_COUNTRIES = [
    "fi"
   ],
   "stats": {
-   "books": 124,
+   "books": 125,
    "places": 136,
-   "lines": 136
+   "lines": 137
   },
   "tint": "--wash-sage"
  },
@@ -571,9 +571,9 @@ window.RA_COUNTRIES = [
   ],
   "open": true,
   "stats": {
-   "books": 36,
+   "books": 37,
    "places": 26,
-   "lines": 40
+   "lines": 41
   },
   "tint": "--wash-peach"
  },
@@ -1075,7 +1075,7 @@ window.RA_COUNTRIES = [
   "stats": {
    "books": 61,
    "places": 66,
-   "lines": 66
+   "lines": 67
   },
   "tint": "--wash-aqua"
  },
@@ -1162,9 +1162,9 @@ window.RA_COUNTRIES = [
    "ar"
   ],
   "stats": {
-   "books": 56,
+   "books": 57,
    "places": 41,
-   "lines": 45
+   "lines": 46
   },
   "tint": "--wash-ochre"
  },
@@ -2332,9 +2332,9 @@ window.RA_COUNTRIES = [
    "it"
   ],
   "stats": {
-   "books": 5,
+   "books": 6,
    "places": 5,
-   "lines": 5
+   "lines": 6
   },
   "tint": "--wash-ochre"
  },
@@ -3489,12 +3489,13 @@ window.RA_COUNTRIES = [
   ],
   "open": true,
   "needs": [
-   "us"
+   "us",
+   "fr"
   ],
   "stats": {
-   "books": 6,
-   "places": 5,
-   "lines": 6
+   "books": 7,
+   "places": 6,
+   "lines": 7
   },
   "tint": "--wash-sage"
  },
@@ -7370,4 +7371,4 @@ window.RA_COUNTRIES = [
  }
 ];
 // Totals over every open country, for the world page.
-window.RA_WORLD_STATS = {"countries": 203, "books": 3038, "lines": 3377, "places": 2900};
+window.RA_WORLD_STATS = {"countries": 203, "books": 3047, "lines": 3391, "places": 2902};

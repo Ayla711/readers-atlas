@@ -334,5 +334,8 @@ window.RA_DATA.books = [
   { id: "down-and-out-in-paris-and-london", title: "Down and Out in Paris and London", title_zh: "巴黎伦敦落魄记", author: "George Orwell", author_zh: "乔治·奥威尔", year: "1933", orig_lang: "en", public_domain: false, source_url: null },
   { id: "road-to-wigan-pier", title: "The Road to Wigan Pier", title_zh: "通往威根码头之路", author: "George Orwell", author_zh: "乔治·奥威尔", year: "1937", orig_lang: "en", public_domain: false, source_url: null },
   // —— 12-11: Lady Chatterley's Lover ——
-  { id: "lady-chatterleys-lover", title: "Lady Chatterley's Lover", title_zh: "查泰莱夫人的情人", author: "D. H. Lawrence", author_zh: "劳伦斯", year: "1928", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/73144" }
+  { id: "lady-chatterleys-lover", title: "Lady Chatterley's Lover", title_zh: "查泰莱夫人的情人", author: "D. H. Lawrence", author_zh: "劳伦斯", year: "1928", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/73144" },
+  // —— 12-11: books named in place notes; excerpts for batch-8 books ——
+  { id: "the-vampyre", title: "The Vampyre", title_zh: "吸血鬼", author: "John William Polidori", author_zh: "约翰·威廉·波利多里", year: "1819", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/6087" },
+  { id: "grasmere-journals", title: "The Grasmere Journals", title_zh: "格拉斯米尔日记", author: "Dorothy Wordsworth", author_zh: "多萝西·华兹华斯", year: "1800–1803", orig_lang: "en", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/42856", aliases: ["Grasmere Journal", "Journals of Dorothy Wordsworth"] }
 ];

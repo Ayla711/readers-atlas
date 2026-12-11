@@ -167,5 +167,7 @@ window.RA_DATA.books = [
   // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
   { id: "story-of-a-shipwrecked-sailor", title: "The Story of a Shipwrecked Sailor", title_zh: "一个海难幸存者的故事", title_orig: "Relato de un náufrago", author: "Gabriel García Márquez", author_zh: "加夫列尔·加西亚·马尔克斯", year: "1970", orig_lang: "es", public_domain: false, source_url: null },
   // —— 12-08: gaps found in the check of 12-07 (tools/content/batches/add_batch4_1208.py) ——
-  { id: "nunca-mas", title: "Nunca Más (Never Again)", title_zh: "永不再", title_orig: "Nunca más", author: "Ernesto Sabato", author_zh: "埃内斯托·萨瓦托", year: "1984", orig_lang: "es", public_domain: false, source_url: null }
+  { id: "nunca-mas", title: "Nunca Más (Never Again)", title_zh: "永不再", title_orig: "Nunca más", author: "Ernesto Sabato", author_zh: "埃内斯托·萨瓦托", year: "1984", orig_lang: "es", public_domain: false, source_url: null },
+  // —— 12-11: books named in place notes; excerpts for batch-8 books ——
+  { id: "el-dulce-dano", title: "The Sweet Harm", title_zh: "甜蜜的伤害", title_orig: "El dulce daño", author: "Alfonsina Storni", author_zh: "阿方西娜·斯托尔妮", author_orig: "Alfonsina Storni", year: "1918", orig_lang: "es", public_domain: true, source_url: "https://es.wikisource.org/wiki/El_dulce_da%C3%B1o_(libro)", aliases: ["Sweet Pain"] }
 ];

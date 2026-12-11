@@ -147,5 +147,7 @@ window.RA_DATA.books = [
   { id: "asterix", title: "Asterix", title_zh: "高卢英雄历险记", title_orig: "Astérix", author: "René Goscinny and Albert Uderzo", author_zh: "勒内·戈西尼、阿尔贝·乌代尔佐", year: "1959–", orig_lang: "fr", public_domain: false, source_url: null },
   // —— 12-08: memoirs and letters (tools/content/batches/add_batch8_1208.py) ——
   { id: "diving-bell-and-the-butterfly", title: "The Diving Bell and the Butterfly", title_zh: "潜水钟与蝴蝶", title_orig: "Le Scaphandre et le Papillon", author: "Jean-Dominique Bauby", author_zh: "让-多米尼克·鲍比", year: "1997", orig_lang: "fr", public_domain: false, source_url: null },
-  { id: "letters-of-madame-de-sevigne", title: "Letters of Madame de Sévigné", title_zh: "塞维涅夫人书信集", title_orig: "Lettres", author: "Madame de Sévigné", author_zh: "塞维涅夫人", year: "1725", orig_lang: "fr", public_domain: true, source_url: null }
+  { id: "letters-of-madame-de-sevigne", title: "Letters of Madame de Sévigné", title_zh: "塞维涅夫人书信集", title_orig: "Lettres", author: "Madame de Sévigné", author_zh: "塞维涅夫人", year: "1725", orig_lang: "fr", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/43901" },
+  // —— 12-11: books named in place notes; excerpts for batch-8 books ——
+  { id: "bridge-over-the-river-kwai", title: "The Bridge over the River Kwai", title_zh: "桂河大桥", title_orig: "Le Pont de la rivière Kwaï", author: "Pierre Boulle", author_zh: "皮埃尔·布尔", author_orig: "Pierre Boulle", year: "1952", orig_lang: "fr", public_domain: false, source_url: null }
 ];
