@@ -125,5 +125,8 @@ window.RA_DATA.books = [
   { id: "eastern-and-western-cultures-and-their-philosophies", title: "Eastern and Western Cultures and Their Philosophies", title_zh: "东西文化及其哲学", title_orig: "東西文化及其哲學", author: "Liang Shuming", author_zh: "梁漱溟", author_orig: "梁漱溟", year: "1921", orig_lang: "zh", public_domain: false, source_url: null },
   { id: "theory-of-rural-reconstruction", title: "Theory of Rural Reconstruction", title_zh: "乡村建设理论", title_orig: "鄉村建設理論", author: "Liang Shuming", author_zh: "梁漱溟", author_orig: "梁漱溟", year: "1936", orig_lang: "zh", public_domain: false, source_url: null },
   // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
-  { id: "cn-bus-stop", title: "Bus Stop", title_zh: "车站", title_orig: "車站", author: "Gao Xingjian", author_zh: "高行健", author_orig: "高行健", year: "1983", orig_lang: "zh", public_domain: false, source_url: null }
+  { id: "cn-bus-stop", title: "Bus Stop", title_zh: "车站", title_orig: "車站", author: "Gao Xingjian", author_zh: "高行健", author_orig: "高行健", year: "1983", orig_lang: "zh", public_domain: false, source_url: null },
+  // —— 12-10: books named in place notes ——
+  { id: "shiji", title: "Records of the Grand Historian (Shiji)", title_zh: "史记", title_orig: "史記", author: "Sima Qian", author_zh: "司马迁", author_orig: "司馬遷", year: "late 2nd–early 1st century BC", orig_lang: "zh", public_domain: true, source_url: "https://zh.wikisource.org/wiki/史記" },
+  { id: "peach-blossom-fan", title: "The Peach Blossom Fan", title_zh: "桃花扇", title_orig: "桃花扇", author: "Kong Shangren", author_zh: "孔尚任", author_orig: "孔尚任", year: "1699", orig_lang: "zh", public_domain: true, source_url: "https://zh.wikisource.org/wiki/桃花扇" }
 ];
