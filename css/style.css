@@ -785,8 +785,10 @@ body.intro-running .attribution { opacity: 0; }
 .link-btn.danger, .j-draft-tools .danger { color: var(--postage); }
 .j-place { display: flex; align-items: center; gap: 8px; width: 100%; border: 0; background: none; padding: 0 0 8px; margin-bottom: 8px; border-bottom: 1px solid var(--paper-line); text-align: left; color: var(--ink); font: 600 14px/1.3 var(--font-display); }
 .j-place .j-region { margin-left: auto; font: 400 11px/1.3 var(--font-mono); color: var(--ink-soft); }
-.j-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
-.j-filters select { height: 30px; border: 1px solid var(--paper-line); border-radius: var(--radius-md); background: var(--paper-raised); color: var(--ink); font-size: 12px; padding: 0 8px; }
+/* the filters stand clear of the first card's tape, which reaches 9px above the card */
+.j-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 26px; }
+/* our own chevron, so it sits 10px in from the right edge instead of the browser's arrow against it */
+.j-filters select { height: 30px; border: 1px solid var(--paper-line); border-radius: var(--radius-md); color: var(--ink); font-size: 12px; padding: 0 30px 0 10px; appearance: none; -webkit-appearance: none; background: var(--paper-raised) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%235f6873' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 11px center; }
 .place-list .row-cover { width: 34px; height: 34px; object-fit: cover; border-radius: var(--radius-sm); flex: none; margin-left: 8px; background: var(--paper-line); }
 img.is-missing { visibility: hidden; }
 
