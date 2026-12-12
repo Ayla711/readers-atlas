@@ -125,7 +125,7 @@ def build_world():
     world, sea_lines = [], []
     for f in a0["features"]:
         p = f["properties"]
-        if p.get("ra_sea_line"):   # the South China Sea dashed line (tools/pov_admin0.py --lines): skipped, not drawn
+        if p.get("ra_sea_line"):   # the South China Sea dashed line (tools/pov_admin0.py --lines), one feature per dash
             sea_lines.append([[round(x, 3), round(y, 3)] for x, y in f["geometry"]["coordinates"]])
             continue
         iso = p.get("ADM0_A3")   # Antarctica is drawn too (2026-12-06); js/app.js clamps the projection at 85 deg S
@@ -149,8 +149,10 @@ def build_world():
             fh.write("window.RA_WORLD_OWN = ")
             json.dump(own, fh, separators=(",", ":"))
             fh.write(";\n")
-        # the South China Sea dashed line is no longer drawn (12-11, Ayla: no sea lines anywhere, the same as other
-        # seas); its dashes are still read above so that they are not taken for countries
+        if sea_lines:
+            fh.write("window.RA_WORLD_LINES = ")
+            json.dump(sea_lines, fh, separators=(",", ":"))
+            fh.write(";\n")
     print("world countries", len(world), "sea lines", len(sea_lines))
 
 

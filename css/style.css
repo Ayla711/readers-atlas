@@ -69,7 +69,7 @@
   --world-land: #efe2c2;
   --world-edge: #d9bfa0;
   --world-land-hover: #f5e8c8;
-  --sea-claim: #cf8a70;
+  --sea-claim: #6f877a;
   --frame-line: rgba(110, 120, 110, 0.35);
   --paper-edge: var(--paper-line);
   /* the twelve UK regions: close vintage tints, told apart by their hand-coloured edge band */
@@ -163,7 +163,7 @@ button { cursor: pointer; }
 #map.is-tiles .region-band.inner, #map.is-tiles .region-line.inner, #map.is-tiles .unit-edges { display: inline; }
 #map.is-tiles .region-band.inner { stroke-opacity: 0.35; }
 #map.is-tiles .country { stroke-opacity: 0; }
-.sea-claim { fill: none; stroke: var(--sea-claim); stroke-width: 1.5; stroke-linecap: round; vector-effect: non-scaling-stroke; pointer-events: none; }
+.sea-claim { fill: none; stroke: var(--sea-claim); stroke-width: 0.9; stroke-opacity: 0.9; stroke-linecap: round; vector-effect: non-scaling-stroke; pointer-events: none; }
 /* a country's own land border (China view), in place of the basemap's de facto national borders */
 .land-border { display: none; fill: none; stroke: var(--map-border); stroke-width: 1.6; vector-effect: non-scaling-stroke; pointer-events: none; }
 #map.is-tiles .land-border { display: inline; }
