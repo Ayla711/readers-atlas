@@ -43,6 +43,8 @@
     map.get(key).push(val);
   }
   const TYPE_KEYS = ["original", "prototype", "pilgrimage", "film_location"];
+  // a book's form (data: book.form), in the order the legend lists them; rules in docs/genre-tags-proposal-1211.md
+  const FORM_KEYS = ["Fiction", "Poetry", "Drama", "Essays & Ideas", "Life Writing", "Comics"];
   // region washes: the country config names one per region; regions it leaves out cycle through the palette so that
   // neighbours in the data order differ
   const WASH_CYCLE = ["--wash-rose", "--wash-sage", "--wash-ochre", "--wash-aqua", "--wash-peach", "--wash-lilac"];
@@ -508,7 +510,8 @@
   function nameCountryLabels() {
     for (const L of countryLabels.values()) {
       L.name.textContent = countryLabel(L.cfg);
-      L.counts.textContent = L.cfg.stats ? T().countryCounts(L.cfg.stats.books, L.cfg.stats.places) : "";
+      const st = statsOf(L.cfg.stats);
+      L.counts.textContent = st && (st.books || !filtering()) ? T().countryCounts(st.books, st.places) : "";
     }
   }
   // the cover title sits over the middle of the world page: labels keep clear of it (measured like the map furniture)
@@ -1076,6 +1079,142 @@
     legend.append(lab);
     legendItems.set(type, { lab, text });
   }
+  // Genre: a filter beside the search box (12-12). A place shows while any of its books is of a form still
+  // switched on. Its books are those of its lines and its book_ids and, for a place tied to an author only (a grave,
+  // a house), that author's books; a place with no book at all always shows. The map and the lists and counts of
+  // the world, country and region pages follow it; an open book, author or place shows whole.
+  const formsOn = new Set(FORM_KEYS);
+  const filtering = () => formsOn.size < FORM_KEYS.length;
+  const bookOn = (id) => { const b = books.get(id); return !!b && (!filtering() || formsOn.has(b.form)); };
+  const placeFormsCache = new Map(); // place id -> Set of forms; emptied when a country mounts (books may arrive later)
+  function placeForms(p) {
+    let f = placeFormsCache.get(p.id);
+    if (f) return f;
+    f = new Set();
+    const add = (b) => { if (b && b.form) f.add(b.form); };
+    for (const l of linesByPlace.get(p.id) || []) add(books.get(l.book_id));
+    for (const id of p.book_ids || []) add(books.get(id));
+    if (!f.size) for (const n of p.authors || []) for (const b of (authors.get(slug(n)) || { books: [] }).books) add(b);
+    placeFormsCache.set(p.id, f);
+    return f;
+  }
+  function formShown(p) {
+    if (!filtering()) return true;
+    const f = placeForms(p);
+    if (!f.size) return true;
+    for (const k of f) if (formsOn.has(k)) return true;
+    return false;
+  }
+  // a country's counts (or the whole atlas's) for the forms switched on, from the per-form counts the build wrote
+  // beside the totals (tools/build_index.js, tools/world_stats.js) as short strings: bf and lf are books and lines
+  // by form, in FORM_KEYS order ("188 44 12 25 20 2"); pf counts places by the set of their forms as a bit mask
+  // ("1:206 2:48"; mask 0: a place with no book)
+  function statsOf(s) {
+    if (!filtering() || !s || !s.bf) return s;
+    let m = 0;
+    FORM_KEYS.forEach((k, i) => { if (formsOn.has(k)) m |= 1 << i; });
+    const sum = (a) => a.split(" ").reduce((n, v, i) => n + ((m >> i) & 1 ? +v : 0), 0);
+    let n = 0;
+    for (const kv of s.pf ? s.pf.split(" ") : []) { const [k, v] = kv.split(":"); if (+k === 0 || (+k & m)) n += +v; }
+    return Object.assign({}, s, { books: sum(s.bf), lines: sum(s.lf), places: n });
+  }
+  // the control: a Filter segment at the end of the search field, and under the field a panel with a line of explanation and one
+  // switch per form (as the legend's), each with the number of its books in the atlas
+  const formFilter = document.getElementById("form-filter");
+  const ffBtn = document.createElement("button");
+  ffBtn.type = "button";
+  ffBtn.className = "ff-btn";
+  ffBtn.setAttribute("aria-haspopup", "true");
+  ffBtn.setAttribute("aria-controls", "ff-pop");
+  const ffIcon = el("svg", { width: 14, height: 14, viewBox: "0 0 14 14", "aria-hidden": "true" });
+  el("path", { d: "M1.5 2.5h11L8.4 7.4v3.9l-2.8 1.2V7.4z" }, ffIcon);
+  const ffBtnText = document.createElement("span");
+  ffBtn.append(ffIcon, ffBtnText);
+  const ffPop = document.createElement("div");
+  ffPop.className = "ff-pop";
+  ffPop.id = "ff-pop";
+  ffPop.setAttribute("role", "group");
+  ffPop.hidden = true;
+  const ffTop = document.createElement("div");
+  ffTop.className = "ff-top";
+  const ffTitle = document.createElement("strong");
+  const ffReset = document.createElement("button");
+  ffReset.type = "button";
+  ffReset.className = "ff-reset";
+  const ffNone = document.createElement("button"); // switches every form off, so that one can then be picked alone
+  ffNone.type = "button";
+  ffNone.className = "ff-reset";
+  const ffActs = document.createElement("span");
+  ffActs.className = "ff-acts";
+  ffActs.append(ffReset, ffNone);
+  ffTop.append(ffTitle, ffActs);
+  const ffHint = document.createElement("p");
+  ffHint.className = "ff-hint";
+  ffPop.append(ffTop, ffHint);
+  const ffRows = new Map();
+  const ffCounts = ((window.RA_WORLD_STATS || {}).bf || "").split(" "); // books of each form in the whole atlas
+  FORM_KEYS.forEach((key, i) => {
+    const lab = document.createElement("label");
+    lab.className = "ff-row";
+    const box = document.createElement("input");
+    box.type = "checkbox";
+    box.checked = true;
+    box.addEventListener("change", () => { box.checked ? formsOn.add(key) : formsOn.delete(key); formsChanged(); });
+    const text = document.createElement("span"), count = document.createElement("span");
+    count.className = "ff-n";
+    lab.append(text, count, box);
+    ffPop.append(lab);
+    ffRows.set(key, { lab, box, text, count, n: +ffCounts[i] || 0 });
+  });
+  ffReset.addEventListener("click", () => {
+    for (const [key, r] of ffRows) { r.box.checked = true; formsOn.add(key); }
+    formsChanged();
+    ffNone.focus(); // Show all has just hidden itself
+  });
+  ffNone.addEventListener("click", () => {
+    for (const [key, r] of ffRows) { r.box.checked = false; formsOn.delete(key); }
+    formsChanged();
+    ffReset.focus(); // Clear all has just hidden itself
+  });
+  formFilter.append(ffBtn, ffPop);
+  function setFfOpen(open) {
+    ffPop.hidden = !open;
+    ffBtn.setAttribute("aria-expanded", String(open));
+    formFilter.classList.toggle("is-open", open);
+  }
+  setFfOpen(false);
+  ffBtn.addEventListener("click", () => setFfOpen(ffPop.hidden));
+  // the panel closes on a click anywhere else, on Escape, and when the search box is used (its results open in the same place)
+  document.addEventListener("pointerdown", (e) => { if (!ffPop.hidden && !formFilter.contains(e.target)) setFfOpen(false); });
+  formFilter.addEventListener("keydown", (e) => { if (e.key === "Escape" && !ffPop.hidden) { setFfOpen(false); ffBtn.focus(); } });
+  document.getElementById("search-input").addEventListener("focus", () => setFfOpen(false));
+  // the button says when something is switched off, so the closed panel still shows that the map and lists are filtered
+  function updateFormFilter() {
+    const t = T();
+    ffBtnText.textContent = t.formsBtn; // the word stays the same length; colour and the filled funnel say it is on
+    ffBtn.title = t.formsTip;
+    ffBtn.setAttribute("aria-label", filtering() ? `${t.formsTip} (${t.formsBtnOn})` : t.formsTip);
+    formFilter.classList.toggle("is-filtering", filtering());
+    ffPop.setAttribute("aria-label", t.formsHead);
+    ffTitle.textContent = t.formsHead;
+    ffHint.textContent = formsOn.size ? t.formsHint : t.formsHintNone;
+    ffReset.textContent = t.formsReset;
+    ffReset.hidden = !filtering();
+    ffNone.textContent = t.formsNone;
+    ffNone.hidden = !formsOn.size;
+    for (const [key, r] of ffRows) {
+      r.text.textContent = t.forms[key].label;
+      r.count.textContent = t.formsBooks(r.n.toLocaleString("en-US"));
+      r.lab.title = t.forms[key].hint;
+    }
+  }
+  function formsChanged() {
+    orderCache = null;
+    updateFormFilter();
+    updateMarkers();
+    nameCountryLabels();
+    rerender();
+  }
   // My travels in the legend: a header that folds out one row per list (in the order of My travels; a row shows
   // once its list has a place). Closed by default; the choice is remembered. The header shows the flags in use.
   const flagGroup = document.createElement("div");
@@ -1172,6 +1311,7 @@
     document.getElementById("ask-yes").textContent = t.yes;
     document.getElementById("ask-no").textContent = t.cancel;
     updateLegendFlags();
+    updateFormFilter();
     if (basemap) basemap.setLanguage(zh());
     regionLayoutDone = false; // names changed length: place them again
     nameCountryLabels();
@@ -1874,7 +2014,8 @@
     mapFocus = focusIds();
     for (const [id, g] of markerNodes) {
       const p = places.get(id);
-      g.style.display = filters.has(p.place_type) && (!mapFocus || mapFocus.has(id)) ? "" : "none";
+      // an open book or author shows its own places whatever forms are switched on
+      g.style.display = filters.has(p.place_type) && (mapFocus ? mapFocus.has(id) : formShown(p)) ? "" : "none";
     }
     renderFocusChip();
     const zoomedIn = state.region != null || view.k > 60;
@@ -1997,10 +2138,15 @@
   }
   // the books of a set of places: the ones a place names, and the ones with a line at one of them
   function uniqueBookCount(ps) {
-    return new Set(ps.flatMap((p) => [...(p.book_ids || []), ...(linesByPlace.get(p.id) || []).map((l) => l.book_id)]).filter((id) => books.has(id))).size;
+    return new Set(ps.flatMap((p) => [...(p.book_ids || []), ...(linesByPlace.get(p.id) || []).map((l) => l.book_id)]).filter(bookOn)).size;
+  }
+  // a place's lines of the forms switched on (all of them while nothing is switched off)
+  function shownLines(p) {
+    const ls = linesByPlace.get(p.id) || [];
+    return filtering() ? ls.filter((l) => bookOn(l.book_id)) : ls;
   }
   function uniqueLineCount(ps) {
-    return new Set(ps.flatMap((p) => (linesByPlace.get(p.id) || []).map((l) => l.id))).size;
+    return new Set(ps.flatMap((p) => shownLines(p).map((l) => l.id))).size;
   }
 
   // which nation each ITL1 region belongs to (eyebrow on the region cards)
@@ -2079,9 +2225,11 @@
     // count line sits on top of the country's portrait
     // the world page (12-06): the "Getting started" card is gone. What the atlas holds is set as a sentence with its
     // figures picked out; then the reader's two cards; then every country as a small sheet (introCountries)
-    const w0 = window.RA_WORLD_STATS, num = (n) => `<b>${Number(n).toLocaleString("en-US")}</b>`;
+    // with some forms switched off: the counts for the rest, and the countries that have a book of them
+    const w0 = window.RA_WORLD_STATS && Object.assign({}, statsOf(window.RA_WORLD_STATS), filtering() ? { countries: countryOrder().length } : null);
+    const num = (n) => `<b>${Number(n).toLocaleString("en-US")}</b>`;
     const colophon = world && w0 ? `<p class="colophon">${t.introColophon(num(w0.books), num(w0.lines), num(w0.places), num(w0.countries))}</p>` : "";
-    const sub = `<p class="sub">${(() => { const w = window.RA_WORLD_STATS; if (state.world && w) return t.introWorld(w.countries, w.books, w.lines, w.places); const m = mounted.get(cur().code); return m ? t.introSub(countryShort(), new Set([...m.data.lines.map((l) => l.book_id), ...m.data.places.flatMap((p) => p.book_ids || [])]).size, m.data.lines.length, m.data.places.length) : ""; })()}</p>`;
+    const sub = `<p class="sub">${(() => { const w = w0; if (state.world && w) return t.introWorld(w.countries, w.books, w.lines, w.places); const m = mounted.get(cur().code); if (!m) return ""; const f = filtering(), ls = f ? m.data.lines.filter((l) => bookOn(l.book_id)) : m.data.lines, ps = m.data.places.filter(formShown), ids = new Set([...ls.map((l) => l.book_id), ...ps.flatMap((p) => p.book_ids || [])]); return t.introSub(countryShort(), f ? [...ids].filter(bookOn).length : ids.size, ls.length, ps.length); })()}</p>`;
     const cards = `<div class="play-cards${world ? "" : " is-compact"}">
           <button class="feature-card" data-tab="travel">
             ${world ? `<span class="fc-eyebrow">${t.cardTravelEyebrow}</span>` : ""}
@@ -2115,7 +2263,9 @@
   function countryOrder() {
     const lang = zh() ? "zh" : "en";
     if (orderCache && orderCache.lang === lang) return orderCache.list;
-    const list = OPEN.filter((c) => c.stats).sort((a, b) => b.stats.books - a.stats.books || b.stats.places - a.stats.places || b.stats.lines - a.stats.lines || countryLabel(a).localeCompare(countryLabel(b)));
+    // with some forms switched off: counted for the rest, and only the countries that have a book of them
+    const st = new Map(OPEN.filter((c) => c.stats).map((c) => [c, statsOf(c.stats)]));
+    const list = [...st.keys()].filter((c) => !filtering() || st.get(c).books).sort((a, b) => st.get(b).books - st.get(a).books || st.get(b).places - st.get(a).places || st.get(b).lines - st.get(a).lines || countryLabel(a).localeCompare(countryLabel(b)));
     const wash = new Map(list.map((c, i) => [c.code, i % 4 === 0 || i % 4 === 3 ? "--wash-rose" : "--wash-aqua"]));
     orderCache = { lang, list, wash };
     return list;
@@ -2131,7 +2281,7 @@
     return `<h3 class="count-head">${t.introCountries}<span>${list.length}</span></h3>
         <ul class="country-sheets">${list.map((c) => { const v = (P0[c.code] && P0[c.code].emblem) || S0[c.code]; return `<li><button class="country-sheet" data-country="${c.code}"${v ? ` data-emblem-v="${esc(v)}"` : ""}${sheetWash(c) ? ` style="--portrait-wash: var(${sheetWash(c)})"` : ""}>
             <span class="portrait-sheet">${v ? `<img class="cs-emblem" src="images/emblems/${c.code}.webp?v=${encodeURIComponent(v)}" alt="" width="145" height="128" loading="lazy" decoding="async">` : ""}</span>
-            <span class="cs-flag">${flagImg(c.code)}</span><span class="cs-name">${esc(countryLabel(c))}</span>${t.countryCounts(c.stats.books, c.stats.places).split(" · ").map((x) => `<span class="cs-n">${x}</span>`).join("")}</button></li>`; }).join("")}</ul>`;
+            <span class="cs-flag">${flagImg(c.code)}</span><span class="cs-name">${esc(countryLabel(c))}</span>${t.countryCounts(statsOf(c.stats).books, statsOf(c.stats).places).split(" · ").map((x) => `<span class="cs-n">${x}</span>`).join("")}</button></li>`; }).join("")}</ul>`;
   }
   function introRegions(t) {
     const m = mounted.get(cur().code);
@@ -2140,11 +2290,11 @@
     // goes straight to the places, as that region's own page would, instead of a list with a single entry (12-06)
     if (m.geo.regions.length === 1) {
       const rid = m.geo.regions[0].id;
-      return placeGroups([...places.values()].filter((p) => p.region === rid)) || `<p class="empty-note">${t.regionEmpty}</p>`;
+      return placeGroups([...places.values()].filter((p) => p.region === rid && formShown(p))) || `<p class="empty-note">${filtering() ? t.formsEmpty : t.regionEmpty}</p>`;
     }
     return `<h3>${t.introRegions(countryShort(m.cfg), zh() ? m.cfg.region_term.zh : m.cfg.region_term.en, m.geo.regions.length)}</h3>
         <ul class="story-list">${m.geo.regions.map((r) => {
-          const ps = [...places.values()].filter((p) => p.region === r.id);
+          const ps = [...places.values()].filter((p) => p.region === r.id && formShown(p));
           return { r, n: [uniqueBookCount(ps), ps.length, uniqueLineCount(ps)] };
         }).sort((a, b) => b.n[0] - a.n[0] || b.n[1] - a.n[1] || b.n[2] - a.n[2] || regionName(a.r).localeCompare(regionName(b.r)))
           .map(({ r, n }) => `<li><button class="story-link" data-region="${r.id}"><span class="sl-kicker">${esc(regionKicker(r))}</span><span class="sl-title">${esc(regionName(r))}</span><span class="sl-meta">${t.booksPlacesExcerpts(n[0], n[1], n[2])}</span></button></li>`).join("")}</ul>`;
@@ -2166,23 +2316,24 @@
   function renderRegion(rid) {
     const t = T();
     const r = regions.get(rid);
-    const ps = [...places.values()].filter((p) => p.region === rid);
+    const ps = [...places.values()].filter((p) => p.region === rid && formShown(p));
     const groups = placeGroups(ps);
     show(h(`
       <h2>${esc(regionName(r))}</h2>
       <p class="sub">${t.regionSub(esc(r.name), ps.length, uniqueLineCount(ps))}</p>
-      ${groups || `<p class="empty-note">${t.regionEmpty}</p>`}`));
+      ${groups || `<p class="empty-note">${filtering() ? t.formsEmpty : t.regionEmpty}</p>`}`));
   }
   // a set of places as a region's page lists them: by kind, each kind under its heading
   function placeGroups(ps) {
     return TYPE_KEYS.map((type) => {
       const items = ps.filter((p) => p.place_type === type);
       if (!items.length) return "";
-      return `<h3>${typeLabel(type)}</h3><ul class="place-list">${items.map(placeRow).join("")}</ul>`;
+      return `<h3>${typeLabel(type)}</h3><ul class="place-list">${items.map((p) => placeRow(p, true)).join("")}</ul>`;
     }).join("");
   }
-  function placeRow(p) {
-    const n = (linesByPlace.get(p.id) || []).length;
+  // filtered: in a list that follows the kind-of-writing filter, the excerpts counted are those of the forms switched on
+  function placeRow(p, filtered) {
+    const n = (filtered === true ? shownLines(p) : linesByPlace.get(p.id) || []).length;
     const right = n ? T().excerpts(n) : p.place_type === "film_location" ? esc(p.adaptation.title) : "";
     return `<li><button data-place="${p.id}">${typeIcon(p.place_type)}<span>${esc(placeName(p))}</span><span class="count">${right}</span></button></li>`;
   }
@@ -2470,7 +2621,8 @@
     const shelf = me.shelf[bid];
     const src = b.source_url ? `<a href="${esc(b.source_url)}" target="_blank" rel="noopener">${t.findText}</a>` : t.noText;
     const who = `<button class="author-link" data-author="${slug(b.author)}">${esc(bookAuthor(b))}</button>`;
-    const sub = zh() ? `${esc(b.title)}，${who}，${esc(b.year)}` : `${who}, ${esc(b.year)}`;
+    const form = b.form && t.forms[b.form] ? ` · ${esc(t.forms[b.form].label)}` : "";
+    const sub = (zh() ? `${esc(b.title)}，${who}，${esc(b.year)}` : `${who}, ${esc(b.year)}`) + form;
     show(h(`
       <h2>${esc(bookTitle(b))}</h2>
       <p class="sub">${sub}</p>
@@ -3244,6 +3396,7 @@
   function mountCountry(cfg, geo, data, quiet) {
     if (mounted.has(cfg.code)) return;
     indexCountry(geo, data);
+    placeFormsCache.clear();
     assignRegions(data.places, geo);
     registerCountry(cfg, geo);
     addMarkers(data.places);

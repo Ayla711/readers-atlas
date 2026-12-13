@@ -169,7 +169,7 @@
     { key: "shelf", route: "#/reading", enter: putSample, leave: (to) => { if (!to || to.key !== "open") takeSample(); },
       target: () => $("#reader .shelf-wrap [data-shelf-book]") || $("#reader .shelf-wrap"), side: ["left", "bottom"], pad: 8 },
     { key: "open", route: "#/reading", dock: true, enter: async () => { putSample(); await openSample(); }, leave: closeSample },
-    { key: "search", target: () => $("#search-input"), side: ["bottom", "left"] },
+    { key: "search", target: () => $(".search-row"), side: ["bottom", "left"] },
     // signed out: the one card about signing in, over the two tabs and the sign-in card
     { key: "signIn", route: "#/reading", when: signedOut,
       target: () => together(() => tab("travel"), () => tab("reading"), () => $("#reader .acct-card")), side: ["left", "bottom"], pad: 6 },

@@ -62,6 +62,8 @@ function need(obj, fields, label) {
 }
 
 // ---------- books ----------
+// the work's form (genre), one per book; rules in docs/genre-tags-proposal-1211.md
+const FORMS = ["Fiction", "Poetry", "Drama", "Essays & Ideas", "Life Writing", "Comics"];
 const bookIds = checkIds(books, "book");
 // places and lines may point at a book another country already has (the app's book list is shared)
 const otherBooks = [];
@@ -76,8 +78,9 @@ for (const c of sandbox.window.RA_COUNTRIES) {
 const refBookIds = new Set([...bookIds, ...otherBooks.map((b) => b.id)]);
 for (const b of books) {
   const label = `book ${b.id}`;
-  need(b, ["title", "title_zh", "author", "author_zh", "year", "orig_lang"], label);
+  need(b, ["title", "title_zh", "author", "author_zh", "year", "orig_lang", "form"], label);
   if (!LANGS.includes(b.orig_lang)) err(`${label}: unknown orig_lang "${b.orig_lang}"`);
+  if (b.form && !FORMS.includes(b.form)) err(`${label}: unknown form "${b.form}" (one of ${FORMS.join(", ")})`);
   if (typeof b.public_domain !== "boolean") err(`${label}: public_domain must be true or false`);
 }
 

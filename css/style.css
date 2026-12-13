@@ -409,7 +409,7 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 .search input::placeholder { color: var(--ink-soft); font-weight: 400; }
 .search input:focus { border-color: var(--border-core); box-shadow: var(--shadow-field-focus); }
 .search-results {
-  position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% + 4px);
+  position: absolute; z-index: 20; left: -1px; right: -1px; top: calc(100% + 5px);
   margin: 0; padding: 4px; list-style: none;
   background: var(--paper-raised); border: 1px solid var(--paper-line); border-radius: var(--radius-card);
   box-shadow: var(--shadow-overlay);
@@ -419,6 +419,66 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 .search-results li[aria-selected="true"], .search-results li:hover { background: var(--hover-wash); }
 .search-results .kind { color: var(--ink-soft); font: 400 11px/18px var(--font-mono); white-space: nowrap; }
 .search-results .empty { color: var(--ink-soft); cursor: default; font-weight: 400; }
+/* genre: the search field ends in a Filter segment, set off by a hairline; under the field, a panel like
+   the search results (js/app.js updateFormFilter): a title, a line of explanation, one switch per form with its
+   number of books. The row carries the field's border and focus ring; the input and the button inside have none. */
+.search-row {
+  container-type: inline-size;
+  position: relative; display: flex; align-items: stretch; border-radius: var(--radius-md);
+  border: 1px solid var(--paper-line); background: var(--paper-raised);
+  transition: border-color 0.12s, box-shadow 0.12s;
+}
+.search-row:focus-within { border-color: var(--border-core); box-shadow: var(--shadow-field-focus); }
+.search-row .search { position: static; flex: 1; min-width: 0; }
+.search-row .search input, .search-row .search input:focus { border: 0; background: none; box-shadow: none; padding-right: 6px; text-overflow: ellipsis; }
+.form-filter { flex: none; display: flex; }
+.ff-btn {
+  display: inline-flex; align-items: center; gap: 5px; margin: 6px 0; padding: 0 11px 0 9px;
+  border: 0; border-left: 1px solid var(--paper-line); background: none;
+  font: 500 12.5px var(--font-ui); color: var(--ink-soft); white-space: nowrap; cursor: pointer;
+  transition: color 0.12s;
+}
+.ff-btn svg { flex: none; fill: none; stroke: currentColor; stroke-width: 1.3; stroke-linejoin: round; }
+.ff-btn:hover, .form-filter.is-open .ff-btn { color: var(--ink); }
+.ff-btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: var(--radius-sm); }
+/* filtering: the same word in the stamp red with the funnel filled in (no longer word, so the field keeps its room) */
+.form-filter.is-filtering .ff-btn { color: var(--postage-deep); }
+/* a narrow side panel: the funnel alone, so the placeholder still has room */
+@container (max-width: 270px) { .ff-btn span { display: none; } .ff-btn { padding: 0 10px 0 9px; } }
+.form-filter.is-filtering .ff-btn svg { fill: currentColor; }
+.ff-pop {
+  position: absolute; z-index: 20; left: -1px; right: -1px; top: calc(100% + 5px);
+  padding: 12px 14px 8px; background: var(--paper-raised); border: 1px solid var(--paper-line); border-radius: var(--radius-card);
+  box-shadow: var(--shadow-overlay);
+}
+.ff-pop[hidden] { display: none; }
+.ff-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.ff-top strong { font-size: 13px; font-weight: 600; color: var(--ink); }
+.ff-hint { margin: 3px 0 8px; font-size: 12px; line-height: 1.45; color: var(--ink-soft); }
+.ff-reset { padding: 0; border: 0; background: none; font: inherit; font-size: 12px; color: var(--stamp-blue); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.ff-reset[hidden] { display: none; }
+.ff-acts { flex: none; display: flex; gap: 12px; }
+.ff-row {
+  display: flex; align-items: center; gap: 9px; margin: 0 -8px; padding: 7px 8px; border-radius: var(--radius-md);
+  font-size: 13px; font-weight: 500; color: var(--ink); cursor: pointer;
+}
+.ff-row:hover { background: var(--hover-wash); }
+.ff-row span:first-child { flex: 1; min-width: 0; }
+.ff-row .ff-n { flex: none; font-size: 12px; font-weight: 400; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+/* the switch, as in the map legend */
+.ff-row input {
+  appearance: none; -webkit-appearance: none; margin: 0; flex: none; box-sizing: border-box;
+  position: relative; width: 26px; height: 15px; border-radius: 8px; cursor: pointer;
+  background: var(--switch-off-track); border: 1px solid var(--switch-off-edge);
+  transition: background 0.15s, border-color 0.15s;
+}
+.ff-row input::after {
+  content: ""; position: absolute; top: 2px; left: 2px; width: 9px; height: 9px; border-radius: 50%;
+  background: var(--switch-off-knob); transition: left 0.15s, background 0.15s;
+}
+.ff-row input:checked { background: var(--switch-on-track); border-color: var(--switch-on-edge); }
+.ff-row input:checked::after { left: 13px; background: var(--switch-on-knob); }
+.ff-row input:focus-visible { outline: 2px solid var(--switch-on-knob); outline-offset: 2px; }
 .tab-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; border-bottom: 1px solid var(--paper-line); }
 .tabs { display: flex; gap: 18px; }
 .tab {

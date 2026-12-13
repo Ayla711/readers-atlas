@@ -96,7 +96,7 @@ geo = node_json([os.path.join(APP, f"data/{C}/geo.js")])["geo"]
 
 # ---------- 1-3 shape, ids, references ----------
 REQ = {
-    "book": ["id", "title", "title_zh", "author", "author_zh", "year", "orig_lang", "public_domain"],
+    "book": ["id", "title", "title_zh", "author", "author_zh", "year", "orig_lang", "form", "public_domain"],
     "place": ["id", "name", "name_zh", "lat", "lon", "place_type", "coord_checked"],
     "line": ["id", "book_id", "place_ids", "location", "location_zh", "text_en", "highlight_en", "status"],
 }
@@ -532,7 +532,7 @@ def write(name, header, var, recs):
 src_note = f"// Imported from packs/{os.path.basename(PACK)} ({meta.get('produced_by', '?')}, {meta.get('produced_at', '?')}) by tools/import_pack.py on {A.date}. Edit the pack and re-import rather than editing this file.\n"
 out_books = []
 for b in books:
-    d = {k: b[k] for k in ["id", "title", "title_zh", "title_orig", "author", "author_zh", "author_orig", "year", "orig_lang", "public_domain", "source_url", "aliases", "orig_note"] if k in b and (b[k] is not None or k == "source_url")}
+    d = {k: b[k] for k in ["id", "title", "title_zh", "title_orig", "author", "author_zh", "author_orig", "year", "orig_lang", "form", "public_domain", "source_url", "aliases", "orig_note"] if k in b and (b[k] is not None or k == "source_url")}
     out_books.append(d)
 out_places = []
 for p in places:

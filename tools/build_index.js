@@ -15,15 +15,22 @@ const open = ctx.window.RA_COUNTRIES.filter((c) => c.open);
 const add = (map, id, code, first) => { if (!map.has(id)) map.set(id, []); const a = map.get(id); if (!a.includes(code)) first ? a.unshift(code) : a.push(code); };
 const place = new Map(), region = new Map(), bookHome = new Map(), bookUse = new Map(), bookAuthor = new Map();
 const lines = []; // every line the app shows
+// a book's form (book.form), in the order js/app.js lists them (FORM_KEYS)
+const FORMS = ["Fiction", "Poetry", "Drama", "Essays & Ideas", "Life Writing", "Comics"];
+const bookForm = new Map(), authorForms = new Map(), placeRec = new Map();
 const own = new Map(); // country -> ids of the books its own files hold
 for (const c of open) {
   const w = { window: { RA_DATA: {}, RA_GEO: null } }; vm.createContext(w);
   for (const f of c.data || []) vm.runInContext(fs.readFileSync(path.join(app, f), "utf8"), w);
   const d = w.window.RA_DATA, geo = w.window.RA_GEO;
   for (const r of (geo && geo.regions) || []) add(region, r.id, c.code);
-  for (const p of d.places || []) { add(place, p.id, c.code); for (const b of p.book_ids || []) add(bookUse, b, c.code); }
+  for (const p of d.places || []) { add(place, p.id, c.code); placeRec.set(p.id, p); for (const b of p.book_ids || []) add(bookUse, b, c.code); }
   for (const l of d.lines || []) if (l.status !== "rejected") { add(bookUse, l.book_id, c.code); lines.push(l); }
-  for (const b of d.books || []) { if (!bookHome.has(b.id)) bookHome.set(b.id, c.code); bookAuthor.set(b.id, slug(b.author)); }
+  for (const b of d.books || []) {
+    if (!bookHome.has(b.id)) bookHome.set(b.id, c.code); bookAuthor.set(b.id, slug(b.author));
+    const f = FORMS.indexOf(b.form);
+    if (f >= 0) { bookForm.set(b.id, f); authorForms.set(slug(b.author), (authorForms.get(slug(b.author)) || 0) | (1 << f)); }
+  }
   own.set(c.code, new Set((d.books || []).map((b) => b.id)));
 }
 // a region id belongs to one country: the app finds a region's country by its id alone (js/app.js regionCountry)
@@ -55,6 +62,27 @@ for (const l of lines) for (const p of l.place_ids || []) for (const code of pla
 for (const [code, ids] of lineIn) stats[code].lines = ids.length;
 for (const codes of place.values()) for (const code of codes) stats[code].places++;
 for (const [id, codes] of bookUse) if (bookHome.has(id)) for (const code of codes) stats[code].books++;
+// the same counts by the books' form, for the app's kind-of-writing filter (js/app.js statsOf): bf and lf are the
+// books and the lines by form, in FORMS order; pf counts the places by the set of their forms as a bit mask
+// ("mask:count"). A
+// place's forms are those of the books of its lines and its book_ids or, if it has neither, of the books of the
+// authors it names (js/app.js placeForms); mask 0 is a place with no book, which the filter always shows.
+for (const c of open) Object.assign(stats[c.code], { bf: FORMS.map(() => 0), lf: FORMS.map(() => 0), pf: {} });
+for (const [id, codes] of bookUse) if (bookForm.has(id)) for (const code of codes) stats[code].bf[bookForm.get(id)]++;
+const lineById = new Map(lines.map((l) => [l.id, l]));
+for (const [code, ids] of lineIn) for (const id of ids) { const f = bookForm.get(lineById.get(id).book_id); if (f !== undefined) stats[code].lf[f]++; }
+const placeMask = new Map();
+const bit = (id) => (bookForm.has(id) ? 1 << bookForm.get(id) : 0);
+for (const l of lines) for (const p of l.place_ids || []) placeMask.set(p, (placeMask.get(p) || 0) | bit(l.book_id));
+for (const [id, codes] of place) {
+  const p = placeRec.get(id);
+  let m = placeMask.get(id) || 0;
+  for (const b of p.book_ids || []) m |= bit(b);
+  if (!m) for (const n of p.authors || []) m |= authorForms.get(slug(n)) || 0;
+  for (const code of codes) stats[code].pf[m] = (stats[code].pf[m] || 0) + 1;
+}
+// written as short strings ("188 44 12 25 20 2", "1:206 2:48"), so that the country list stays small
+for (const st of Object.values(stats)) { st.bf = st.bf.join(" "); st.lf = st.lf.join(" "); st.pf = Object.entries(st.pf).map(([k, v]) => k + ":" + v).join(" "); }
 // A country's literary portrait (data/portraits.js) names writers and a book that the app turns into links: each
 // must be on the map of that country, or the link would be missing or lead to an empty page.
 const portraits = path.join(app, "data/portraits.js");

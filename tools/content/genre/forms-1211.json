@@ -1,0 +1,12190 @@
+{
+"the-kite-runner": {
+"form": "Fiction",
+"how": "search"
+},
+"the-far-pavilions": {
+"form": "Fiction",
+"how": "strong-over-weak"
+},
+"baburnama": {
+"form": "Life Writing",
+"how": "agree"
+},
+"annie-john": {
+"form": "Fiction",
+"how": "agree"
+},
+"general-of-the-dead-army": {
+"form": "Fiction",
+"how": "agree"
+},
+"wounds-of-armenia": {
+"form": "Fiction",
+"how": "agree"
+},
+"general-theory-of-oblivion": {
+"form": "Fiction",
+"how": "agree"
+},
+"south-shackleton": {
+"form": "Life Writing",
+"how": "review"
+},
+"worst-journey-in-the-world": {
+"form": "Life Writing",
+"how": "agree"
+},
+"rime-of-the-ancient-mariner": {
+"form": "Poetry",
+"how": "agree"
+},
+"arthur-gordon-pym": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-the-mountains-of-madness": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-walther-songs": {
+"form": "Poetry",
+"how": "agree"
+},
+"at-koenig-ottokar": {
+"form": "Drama",
+"how": "agree"
+},
+"at-bergkristall": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-nachsommer": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-reigen": {
+"form": "Drama",
+"how": "agree"
+},
+"at-traumnovelle": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-jedermann": {
+"form": "Drama",
+"how": "agree"
+},
+"at-chandos": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"at-letzten-tage": {
+"form": "Drama",
+"how": "agree"
+},
+"at-mann-ohne-eigenschaften": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-welt-von-gestern": {
+"form": "Life Writing",
+"how": "agree"
+},
+"at-schachnovelle": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-brennendes-geheimnis": {
+"form": "Fiction",
+"how": "review"
+},
+"at-radetzkymarsch": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-kapuzinergruft": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-wiener-wald": {
+"form": "Drama",
+"how": "agree"
+},
+"at-strudlhofstiege": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-blendung": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-malina": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-heldenplatz": {
+"form": "Drama",
+"how": "agree"
+},
+"at-wittgensteins-neffe": {
+"form": "Life Writing",
+"how": "review"
+},
+"at-ausloeschung": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-wunschloses-unglueck": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-klavierspielerin": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-traumdeutung": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"at-schlafes-bruder": {
+"form": "Fiction",
+"how": "search"
+},
+"at-third-man": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-setting-free-bears": {
+"form": "Fiction",
+"how": "search"
+},
+"at-trapp-family": {
+"form": "Life Writing",
+"how": "agree"
+},
+"at-maikaefer": {
+"form": "Fiction",
+"how": "review"
+},
+"at-hungerkuenstler": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-about-the-house": {
+"form": "Poetry",
+"how": "agree"
+},
+"at-time-of-gifts": {
+"form": "Life Writing",
+"how": "agree"
+},
+"at-die-wand": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-hare-amber-eyes": {
+"form": "Life Writing",
+"how": "agree"
+},
+"at-heiligenstadt-testament": {
+"form": "Life Writing",
+"how": "agree"
+},
+"at-holzfaellen": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-beton": {
+"form": "Fiction",
+"how": "agree"
+},
+"meditations": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"mans-search-for-meaning": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"when-nietzsche-wept": {
+"form": "Fiction",
+"how": "search"
+},
+"at-marie-antoinette": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"offending-the-audience": {
+"form": "Drama",
+"how": "agree"
+},
+"at-masse-und-macht": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"at-ein-sportstueck": {
+"form": "Drama",
+"how": "search"
+},
+"at-juden-auf-wanderschaft": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"natural-life": {
+"form": "Fiction",
+"how": "review"
+},
+"man-from-snowy-river": {
+"form": "Poetry",
+"how": "agree"
+},
+"my-brilliant-career": {
+"form": "Fiction",
+"how": "agree"
+},
+"picnic-at-hanging-rock": {
+"form": "Fiction",
+"how": "agree"
+},
+"harp-in-the-south": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-secret-river": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-thorn-birds": {
+"form": "Fiction",
+"how": "agree"
+},
+"cloudstreet": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-slap": {
+"form": "Fiction",
+"how": "agree"
+},
+"voss": {
+"form": "Fiction",
+"how": "search"
+},
+"oscar-and-lucinda": {
+"form": "Fiction",
+"how": "agree"
+},
+"eucalyptus-bail": {
+"form": "Fiction",
+"how": "agree"
+},
+"a-fortunate-life": {
+"form": "Life Writing",
+"how": "agree"
+},
+"breath-winton": {
+"form": "Fiction",
+"how": "agree"
+},
+"my-brother-jack": {
+"form": "Fiction",
+"how": "agree"
+},
+"narrow-road-deep-north": {
+"form": "Fiction",
+"how": "agree"
+},
+"dirt-music": {
+"form": "Fiction",
+"how": "agree"
+},
+"carpentaria": {
+"form": "Fiction",
+"how": "agree"
+},
+"monkey-grip": {
+"form": "Fiction",
+"how": "agree"
+},
+"tree-of-man": {
+"form": "Fiction",
+"how": "search"
+},
+"richard-mahony": {
+"form": "Fiction",
+"how": "agree"
+},
+"true-history-kelly-gang": {
+"form": "Fiction",
+"how": "agree"
+},
+"boy-swallows-universe": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-dry-harper": {
+"form": "Fiction",
+"how": "agree"
+},
+"big-little-lies": {
+"form": "Fiction",
+"how": "agree"
+},
+"remembering-babylon": {
+"form": "Fiction",
+"how": "agree"
+},
+"tomorrow-when-the-war-began": {
+"form": "Fiction",
+"how": "agree"
+},
+"jasper-jones": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-rosie-project": {
+"form": "Fiction",
+"how": "agree"
+},
+"light-between-oceans": {
+"form": "Fiction",
+"how": "agree"
+},
+"wild-dark-shore": {
+"form": "Fiction",
+"how": "agree"
+},
+"looking-for-alibrandi": {
+"form": "Fiction",
+"how": "agree"
+},
+"magic-pudding": {
+"form": "Fiction",
+"how": "strong-over-weak"
+},
+"a-town-like-alice": {
+"form": "Fiction",
+"how": "agree"
+},
+"man-who-loved-children": {
+"form": "Fiction",
+"how": "agree"
+},
+"transit-of-venus": {
+"form": "Fiction",
+"how": "agree"
+},
+"getting-of-wisdom": {
+"form": "Fiction",
+"how": "agree"
+},
+"maurice-guest": {
+"form": "Fiction",
+"how": "agree"
+},
+"fringe-of-leaves": {
+"form": "Fiction",
+"how": "search"
+},
+"days-in-the-caucasus": {
+"form": "Life Writing",
+"how": "agree"
+},
+"layla-and-majnun-nizami": {
+"form": "Poetry",
+"how": "strong-over-weak"
+},
+"bridge-on-the-drina": {
+"form": "Fiction",
+"how": "agree"
+},
+"death-and-the-dervish": {
+"form": "Fiction",
+"how": "agree"
+},
+"bosnian-chronicle": {
+"form": "Fiction",
+"how": "agree"
+},
+"in-the-castle-of-my-skin": {
+"form": "Fiction",
+"how": "agree"
+},
+"lajja": {
+"form": "Fiction",
+"how": "agree"
+},
+"sultanas-dream": {
+"form": "Fiction",
+"how": "agree"
+},
+"ulenspiegel": {
+"form": "Fiction",
+"how": "agree"
+},
+"bruges-la-morte": {
+"form": "Fiction",
+"how": "agree"
+},
+"lion-of-flanders": {
+"form": "Fiction",
+"how": "agree"
+},
+"sorrow-of-belgium": {
+"form": "Fiction",
+"how": "agree"
+},
+"reynaert": {
+"form": "Poetry",
+"how": "strong-over-weak"
+},
+"kaas": {
+"form": "Fiction",
+"how": "agree"
+},
+"malpertuis": {
+"form": "Fiction",
+"how": "agree"
+},
+"pietr-the-latvian": {
+"form": "Fiction",
+"how": "agree"
+},
+"madman-of-bergerac": {
+"form": "Fiction",
+"how": "agree"
+},
+"maigret-old-lady": {
+"form": "Fiction",
+"how": "agree"
+},
+"maigret-headless-corpse": {
+"form": "Fiction",
+"how": "agree"
+},
+"villa-des-roses": {
+"form": "Fiction",
+"how": "review"
+},
+"the-blue-bird": {
+"form": "Drama",
+"how": "majority"
+},
+"the-blue-lotus": {
+"form": "Comics",
+"how": "review"
+},
+"under-the-yoke": {
+"form": "Fiction",
+"how": "agree"
+},
+"time-of-parting": {
+"form": "Fiction",
+"how": "agree"
+},
+"tobacco-dimov": {
+"form": "Fiction",
+"how": "agree"
+},
+"bay-ganyo": {
+"form": "Fiction",
+"how": "review"
+},
+"time-shelter": {
+"form": "Fiction",
+"how": "agree"
+},
+"powers-of-horror": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"epic-of-the-forgotten": {
+"form": "Poetry",
+"how": "review"
+},
+"small-country": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-viceroy-of-ouidah": {
+"form": "Fiction",
+"how": "agree"
+},
+"devil-of-a-state": {
+"form": "Fiction",
+"how": "agree"
+},
+"islands-in-the-stream": {
+"form": "Fiction",
+"how": "search"
+},
+"no1-ladies-detective-agency": {
+"form": "Fiction",
+"how": "agree"
+},
+"mating-rush": {
+"form": "Fiction",
+"how": "agree"
+},
+"question-of-power": {
+"form": "Fiction",
+"how": "agree"
+},
+"beka-lamb": {
+"form": "Fiction",
+"how": "agree"
+},
+"anne-of-green-gables": {
+"form": "Fiction",
+"how": "agree"
+},
+"emily-of-new-moon": {
+"form": "Fiction",
+"how": "agree"
+},
+"fugitive-pieces": {
+"form": "Fiction",
+"how": "agree"
+},
+"no-great-mischief": {
+"form": "Fiction",
+"how": "agree"
+},
+"two-solitudes": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-wars": {
+"form": "Fiction",
+"how": "agree"
+},
+"englishmans-boy": {
+"form": "Fiction",
+"how": "agree"
+},
+"alias-grace": {
+"form": "Fiction",
+"how": "agree"
+},
+"blind-assassin": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-testaments": {
+"form": "Fiction",
+"how": "agree"
+},
+"songs-of-a-sourdough": {
+"form": "Poetry",
+"how": "agree"
+},
+"barneys-version": {
+"form": "Fiction",
+"how": "agree"
+},
+"book-of-negroes": {
+"form": "Fiction",
+"how": "agree"
+},
+"indian-horse": {
+"form": "Fiction",
+"how": "agree"
+},
+"stone-diaries": {
+"form": "Fiction",
+"how": "agree"
+},
+"fifth-business": {
+"form": "Fiction",
+"how": "agree"
+},
+"complicated-kindness": {
+"form": "Fiction",
+"how": "agree"
+},
+"all-my-puny-sorrows": {
+"form": "Fiction",
+"how": "agree"
+},
+"roughing-it-in-the-bush": {
+"form": "Life Writing",
+"how": "review"
+},
+"the-last-spike": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"klee-wyck": {
+"form": "Life Writing",
+"how": "agree"
+},
+"ru-thuy": {
+"form": "Fiction",
+"how": "agree"
+},
+"mercy-among-the-children": {
+"form": "Fiction",
+"how": "agree"
+},
+"bishops-man": {
+"form": "Fiction",
+"how": "agree"
+},
+"five-little-indians": {
+"form": "Fiction",
+"how": "agree"
+},
+"washington-black": {
+"form": "Fiction",
+"how": "agree"
+},
+"white-fang": {
+"form": "Fiction",
+"how": "agree"
+},
+"day-the-world-came-to-town": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"late-nights-on-air": {
+"form": "Fiction",
+"how": "agree"
+},
+"mrs-mike": {
+"form": "Fiction",
+"how": "agree"
+},
+"through-black-spruce": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-diviners": {
+"form": "Fiction",
+"how": "agree"
+},
+"season-in-the-life-of-emmanuel": {
+"form": "Fiction",
+"how": "agree"
+},
+"bear-engel": {
+"form": "Fiction",
+"how": "agree"
+},
+"fall-on-your-knees": {
+"form": "Fiction",
+"how": "agree"
+},
+"colony-of-unrequited-dreams": {
+"form": "Fiction",
+"how": "agree"
+},
+"annabel-winter": {
+"form": "Fiction",
+"how": "search"
+},
+"the-shipping-news": {
+"form": "Fiction",
+"how": "agree"
+},
+"lullabies-for-little-criminals": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-tin-flute": {
+"form": "Fiction",
+"how": "search"
+},
+"still-life-penny": {
+"form": "Fiction",
+"how": "search"
+},
+"solomon-gursky": {
+"form": "Fiction",
+"how": "agree"
+},
+"in-the-skin-of-a-lion": {
+"form": "Fiction",
+"how": "agree"
+},
+"fifteen-dogs": {
+"form": "Fiction",
+"how": "agree"
+},
+"station-eleven": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-robber-bride": {
+"form": "Fiction",
+"how": "agree"
+},
+"cats-eye": {
+"form": "Fiction",
+"how": "agree"
+},
+"bloodletting-miraculous-cures": {
+"form": "Fiction",
+"how": "agree"
+},
+"scott-pilgrim": {
+"form": "Comics",
+"how": "agree"
+},
+"sunshine-sketches": {
+"form": "Fiction",
+"how": "review"
+},
+"the-best-laid-plans": {
+"form": "Fiction",
+"how": "review"
+},
+"the-orenda": {
+"form": "Fiction",
+"how": "agree"
+},
+"three-day-road": {
+"form": "Fiction",
+"how": "search"
+},
+"lives-of-girls-and-women": {
+"form": "Fiction",
+"how": "agree"
+},
+"who-do-you-think-you-are": {
+"form": "Fiction",
+"how": "agree"
+},
+"419-ferguson": {
+"form": "Fiction",
+"how": "agree"
+},
+"tale-for-the-time-being": {
+"form": "Fiction",
+"how": "agree"
+},
+"monkey-beach": {
+"form": "Fiction",
+"how": "agree"
+},
+"obasan": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-jade-peony": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-stone-angel": {
+"form": "Fiction",
+"how": "agree"
+},
+"ca-runaway": {
+"form": "Fiction",
+"how": "agree"
+},
+"ca-hateship": {
+"form": "Fiction",
+"how": "agree"
+},
+"neuromancer": {
+"form": "Fiction",
+"how": "agree"
+},
+"pattern-recognition": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-poisonwood-bible": {
+"form": "Fiction",
+"how": "agree"
+},
+"a-bend-in-the-river": {
+"form": "Fiction",
+"how": "agree"
+},
+"batouala": {
+"form": "Fiction",
+"how": "agree"
+},
+"le-silence-de-la-foret": {
+"form": "Fiction",
+"how": "review"
+},
+"travels-in-the-congo": {
+"form": "Life Writing",
+"how": "agree"
+},
+"wilhelm-tell": {
+"form": "Drama",
+"how": "agree"
+},
+"black-spider": {
+"form": "Fiction",
+"how": "agree"
+},
+"final-problem": {
+"form": "Fiction",
+"how": "agree"
+},
+"daisy-miller": {
+"form": "Fiction",
+"how": "agree"
+},
+"little-dorrit": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-prelude": {
+"form": "Poetry",
+"how": "agree"
+},
+"heidi": {
+"form": "Fiction",
+"how": "agree"
+},
+"kleider-machen-leute": {
+"form": "Fiction",
+"how": "agree"
+},
+"green-henry": {
+"form": "Fiction",
+"how": "agree"
+},
+"duino-elegies": {
+"form": "Poetry",
+"how": "agree"
+},
+"judge-and-his-hangman": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-visit": {
+"form": "Drama",
+"how": "agree"
+},
+"man-in-the-holocene": {
+"form": "Fiction",
+"how": "agree"
+},
+"siddhartha": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-walk-walser": {
+"form": "Fiction",
+"how": "agree"
+},
+"corinne": {
+"form": "Fiction",
+"how": "agree"
+},
+"stranger-in-the-village": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"julie-new-heloise": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-pledge": {
+"form": "Fiction",
+"how": "agree"
+},
+"im-not-stiller": {
+"form": "Fiction",
+"how": "agree"
+},
+"belle-du-seigneur": {
+"form": "Fiction",
+"how": "agree"
+},
+"malte-laurids-brigge": {
+"form": "Fiction",
+"how": "agree"
+},
+"jakob-von-gunten": {
+"form": "Fiction",
+"how": "agree"
+},
+"homo-faber": {
+"form": "Fiction",
+"how": "agree"
+},
+"moravagine": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-physicists": {
+"form": "Drama",
+"how": "agree"
+},
+"uli-the-farmhand": {
+"form": "Fiction",
+"how": "review"
+},
+"derborence": {
+"form": "Fiction",
+"how": "agree"
+},
+"memories-dreams-reflections": {
+"form": "Life Writing",
+"how": "agree"
+},
+"letters-to-a-young-poet": {
+"form": "Life Writing",
+"how": "review"
+},
+"psychological-types": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"fire-raisers": {
+"form": "Drama",
+"how": "review"
+},
+"de-l-allemagne": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"suns-of-independence": {
+"form": "Fiction",
+"how": "search"
+},
+"aya-of-yop-city": {
+"form": "Comics",
+"how": "agree"
+},
+"behold-the-dreamers": {
+"form": "Fiction",
+"how": "agree"
+},
+"houseboy-oyono": {
+"form": "Fiction",
+"how": "audit-1212"
+},
+"poor-christ-of-bomba": {
+"form": "Fiction",
+"how": "agree"
+},
+"on-the-postcolony": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"yellow-crane-tower-poem": {
+"form": "Poetry",
+"how": "agree"
+},
+"leaving-baidi": {
+"form": "Poetry",
+"how": "search"
+},
+"song-of-everlasting-sorrow": {
+"form": "Poetry",
+"how": "search"
+},
+"liangzhou-song": {
+"form": "Poetry",
+"how": "search"
+},
+"old-drunkards-pavilion": {
+"form": "Essays & Ideas",
+"how": "audit-1212"
+},
+"prince-teng-pavilion": {
+"form": "Essays & Ideas",
+"how": "search"
+},
+"romance-of-the-western-chamber": {
+"form": "Drama",
+"how": "review"
+},
+"journey-to-the-west": {
+"form": "Fiction",
+"how": "sample"
+},
+"water-margin": {
+"form": "Fiction",
+"how": "agree"
+},
+"six-records-of-a-floating-life": {
+"form": "Life Writing",
+"how": "sample"
+},
+"searching-for-west-lake-in-dreams": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"travels-of-lao-can": {
+"form": "Fiction",
+"how": "agree"
+},
+"strange-tales": {
+"form": "Fiction",
+"how": "agree"
+},
+"travel-diaries-of-xu-xiake": {
+"form": "Life Writing",
+"how": "sample"
+},
+"travels-of-marco-polo": {
+"form": "Life Writing",
+"how": "agree"
+},
+"call-to-arms": {
+"form": "Fiction",
+"how": "agree"
+},
+"general-history-of-taiwan": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"seven-sons": {
+"form": "Poetry",
+"how": "search"
+},
+"tales-of-hulan-river": {
+"form": "Fiction",
+"how": "search"
+},
+"rickshaw-boy": {
+"form": "Fiction",
+"how": "agree"
+},
+"teahouse": {
+"form": "Drama",
+"how": "agree"
+},
+"from-emperor-to-citizen": {
+"form": "Life Writing",
+"how": "agree"
+},
+"thunderstorm": {
+"form": "Drama",
+"how": "agree"
+},
+"love-in-a-fallen-city": {
+"form": "Fiction",
+"how": "agree"
+},
+"border-town": {
+"form": "Fiction",
+"how": "search"
+},
+"legend-of-the-condor-heroes": {
+"form": "Fiction",
+"how": "agree"
+},
+"last-quarter-of-the-moon": {
+"form": "Fiction",
+"how": "agree"
+},
+"my-altay": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"golden-cangue": {
+"form": "Fiction",
+"how": "agree"
+},
+"golden-age": {
+"form": "Fiction",
+"how": "search"
+},
+"song-of-everlasting-sorrow-novel": {
+"form": "Fiction",
+"how": "agree"
+},
+"temple-of-earth-and-i": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"crystal-boys": {
+"form": "Fiction",
+"how": "agree"
+},
+"memories-of-old-beijing": {
+"form": "Fiction",
+"how": "sample"
+},
+"fang-si-chi": {
+"form": "Fiction",
+"how": "agree"
+},
+"red-rose-white-rose": {
+"form": "Fiction",
+"how": "search"
+},
+"wandering": {
+"form": "Fiction",
+"how": "search"
+},
+"dawn-blossoms": {
+"form": "Life Writing",
+"how": "agree"
+},
+"red-candle": {
+"form": "Poetry",
+"how": "search"
+},
+"dead-water": {
+"form": "Poetry",
+"how": "audit-1212"
+},
+"sunrise": {
+"form": "Drama",
+"how": "agree"
+},
+"winter-pasture": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"midnight": {
+"form": "Fiction",
+"how": "agree"
+},
+"blossoms": {
+"form": "Fiction",
+"how": "search"
+},
+"fortress-besieged": {
+"form": "Fiction",
+"how": "agree"
+},
+"family-ba-jin": {
+"form": "Fiction",
+"how": "search"
+},
+"three-body": {
+"form": "Fiction",
+"how": "agree"
+},
+"ordinary-world": {
+"form": "Fiction",
+"how": "agree"
+},
+"life-and-death": {
+"form": "Fiction",
+"how": "search"
+},
+"frog": {
+"form": "Fiction",
+"how": "agree"
+},
+"deer-and-cauldron": {
+"form": "Fiction",
+"how": "agree"
+},
+"taipei-people": {
+"form": "Fiction",
+"how": "agree"
+},
+"four-generations": {
+"form": "Fiction",
+"how": "agree"
+},
+"white-deer-plain": {
+"form": "Fiction",
+"how": "agree"
+},
+"half-a-lifelong-romance": {
+"form": "Fiction",
+"how": "agree"
+},
+"heavenly-fragrance": {
+"form": "Fiction",
+"how": "search"
+},
+"to-live": {
+"form": "Fiction",
+"how": "agree"
+},
+"silent-majority": {
+"form": "Essays & Ideas",
+"how": "search"
+},
+"little-aunt-crane": {
+"form": "Fiction",
+"how": "agree"
+},
+"king-of-chess": {
+"form": "Fiction",
+"how": "search"
+},
+"good-earth": {
+"form": "Fiction",
+"how": "agree"
+},
+"dream-of-the-red-chamber": {
+"form": "Fiction",
+"how": "sample"
+},
+"tao-te-ching": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"analects": {
+"form": "Essays & Ideas",
+"how": "sample"
+},
+"romance-of-the-three-kingdoms": {
+"form": "Fiction",
+"how": "agree"
+},
+"art-of-war": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"plum-in-the-golden-vase": {
+"form": "Fiction",
+"how": "agree"
+},
+"cat-country": {
+"form": "Fiction",
+"how": "agree"
+},
+"red-sorghum": {
+"form": "Fiction",
+"how": "agree"
+},
+"mencius": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"balzac-seamstress": {
+"form": "Fiction",
+"how": "agree"
+},
+"soul-mountain": {
+"form": "Fiction",
+"how": "agree"
+},
+"lenins-kisses": {
+"form": "Fiction",
+"how": "agree"
+},
+"dream-of-ding-village": {
+"form": "Fiction",
+"how": "agree"
+},
+"yellow-bird-story": {
+"form": "Fiction",
+"how": "agree"
+},
+"massage": {
+"form": "Fiction",
+"how": "agree"
+},
+"chronicle-of-a-blood-merchant": {
+"form": "Fiction",
+"how": "agree"
+},
+"big-breasts-and-wide-hips": {
+"form": "Fiction",
+"how": "agree"
+},
+"magician-on-the-skywalk": {
+"form": "Fiction",
+"how": "review"
+},
+"stolen-bicycle": {
+"form": "Fiction",
+"how": "agree"
+},
+"man-with-the-compound-eyes": {
+"form": "Fiction",
+"how": "agree"
+},
+"taiwan-travelogue": {
+"form": "Fiction",
+"how": "agree"
+},
+"zhuangzi": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"xunzi": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"han-feizi": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"moment-in-peking": {
+"form": "Fiction",
+"how": "agree"
+},
+"peach-blossom-fan": {
+"form": "Drama",
+"how": "sample"
+},
+"a-bitter-journey-through-culture": {
+"form": "Essays & Ideas",
+"how": "sample"
+},
+"jurassic-park": {
+"form": "Fiction",
+"how": "agree"
+},
+"el-siglo-de-las-luces": {
+"form": "Fiction",
+"how": "agree"
+},
+"paradiso-lezama": {
+"form": "Fiction",
+"how": "agree"
+},
+"tres-tristes-tigres": {
+"form": "Fiction",
+"how": "agree"
+},
+"versos-sencillos": {
+"form": "Poetry",
+"how": "agree"
+},
+"the-last-will-and-testament-of-senhor-da-silva-araujo": {
+"form": "Fiction",
+"how": "agree"
+},
+"chiquinho": {
+"form": "Fiction",
+"how": "agree"
+},
+"island-of-missing-trees": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-labyrint": {
+"form": "Fiction",
+"how": "review"
+},
+"cz-maj": {
+"form": "Poetry",
+"how": "agree"
+},
+"cz-babicka": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-povidky-malostranske": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-stare-povesti": {
+"form": "Fiction",
+"how": "review"
+},
+"cz-liska-bystrouska": {
+"form": "Fiction",
+"how": "audit-1212"
+},
+"cz-rur": {
+"form": "Drama",
+"how": "agree"
+},
+"cz-svejk": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-valka-s-mloky": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-zahada-hlavolamu": {
+"form": "Fiction",
+"how": "review"
+},
+"cz-zbabelci": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-mendelssohn": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-zahradni-slavnost": {
+"form": "Drama",
+"how": "agree"
+},
+"cz-ostre-sledovane-vlaky": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-spalovac": {
+"form": "Fiction",
+"how": "review"
+},
+"cz-zert": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-obsluhoval": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-postriziny": {
+"form": "Fiction",
+"how": "review"
+},
+"cz-prilis-hlucna-samota": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-moc-bezmocnych": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"cz-kniha-smichu": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-nesnesitelna-lehkost": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-hochwald": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-marienbad-elegie": {
+"form": "Poetry",
+"how": "agree"
+},
+"cz-toerless": {
+"form": "Fiction",
+"how": "majority"
+},
+"cz-verwandlung": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-golem": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-landarzt": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-prozess": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-schloss": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-austerlitz": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-utz": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-glass-room": {
+"form": "Fiction",
+"how": "review"
+},
+"cz-hhhh": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-amerika": {
+"form": "Fiction",
+"how": "agree"
+},
+"cz-vyrozumeni": {
+"form": "Drama",
+"how": "agree"
+},
+"cz-dopisy-olze": {
+"form": "Life Writing",
+"how": "agree"
+},
+"cz-orbis-pictus": {
+"form": "Essays & Ideas",
+"how": "search"
+},
+"great-didactic": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"pied-piper-of-hamelin": {
+"form": "Poetry",
+"how": "review"
+},
+"baron-munchausen": {
+"form": "Fiction",
+"how": "agree"
+},
+"grimms-fairy-tales": {
+"form": "Fiction",
+"how": "sample"
+},
+"poetry-and-truth": {
+"form": "Life Writing",
+"how": "agree"
+},
+"faust": {
+"form": "Drama",
+"how": "sample"
+},
+"goodbye-to-berlin": {
+"form": "Fiction",
+"how": "agree"
+},
+"emil-and-the-detectives": {
+"form": "Fiction",
+"how": "agree"
+},
+"berlin-alexanderplatz": {
+"form": "Fiction",
+"how": "agree"
+},
+"effi-briest": {
+"form": "Fiction",
+"how": "agree"
+},
+"alone-in-berlin": {
+"form": "Fiction",
+"how": "agree"
+},
+"buddenbrooks": {
+"form": "Fiction",
+"how": "majority"
+},
+"germany-a-winters-tale": {
+"form": "Poetry",
+"how": "agree"
+},
+"book-of-songs": {
+"form": "Poetry",
+"how": "agree"
+},
+"a-tramp-abroad": {
+"form": "Life Writing",
+"how": "agree"
+},
+"beneath-the-wheel": {
+"form": "Fiction",
+"how": "agree"
+},
+"nutcracker-and-mouse-king": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-sorrows-of-young-werther": {
+"form": "Fiction",
+"how": "sample"
+},
+"elective-affinities": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-sandman": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-stechlin": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-magic-mountain": {
+"form": "Fiction",
+"how": "agree"
+},
+"steppenwolf": {
+"form": "Fiction",
+"how": "agree"
+},
+"lottie-and-lisa": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-flying-classroom": {
+"form": "Fiction",
+"how": "agree"
+},
+"little-man-what-now": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-nibelungenlied": {
+"form": "Poetry",
+"how": "agree"
+},
+"hyperion": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-marquise-of-o": {
+"form": "Fiction",
+"how": "agree"
+},
+"michael-kohlhaas": {
+"form": "Fiction",
+"how": "agree"
+},
+"lenz": {
+"form": "Fiction",
+"how": "agree"
+},
+"woyzeck": {
+"form": "Drama",
+"how": "agree"
+},
+"the-seventh-cross": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-tin-drum": {
+"form": "Fiction",
+"how": "agree"
+},
+"krabat": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-little-ghost": {
+"form": "Fiction",
+"how": "review"
+},
+"momo": {
+"form": "Fiction",
+"how": "agree"
+},
+"jim-button": {
+"form": "Fiction",
+"how": "agree"
+},
+"measuring-the-world": {
+"form": "Fiction",
+"how": "agree"
+},
+"tyll": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-tower": {
+"form": "Fiction",
+"how": "review"
+},
+"why-we-took-the-car": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-book-thief": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-spy-who-came-in-from-the-cold": {
+"form": "Fiction",
+"how": "agree"
+},
+"mary-stuart": {
+"form": "Drama",
+"how": "agree"
+},
+"intrigue-and-love": {
+"form": "Drama",
+"how": "agree"
+},
+"nathan-the-wise": {
+"form": "Drama",
+"how": "review"
+},
+"minna-von-barnhelm": {
+"form": "Drama",
+"how": "agree"
+},
+"the-rider-on-the-white-horse": {
+"form": "Fiction",
+"how": "agree"
+},
+"all-quiet-on-the-western-front": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-black-obelisk": {
+"form": "Fiction",
+"how": "agree"
+},
+"mother-courage": {
+"form": "Drama",
+"how": "majority"
+},
+"life-of-galileo": {
+"form": "Drama",
+"how": "agree"
+},
+"the-clown": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-reader": {
+"form": "Fiction",
+"how": "agree"
+},
+"in-times-of-fading-light": {
+"form": "Fiction",
+"how": "agree"
+},
+"wanderers-nachtlied": {
+"form": "Poetry",
+"how": "agree"
+},
+"harzreise": {
+"form": "Life Writing",
+"how": "agree"
+},
+"the-robbers": {
+"form": "Drama",
+"how": "audit-1212"
+},
+"simplicissimus": {
+"form": "Fiction",
+"how": "agree"
+},
+"goetz-von-berlichingen": {
+"form": "Drama",
+"how": "agree"
+},
+"prince-of-homburg": {
+"form": "Drama",
+"how": "agree"
+},
+"heinrich-von-ofterdingen": {
+"form": "Fiction",
+"how": "audit-1212"
+},
+"the-golden-pot": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-jews-beech": {
+"form": "Fiction",
+"how": "agree"
+},
+"herr-von-ribbeck": {
+"form": "Poetry",
+"how": "agree"
+},
+"max-and-moritz": {
+"form": "Poetry",
+"how": "review"
+},
+"winnetou": {
+"form": "Fiction",
+"how": "agree"
+},
+"thus-spoke-zarathustra": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"lotte-in-weimar": {
+"form": "Fiction",
+"how": "agree"
+},
+"narcissus-and-goldmund": {
+"form": "Fiction",
+"how": "agree"
+},
+"buckow-elegies": {
+"form": "Poetry",
+"how": "agree"
+},
+"mephisto": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-man-outside": {
+"form": "Drama",
+"how": "agree"
+},
+"the-german-lesson": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-meeting-at-telgte": {
+"form": "Fiction",
+"how": "agree"
+},
+"divided-heaven": {
+"form": "Fiction",
+"how": "agree"
+},
+"anniversaries": {
+"form": "Fiction",
+"how": "agree"
+},
+"sonnenallee": {
+"form": "Fiction",
+"how": "search"
+},
+"stasiland": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"in-a-german-pension": {
+"form": "Fiction",
+"how": "agree"
+},
+"lichtenstein": {
+"form": "Fiction",
+"how": "agree"
+},
+"naked-among-wolves": {
+"form": "Fiction",
+"how": "agree"
+},
+"communist-manifesto": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"christiane-f": {
+"form": "Life Writing",
+"how": "review"
+},
+"under-der-linden": {
+"form": "Poetry",
+"how": "agree"
+},
+"fabian-kaestner": {
+"form": "Fiction",
+"how": "agree"
+},
+"doctor-faustus": {
+"form": "Fiction",
+"how": "agree"
+},
+"joseph-and-his-brothers": {
+"form": "Fiction",
+"how": "agree"
+},
+"glass-bead-game": {
+"form": "Fiction",
+"how": "agree"
+},
+"rings-of-saturn": {
+"form": "Fiction",
+"how": "agree"
+},
+"world-as-will-and-representation": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"parerga-and-paralipomena": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"berlin-childhood-around-1900": {
+"form": "Life Writing",
+"how": "review"
+},
+"phenomenology-of-spirit": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"being-and-time": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"minima-moralia": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"eros-and-civilization": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"one-dimensional-man": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"origins-of-totalitarianism": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"human-condition": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"i-and-thou": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"the-neverending-story": {
+"form": "Fiction",
+"how": "agree"
+},
+"de-aesthetic-education": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"de-ode-to-joy": {
+"form": "Poetry",
+"how": "agree"
+},
+"hamburg-dramaturgy": {
+"form": "Essays & Ideas",
+"how": "audit-1212"
+},
+"theory-of-colours": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"storm-of-steel": {
+"form": "Life Writing",
+"how": "agree"
+},
+"holger-danske": {
+"form": "Fiction",
+"how": "agree"
+},
+"little-mermaid": {
+"form": "Fiction",
+"how": "agree"
+},
+"ugly-duckling": {
+"form": "Fiction",
+"how": "agree"
+},
+"marie-grubbe": {
+"form": "Fiction",
+"how": "review"
+},
+"lucky-per": {
+"form": "Fiction",
+"how": "agree"
+},
+"fall-of-the-king": {
+"form": "Fiction",
+"how": "agree"
+},
+"pelle-the-conqueror": {
+"form": "Fiction",
+"how": "agree"
+},
+"smillas-sense-of-snow": {
+"form": "Fiction",
+"how": "agree"
+},
+"copenhagen-trilogy": {
+"form": "Life Writing",
+"how": "agree"
+},
+"out-of-africa": {
+"form": "Life Writing",
+"how": "agree"
+},
+"either-or": {
+"form": "Essays & Ideas",
+"how": "fix"
+},
+"jeppe-on-the-hill": {
+"form": "Drama",
+"how": "agree"
+},
+"niels-lyhne": {
+"form": "Fiction",
+"how": "agree"
+},
+"ordet": {
+"form": "Drama",
+"how": "review"
+},
+"praesten-i-vejlbye": {
+"form": "Fiction",
+"how": "review"
+},
+"ved-vejen": {
+"form": "Fiction",
+"how": "agree"
+},
+"seven-gothic-tales": {
+"form": "Fiction",
+"how": "agree"
+},
+"anecdotes-of-destiny": {
+"form": "Fiction",
+"how": "review"
+},
+"emperors-new-clothes": {
+"form": "Fiction",
+"how": "agree"
+},
+"wild-swans-andersen": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-employees": {
+"form": "Fiction",
+"how": "agree"
+},
+"in-the-time-of-the-butterflies": {
+"form": "Fiction",
+"how": "agree"
+},
+"how-the-garcia-girls-lost-their-accents": {
+"form": "Fiction",
+"how": "agree"
+},
+"farming-of-bones": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-immoralist": {
+"form": "Fiction",
+"how": "agree"
+},
+"confessions-augustine": {
+"form": "Life Writing",
+"how": "agree"
+},
+"the-stranger": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-plague": {
+"form": "Fiction",
+"how": "agree"
+},
+"memory-in-the-flesh": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-sheltering-sky": {
+"form": "Fiction",
+"how": "agree"
+},
+"nedjma": {
+"form": "Fiction",
+"how": "agree"
+},
+"meursault-contre-enquete": {
+"form": "Fiction",
+"how": "search"
+},
+"the-wretched-of-the-earth": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"muqaddimah": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"city-of-god": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"the-myth-of-sisyphus": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"tode-ja-oigus": {
+"form": "Fiction",
+"how": "agree"
+},
+"kevade-luts": {
+"form": "Fiction",
+"how": "review"
+},
+"kalevipoeg": {
+"form": "Poetry",
+"how": "agree"
+},
+"naksitrallid": {
+"form": "Fiction",
+"how": "agree"
+},
+"mees-kes-teadis-ussisonu": {
+"form": "Fiction",
+"how": "agree"
+},
+"keisri-hull": {
+"form": "Fiction",
+"how": "agree"
+},
+"professor-martensi-arasoit": {
+"form": "Fiction",
+"how": "agree"
+},
+"kooparahvas": {
+"form": "Fiction",
+"how": "agree"
+},
+"purge": {
+"form": "Fiction",
+"how": "agree"
+},
+"ozymandias": {
+"form": "Poetry",
+"how": "agree"
+},
+"palace-walk": {
+"form": "Fiction",
+"how": "agree"
+},
+"midaq-alley": {
+"form": "Fiction",
+"how": "agree"
+},
+"yacoubian-building": {
+"form": "Fiction",
+"how": "agree"
+},
+"death-on-the-nile": {
+"form": "Fiction",
+"how": "agree"
+},
+"alexandria-quartet": {
+"form": "Fiction",
+"how": "agree"
+},
+"zayni-barakat": {
+"form": "Fiction",
+"how": "agree"
+},
+"children-of-the-alley": {
+"form": "Fiction",
+"how": "agree"
+},
+"azazeel": {
+"form": "Fiction",
+"how": "agree"
+},
+"woman-at-point-zero": {
+"form": "Fiction",
+"how": "agree"
+},
+"rama-and-the-dragon": {
+"form": "Fiction",
+"how": "agree"
+},
+"seeds-of-corruption": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-open-door": {
+"form": "Fiction",
+"how": "search"
+},
+"the-harafish": {
+"form": "Fiction",
+"how": "agree"
+},
+"thief-and-the-dogs": {
+"form": "Fiction",
+"how": "review"
+},
+"the-days-taha-hussein": {
+"form": "Life Writing",
+"how": "agree"
+},
+"sharaf-ibrahim": {
+"form": "Fiction",
+"how": "agree"
+},
+"war-in-the-land-of-egypt": {
+"form": "Fiction",
+"how": "review"
+},
+"the-english-patient": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-egyptian-waltari": {
+"form": "Fiction",
+"how": "agree"
+},
+"miramar": {
+"form": "Fiction",
+"how": "agree"
+},
+"fountain-and-tomb": {
+"form": "Fiction",
+"how": "review"
+},
+"stories-of-the-sahara": {
+"form": "Life Writing",
+"how": "agree"
+},
+"desert-le-clezio": {
+"form": "Fiction",
+"how": "agree"
+},
+"cantar-de-mio-cid": {
+"form": "Poetry",
+"how": "search"
+},
+"libro-de-buen-amor": {
+"form": "Poetry",
+"how": "review"
+},
+"conde-lucanor": {
+"form": "Fiction",
+"how": "review"
+},
+"la-celestina": {
+"form": "Drama",
+"how": "review"
+},
+"lazarillo-de-tormes": {
+"form": "Fiction",
+"how": "agree"
+},
+"libro-de-la-vida": {
+"form": "Life Writing",
+"how": "agree"
+},
+"cantico-espiritual": {
+"form": "Poetry",
+"how": "agree"
+},
+"don-quixote": {
+"form": "Fiction",
+"how": "agree"
+},
+"novelas-ejemplares": {
+"form": "Fiction",
+"how": "agree"
+},
+"fuenteovejuna": {
+"form": "Drama",
+"how": "agree"
+},
+"burlador-de-sevilla": {
+"form": "Drama",
+"how": "review"
+},
+"el-buscon": {
+"form": "Fiction",
+"how": "agree"
+},
+"alcalde-de-zalamea": {
+"form": "Drama",
+"how": "review"
+},
+"si-de-las-ninas": {
+"form": "Drama",
+"how": "agree"
+},
+"don-juan-tenorio": {
+"form": "Drama",
+"how": "agree"
+},
+"pepita-jimenez": {
+"form": "Fiction",
+"how": "audit-1212"
+},
+"sombrero-de-tres-picos": {
+"form": "Fiction",
+"how": "agree"
+},
+"trafalgar-galdos": {
+"form": "Fiction",
+"how": "agree"
+},
+"fortunata-y-jacinta": {
+"form": "Fiction",
+"how": "agree"
+},
+"miau": {
+"form": "Fiction",
+"how": "agree"
+},
+"la-regenta": {
+"form": "Fiction",
+"how": "agree"
+},
+"pazos-de-ulloa": {
+"form": "Fiction",
+"how": "agree"
+},
+"canas-y-barro": {
+"form": "Fiction",
+"how": "review"
+},
+"campos-de-castilla": {
+"form": "Poetry",
+"how": "agree"
+},
+"niebla": {
+"form": "Fiction",
+"how": "review"
+},
+"san-manuel-bueno": {
+"form": "Fiction",
+"how": "search"
+},
+"platero-y-yo": {
+"form": "Poetry",
+"how": "agree"
+},
+"luces-de-bohemia": {
+"form": "Drama",
+"how": "agree"
+},
+"romancero-gitano": {
+"form": "Poetry",
+"how": "agree"
+},
+"bodas-de-sangre": {
+"form": "Drama",
+"how": "agree"
+},
+"casa-de-bernarda-alba": {
+"form": "Drama",
+"how": "agree"
+},
+"nada-laforet": {
+"form": "Fiction",
+"how": "search"
+},
+"cinco-horas-con-mario": {
+"form": "Fiction",
+"how": "agree"
+},
+"santos-inocentes": {
+"form": "Fiction",
+"how": "search"
+},
+"la-colmena": {
+"form": "Fiction",
+"how": "agree"
+},
+"requiem-campesino": {
+"form": "Fiction",
+"how": "agree"
+},
+"entre-visillos": {
+"form": "Fiction",
+"how": "search"
+},
+"placa-del-diamant": {
+"form": "Fiction",
+"how": "agree"
+},
+"caso-savolta": {
+"form": "Fiction",
+"how": "agree"
+},
+"ciudad-de-los-prodigios": {
+"form": "Fiction",
+"how": "agree"
+},
+"mares-del-sur": {
+"form": "Fiction",
+"how": "agree"
+},
+"obabakoak": {
+"form": "Fiction",
+"how": "agree"
+},
+"jinete-polaco": {
+"form": "Fiction",
+"how": "agree"
+},
+"corazon-tan-blanco": {
+"form": "Fiction",
+"how": "agree"
+},
+"manana-en-la-batalla": {
+"form": "Fiction",
+"how": "agree"
+},
+"soldados-de-salamina": {
+"form": "Fiction",
+"how": "agree"
+},
+"anatomia-de-un-instante": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"sombra-del-viento": {
+"form": "Fiction",
+"how": "agree"
+},
+"girasoles-ciegos": {
+"form": "Fiction",
+"how": "agree"
+},
+"patria-aramburu": {
+"form": "Fiction",
+"how": "agree"
+},
+"lectura-facil": {
+"form": "Fiction",
+"how": "search"
+},
+"homage-to-catalonia": {
+"form": "Life Writing",
+"how": "strong-over-weak"
+},
+"for-whom-the-bell-tolls": {
+"form": "Fiction",
+"how": "agree"
+},
+"manuscript-found-in-saragossa": {
+"form": "Fiction",
+"how": "agree"
+},
+"vida-es-sueno": {
+"form": "Drama",
+"how": "agree"
+},
+"amadis-de-gaula": {
+"form": "Fiction",
+"how": "agree"
+},
+"guzman-de-alfarache": {
+"form": "Fiction",
+"how": "agree"
+},
+"soledades": {
+"form": "Poetry",
+"how": "agree"
+},
+"2666": {
+"form": "Fiction",
+"how": "agree"
+},
+"savage-detectives": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-thiefs-journal": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-revolt-of-the-masses": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"decisive-treatise": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"hayy-ibn-yaqzan": {
+"form": "Fiction",
+"how": "agree"
+},
+"ascent-of-mount-carmel": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"siege-of-numantia": {
+"form": "Drama",
+"how": "review"
+},
+"tragic-sense-of-life": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"cutting-for-stone": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-shadow-king": {
+"form": "Fiction",
+"how": "agree"
+},
+"rasselas": {
+"form": "Fiction",
+"how": "review"
+},
+"love-to-the-grave": {
+"form": "Fiction",
+"how": "agree"
+},
+"seven-brothers": {
+"form": "Fiction",
+"how": "agree"
+},
+"fanrik-stals-sagner": {
+"form": "Poetry",
+"how": "agree"
+},
+"kalevala": {
+"form": "Poetry",
+"how": "agree"
+},
+"finn-family-moomintroll": {
+"form": "Fiction",
+"how": "agree"
+},
+"year-of-the-hare": {
+"form": "Fiction",
+"how": "agree"
+},
+"helkavirsia": {
+"form": "Poetry",
+"how": "agree"
+},
+"under-the-north-star": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-summer-book": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-red-line": {
+"form": "Fiction",
+"how": "audit-1212"
+},
+"unknown-soldier": {
+"form": "Fiction",
+"how": "agree"
+},
+"moomins-great-flood": {
+"form": "Fiction",
+"how": "strong-over-weak"
+},
+"comet-in-moominland": {
+"form": "Fiction",
+"how": "agree"
+},
+"moominland-midwinter": {
+"form": "Fiction",
+"how": "agree"
+},
+"tales-from-moominvalley": {
+"form": "Fiction",
+"how": "strong-over-weak"
+},
+"moominpappa-at-sea": {
+"form": "Fiction",
+"how": "strong-over-weak"
+},
+"moominvalley-in-november": {
+"form": "Fiction",
+"how": "strong-over-weak"
+},
+"fi-nummisuutarit": {
+"form": "Drama",
+"how": "agree"
+},
+"south-sea-tales": {
+"form": "Fiction",
+"how": "search"
+},
+"island-of-the-colorblind": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"barbara-jacobsen": {
+"form": "Fiction",
+"how": "review"
+},
+"lost-musicians": {
+"form": "Fiction",
+"how": "agree"
+},
+"old-man-and-his-sons": {
+"form": "Fiction",
+"how": "search"
+},
+"fr-les-miserables": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-notre-dame-de-paris": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-madame-bovary": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-lost-illusions": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-swanns-way": {
+"form": "Fiction",
+"how": "audit-1212"
+},
+"fr-colomba": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-germinal": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-the-devils-pool": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-red-and-black": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-memoirs-beyond-grave": {
+"form": "Life Writing",
+"how": "agree"
+},
+"fr-little-tour-france": {
+"form": "Life Writing",
+"how": "agree"
+},
+"fr-travels-donkey": {
+"form": "Life Writing",
+"how": "review"
+},
+"fr-father-goriot": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-ladies-paradise": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-flowers-of-evil": {
+"form": "Poetry",
+"how": "agree"
+},
+"fr-count-monte-cristo": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-letters-my-windmill": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-monday-tales": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-within-budding-grove": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-robur-conqueror": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-phantom-of-the-opera": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-hollow-needle": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-little-prince": {
+"form": "Fiction",
+"how": "sample"
+},
+"fr-da-vinci-code": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-perfume": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-moveable-feast": {
+"form": "Life Writing",
+"how": "agree"
+},
+"fr-all-the-light": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-year-in-provence": {
+"form": "Life Writing",
+"how": "strong-over-weak"
+},
+"fr-cousin-bette": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-contemplations": {
+"form": "Poetry",
+"how": "agree"
+},
+"fr-sentimental-education": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-a-simple-heart": {
+"form": "Fiction",
+"how": "review"
+},
+"fr-paris-spleen": {
+"form": "Poetry",
+"how": "sample"
+},
+"fr-tartarin": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-lassommoir": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-bel-ami": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-a-womans-life": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-boule-de-suif": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-time-regained": {
+"form": "Fiction",
+"how": "review"
+},
+"fr-the-ambassadors": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-sun-also-rises": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-gargantua": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-essays": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"fr-tartuffe": {
+"form": "Drama",
+"how": "agree"
+},
+"fr-misanthrope": {
+"form": "Drama",
+"how": "agree"
+},
+"fr-imaginary-invalid": {
+"form": "Drama",
+"how": "agree"
+},
+"fr-fables": {
+"form": "Poetry",
+"how": "audit-1212"
+},
+"fr-phedre": {
+"form": "Drama",
+"how": "agree"
+},
+"fr-princesse-de-cleves": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-manon-lescaut": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-candide": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-confessions": {
+"form": "Life Writing",
+"how": "agree"
+},
+"fr-dangerous-liaisons": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-marriage-of-figaro": {
+"form": "Drama",
+"how": "agree"
+},
+"fr-jacques-the-fatalist": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-villon-testament": {
+"form": "Poetry",
+"how": "agree"
+},
+"fr-sylvie": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-against-nature": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-rimbaud-poems": {
+"form": "Poetry",
+"how": "agree"
+},
+"fr-alcools": {
+"form": "Poetry",
+"how": "agree"
+},
+"fr-journey-end-of-night": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-life-before-us": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-promise-at-dawn": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-life-a-users-manual": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-the-years": {
+"form": "Life Writing",
+"how": "fix"
+},
+"fr-suite-francaise": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-map-and-territory": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-the-great-swindle": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-tropic-of-cancer": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-madeline": {
+"form": "Fiction",
+"how": "review"
+},
+"fr-arch-of-triumph": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-giovannis-room": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-my-life-in-france": {
+"form": "Life Writing",
+"how": "agree"
+},
+"fr-the-nightingale": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-poil-de-carotte": {
+"form": "Fiction",
+"how": "review"
+},
+"fr-lullaby": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-second-thoughts": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-froth-on-the-daydream": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-paroles": {
+"form": "Poetry",
+"how": "agree"
+},
+"fr-second-sex": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"fr-mans-fate": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-bonjour-tristesse": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-counterfeiters": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-democracy-in-america": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"fr-nausea": {
+"form": "Fiction",
+"how": "majority"
+},
+"dora-bruder": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"the-end-of-eddy": {
+"form": "Life Writing",
+"how": "agree"
+},
+"submission": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-bald-soprano": {
+"form": "Drama",
+"how": "agree"
+},
+"rhinoceros": {
+"form": "Drama",
+"how": "agree"
+},
+"our-lady-of-the-flowers": {
+"form": "Fiction",
+"how": "agree"
+},
+"a-short-history-of-decay": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"pensees": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"mythologies": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"a-lovers-discourse": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"discipline-and-punish": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"history-of-madness": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"of-grammatology": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"difference-and-repetition": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"anti-oedipus": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"creative-evolution": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"phenomenology-of-perception": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"discourse-on-colonialism": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"black-skin-white-masks": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"the-order-of-time": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"seven-brief-lessons-on-physics": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"on-photography": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"illness-as-metaphor": {
+"form": "Essays & Ideas",
+"how": "search"
+},
+"fr-hernani": {
+"form": "Drama",
+"how": "agree"
+},
+"fr-jaccuse": {
+"form": "Essays & Ideas",
+"how": "search"
+},
+"fr-social-contract": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"fr-spirit-of-laws": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"fr-being-and-nothingness": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"wind-sand-and-stars": {
+"form": "Life Writing",
+"how": "agree"
+},
+"twenty-thousand-leagues": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-mandarins": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-no-exit": {
+"form": "Drama",
+"how": "agree"
+},
+"de-kontrabass": {
+"form": "Drama",
+"how": "agree"
+},
+"the-volcano-lover": {
+"form": "Fiction",
+"how": "agree"
+},
+"fr-voyage-en-orient": {
+"form": "Life Writing",
+"how": "agree"
+},
+"fr-les-chimeres": {
+"form": "Poetry",
+"how": "agree"
+},
+"fr-renard-journal": {
+"form": "Life Writing",
+"how": "search"
+},
+"fr-gigi": {
+"form": "Fiction",
+"how": "agree"
+},
+"de-l-amour": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"fr-encyclopedie": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"the-maids": {
+"form": "Drama",
+"how": "agree"
+},
+"fr-dictionnaire-philosophique": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"fr-discourse-on-inequality": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"fr-carmen": {
+"form": "Fiction",
+"how": "agree"
+},
+"asterix": {
+"form": "Comics",
+"how": "agree"
+},
+"diving-bell-and-the-butterfly": {
+"form": "Life Writing",
+"how": "agree"
+},
+"quest-of-the-historical-jesus": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"praisesong-for-the-widow": {
+"form": "Fiction",
+"how": "agree"
+},
+"knight-in-the-panthers-skin": {
+"form": "Poetry",
+"how": "agree"
+},
+"right-hand-of-the-grand-master": {
+"form": "Fiction",
+"how": "agree"
+},
+"host-and-guest": {
+"form": "Poetry",
+"how": "agree"
+},
+"data-tutashkhia": {
+"form": "Fiction",
+"how": "agree"
+},
+"mtsyri": {
+"form": "Poetry",
+"how": "agree"
+},
+"homegoing": {
+"form": "Fiction",
+"how": "search"
+},
+"the-beautyful-ones-are-not-yet-born": {
+"form": "Fiction",
+"how": "agree"
+},
+"changes-a-love-story": {
+"form": "Fiction",
+"how": "agree"
+},
+"prophets-of-eternal-fjord": {
+"form": "Fiction",
+"how": "agree"
+},
+"last-night-in-nuuk": {
+"form": "Fiction",
+"how": "agree"
+},
+"roots-haley": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-african-child": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-king-of-kahel": {
+"form": "Fiction",
+"how": "agree"
+},
+"odyssey": {
+"form": "Poetry",
+"how": "review"
+},
+"oresteia": {
+"form": "Drama",
+"how": "agree"
+},
+"seven-thebes": {
+"form": "Drama",
+"how": "agree"
+},
+"oedipus-rex": {
+"form": "Drama",
+"how": "agree"
+},
+"antigone": {
+"form": "Drama",
+"how": "agree"
+},
+"oedipus-colonus": {
+"form": "Drama",
+"how": "agree"
+},
+"medea": {
+"form": "Drama",
+"how": "agree"
+},
+"bacchae": {
+"form": "Drama",
+"how": "agree"
+},
+"iphigenia-aulis": {
+"form": "Drama",
+"how": "agree"
+},
+"lysistrata": {
+"form": "Drama",
+"how": "agree"
+},
+"clouds": {
+"form": "Drama",
+"how": "agree"
+},
+"histories": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"thucydides": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"socrates": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"symposium": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"republic": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"ethics": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"plutarch": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"sappho": {
+"form": "Poetry",
+"how": "agree"
+},
+"erotokritos": {
+"form": "Poetry",
+"how": "review"
+},
+"free-besieged": {
+"form": "Poetry",
+"how": "agree"
+},
+"murderess": {
+"form": "Fiction",
+"how": "agree"
+},
+"zorba": {
+"form": "Fiction",
+"how": "agree"
+},
+"freedom-or-death": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-daughter": {
+"form": "Fiction",
+"how": "agree"
+},
+"little-england": {
+"form": "Fiction",
+"how": "review"
+},
+"z": {
+"form": "Fiction",
+"how": "review"
+},
+"my-family": {
+"form": "Life Writing",
+"how": "review"
+},
+"colossus": {
+"form": "Life Writing",
+"how": "agree"
+},
+"mani": {
+"form": "Life Writing",
+"how": "agree"
+},
+"magus": {
+"form": "Fiction",
+"how": "agree"
+},
+"corelli": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-island": {
+"form": "Fiction",
+"how": "agree"
+},
+"king-must-die": {
+"form": "Fiction",
+"how": "agree"
+},
+"last-of-wine": {
+"form": "Fiction",
+"how": "search"
+},
+"song-of-achilles": {
+"form": "Fiction",
+"how": "agree"
+},
+"circe": {
+"form": "Fiction",
+"how": "agree"
+},
+"clytemnestra": {
+"form": "Fiction",
+"how": "agree"
+},
+"moon-spinners": {
+"form": "Fiction",
+"how": "review"
+},
+"rough-magic": {
+"form": "Fiction",
+"how": "agree"
+},
+"hadrian": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-persians": {
+"form": "Drama",
+"how": "agree"
+},
+"electra-sophocles": {
+"form": "Drama",
+"how": "agree"
+},
+"philoctetes": {
+"form": "Drama",
+"how": "agree"
+},
+"works-and-days": {
+"form": "Poetry",
+"how": "strong-over-weak"
+},
+"poetics": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"the-last-temptation": {
+"form": "Fiction",
+"how": "agree"
+},
+"odyssey-modern-sequel": {
+"form": "Poetry",
+"how": "agree"
+},
+"el-senor-presidente": {
+"form": "Fiction",
+"how": "agree"
+},
+"hombres-de-maiz": {
+"form": "Fiction",
+"how": "agree"
+},
+"hawaii-michener": {
+"form": "Fiction",
+"how": "agree"
+},
+"cabbages-and-kings": {
+"form": "Fiction",
+"how": "agree"
+},
+"mosquito-coast": {
+"form": "Fiction",
+"how": "agree"
+},
+"kiklop": {
+"form": "Fiction",
+"how": "review"
+},
+"balade-petrice-kerempuha": {
+"form": "Poetry",
+"how": "agree"
+},
+"mirisi-zlato-i-tamjan": {
+"form": "Fiction",
+"how": "review"
+},
+"na-rubu-pameti": {
+"form": "Fiction",
+"how": "agree"
+},
+"price-iz-davnine": {
+"form": "Fiction",
+"how": "agree"
+},
+"notebook-of-a-return-to-the-native-land": {
+"form": "Poetry",
+"how": "agree"
+},
+"the-kingdom-of-this-world": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-comedians": {
+"form": "Fiction",
+"how": "agree"
+},
+"brother-im-dying": {
+"form": "Life Writing",
+"how": "agree"
+},
+"egri-csillagok": {
+"form": "Fiction",
+"how": "agree"
+},
+"nemzeti-dal": {
+"form": "Poetry",
+"how": "agree"
+},
+"pal-utcai-fiuk": {
+"form": "Fiction",
+"how": "agree"
+},
+"az-arany-ember": {
+"form": "Fiction",
+"how": "agree"
+},
+"satantango": {
+"form": "Fiction",
+"how": "agree"
+},
+"abigel": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-door": {
+"form": "Fiction",
+"how": "search"
+},
+"fatelessness": {
+"form": "Fiction",
+"how": "review"
+},
+"celestial-harmonies": {
+"form": "Fiction",
+"how": "agree"
+},
+"embers": {
+"form": "Fiction",
+"how": "agree"
+},
+"baron-wenckheims-homecoming": {
+"form": "Fiction",
+"how": "agree"
+},
+"book-of-memories": {
+"form": "Fiction",
+"how": "agree"
+},
+"parallel-stories": {
+"form": "Fiction",
+"how": "agree"
+},
+"liliom": {
+"form": "Drama",
+"how": "agree"
+},
+"laskar-pelangi": {
+"form": "Fiction",
+"how": "agree"
+},
+"laut-bercerita": {
+"form": "Fiction",
+"how": "review"
+},
+"saman-utami": {
+"form": "Fiction",
+"how": "agree"
+},
+"modest-proposal": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"castle-rackrent": {
+"form": "Fiction",
+"how": "agree"
+},
+"melmoth": {
+"form": "Fiction",
+"how": "agree"
+},
+"real-charlotte": {
+"form": "Fiction",
+"how": "agree"
+},
+"playboy": {
+"form": "Drama",
+"how": "agree"
+},
+"aran-islands": {
+"form": "Life Writing",
+"how": "agree"
+},
+"dubliners": {
+"form": "Fiction",
+"how": "agree"
+},
+"portrait": {
+"form": "Fiction",
+"how": "strong-over-weak"
+},
+"ulysses": {
+"form": "Fiction",
+"how": "agree"
+},
+"juno": {
+"form": "Drama",
+"how": "agree"
+},
+"murphy": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-swim": {
+"form": "Fiction",
+"how": "agree"
+},
+"tarry-flynn": {
+"form": "Fiction",
+"how": "agree"
+},
+"hostage": {
+"form": "Drama",
+"how": "agree"
+},
+"krapp": {
+"form": "Drama",
+"how": "agree"
+},
+"country-girls": {
+"form": "Fiction",
+"how": "review"
+},
+"barracks": {
+"form": "Fiction",
+"how": "agree"
+},
+"amongst-women": {
+"form": "Fiction",
+"how": "agree"
+},
+"that-they-may": {
+"form": "Fiction",
+"how": "review"
+},
+"station-island": {
+"form": "Poetry",
+"how": "agree"
+},
+"fools-of-fortune": {
+"form": "Fiction",
+"how": "review"
+},
+"lucy-gault": {
+"form": "Fiction",
+"how": "agree"
+},
+"felicias-journey": {
+"form": "Fiction",
+"how": "agree"
+},
+"paddy-clarke": {
+"form": "Fiction",
+"how": "agree"
+},
+"woman-walked": {
+"form": "Fiction",
+"how": "agree"
+},
+"angelas-ashes": {
+"form": "Life Writing",
+"how": "majority"
+},
+"the-weir": {
+"form": "Drama",
+"how": "agree"
+},
+"the-sea": {
+"form": "Fiction",
+"how": "agree"
+},
+"long-long-way": {
+"form": "Fiction",
+"how": "agree"
+},
+"secret-scripture": {
+"form": "Fiction",
+"how": "agree"
+},
+"brooklyn": {
+"form": "Fiction",
+"how": "agree"
+},
+"spinning-heart": {
+"form": "Fiction",
+"how": "agree"
+},
+"green-road": {
+"form": "Fiction",
+"how": "search"
+},
+"the-gathering": {
+"form": "Fiction",
+"how": "search"
+},
+"glorious-heresies": {
+"form": "Fiction",
+"how": "agree"
+},
+"solar-bones": {
+"form": "Fiction",
+"how": "agree"
+},
+"hearts-invisible-furies": {
+"form": "Fiction",
+"how": "agree"
+},
+"normal-people": {
+"form": "Fiction",
+"how": "agree"
+},
+"bee-sting": {
+"form": "Fiction",
+"how": "agree"
+},
+"skippy-dies": {
+"form": "Fiction",
+"how": "agree"
+},
+"small-things": {
+"form": "Fiction",
+"how": "agree"
+},
+"foster": {
+"form": "Fiction",
+"how": "agree"
+},
+"irish-journal": {
+"form": "Life Writing",
+"how": "agree"
+},
+"waiting-for-godot": {
+"form": "Drama",
+"how": "agree"
+},
+"molloy": {
+"form": "Fiction",
+"how": "agree"
+},
+"malone-dies": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-unnamable": {
+"form": "Fiction",
+"how": "agree"
+},
+"finnegans-wake": {
+"form": "Fiction",
+"how": "agree"
+},
+"third-policeman": {
+"form": "Fiction",
+"how": "agree"
+},
+"uncle-silas": {
+"form": "Fiction",
+"how": "agree"
+},
+"carmilla": {
+"form": "Fiction",
+"how": "agree"
+},
+"death-of-the-heart": {
+"form": "Fiction",
+"how": "agree"
+},
+"atomised": {
+"form": "Fiction",
+"how": "agree"
+},
+"cathleen-ni-houlihan": {
+"form": "Drama",
+"how": "agree"
+},
+"tale-of-love-and-darkness": {
+"form": "Life Writing",
+"how": "majority"
+},
+"only-yesterday-agnon": {
+"form": "Fiction",
+"how": "agree"
+},
+"our-holocaust": {
+"form": "Fiction",
+"how": "review"
+},
+"a-horse-walks-into-a-bar": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-pessoptimist": {
+"form": "Fiction",
+"how": "agree"
+},
+"exodus-uris": {
+"form": "Fiction",
+"how": "agree"
+},
+"eichmann-in-jerusalem": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"guide-for-the-perplexed": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"sapiens": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"the-manxman": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-deemster": {
+"form": "Fiction",
+"how": "agree"
+},
+"god-of-small-things": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-white-tiger-adiga": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-inheritance-of-loss": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-guide-narayan": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-shadow-lines": {
+"form": "Fiction",
+"how": "agree"
+},
+"gitanjali": {
+"form": "Poetry",
+"how": "agree"
+},
+"godaan": {
+"form": "Fiction",
+"how": "agree"
+},
+"life-of-pi": {
+"form": "Fiction",
+"how": "agree"
+},
+"tomb-of-sand": {
+"form": "Fiction",
+"how": "agree"
+},
+"fundamental-verses-middle-way": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"raja-yoga": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"freedom-from-the-known": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"savitri": {
+"form": "Poetry",
+"how": "agree"
+},
+"annihilation-of-caste": {
+"form": "Essays & Ideas",
+"how": "search"
+},
+"gora": {
+"form": "Fiction",
+"how": "agree"
+},
+"algebra-of-infinite-justice": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"in-india-song": {
+"form": "Drama",
+"how": "review"
+},
+"home-and-the-world": {
+"form": "Fiction",
+"how": "agree"
+},
+"autobiography-of-a-yogi": {
+"form": "Life Writing",
+"how": "review"
+},
+"men-in-the-sun": {
+"form": "Fiction",
+"how": "agree"
+},
+"frankenstein-in-baghdad": {
+"form": "Fiction",
+"how": "agree"
+},
+"redeployment": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-yellow-birds": {
+"form": "Fiction",
+"how": "agree"
+},
+"tattoo-rubaie": {
+"form": "Fiction",
+"how": "agree"
+},
+"stories-of-your-life": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-blind-owl": {
+"form": "Fiction",
+"how": "agree"
+},
+"shahnameh": {
+"form": "Poetry",
+"how": "agree"
+},
+"divan-of-hafez": {
+"form": "Poetry",
+"how": "agree"
+},
+"rubaiyat-khayyam": {
+"form": "Poetry",
+"how": "agree"
+},
+"savushun": {
+"form": "Fiction",
+"how": "agree"
+},
+"alamut-bartol": {
+"form": "Fiction",
+"how": "agree"
+},
+"persian-letters": {
+"form": "Fiction",
+"how": "strong-over-weak"
+},
+"persepolis": {
+"form": "Comics",
+"how": "sample"
+},
+"reading-lolita-in-tehran": {
+"form": "Life Writing",
+"how": "strong-over-weak"
+},
+"women-without-men": {
+"form": "Fiction",
+"how": "agree"
+},
+"conference-of-the-birds": {
+"form": "Poetry",
+"how": "agree"
+},
+"book-of-healing": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"revival-of-the-religious-sciences": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"journey-to-the-centre-of-the-earth": {
+"form": "Fiction",
+"how": "agree"
+},
+"independent-people": {
+"form": "Fiction",
+"how": "agree"
+},
+"burial-rites": {
+"form": "Fiction",
+"how": "agree"
+},
+"jar-city": {
+"form": "Fiction",
+"how": "agree"
+},
+"brekkukotsannall": {
+"form": "Fiction",
+"how": "agree"
+},
+"grafarthogn": {
+"form": "Fiction",
+"how": "agree"
+},
+"prose-edda": {
+"form": "Essays & Ideas",
+"how": "fix"
+},
+"romeo-and-juliet": {
+"form": "Drama",
+"how": "agree"
+},
+"divine-comedy": {
+"form": "Poetry",
+"how": "sample"
+},
+"a-room-with-a-view": {
+"form": "Fiction",
+"how": "agree"
+},
+"pinocchio": {
+"form": "Fiction",
+"how": "agree"
+},
+"angels-and-demons": {
+"form": "Fiction",
+"how": "agree"
+},
+"my-brilliant-friend": {
+"form": "Fiction",
+"how": "agree"
+},
+"last-days-of-pompeii": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-betrothed": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-name-of-the-rose": {
+"form": "Fiction",
+"how": "agree"
+},
+"christ-stopped-at-eboli": {
+"form": "Life Writing",
+"how": "agree"
+},
+"old-calabria": {
+"form": "Life Writing",
+"how": "review"
+},
+"sea-and-sardinia": {
+"form": "Life Writing",
+"how": "agree"
+},
+"the-shape-of-water": {
+"form": "Fiction",
+"how": "agree"
+},
+"innocents-abroad": {
+"form": "Life Writing",
+"how": "agree"
+},
+"leopardi-canti": {
+"form": "Poetry",
+"how": "agree"
+},
+"metamorphoses": {
+"form": "Poetry",
+"how": "agree"
+},
+"the-hunter-gracchus": {
+"form": "Fiction",
+"how": "agree"
+},
+"aeneid": {
+"form": "Poetry",
+"how": "agree"
+},
+"vita-nuova": {
+"form": "Poetry",
+"how": "fix"
+},
+"petrarch-canzoniere": {
+"form": "Poetry",
+"how": "agree"
+},
+"decameron": {
+"form": "Fiction",
+"how": "agree"
+},
+"orlando-furioso": {
+"form": "Poetry",
+"how": "review"
+},
+"jerusalem-delivered": {
+"form": "Poetry",
+"how": "agree"
+},
+"the-house-by-the-medlar-tree": {
+"form": "Fiction",
+"how": "agree"
+},
+"mastro-don-gesualdo": {
+"form": "Fiction",
+"how": "agree"
+},
+"cuore": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-child-of-pleasure": {
+"form": "Fiction",
+"how": "search"
+},
+"the-viceroys": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-late-mattia-pascal": {
+"form": "Fiction",
+"how": "agree"
+},
+"six-characters-in-search-of-an-author": {
+"form": "Drama",
+"how": "agree"
+},
+"one-no-one-and-one-hundred-thousand": {
+"form": "Fiction",
+"how": "agree"
+},
+"zenos-conscience": {
+"form": "Fiction",
+"how": "agree"
+},
+"l-allegria": {
+"form": "Poetry",
+"how": "search"
+},
+"the-tartar-steppe": {
+"form": "Fiction",
+"how": "agree"
+},
+"if-this-is-a-man": {
+"form": "Life Writing",
+"how": "agree"
+},
+"the-baron-in-the-trees": {
+"form": "Fiction",
+"how": "agree"
+},
+"marcovaldo": {
+"form": "Fiction",
+"how": "agree"
+},
+"invisible-cities": {
+"form": "Fiction",
+"how": "agree"
+},
+"arturos-island": {
+"form": "Fiction",
+"how": "agree"
+},
+"history-a-novel": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-leopard": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-garden-of-the-finzi-continis": {
+"form": "Fiction",
+"how": "agree"
+},
+"pereira-maintains": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-story-of-the-lost-child": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-eight-mountains": {
+"form": "Fiction",
+"how": "search"
+},
+"a-girl-returned": {
+"form": "Fiction",
+"how": "agree"
+},
+"othello": {
+"form": "Drama",
+"how": "agree"
+},
+"the-wings-of-the-dove": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-aspern-papers": {
+"form": "Fiction",
+"how": "agree"
+},
+"death-in-venice": {
+"form": "Fiction",
+"how": "agree"
+},
+"catch-22": {
+"form": "Fiction",
+"how": "agree"
+},
+"call-me-by-your-name": {
+"form": "Fiction",
+"how": "agree"
+},
+"inferno-dan-brown": {
+"form": "Fiction",
+"how": "agree"
+},
+"family-lexicon": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-truce": {
+"form": "Life Writing",
+"how": "review"
+},
+"im-not-scared": {
+"form": "Fiction",
+"how": "agree"
+},
+"canne-al-vento": {
+"form": "Fiction",
+"how": "agree"
+},
+"dei-sepolcri": {
+"form": "Poetry",
+"how": "search"
+},
+"letter-to-vettori": {
+"form": "Life Writing",
+"how": "audit-1212"
+},
+"cavalleria-rusticana": {
+"form": "Fiction",
+"how": "audit-1212"
+},
+"my-last-duchess": {
+"form": "Poetry",
+"how": "agree"
+},
+"pictures-from-italy": {
+"form": "Life Writing",
+"how": "agree"
+},
+"marble-faun": {
+"form": "Fiction",
+"how": "agree"
+},
+"charterhouse-of-parma": {
+"form": "Fiction",
+"how": "agree"
+},
+"fontamara": {
+"form": "Fiction",
+"how": "agree"
+},
+"day-of-the-owl": {
+"form": "Fiction",
+"how": "agree"
+},
+"moon-and-the-bonfires": {
+"form": "Fiction",
+"how": "agree"
+},
+"gomorrah": {
+"form": "Essays & Ideas",
+"how": "audit-1212"
+},
+"farewell-to-arms": {
+"form": "Fiction",
+"how": "agree"
+},
+"that-awful-mess": {
+"form": "Fiction",
+"how": "agree"
+},
+"enchanted-april": {
+"form": "Fiction",
+"how": "agree"
+},
+"talented-mr-ripley": {
+"form": "Fiction",
+"how": "agree"
+},
+"where-angels-fear-to-tread": {
+"form": "Fiction",
+"how": "agree"
+},
+"if-on-a-winters-night": {
+"form": "Fiction",
+"how": "agree"
+},
+"ragazzi-di-vita": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-skin-malaparte": {
+"form": "Fiction",
+"how": "agree"
+},
+"death-of-virgil": {
+"form": "Fiction",
+"how": "agree"
+},
+"bomarzo": {
+"form": "Fiction",
+"how": "agree"
+},
+"journey-by-moonlight": {
+"form": "Fiction",
+"how": "agree"
+},
+"missing-person": {
+"form": "Fiction",
+"how": "agree"
+},
+"letters-from-a-stoic": {
+"form": "Essays & Ideas",
+"how": "sample"
+},
+"on-duties": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"on-friendship": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"on-the-nature-of-things": {
+"form": "Poetry",
+"how": "review"
+},
+"the-consolation-of-philosophy": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"the-prince": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"cosmicomics": {
+"form": "Fiction",
+"how": "agree"
+},
+"it-adelchi": {
+"form": "Drama",
+"how": "agree"
+},
+"it-cinque-maggio": {
+"form": "Poetry",
+"how": "agree"
+},
+"it-jacopo-ortis": {
+"form": "Fiction",
+"how": "agree"
+},
+"letters-to-atticus": {
+"form": "Life Writing",
+"how": "agree"
+},
+"on-famous-women": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"constantinople-de-amicis": {
+"form": "Life Writing",
+"how": "review"
+},
+"operette-morali": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"ballad-of-the-salty-sea": {
+"form": "Comics",
+"how": "agree"
+},
+"histoire-de-ma-vie": {
+"form": "Life Writing",
+"how": "search"
+},
+"a-brief-history-of-seven-killings": {
+"form": "Fiction",
+"how": "agree"
+},
+"sprat-morrison": {
+"form": "Fiction",
+"how": "review"
+},
+"escape-to-last-man-peak": {
+"form": "Fiction",
+"how": "agree"
+},
+"wide-sargasso-sea": {
+"form": "Fiction",
+"how": "agree"
+},
+"confessions-of-a-silencer": {
+"form": "Fiction",
+"how": "agree"
+},
+"velvet-habayeb": {
+"form": "Fiction",
+"how": "agree"
+},
+"manyoshu": {
+"form": "Poetry",
+"how": "review"
+},
+"tosa-diary": {
+"form": "Life Writing",
+"how": "strong-over-weak"
+},
+"pillow-book": {
+"form": "Essays & Ideas",
+"how": "sample"
+},
+"tale-of-genji": {
+"form": "Fiction",
+"how": "sample"
+},
+"hojoki": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"tsurezuregusa": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"oku-no-hosomichi": {
+"form": "Life Writing",
+"how": "agree"
+},
+"sonezaki-shinju": {
+"form": "Drama",
+"how": "agree"
+},
+"ugetsu-monogatari": {
+"form": "Fiction",
+"how": "agree"
+},
+"takekurabe": {
+"form": "Fiction",
+"how": "agree"
+},
+"kokoro": {
+"form": "Fiction",
+"how": "agree"
+},
+"broken-commandment": {
+"form": "Fiction",
+"how": "agree"
+},
+"crab-cannery-ship": {
+"form": "Fiction",
+"how": "agree"
+},
+"musashi": {
+"form": "Fiction",
+"how": "agree"
+},
+"naomi": {
+"form": "Fiction",
+"how": "agree"
+},
+"izu-dancer": {
+"form": "Fiction",
+"how": "agree"
+},
+"rashomon": {
+"form": "Fiction",
+"how": "agree"
+},
+"makioka-sisters": {
+"form": "Fiction",
+"how": "agree"
+},
+"snow-country": {
+"form": "Fiction",
+"how": "agree"
+},
+"setting-sun": {
+"form": "Fiction",
+"how": "agree"
+},
+"no-longer-human": {
+"form": "Fiction",
+"how": "agree"
+},
+"golden-pavilion": {
+"form": "Fiction",
+"how": "agree"
+},
+"woman-in-the-dunes": {
+"form": "Fiction",
+"how": "agree"
+},
+"personal-matter": {
+"form": "Fiction",
+"how": "agree"
+},
+"black-rain": {
+"form": "Fiction",
+"how": "agree"
+},
+"silence-endo": {
+"form": "Fiction",
+"how": "agree"
+},
+"silent-cry": {
+"form": "Fiction",
+"how": "agree"
+},
+"grave-of-the-fireflies": {
+"form": "Fiction",
+"how": "audit-1212"
+},
+"spring-snow": {
+"form": "Fiction",
+"how": "agree"
+},
+"hard-boiled-wonderland": {
+"form": "Fiction",
+"how": "agree"
+},
+"all-she-was-worth": {
+"form": "Fiction",
+"how": "agree"
+},
+"wind-up-bird": {
+"form": "Fiction",
+"how": "agree"
+},
+"journey-under-the-midnight-sun": {
+"form": "Fiction",
+"how": "agree"
+},
+"suspect-x": {
+"form": "Fiction",
+"how": "agree"
+},
+"1q84": {
+"form": "Fiction",
+"how": "agree"
+},
+"shogun": {
+"form": "Fiction",
+"how": "agree"
+},
+"hiroshima-hersey": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"memoirs-of-a-geisha": {
+"form": "Fiction",
+"how": "agree"
+},
+"samurais-garden": {
+"form": "Fiction",
+"how": "agree"
+},
+"pachinko": {
+"form": "Fiction",
+"how": "agree"
+},
+"jacob-de-zoet": {
+"form": "Fiction",
+"how": "agree"
+},
+"botchan": {
+"form": "Fiction",
+"how": "agree"
+},
+"sanshiro": {
+"form": "Fiction",
+"how": "agree"
+},
+"kusamakura": {
+"form": "Fiction",
+"how": "agree"
+},
+"kappa-akutagawa": {
+"form": "Fiction",
+"how": "agree"
+},
+"night-on-the-galactic-railroad": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-old-capital": {
+"form": "Fiction",
+"how": "agree"
+},
+"sound-of-waves": {
+"form": "Fiction",
+"how": "agree"
+},
+"points-and-lines": {
+"form": "Fiction",
+"how": "agree"
+},
+"kafka-on-the-shore": {
+"form": "Fiction",
+"how": "agree"
+},
+"glimpses-of-unfamiliar-japan": {
+"form": "Life Writing",
+"how": "audit-1212"
+},
+"freezing-point": {
+"form": "Fiction",
+"how": "search"
+},
+"bells-of-nagasaki": {
+"form": "Life Writing",
+"how": "audit-1212"
+},
+"a-pale-view-of-hills": {
+"form": "Fiction",
+"how": "search"
+},
+"floating-clouds": {
+"form": "Fiction",
+"how": "review"
+},
+"before-the-dawn": {
+"form": "Fiction",
+"how": "agree"
+},
+"madame-chrysantheme": {
+"form": "Fiction",
+"how": "agree"
+},
+"unbeaten-tracks-in-japan": {
+"form": "Life Writing",
+"how": "review"
+},
+"thousand-cranes": {
+"form": "Fiction",
+"how": "agree"
+},
+"confessions-of-a-mask": {
+"form": "Fiction",
+"how": "agree"
+},
+"some-prefer-nettles": {
+"form": "Fiction",
+"how": "agree"
+},
+"norwegian-wood": {
+"form": "Fiction",
+"how": "agree"
+},
+"beauty-and-sadness": {
+"form": "Fiction",
+"how": "agree"
+},
+"sound-of-the-mountain": {
+"form": "Fiction",
+"how": "agree"
+},
+"twilight-years": {
+"form": "Fiction",
+"how": "review"
+},
+"forbidden-colors": {
+"form": "Fiction",
+"how": "agree"
+},
+"out-kirino": {
+"form": "Fiction",
+"how": "agree"
+},
+"book-of-tea": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"inquiry-into-the-good": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"kitchen": {
+"form": "Fiction",
+"how": "agree"
+},
+"housekeeper-and-the-professor": {
+"form": "Fiction",
+"how": "agree"
+},
+"memory-police": {
+"form": "Fiction",
+"how": "agree"
+},
+"convenience-store-woman": {
+"form": "Fiction",
+"how": "agree"
+},
+"breasts-and-eggs": {
+"form": "Fiction",
+"how": "agree"
+},
+"heaven": {
+"form": "Fiction",
+"how": "search"
+},
+"strange-weather-in-tokyo": {
+"form": "Fiction",
+"how": "agree"
+},
+"sun-and-steel": {
+"form": "Life Writing",
+"how": "agree"
+},
+"diary-of-lady-murasaki": {
+"form": "Life Writing",
+"how": "agree"
+},
+"i-am-a-cat": {
+"form": "Fiction",
+"how": "agree"
+},
+"jp-hiroshima-mon-amour": {
+"form": "Drama",
+"how": "review"
+},
+"inter-ice-age-4": {
+"form": "Fiction",
+"how": "agree"
+},
+"hiroshima-notes": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"madame-de-sade": {
+"form": "Drama",
+"how": "agree"
+},
+"doraemon": {
+"form": "Comics",
+"how": "agree"
+},
+"one-piece": {
+"form": "Comics",
+"how": "agree"
+},
+"slam-dunk": {
+"form": "Comics",
+"how": "search"
+},
+"jojos-bizarre-adventure": {
+"form": "Comics",
+"how": "agree"
+},
+"fist-of-the-north-star": {
+"form": "Comics",
+"how": "agree"
+},
+"monster-urasawa": {
+"form": "Comics",
+"how": "search"
+},
+"vagabond": {
+"form": "Comics",
+"how": "search"
+},
+"astro-boy": {
+"form": "Comics",
+"how": "agree"
+},
+"west-with-the-night": {
+"form": "Life Writing",
+"how": "agree"
+},
+"dreams-from-my-father": {
+"form": "Life Writing",
+"how": "agree"
+},
+"grain-of-wheat": {
+"form": "Fiction",
+"how": "agree"
+},
+"jamilia": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-white-steamship": {
+"form": "Fiction",
+"how": "agree"
+},
+"first-they-killed-my-father": {
+"form": "Life Writing",
+"how": "strong-over-weak"
+},
+"royal-way": {
+"form": "Fiction",
+"how": "agree"
+},
+"sea-wall": {
+"form": "Fiction",
+"how": "agree"
+},
+"a-pattern-of-islands": {
+"form": "Life Writing",
+"how": "agree"
+},
+"orphan-masters-son": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-vegetarian-han-kang": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-dwarf-cho": {
+"form": "Fiction",
+"how": "review"
+},
+"kim-jiyoung-born-1982": {
+"form": "Fiction",
+"how": "agree"
+},
+"please-look-after-mom": {
+"form": "Fiction",
+"how": "agree"
+},
+"human-acts": {
+"form": "Fiction",
+"how": "agree"
+},
+"white-book": {
+"form": "Fiction",
+"how": "agree"
+},
+"cities-of-salt": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-doves-necklace": {
+"form": "Fiction",
+"how": "agree"
+},
+"seven-pillars-of-wisdom": {
+"form": "Life Writing",
+"how": "agree"
+},
+"bamboo-stalk": {
+"form": "Fiction",
+"how": "agree"
+},
+"day-lasts-more-than-a-hundred-years": {
+"form": "Fiction",
+"how": "agree"
+},
+"faculty-of-useless-knowledge": {
+"form": "Fiction",
+"how": "agree"
+},
+"sang-sinxay": {
+"form": "Poetry",
+"how": "agree"
+},
+"coroners-lunch": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-prophet-gibran": {
+"form": "Poetry",
+"how": "review"
+},
+"the-story-of-zahra": {
+"form": "Fiction",
+"how": "agree"
+},
+"omeros": {
+"form": "Poetry",
+"how": "agree"
+},
+"lc-dream-on-monkey-mountain": {
+"form": "Drama",
+"how": "agree"
+},
+"the-seven-moons-of-maali-almeida": {
+"form": "Fiction",
+"how": "agree"
+},
+"anils-ghost": {
+"form": "Fiction",
+"how": "agree"
+},
+"journey-without-maps": {
+"form": "Life Writing",
+"how": "review"
+},
+"dievu-miskas": {
+"form": "Life Writing",
+"how": "agree"
+},
+"cilveka-berns": {
+"form": "Fiction",
+"how": "review"
+},
+"bread-on-uncle-milads-table": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-return-matar": {
+"form": "Life Writing",
+"how": "agree"
+},
+"the-bleeding-of-the-stone": {
+"form": "Fiction",
+"how": "agree"
+},
+"for-bread-alone": {
+"form": "Life Writing",
+"how": "review"
+},
+"boite-a-merveilles": {
+"form": "Fiction",
+"how": "agree"
+},
+"blinding-absence-of-light": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-alchemist": {
+"form": "Fiction",
+"how": "agree"
+},
+"naked-lunch": {
+"form": "Fiction",
+"how": "agree"
+},
+"le-passe-simple": {
+"form": "Fiction",
+"how": "agree"
+},
+"loser-takes-all": {
+"form": "Fiction",
+"how": "agree"
+},
+"gorski-vijenac": {
+"form": "Drama",
+"how": "review"
+},
+"segu-conde": {
+"form": "Fiction",
+"how": "agree"
+},
+"burmese-days": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-glass-palace": {
+"form": "Fiction",
+"how": "agree"
+},
+"shooting-an-elephant": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"barrack-room-ballads": {
+"form": "Poetry",
+"how": "agree"
+},
+"v-pynchon": {
+"form": "Fiction",
+"how": "agree"
+},
+"paul-et-virginie": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-prospector": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-rihla": {
+"form": "Life Writing",
+"how": "agree"
+},
+"boy-who-harnessed-the-wind": {
+"form": "Life Writing",
+"how": "review"
+},
+"of-chameleons-and-gods": {
+"form": "Poetry",
+"how": "search"
+},
+"pedro-paramo": {
+"form": "Fiction",
+"how": "agree"
+},
+"el-llano-en-llamas": {
+"form": "Fiction",
+"how": "agree"
+},
+"piedra-de-sol": {
+"form": "Poetry",
+"how": "search"
+},
+"labyrinth-of-solitude": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"death-of-artemio-cruz": {
+"form": "Fiction",
+"how": "agree"
+},
+"like-water-for-chocolate": {
+"form": "Fiction",
+"how": "agree"
+},
+"los-de-abajo": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-power-and-the-glory": {
+"form": "Fiction",
+"how": "agree"
+},
+"hurricane-season": {
+"form": "Fiction",
+"how": "agree"
+},
+"garden-of-evening-mists": {
+"form": "Fiction",
+"how": "agree"
+},
+"gift-of-rain": {
+"form": "Fiction",
+"how": "search"
+},
+"harmony-silk-factory": {
+"form": "Fiction",
+"how": "search"
+},
+"five-star-billionaire": {
+"form": "Fiction",
+"how": "agree"
+},
+"sleepwalking-land": {
+"form": "Fiction",
+"how": "agree"
+},
+"we-killed-mangy-dog": {
+"form": "Fiction",
+"how": "search"
+},
+"sarraounia": {
+"form": "Fiction",
+"how": "review"
+},
+"things-fall-apart": {
+"form": "Fiction",
+"how": "agree"
+},
+"no-longer-at-ease": {
+"form": "Fiction",
+"how": "agree"
+},
+"ake-years-of-childhood": {
+"form": "Life Writing",
+"how": "agree"
+},
+"half-of-a-yellow-sun": {
+"form": "Fiction",
+"how": "agree"
+},
+"purple-hibiscus": {
+"form": "Fiction",
+"how": "agree"
+},
+"interesting-narrative": {
+"form": "Life Writing",
+"how": "agree"
+},
+"death-and-the-kings-horseman": {
+"form": "Drama",
+"how": "review"
+},
+"the-famished-road": {
+"form": "Fiction",
+"how": "agree"
+},
+"arrow-of-god": {
+"form": "Fiction",
+"how": "agree"
+},
+"americanah": {
+"form": "Fiction",
+"how": "agree"
+},
+"palm-wine-drinkard": {
+"form": "Fiction",
+"how": "agree"
+},
+"joys-of-motherhood": {
+"form": "Fiction",
+"how": "agree"
+},
+"second-class-citizen": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-bride-price": {
+"form": "Fiction",
+"how": "agree"
+},
+"anthills-of-the-savannah": {
+"form": "Fiction",
+"how": "agree"
+},
+"stay-with-me": {
+"form": "Fiction",
+"how": "search"
+},
+"fishermen": {
+"form": "Fiction",
+"how": "search"
+},
+"we-should-all-be-feminists": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"azul-dario": {
+"form": "Poetry",
+"how": "agree"
+},
+"the-gospel-in-solentiname": {
+"form": "Essays & Ideas",
+"how": "search"
+},
+"max-havelaar": {
+"form": "Fiction",
+"how": "agree"
+},
+"black-tulip": {
+"form": "Fiction",
+"how": "majority"
+},
+"hans-brinker": {
+"form": "Fiction",
+"how": "agree"
+},
+"gijsbrecht": {
+"form": "Drama",
+"how": "agree"
+},
+"diary-of-anne-frank": {
+"form": "Life Writing",
+"how": "sample"
+},
+"the-assault": {
+"form": "Fiction",
+"how": "agree"
+},
+"girl-with-a-pearl-earring": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-fall-camus": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-miniaturist": {
+"form": "Fiction",
+"how": "agree"
+},
+"eline-vere": {
+"form": "Fiction",
+"how": "agree"
+},
+"ethics-spinoza": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"the-evenings": {
+"form": "Fiction",
+"how": "agree"
+},
+"darkroom-of-damocles": {
+"form": "Fiction",
+"how": "agree"
+},
+"discovery-of-heaven": {
+"form": "Fiction",
+"how": "agree"
+},
+"turkish-delight": {
+"form": "Fiction",
+"how": "search"
+},
+"hersenschimmen": {
+"form": "Fiction",
+"how": "review"
+},
+"lucifer-vondel": {
+"form": "Drama",
+"how": "agree"
+},
+"the-discomfort-of-evening": {
+"form": "Fiction",
+"how": "agree"
+},
+"hunger": {
+"form": "Fiction",
+"how": "agree"
+},
+"pan-hamsun": {
+"form": "Fiction",
+"how": "agree"
+},
+"growth-of-the-soil": {
+"form": "Fiction",
+"how": "agree"
+},
+"peer-gynt": {
+"form": "Drama",
+"how": "agree"
+},
+"a-dolls-house": {
+"form": "Drama",
+"how": "agree"
+},
+"hedda-gabler": {
+"form": "Drama",
+"how": "agree"
+},
+"kristin-lavransdatter": {
+"form": "Fiction",
+"how": "agree"
+},
+"synnove-solbakken": {
+"form": "Fiction",
+"how": "agree"
+},
+"my-struggle": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-ice-palace": {
+"form": "Fiction",
+"how": "agree"
+},
+"heimskringla": {
+"form": "Essays & Ideas",
+"how": "audit-1212"
+},
+"kon-tiki": {
+"form": "Life Writing",
+"how": "review"
+},
+"sophies-world": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-redbreast": {
+"form": "Fiction",
+"how": "agree"
+},
+"out-stealing-horses": {
+"form": "Fiction",
+"how": "agree"
+},
+"mysteries-hamsun": {
+"form": "Fiction",
+"how": "agree"
+},
+"master-builder": {
+"form": "Drama",
+"how": "agree"
+},
+"the-birds-vesaas": {
+"form": "Fiction",
+"how": "agree"
+},
+"septology": {
+"form": "Fiction",
+"how": "agree"
+},
+"tractatus-logico-philosophicus": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"snowman": {
+"form": "Fiction",
+"how": "agree"
+},
+"sigurd-slembe": {
+"form": "Drama",
+"how": "search"
+},
+"someone-is-going-to-come": {
+"form": "Drama",
+"how": "review"
+},
+"snow-leopard": {
+"form": "Life Writing",
+"how": "review"
+},
+"annapurna-herzog": {
+"form": "Life Writing",
+"how": "review"
+},
+"muna-madan": {
+"form": "Poetry",
+"how": "agree"
+},
+"on-fragile-waves": {
+"form": "Fiction",
+"how": "agree"
+},
+"erewhon": {
+"form": "Fiction",
+"how": "agree"
+},
+"owls-do-cry": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-whale-rider": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-luminaries": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-bone-people": {
+"form": "Fiction",
+"how": "agree"
+},
+"plumb": {
+"form": "Fiction",
+"how": "search"
+},
+"once-were-warriors": {
+"form": "Fiction",
+"how": "search"
+},
+"potiki": {
+"form": "Fiction",
+"how": "agree"
+},
+"other-halves": {
+"form": "Fiction",
+"how": "review"
+},
+"season-of-the-jew": {
+"form": "Fiction",
+"how": "agree"
+},
+"under-the-mountain": {
+"form": "Fiction",
+"how": "review"
+},
+"the-changeover": {
+"form": "Fiction",
+"how": "agree"
+},
+"bliss-mansfield": {
+"form": "Fiction",
+"how": "agree"
+},
+"celestial-bodies": {
+"form": "Fiction",
+"how": "agree"
+},
+"arabian-sands": {
+"form": "Life Writing",
+"how": "review"
+},
+"tailor-of-panama": {
+"form": "Fiction",
+"how": "agree"
+},
+"two-serious-ladies": {
+"form": "Fiction",
+"how": "agree"
+},
+"typee": {
+"form": "Life Writing",
+"how": "agree"
+},
+"omoo": {
+"form": "Life Writing",
+"how": "audit-1212"
+},
+"mariage-de-loti": {
+"form": "Fiction",
+"how": "agree"
+},
+"mister-pip": {
+"form": "Fiction",
+"how": "agree"
+},
+"euphoria-king": {
+"form": "Fiction",
+"how": "search"
+},
+"noli-me-tangere": {
+"form": "Fiction",
+"how": "agree"
+},
+"florante-at-laura": {
+"form": "Poetry",
+"how": "search"
+},
+"dekada-70": {
+"form": "Fiction",
+"how": "agree"
+},
+"smaller-and-smaller-circles": {
+"form": "Fiction",
+"how": "agree"
+},
+"america-is-in-the-heart": {
+"form": "Fiction",
+"how": "review"
+},
+"po-on": {
+"form": "Fiction",
+"how": "agree"
+},
+"khuda-ki-basti": {
+"form": "Fiction",
+"how": "search"
+},
+"basti-intizar-husain": {
+"form": "Fiction",
+"how": "agree"
+},
+"udaas-naslain": {
+"form": "Fiction",
+"how": "search"
+},
+"raja-gidh": {
+"form": "Fiction",
+"how": "agree"
+},
+"kim-kipling": {
+"form": "Fiction",
+"how": "agree"
+},
+"toba-tek-singh": {
+"form": "Fiction",
+"how": "agree"
+},
+"reluctant-fundamentalist": {
+"form": "Fiction",
+"how": "agree"
+},
+"moth-smoke": {
+"form": "Fiction",
+"how": "agree"
+},
+"exit-west": {
+"form": "Fiction",
+"how": "agree"
+},
+"burnt-shadows": {
+"form": "Fiction",
+"how": "agree"
+},
+"kartography": {
+"form": "Fiction",
+"how": "agree"
+},
+"home-fire": {
+"form": "Fiction",
+"how": "agree"
+},
+"secrets-of-the-self": {
+"form": "Poetry",
+"how": "agree"
+},
+"reconstruction-religious-thought": {
+"form": "Essays & Ideas",
+"how": "search"
+},
+"pl-de-revolutionibus": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"pl-fraszki": {
+"form": "Poetry",
+"how": "review"
+},
+"pl-pan-tadeusz": {
+"form": "Poetry",
+"how": "agree"
+},
+"pl-kordian": {
+"form": "Drama",
+"how": "agree"
+},
+"pl-zemsta": {
+"form": "Drama",
+"how": "agree"
+},
+"pl-nie-boska": {
+"form": "Drama",
+"how": "agree"
+},
+"pl-balladyna": {
+"form": "Drama",
+"how": "agree"
+},
+"pl-potop": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-lalka": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-weber": {
+"form": "Drama",
+"how": "agree"
+},
+"pl-ziemia-obiecana": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-krzyzacy": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-ludzie-bezdomni": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-wesele": {
+"form": "Drama",
+"how": "agree"
+},
+"pl-chlopi": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-pan-balcer": {
+"form": "Poetry",
+"how": "agree"
+},
+"pl-krol-macius": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-przedwiosnie": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-noce-i-dnie": {
+"form": "Fiction",
+"how": "review"
+},
+"pl-satan-goray": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-ferdydurke": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-ocalenie": {
+"form": "Poetry",
+"how": "search"
+},
+"pl-pianista": {
+"form": "Life Writing",
+"how": "agree"
+},
+"pl-pozegnanie-z-maria": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-family-moskat": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-magician-lublin": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-jakob": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-kindheitsmuster": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-schindler": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-dom-dzienny": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-plug": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-empuzjon": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-solaris": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-quo-vadis": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-popiol-i-diament": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-bieguni": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-koniec-i-poczatek": {
+"form": "Poetry",
+"how": "agree"
+},
+"pl-summa-technologiae": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"pl-zniewolony-umysl": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"pl-beniowski": {
+"form": "Poetry",
+"how": "agree"
+},
+"pl-taugenichts": {
+"form": "Fiction",
+"how": "agree"
+},
+"pl-dziady": {
+"form": "Drama",
+"how": "review"
+},
+"when-i-was-puerto-rican": {
+"form": "Life Writing",
+"how": "agree"
+},
+"i-saw-ramallah": {
+"form": "Life Writing",
+"how": "agree"
+},
+"ben-hur": {
+"form": "Fiction",
+"how": "agree"
+},
+"minor-detail": {
+"form": "Fiction",
+"how": "agree"
+},
+"orientalism": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"pt-lusiadas": {
+"form": "Poetry",
+"how": "agree"
+},
+"pt-peregrinacao": {
+"form": "Life Writing",
+"how": "agree"
+},
+"pt-voyage-to-lisbon": {
+"form": "Life Writing",
+"how": "review"
+},
+"pt-childe-harold": {
+"form": "Poetry",
+"how": "agree"
+},
+"pt-amor-de-perdicao": {
+"form": "Fiction",
+"how": "agree"
+},
+"pt-misterio-sintra": {
+"form": "Fiction",
+"how": "search"
+},
+"pt-primo-basilio": {
+"form": "Fiction",
+"how": "agree"
+},
+"pt-so": {
+"form": "Poetry",
+"how": "search"
+},
+"pt-cidade-e-serras": {
+"form": "Fiction",
+"how": "agree"
+},
+"pt-mensagem": {
+"form": "Poetry",
+"how": "review"
+},
+"pt-disquiet": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"pt-novas-cartas": {
+"form": "Fiction",
+"how": "audit-1212"
+},
+"pt-memorial-do-convento": {
+"form": "Fiction",
+"how": "agree"
+},
+"pt-ricardo-reis": {
+"form": "Fiction",
+"how": "agree"
+},
+"pt-pequenas-memorias": {
+"form": "Life Writing",
+"how": "agree"
+},
+"pt-night-train": {
+"form": "Fiction",
+"how": "agree"
+},
+"pt-high-mountains": {
+"form": "Fiction",
+"how": "agree"
+},
+"pt-ensaio-cegueira": {
+"form": "Fiction",
+"how": "agree"
+},
+"pt-cerco-de-lisboa": {
+"form": "Fiction",
+"how": "agree"
+},
+"pt-jangada-de-pedra": {
+"form": "Fiction",
+"how": "agree"
+},
+"pt-todos-os-nomes": {
+"form": "Fiction",
+"how": "agree"
+},
+"pt-caim": {
+"form": "Fiction",
+"how": "agree"
+},
+"pt-cus-de-judas": {
+"form": "Fiction",
+"how": "agree"
+},
+"pt-fado-alexandrino": {
+"form": "Fiction",
+"how": "agree"
+},
+"with-the-old-breed": {
+"form": "Life Writing",
+"how": "agree"
+},
+"luceafarul": {
+"form": "Poetry",
+"how": "agree"
+},
+"land-of-green-plums": {
+"form": "Fiction",
+"how": "agree"
+},
+"baltagul": {
+"form": "Fiction",
+"how": "agree"
+},
+"morometii": {
+"form": "Fiction",
+"how": "search"
+},
+"nostalgia-cartarescu": {
+"form": "Fiction",
+"how": "agree"
+},
+"padurea-spanzuratilor": {
+"form": "Fiction",
+"how": "agree"
+},
+"solenoid-cartarescu": {
+"form": "Fiction",
+"how": "agree"
+},
+"orbitor": {
+"form": "Fiction",
+"how": "agree"
+},
+"la-medeleni": {
+"form": "Fiction",
+"how": "search"
+},
+"craii-de-curtea-veche": {
+"form": "Fiction",
+"how": "agree"
+},
+"koreni": {
+"form": "Fiction",
+"how": "search"
+},
+"dictionary-of-the-khazars": {
+"form": "Fiction",
+"how": "agree"
+},
+"poor-liza": {
+"form": "Fiction",
+"how": "agree"
+},
+"woe-from-wit": {
+"form": "Drama",
+"how": "agree"
+},
+"eugene-onegin": {
+"form": "Poetry",
+"how": "sample"
+},
+"tales-of-belkin": {
+"form": "Fiction",
+"how": "agree"
+},
+"bronze-horseman": {
+"form": "Poetry",
+"how": "agree"
+},
+"hero-of-our-time": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-overcoat": {
+"form": "Fiction",
+"how": "agree"
+},
+"dead-souls": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-nose": {
+"form": "Fiction",
+"how": "search"
+},
+"sportsmans-sketches": {
+"form": "Fiction",
+"how": "agree"
+},
+"home-of-the-gentry": {
+"form": "Fiction",
+"how": "agree"
+},
+"fathers-and-sons": {
+"form": "Fiction",
+"how": "agree"
+},
+"oblomov": {
+"form": "Fiction",
+"how": "agree"
+},
+"notes-from-underground": {
+"form": "Fiction",
+"how": "agree"
+},
+"crime-and-punishment": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-idiot": {
+"form": "Fiction",
+"how": "agree"
+},
+"brothers-karamazov": {
+"form": "Fiction",
+"how": "agree"
+},
+"war-and-peace": {
+"form": "Fiction",
+"how": "agree"
+},
+"anna-karenina": {
+"form": "Fiction",
+"how": "agree"
+},
+"resurrection-tolstoy": {
+"form": "Fiction",
+"how": "agree"
+},
+"lady-macbeth-mtsensk": {
+"form": "Fiction",
+"how": "agree"
+},
+"enchanted-wanderer": {
+"form": "Fiction",
+"how": "agree"
+},
+"golovlyov-family": {
+"form": "Fiction",
+"how": "agree"
+},
+"my-past-and-thoughts": {
+"form": "Life Writing",
+"how": "agree"
+},
+"the-seagull": {
+"form": "Drama",
+"how": "agree"
+},
+"lady-with-the-dog": {
+"form": "Fiction",
+"how": "agree"
+},
+"cherry-orchard": {
+"form": "Drama",
+"how": "agree"
+},
+"lower-depths": {
+"form": "Drama",
+"how": "agree"
+},
+"mother-gorky": {
+"form": "Fiction",
+"how": "agree"
+},
+"petersburg-bely": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-twelve": {
+"form": "Poetry",
+"how": "agree"
+},
+"cloud-in-trousers": {
+"form": "Poetry",
+"how": "agree"
+},
+"we-zamyatin": {
+"form": "Fiction",
+"how": "agree"
+},
+"dark-avenues": {
+"form": "Fiction",
+"how": "agree"
+},
+"master-and-margarita": {
+"form": "Fiction",
+"how": "agree"
+},
+"heart-of-a-dog": {
+"form": "Fiction",
+"how": "agree"
+},
+"twelve-chairs": {
+"form": "Fiction",
+"how": "agree"
+},
+"quiet-flows-the-don": {
+"form": "Fiction",
+"how": "agree"
+},
+"requiem-akhmatova": {
+"form": "Poetry",
+"how": "agree"
+},
+"doctor-zhivago": {
+"form": "Fiction",
+"how": "agree"
+},
+"life-and-fate": {
+"form": "Fiction",
+"how": "agree"
+},
+"gulag-archipelago": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"first-circle": {
+"form": "Fiction",
+"how": "agree"
+},
+"kolyma-tales": {
+"form": "Fiction",
+"how": "agree"
+},
+"house-on-the-embankment": {
+"form": "Fiction",
+"how": "agree"
+},
+"moscow-petushki": {
+"form": "Poetry",
+"how": "agree"
+},
+"farewell-to-matyora": {
+"form": "Fiction",
+"how": "agree"
+},
+"laurus": {
+"form": "Fiction",
+"how": "agree"
+},
+"zuleikha": {
+"form": "Fiction",
+"how": "agree"
+},
+"chapaev-and-void": {
+"form": "Fiction",
+"how": "agree"
+},
+"child-44": {
+"form": "Fiction",
+"how": "agree"
+},
+"city-of-thieves": {
+"form": "Fiction",
+"how": "agree"
+},
+"gentleman-in-moscow": {
+"form": "Fiction",
+"how": "agree"
+},
+"speak-memory": {
+"form": "Life Writing",
+"how": "agree"
+},
+"captains-daughter": {
+"form": "Fiction",
+"how": "agree"
+},
+"queen-of-spades": {
+"form": "Fiction",
+"how": "agree"
+},
+"boris-godunov": {
+"form": "Drama",
+"how": "agree"
+},
+"borodino-lermontov": {
+"form": "Poetry",
+"how": "agree"
+},
+"nevsky-prospekt": {
+"form": "Fiction",
+"how": "search"
+},
+"mumu": {
+"form": "Fiction",
+"how": "agree"
+},
+"house-of-the-dead": {
+"form": "Fiction",
+"how": "agree"
+},
+"lefty": {
+"form": "Fiction",
+"how": "review"
+},
+"sakhalin-island": {
+"form": "Life Writing",
+"how": "strong-over-weak"
+},
+"journey-petersburg-moscow": {
+"form": "Essays & Ideas",
+"how": "audit-1212"
+},
+"moscow-and-muscovites": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"childhood-gorky": {
+"form": "Life Writing",
+"how": "agree"
+},
+"michael-strogoff": {
+"form": "Fiction",
+"how": "agree"
+},
+"in-the-forests": {
+"form": "Fiction",
+"how": "agree"
+},
+"snow-maiden": {
+"form": "Drama",
+"how": "review"
+},
+"who-is-happy-in-russia": {
+"form": "Poetry",
+"how": "agree"
+},
+"three-sisters": {
+"form": "Drama",
+"how": "agree"
+},
+"life-of-arseniev": {
+"form": "Fiction",
+"how": "agree"
+},
+"dersu-uzala": {
+"form": "Life Writing",
+"how": "review"
+},
+"matryonas-place": {
+"form": "Fiction",
+"how": "agree"
+},
+"gorky-park": {
+"form": "Fiction",
+"how": "agree"
+},
+"winter-queen": {
+"form": "Fiction",
+"how": "agree"
+},
+"tale-of-igors-campaign": {
+"form": "Poetry",
+"how": "agree"
+},
+"malachite-box": {
+"form": "Fiction",
+"how": "agree"
+},
+"children-of-the-arbat": {
+"form": "Fiction",
+"how": "agree"
+},
+"disappearing-earth": {
+"form": "Fiction",
+"how": "agree"
+},
+"what-is-to-be-done": {
+"form": "Fiction",
+"how": "sample"
+},
+"the-monastery-prilepin": {
+"form": "Fiction",
+"how": "search"
+},
+"little-humpbacked-horse": {
+"form": "Poetry",
+"how": "audit-1212"
+},
+"demons": {
+"form": "Fiction",
+"how": "agree"
+},
+"ivan-denisovich": {
+"form": "Fiction",
+"how": "agree"
+},
+"death-of-ivan-ilyich": {
+"form": "Fiction",
+"how": "agree"
+},
+"red-cavalry": {
+"form": "Fiction",
+"how": "agree"
+},
+"pnin": {
+"form": "Fiction",
+"how": "agree"
+},
+"critique-of-pure-reason": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"critique-of-judgment": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"big-green-tent": {
+"form": "Fiction",
+"how": "agree"
+},
+"problems-of-dostoevskys-poetics": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"rabelais-and-his-world": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"government-inspector": {
+"form": "Drama",
+"how": "agree"
+},
+"history-of-the-russian-state": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"roadside-picnic": {
+"form": "Fiction",
+"how": "agree"
+},
+"writers-diary": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"cursed-days": {
+"form": "Life Writing",
+"how": "review"
+},
+"kingdom-of-god-within-you": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"tolstoy-confession": {
+"form": "Life Writing",
+"how": "agree"
+},
+"frigate-pallada": {
+"form": "Life Writing",
+"how": "review"
+},
+"sunday-pool-kigali": {
+"form": "Fiction",
+"how": "search"
+},
+"gorillas-in-the-mist": {
+"form": "Life Writing",
+"how": "search"
+},
+"cockroaches-mukasonga": {
+"form": "Life Writing",
+"how": "agree"
+},
+"voyage-of-the-beagle": {
+"form": "Life Writing",
+"how": "review"
+},
+"facundo": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"martin-fierro": {
+"form": "Poetry",
+"how": "agree"
+},
+"don-segundo-sombra": {
+"form": "Fiction",
+"how": "agree"
+},
+"el-aleph": {
+"form": "Fiction",
+"how": "agree"
+},
+"dom-casmurro": {
+"form": "Fiction",
+"how": "agree"
+},
+"o-cortico": {
+"form": "Fiction",
+"how": "agree"
+},
+"gabriela-clove-and-cinnamon": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-devil-to-pay-in-the-backlands": {
+"form": "Fiction",
+"how": "agree"
+},
+"barren-lives": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-hour-of-the-star": {
+"form": "Fiction",
+"how": "agree"
+},
+"macunaima": {
+"form": "Fiction",
+"how": "agree"
+},
+"in-patagonia": {
+"form": "Life Writing",
+"how": "agree"
+},
+"canto-general": {
+"form": "Poetry",
+"how": "agree"
+},
+"tradiciones-peruanas": {
+"form": "Fiction",
+"how": "review"
+},
+"bridge-of-san-luis-rey": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-time-of-the-hero": {
+"form": "Fiction",
+"how": "agree"
+},
+"ficciones": {
+"form": "Fiction",
+"how": "agree"
+},
+"open-veins-of-latin-america": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"one-hundred-years-of-solitude": {
+"form": "Fiction",
+"how": "agree"
+},
+"love-in-the-time-of-cholera": {
+"form": "Fiction",
+"how": "agree"
+},
+"chronicle-of-a-death-foretold": {
+"form": "Fiction",
+"how": "agree"
+},
+"maria-isaacs": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-lost-world": {
+"form": "Fiction",
+"how": "agree"
+},
+"i-the-supreme": {
+"form": "Fiction",
+"how": "agree"
+},
+"oroonoko": {
+"form": "Fiction",
+"how": "agree"
+},
+"mafalda": {
+"form": "Comics",
+"how": "agree"
+},
+"night-flight": {
+"form": "Fiction",
+"how": "agree"
+},
+"on-heroes-and-tombs": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-motorcycle-diaries": {
+"form": "Life Writing",
+"how": "search"
+},
+"hopscotch": {
+"form": "Fiction",
+"how": "agree"
+},
+"bestiary": {
+"form": "Fiction",
+"how": "search"
+},
+"el-eternauta": {
+"form": "Comics",
+"how": "agree"
+},
+"our-share-of-night": {
+"form": "Fiction",
+"how": "agree"
+},
+"things-we-lost-in-the-fire": {
+"form": "Fiction",
+"how": "search"
+},
+"kiss-of-the-spider-woman": {
+"form": "Fiction",
+"how": "agree"
+},
+"miracle-in-the-andes": {
+"form": "Life Writing",
+"how": "agree"
+},
+"alive-andes": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"twenty-love-poems": {
+"form": "Poetry",
+"how": "agree"
+},
+"residence-on-earth": {
+"form": "Poetry",
+"how": "agree"
+},
+"the-house-of-the-spirits": {
+"form": "Fiction",
+"how": "agree"
+},
+"paula-allende": {
+"form": "Life Writing",
+"how": "agree"
+},
+"the-obscene-bird-of-night": {
+"form": "Fiction",
+"how": "agree"
+},
+"distant-star": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-sound-of-things-falling": {
+"form": "Fiction",
+"how": "agree"
+},
+"conversation-in-the-cathedral": {
+"form": "Fiction",
+"how": "agree"
+},
+"touching-the-void": {
+"form": "Life Writing",
+"how": "review"
+},
+"la-tregua": {
+"form": "Fiction",
+"how": "agree"
+},
+"bras-cubas": {
+"form": "Fiction",
+"how": "agree"
+},
+"captains-of-the-sands": {
+"form": "Fiction",
+"how": "agree"
+},
+"anguish-ramos": {
+"form": "Fiction",
+"how": "review"
+},
+"family-ties": {
+"form": "Fiction",
+"how": "search"
+},
+"os-sertoes": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"time-and-the-wind": {
+"form": "Fiction",
+"how": "search"
+},
+"crooked-plow": {
+"form": "Fiction",
+"how": "agree"
+},
+"daytripper": {
+"form": "Comics",
+"how": "search"
+},
+"my-sweet-orange-tree": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-river-of-doubt": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"marching-powder": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"through-gates-of-splendor": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"el-tunel": {
+"form": "Fiction",
+"how": "agree"
+},
+"santa-evita": {
+"form": "Fiction",
+"how": "agree"
+},
+"el-pasado-pauls": {
+"form": "Fiction",
+"how": "review"
+},
+"passion-according-to-gh": {
+"form": "Fiction",
+"how": "agree"
+},
+"a-rosa-do-povo": {
+"form": "Poetry",
+"how": "search"
+},
+"hijo-de-ladron": {
+"form": "Fiction",
+"how": "search"
+},
+"papelucho": {
+"form": "Fiction",
+"how": "review"
+},
+"confieso-que-he-vivido": {
+"form": "Life Writing",
+"how": "agree"
+},
+"ardiente-paciencia": {
+"form": "Fiction",
+"how": "agree"
+},
+"un-mundo-para-julius": {
+"form": "Fiction",
+"how": "search"
+},
+"los-rios-profundos": {
+"form": "Fiction",
+"how": "review"
+},
+"los-inocentes-reynoso": {
+"form": "Fiction",
+"how": "search"
+},
+"huerto-cerrado": {
+"form": "Fiction",
+"how": "agree"
+},
+"death-in-the-andes": {
+"form": "Fiction",
+"how": "agree"
+},
+"la-voragine": {
+"form": "Fiction",
+"how": "agree"
+},
+"no-one-writes-to-the-colonel": {
+"form": "Fiction",
+"how": "agree"
+},
+"of-love-and-other-demons": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-old-man-who-read-love-stories": {
+"form": "Fiction",
+"how": "agree"
+},
+"dona-barbara": {
+"form": "Fiction",
+"how": "agree"
+},
+"raza-de-bronce": {
+"form": "Fiction",
+"how": "search"
+},
+"a-handful-of-dust": {
+"form": "Fiction",
+"how": "agree"
+},
+"dreamtigers": {
+"form": "Poetry",
+"how": "agree"
+},
+"seven-madmen": {
+"form": "Fiction",
+"how": "review"
+},
+"flamethrowers-arlt": {
+"form": "Fiction",
+"how": "search"
+},
+"invention-of-morel": {
+"form": "Fiction",
+"how": "agree"
+},
+"blow-up-cortazar": {
+"form": "Fiction",
+"how": "agree"
+},
+"betrayed-by-rita-hayworth": {
+"form": "Fiction",
+"how": "agree"
+},
+"heartbreak-tango": {
+"form": "Fiction",
+"how": "agree"
+},
+"near-to-the-wild-heart": {
+"form": "Fiction",
+"how": "agree"
+},
+"tent-of-miracles": {
+"form": "Fiction",
+"how": "agree"
+},
+"policarpo-quaresma": {
+"form": "Fiction",
+"how": "search"
+},
+"trilce": {
+"form": "Poetry",
+"how": "review"
+},
+"captain-pantoja": {
+"form": "Fiction",
+"how": "agree"
+},
+"red-april": {
+"form": "Fiction",
+"how": "agree"
+},
+"aunt-julia": {
+"form": "Fiction",
+"how": "agree"
+},
+"feast-of-the-goat": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-storyteller-vargas-llosa": {
+"form": "Fiction",
+"how": "agree"
+},
+"war-of-the-end-of-the-world": {
+"form": "Fiction",
+"how": "agree"
+},
+"of-love-and-shadows": {
+"form": "Fiction",
+"how": "agree"
+},
+"my-tender-matador": {
+"form": "Fiction",
+"how": "agree"
+},
+"autumn-of-the-patriarch": {
+"form": "Fiction",
+"how": "agree"
+},
+"strange-pilgrims": {
+"form": "Fiction",
+"how": "agree"
+},
+"memories-of-my-melancholy-whores": {
+"form": "Fiction",
+"how": "agree"
+},
+"our-lady-of-the-assassins": {
+"form": "Fiction",
+"how": "search"
+},
+"autobiography-of-red": {
+"form": "Poetry",
+"how": "fix"
+},
+"fever-dream": {
+"form": "Fiction",
+"how": "search"
+},
+"episode-landscape-painter": {
+"form": "Fiction",
+"how": "review"
+},
+"how-i-became-a-nun": {
+"form": "Fiction",
+"how": "agree"
+},
+"story-of-a-shipwrecked-sailor": {
+"form": "Essays & Ideas",
+"how": "audit-1212"
+},
+"thin-red-line": {
+"form": "Fiction",
+"how": "agree"
+},
+"for-your-eyes-only": {
+"form": "Fiction",
+"how": "agree"
+},
+"season-of-migration-to-the-north": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-wedding-of-zein": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-longing-of-the-dervish": {
+"form": "Fiction",
+"how": "agree"
+},
+"translator": {
+"form": "Fiction",
+"how": "search"
+},
+"minaret": {
+"form": "Fiction",
+"how": "agree"
+},
+"red-room": {
+"form": "Fiction",
+"how": "agree"
+},
+"hemsoborna": {
+"form": "Fiction",
+"how": "agree"
+},
+"miss-julie": {
+"form": "Drama",
+"how": "agree"
+},
+"doktor-glas": {
+"form": "Fiction",
+"how": "agree"
+},
+"gosta-berlings-saga": {
+"form": "Fiction",
+"how": "agree"
+},
+"nils-holgersson": {
+"form": "Fiction",
+"how": "agree"
+},
+"fredmans-epistlar": {
+"form": "Poetry",
+"how": "agree"
+},
+"the-emigrants": {
+"form": "Fiction",
+"how": "agree"
+},
+"pippi-longstocking": {
+"form": "Fiction",
+"how": "agree"
+},
+"girl-with-the-dragon-tattoo": {
+"form": "Fiction",
+"how": "agree"
+},
+"faceless-killers": {
+"form": "Fiction",
+"how": "agree"
+},
+"let-the-right-one-in": {
+"form": "Fiction",
+"how": "agree"
+},
+"laughing-policeman": {
+"form": "Fiction",
+"how": "agree"
+},
+"christmas-oratorio": {
+"form": "Fiction",
+"how": "agree"
+},
+"flowering-nettle": {
+"form": "Fiction",
+"how": "agree"
+},
+"city-of-my-dreams": {
+"form": "Fiction",
+"how": "agree"
+},
+"barabbas": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-dwarf": {
+"form": "Fiction",
+"how": "agree"
+},
+"ronia": {
+"form": "Fiction",
+"how": "strong-over-weak"
+},
+"karlson-on-the-roof": {
+"form": "Fiction",
+"how": "agree"
+},
+"brothers-lionheart": {
+"form": "Fiction",
+"how": "agree"
+},
+"emperor-of-portugallia": {
+"form": "Fiction",
+"how": "agree"
+},
+"lowenskold-ring": {
+"form": "Fiction",
+"how": "agree"
+},
+"road-to-klockrike": {
+"form": "Fiction",
+"how": "search"
+},
+"serious-game": {
+"form": "Fiction",
+"how": "agree"
+},
+"aniara": {
+"form": "Poetry",
+"how": "agree"
+},
+"if-we-dream-too-long": {
+"form": "Fiction",
+"how": "agree"
+},
+"deseti-brat": {
+"form": "Fiction",
+"how": "search"
+},
+"pod-svobodnim-soncem": {
+"form": "Fiction",
+"how": "search"
+},
+"veronika-decides-to-die": {
+"form": "Fiction",
+"how": "agree"
+},
+"a-long-way-gone": {
+"form": "Life Writing",
+"how": "agree"
+},
+"the-memory-of-love": {
+"form": "Fiction",
+"how": "agree"
+},
+"so-long-a-letter": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-most-secret-memory-of-men": {
+"form": "Fiction",
+"how": "agree"
+},
+"at-night-all-blood-is-black": {
+"form": "Fiction",
+"how": "agree"
+},
+"gods-bits-of-wood": {
+"form": "Fiction",
+"how": "agree"
+},
+"ambiguous-adventure": {
+"form": "Fiction",
+"how": "agree"
+},
+"three-strong-women": {
+"form": "Fiction",
+"how": "agree"
+},
+"infidel-hirsi-ali": {
+"form": "Life Writing",
+"how": "agree"
+},
+"orchard-of-lost-souls": {
+"form": "Fiction",
+"how": "agree"
+},
+"what-is-the-what": {
+"form": "Fiction",
+"how": "agree"
+},
+"one-day-of-life": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-desolate-time": {
+"form": "Fiction",
+"how": "agree"
+},
+"no-knives-in-the-kitchens": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-roots-of-heaven": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-village-of-waiting": {
+"form": "Life Writing",
+"how": "review"
+},
+"four-reigns": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-beach-garland": {
+"form": "Fiction",
+"how": "agree"
+},
+"platform-houellebecq": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-crossing-cardoso": {
+"form": "Life Writing",
+"how": "search"
+},
+"soul-platonov": {
+"form": "Fiction",
+"how": "agree"
+},
+"voyage-round-the-world-forster": {
+"form": "Life Writing",
+"how": "review"
+},
+"iliad": {
+"form": "Poetry",
+"how": "agree"
+},
+"anabasis": {
+"form": "Life Writing",
+"how": "agree"
+},
+"museum-of-innocence": {
+"form": "Fiction",
+"how": "agree"
+},
+"pamuk-snow": {
+"form": "Fiction",
+"how": "agree"
+},
+"memed-my-hawk": {
+"form": "Fiction",
+"how": "agree"
+},
+"murder-on-the-orient-express": {
+"form": "Fiction",
+"how": "agree"
+},
+"masnavi": {
+"form": "Poetry",
+"how": "agree"
+},
+"my-name-is-red": {
+"form": "Fiction",
+"how": "agree"
+},
+"time-regulation-institute": {
+"form": "Fiction",
+"how": "agree"
+},
+"madonna-in-a-fur-coat": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-black-book": {
+"form": "Fiction",
+"how": "agree"
+},
+"huzur": {
+"form": "Fiction",
+"how": "agree"
+},
+"calikusu": {
+"form": "Fiction",
+"how": "agree"
+},
+"tutunamayanlar": {
+"form": "Fiction",
+"how": "search"
+},
+"ask-i-memnu": {
+"form": "Fiction",
+"how": "agree"
+},
+"ajax-sophocles": {
+"form": "Drama",
+"how": "agree"
+},
+"forty-rules-of-love": {
+"form": "Fiction",
+"how": "agree"
+},
+"they-burn-the-thistles": {
+"form": "Fiction",
+"how": "agree"
+},
+"white-castle": {
+"form": "Fiction",
+"how": "agree"
+},
+"bastard-of-istanbul": {
+"form": "Fiction",
+"how": "agree"
+},
+"cyropaedia": {
+"form": "Fiction",
+"how": "agree"
+},
+"a-house-for-mr-biswas": {
+"form": "Fiction",
+"how": "agree"
+},
+"miguel-street": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-dragon-cant-dance": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-mermaid-of-black-conch": {
+"form": "Fiction",
+"how": "agree"
+},
+"area-of-darkness": {
+"form": "Life Writing",
+"how": "strong-over-weak"
+},
+"paradise-gurnah": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-snows-of-kilimanjaro": {
+"form": "Fiction",
+"how": "agree"
+},
+"zapovit": {
+"form": "Poetry",
+"how": "agree"
+},
+"forest-song": {
+"form": "Drama",
+"how": "agree"
+},
+"sorochyntsi-fair": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-white-guard": {
+"form": "Fiction",
+"how": "agree"
+},
+"death-and-the-penguin": {
+"form": "Fiction",
+"how": "agree"
+},
+"voices-from-chernobyl": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"everything-is-illuminated": {
+"form": "Fiction",
+"how": "agree"
+},
+"eneida": {
+"form": "Poetry",
+"how": "agree"
+},
+"misto": {
+"form": "Fiction",
+"how": "agree"
+},
+"shadows-of-forgotten-ancestors": {
+"form": "Fiction",
+"how": "agree"
+},
+"zakhar-berkut": {
+"form": "Fiction",
+"how": "agree"
+},
+"chorna-rada": {
+"form": "Fiction",
+"how": "agree"
+},
+"enchanted-desna": {
+"form": "Fiction",
+"how": "review"
+},
+"street-of-crocodiles": {
+"form": "Fiction",
+"how": "agree"
+},
+"odessa-stories": {
+"form": "Fiction",
+"how": "agree"
+},
+"sobor-honchar": {
+"form": "Fiction",
+"how": "agree"
+},
+"old-world-landowners": {
+"form": "Fiction",
+"how": "agree"
+},
+"hunger-angel": {
+"form": "Fiction",
+"how": "agree"
+},
+"voroshilovgrad": {
+"form": "Fiction",
+"how": "agree"
+},
+"death-fugue": {
+"form": "Poetry",
+"how": "agree"
+},
+"franko-moses": {
+"form": "Poetry",
+"how": "review"
+},
+"song-of-lawino": {
+"form": "Poetry",
+"how": "agree"
+},
+"kintu-makumbi": {
+"form": "Fiction",
+"how": "agree"
+},
+"last-king-of-scotland": {
+"form": "Fiction",
+"how": "agree"
+},
+"canterbury-tales": {
+"form": "Poetry",
+"how": "audit-1212"
+},
+"richard-ii": {
+"form": "Drama",
+"how": "agree"
+},
+"macbeth": {
+"form": "Drama",
+"how": "agree"
+},
+"elegy-churchyard": {
+"form": "Poetry",
+"how": "agree"
+},
+"life-of-johnson": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"blake-songs": {
+"form": "Poetry",
+"how": "agree"
+},
+"burns-highlands": {
+"form": "Poetry",
+"how": "agree"
+},
+"wordsworth-poems": {
+"form": "Poetry",
+"how": "agree"
+},
+"to-autumn": {
+"form": "Poetry",
+"how": "agree"
+},
+"persuasion": {
+"form": "Fiction",
+"how": "agree"
+},
+"wuthering-heights": {
+"form": "Fiction",
+"how": "agree"
+},
+"bleak-house": {
+"form": "Fiction",
+"how": "agree"
+},
+"edinburgh-notes": {
+"form": "Life Writing",
+"how": "agree"
+},
+"study-in-scarlet": {
+"form": "Fiction",
+"how": "agree"
+},
+"dracula": {
+"form": "Fiction",
+"how": "agree"
+},
+"mrs-dalloway": {
+"form": "Fiction",
+"how": "agree"
+},
+"mr-ma-and-son": {
+"form": "Fiction",
+"how": "agree"
+},
+"remains-of-the-day": {
+"form": "Fiction",
+"how": "agree"
+},
+"outlander": {
+"form": "Fiction",
+"how": "agree"
+},
+"harry-potter-1": {
+"form": "Fiction",
+"how": "agree"
+},
+"atonement": {
+"form": "Fiction",
+"how": "agree"
+},
+"marmion": {
+"form": "Poetry",
+"how": "strong-over-weak"
+},
+"north-and-south": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-rainbow": {
+"form": "Fiction",
+"how": "agree"
+},
+"shropshire-lad": {
+"form": "Poetry",
+"how": "agree"
+},
+"pride-and-prejudice": {
+"form": "Fiction",
+"how": "agree"
+},
+"emma": {
+"form": "Fiction",
+"how": "agree"
+},
+"northanger-abbey": {
+"form": "Fiction",
+"how": "agree"
+},
+"pickwick-papers": {
+"form": "Fiction",
+"how": "agree"
+},
+"david-copperfield": {
+"form": "Fiction",
+"how": "agree"
+},
+"hard-times": {
+"form": "Fiction",
+"how": "agree"
+},
+"great-expectations": {
+"form": "Fiction",
+"how": "agree"
+},
+"cranford": {
+"form": "Fiction",
+"how": "agree"
+},
+"mill-on-the-floss": {
+"form": "Fiction",
+"how": "agree"
+},
+"tess": {
+"form": "Fiction",
+"how": "agree"
+},
+"hound-of-the-baskervilles": {
+"form": "Fiction",
+"how": "agree"
+},
+"kidnapped": {
+"form": "Fiction",
+"how": "agree"
+},
+"three-men-in-a-boat": {
+"form": "Fiction",
+"how": "agree"
+},
+"sons-and-lovers": {
+"form": "Fiction",
+"how": "agree"
+},
+"merry-adventures-robin-hood": {
+"form": "Fiction",
+"how": "agree"
+},
+"journey-western-islands": {
+"form": "Life Writing",
+"how": "agree"
+},
+"king-lear": {
+"form": "Drama",
+"how": "agree"
+},
+"lady-of-the-lake": {
+"form": "Poetry",
+"how": "agree"
+},
+"grantchester": {
+"form": "Poetry",
+"how": "agree"
+},
+"old-wives-tale": {
+"form": "Fiction",
+"how": "agree"
+},
+"puck-of-pooks-hill": {
+"form": "Fiction",
+"how": "strong-over-weak"
+},
+"wild-wales": {
+"form": "Life Writing",
+"how": "agree"
+},
+"lorna-doone": {
+"form": "Fiction",
+"how": "agree"
+},
+"sylvias-lovers": {
+"form": "Fiction",
+"how": "agree"
+},
+"mary-barton": {
+"form": "Fiction",
+"how": "search"
+},
+"agnes-grey": {
+"form": "Fiction",
+"how": "search"
+},
+"mrs-tiggy-winkle": {
+"form": "Fiction",
+"how": "strong-over-weak"
+},
+"and-then-there-were-none": {
+"form": "Fiction",
+"how": "agree"
+},
+"abc-murders": {
+"form": "Fiction",
+"how": "agree"
+},
+"evil-under-the-sun": {
+"form": "Fiction",
+"how": "agree"
+},
+"four-fifty-from-paddington": {
+"form": "Fiction",
+"how": "agree"
+},
+"dead-mans-folly": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-mousetrap": {
+"form": "Drama",
+"how": "majority"
+},
+"poirot-investigates": {
+"form": "Fiction",
+"how": "agree"
+},
+"secret-adversary": {
+"form": "Fiction",
+"how": "agree"
+},
+"harry-potter-2": {
+"form": "Fiction",
+"how": "agree"
+},
+"harry-potter-3": {
+"form": "Fiction",
+"how": "agree"
+},
+"harry-potter-4": {
+"form": "Fiction",
+"how": "agree"
+},
+"harry-potter-5": {
+"form": "Fiction",
+"how": "agree"
+},
+"harry-potter-6": {
+"form": "Fiction",
+"how": "agree"
+},
+"harry-potter-7": {
+"form": "Fiction",
+"how": "agree"
+},
+"brideshead-revisited": {
+"form": "Fiction",
+"how": "agree"
+},
+"a-game-of-thrones": {
+"form": "Fiction",
+"how": "agree"
+},
+"under-milk-wood": {
+"form": "Drama",
+"how": "agree"
+},
+"alice-in-wonderland": {
+"form": "Fiction",
+"how": "agree"
+},
+"jane-eyre": {
+"form": "Fiction",
+"how": "agree"
+},
+"wind-in-the-willows": {
+"form": "Fiction",
+"how": "agree"
+},
+"peter-pan-kensington": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-waste-land": {
+"form": "Poetry",
+"how": "sample"
+},
+"pepys-diary": {
+"form": "Life Writing",
+"how": "review"
+},
+"dorian-gray": {
+"form": "Fiction",
+"how": "agree"
+},
+"return-of-the-native": {
+"form": "Fiction",
+"how": "search"
+},
+"plague-year": {
+"form": "Fiction",
+"how": "agree"
+},
+"heart-of-midlothian": {
+"form": "Fiction",
+"how": "agree"
+},
+"pilgrims-progress": {
+"form": "Fiction",
+"how": "review"
+},
+"sketch-book": {
+"form": "Fiction",
+"how": "agree"
+},
+"people-of-the-abyss": {
+"form": "Life Writing",
+"how": "review"
+},
+"around-the-world": {
+"form": "Fiction",
+"how": "agree"
+},
+"through-the-looking-glass": {
+"form": "Fiction",
+"how": "agree"
+},
+"to-the-lighthouse": {
+"form": "Fiction",
+"how": "agree"
+},
+"nineteen-eighty-four": {
+"form": "Fiction",
+"how": "agree"
+},
+"animal-farm": {
+"form": "Fiction",
+"how": "agree"
+},
+"oliver-twist": {
+"form": "Fiction",
+"how": "agree"
+},
+"christmas-carol": {
+"form": "Fiction",
+"how": "agree"
+},
+"frankenstein": {
+"form": "Fiction",
+"how": "agree"
+},
+"middlemarch": {
+"form": "Fiction",
+"how": "agree"
+},
+"sense-and-sensibility": {
+"form": "Fiction",
+"how": "agree"
+},
+"far-from-the-madding-crowd": {
+"form": "Fiction",
+"how": "agree"
+},
+"treasure-island": {
+"form": "Fiction",
+"how": "agree"
+},
+"jekyll-and-hyde": {
+"form": "Fiction",
+"how": "agree"
+},
+"ivanhoe": {
+"form": "Fiction",
+"how": "agree"
+},
+"thirty-nine-steps": {
+"form": "Fiction",
+"how": "agree"
+},
+"secret-garden": {
+"form": "Fiction",
+"how": "agree"
+},
+"peter-rabbit": {
+"form": "Fiction",
+"how": "strong-over-weak"
+},
+"robinson-crusoe": {
+"form": "Fiction",
+"how": "agree"
+},
+"gullivers-travels": {
+"form": "Fiction",
+"how": "agree"
+},
+"winnie-the-pooh": {
+"form": "Fiction",
+"how": "strong-over-weak"
+},
+"rebecca": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-hobbit": {
+"form": "Fiction",
+"how": "agree"
+},
+"lion-witch-wardrobe": {
+"form": "Fiction",
+"how": "agree"
+},
+"hours-of-idleness": {
+"form": "Poetry",
+"how": "search"
+},
+"don-juan": {
+"form": "Poetry",
+"how": "agree"
+},
+"revolt-of-islam": {
+"form": "Poetry",
+"how": "agree"
+},
+"mask-of-anarchy": {
+"form": "Poetry",
+"how": "agree"
+},
+"paradise-lost": {
+"form": "Poetry",
+"how": "agree"
+},
+"comus": {
+"form": "Drama",
+"how": "search"
+},
+"kubla-khan": {
+"form": "Poetry",
+"how": "agree"
+},
+"in-memoriam": {
+"form": "Poetry",
+"how": "agree"
+},
+"dramatic-romances": {
+"form": "Poetry",
+"how": "agree"
+},
+"prothalamion": {
+"form": "Poetry",
+"how": "agree"
+},
+"annus-mirabilis": {
+"form": "Poetry",
+"how": "agree"
+},
+"tristram-shandy": {
+"form": "Fiction",
+"how": "agree"
+},
+"french-revolution": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"the-task": {
+"form": "Poetry",
+"how": "agree"
+},
+"death-of-a-naturalist": {
+"form": "Poetry",
+"how": "agree"
+},
+"boy-dahl": {
+"form": "Life Writing",
+"how": "agree"
+},
+"charlie-chocolate-factory": {
+"form": "Fiction",
+"how": "agree"
+},
+"northern-lights": {
+"form": "Fiction",
+"how": "agree"
+},
+"amber-spyglass": {
+"form": "Fiction",
+"how": "agree"
+},
+"watership-down": {
+"form": "Fiction",
+"how": "agree"
+},
+"lord-of-the-rings": {
+"form": "Fiction",
+"how": "agree"
+},
+"tale-of-two-cities": {
+"form": "Fiction",
+"how": "agree"
+},
+"black-beauty": {
+"form": "Fiction",
+"how": "agree"
+},
+"hitchhikers-guide": {
+"form": "Fiction",
+"how": "agree"
+},
+"pillars-of-the-earth": {
+"form": "Fiction",
+"how": "agree"
+},
+"goodnight-mister-tom": {
+"form": "Fiction",
+"how": "agree"
+},
+"shell-seekers": {
+"form": "Fiction",
+"how": "agree"
+},
+"swallows-and-amazons": {
+"form": "Fiction",
+"how": "agree"
+},
+"magic-faraway-tree": {
+"form": "Fiction",
+"how": "agree"
+},
+"good-omens": {
+"form": "Fiction",
+"how": "agree"
+},
+"ragged-trousered": {
+"form": "Fiction",
+"how": "agree"
+},
+"bridget-jones": {
+"form": "Fiction",
+"how": "sample"
+},
+"woman-in-white": {
+"form": "Fiction",
+"how": "agree"
+},
+"i-capture-the-castle": {
+"form": "Fiction",
+"how": "agree"
+},
+"brave-new-world": {
+"form": "Fiction",
+"how": "review"
+},
+"cold-comfort-farm": {
+"form": "Fiction",
+"how": "agree"
+},
+"katherine-seton": {
+"form": "Fiction",
+"how": "search"
+},
+"the-bfg": {
+"form": "Fiction",
+"how": "agree"
+},
+"matilda": {
+"form": "Fiction",
+"how": "agree"
+},
+"three-musketeers": {
+"form": "Fiction",
+"how": "agree"
+},
+"gallic-war": {
+"form": "Life Writing",
+"how": "agree"
+},
+"man-who-laughs": {
+"form": "Fiction",
+"how": "agree"
+},
+"black-butler": {
+"form": "Comics",
+"how": "agree"
+},
+"le-morte-darthur": {
+"form": "Fiction",
+"how": "agree"
+},
+"idylls-of-the-king": {
+"form": "Poetry",
+"how": "agree"
+},
+"sir-gawain-green-knight": {
+"form": "Poetry",
+"how": "review"
+},
+"roman-de-brut": {
+"form": "Poetry",
+"how": "audit-1212"
+},
+"once-and-future-king": {
+"form": "Fiction",
+"how": "agree"
+},
+"hamlet": {
+"form": "Drama",
+"how": "sample"
+},
+"shakespeares-sonnets": {
+"form": "Poetry",
+"how": "agree"
+},
+"tom-jones": {
+"form": "Fiction",
+"how": "agree"
+},
+"natural-history-of-selborne": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"justified-sinner": {
+"form": "Fiction",
+"how": "agree"
+},
+"opium-eater": {
+"form": "Life Writing",
+"how": "agree"
+},
+"vanity-fair": {
+"form": "Fiction",
+"how": "agree"
+},
+"villette": {
+"form": "Fiction",
+"how": "agree"
+},
+"daniel-deronda": {
+"form": "Fiction",
+"how": "agree"
+},
+"barchester-towers": {
+"form": "Fiction",
+"how": "agree"
+},
+"way-we-live-now": {
+"form": "Fiction",
+"how": "agree"
+},
+"origin-of-species": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"jude-the-obscure": {
+"form": "Fiction",
+"how": "agree"
+},
+"mayor-of-casterbridge": {
+"form": "Fiction",
+"how": "agree"
+},
+"adventures-of-sherlock-holmes": {
+"form": "Fiction",
+"how": "agree"
+},
+"de-profundis": {
+"form": "Life Writing",
+"how": "review"
+},
+"importance-of-being-earnest": {
+"form": "Drama",
+"how": "agree"
+},
+"new-grub-street": {
+"form": "Fiction",
+"how": "agree"
+},
+"heart-of-darkness": {
+"form": "Fiction",
+"how": "agree"
+},
+"nostromo": {
+"form": "Fiction",
+"how": "agree"
+},
+"women-in-love": {
+"form": "Fiction",
+"how": "agree"
+},
+"of-human-bondage": {
+"form": "Fiction",
+"how": "agree"
+},
+"room-of-ones-own": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"passage-to-india": {
+"form": "Fiction",
+"how": "agree"
+},
+"howards-end": {
+"form": "Fiction",
+"how": "agree"
+},
+"end-of-the-affair": {
+"form": "Fiction",
+"how": "agree"
+},
+"heart-of-the-matter": {
+"form": "Fiction",
+"how": "agree"
+},
+"murder-of-roger-ackroyd": {
+"form": "Fiction",
+"how": "agree"
+},
+"north-heaney": {
+"form": "Poetry",
+"how": "agree"
+},
+"sea-the-sea": {
+"form": "Fiction",
+"how": "agree"
+},
+"midnights-children": {
+"form": "Fiction",
+"how": "agree"
+},
+"satanic-verses": {
+"form": "Fiction",
+"how": "agree"
+},
+"never-let-me-go": {
+"form": "Fiction",
+"how": "agree"
+},
+"possession-byatt": {
+"form": "Fiction",
+"how": "agree"
+},
+"white-teeth": {
+"form": "Fiction",
+"how": "agree"
+},
+"small-island": {
+"form": "Fiction",
+"how": "agree"
+},
+"line-of-beauty": {
+"form": "Fiction",
+"how": "agree"
+},
+"wolf-hall": {
+"form": "Fiction",
+"how": "agree"
+},
+"bring-up-the-bodies": {
+"form": "Fiction",
+"how": "agree"
+},
+"sense-of-an-ending": {
+"form": "Fiction",
+"how": "agree"
+},
+"birthday-letters": {
+"form": "Poetry",
+"how": "agree"
+},
+"lord-of-the-flies": {
+"form": "Fiction",
+"how": "agree"
+},
+"clockwork-orange": {
+"form": "Fiction",
+"how": "agree"
+},
+"curious-incident": {
+"form": "Fiction",
+"how": "agree"
+},
+"war-of-the-worlds": {
+"form": "Fiction",
+"how": "agree"
+},
+"hamnet": {
+"form": "Fiction",
+"how": "agree"
+},
+"milkman": {
+"form": "Fiction",
+"how": "agree"
+},
+"under-the-volcano": {
+"form": "Fiction",
+"how": "agree"
+},
+"golden-notebook": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-lonely-londoners": {
+"form": "Fiction",
+"how": "agree"
+},
+"wise-children": {
+"form": "Fiction",
+"how": "agree"
+},
+"bloody-chamber": {
+"form": "Fiction",
+"how": "agree"
+},
+"fingersmith": {
+"form": "Fiction",
+"how": "agree"
+},
+"tipping-the-velvet": {
+"form": "Fiction",
+"how": "agree"
+},
+"night-watch": {
+"form": "Fiction",
+"how": "search"
+},
+"oranges-are-not-the-only-fruit": {
+"form": "Fiction",
+"how": "agree"
+},
+"how-to-be-both": {
+"form": "Fiction",
+"how": "agree"
+},
+"shuggie-bain": {
+"form": "Fiction",
+"how": "agree"
+},
+"young-mungo": {
+"form": "Fiction",
+"how": "agree"
+},
+"jonathan-strange-and-mr-norrell": {
+"form": "Fiction",
+"how": "agree"
+},
+"cloud-atlas": {
+"form": "Fiction",
+"how": "agree"
+},
+"black-swan-green": {
+"form": "Fiction",
+"how": "agree"
+},
+"neverwhere": {
+"form": "Fiction",
+"how": "agree"
+},
+"utopia": {
+"form": "Fiction",
+"how": "review"
+},
+"essays-bacon": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"new-atlantis": {
+"form": "Fiction",
+"how": "agree"
+},
+"vindication-of-the-rights-of-woman": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"on-liberty": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"ways-of-seeing": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"pig-earth": {
+"form": "Fiction",
+"how": "agree"
+},
+"lonely-city": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"uncle-tungsten": {
+"form": "Life Writing",
+"how": "agree"
+},
+"the-mystery-of-being": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"philosophical-investigations": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"last-puritan": {
+"form": "Fiction",
+"how": "agree"
+},
+"varieties-of-religious-experience": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"murder-in-the-cathedral": {
+"form": "Drama",
+"how": "agree"
+},
+"peter-pan-play": {
+"form": "Drama",
+"how": "audit-1212"
+},
+"ballad-of-reading-gaol": {
+"form": "Poetry",
+"how": "agree"
+},
+"fountains-of-paradise": {
+"form": "Fiction",
+"how": "agree"
+},
+"day-of-the-triffids": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-time-machine": {
+"form": "Fiction",
+"how": "agree"
+},
+"2001-space-odyssey": {
+"form": "Fiction",
+"how": "search"
+},
+"titus-groan": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-colour-of-magic": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-rover": {
+"form": "Drama",
+"how": "agree"
+},
+"life-of-charlotte-bronte": {
+"form": "Essays & Ideas",
+"how": "search"
+},
+"tom-thumb-fielding": {
+"form": "Drama",
+"how": "agree"
+},
+"doors-of-perception": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"beowulf-monsters-and-critics": {
+"form": "Essays & Ideas",
+"how": "search"
+},
+"deaths-and-entrances": {
+"form": "Poetry",
+"how": "agree"
+},
+"sacred-wood": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"poems-currer-ellis-acton-bell": {
+"form": "Poetry",
+"how": "agree"
+},
+"letters-sweden-norway-denmark": {
+"form": "Life Writing",
+"how": "agree"
+},
+"vathek": {
+"form": "Fiction",
+"how": "agree"
+},
+"hunting-of-the-snark": {
+"form": "Poetry",
+"how": "agree"
+},
+"tam-o-shanter": {
+"form": "Poetry",
+"how": "agree"
+},
+"sartor-resartus": {
+"form": "Fiction",
+"how": "agree"
+},
+"defoe-tour": {
+"form": "Life Writing",
+"how": "review"
+},
+"the-cenci": {
+"form": "Drama",
+"how": "agree"
+},
+"culture-and-anarchy": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"sovereignty-of-good": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"all-for-love": {
+"form": "Drama",
+"how": "agree"
+},
+"faerie-queene": {
+"form": "Poetry",
+"how": "agree"
+},
+"childs-garden-of-verses": {
+"form": "Poetry",
+"how": "agree"
+},
+"poems-of-1912-13": {
+"form": "Poetry",
+"how": "search"
+},
+"cato-a-tragedy": {
+"form": "Drama",
+"how": "agree"
+},
+"studies-classic-american-literature": {
+"form": "Essays & Ideas",
+"how": "search"
+},
+"birds-beasts-and-flowers": {
+"form": "Poetry",
+"how": "agree"
+},
+"when-we-were-very-young": {
+"form": "Poetry",
+"how": "review"
+},
+"johnsons-dictionary": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"areopagitica": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"biographia-literaria": {
+"form": "Life Writing",
+"how": "agree"
+},
+"childhoods-end": {
+"form": "Fiction",
+"how": "agree"
+},
+"rendezvous-with-rama": {
+"form": "Fiction",
+"how": "agree"
+},
+"city-and-the-city": {
+"form": "Fiction",
+"how": "agree"
+},
+"piranesi": {
+"form": "Fiction",
+"how": "agree"
+},
+"last-chance-to-see": {
+"form": "Life Writing",
+"how": "review"
+},
+"the-spectator": {
+"form": "Essays & Ideas",
+"how": "search"
+},
+"the-sandman-gaiman": {
+"form": "Comics",
+"how": "agree"
+},
+"good-bye-to-all-that": {
+"form": "Life Writing",
+"how": "agree"
+},
+"my-early-life": {
+"form": "Life Writing",
+"how": "review"
+},
+"black-lamb-and-grey-falcon": {
+"form": "Life Writing",
+"how": "agree"
+},
+"down-and-out-in-paris-and-london": {
+"form": "Life Writing",
+"how": "agree"
+},
+"road-to-wigan-pier": {
+"form": "Life Writing",
+"how": "strong-over-weak"
+},
+"lady-chatterleys-lover": {
+"form": "Fiction",
+"how": "agree"
+},
+"moby-dick": {
+"form": "Fiction",
+"how": "agree"
+},
+"walden": {
+"form": "Essays & Ideas",
+"how": "sample"
+},
+"little-women": {
+"form": "Fiction",
+"how": "agree"
+},
+"great-gatsby": {
+"form": "Fiction",
+"how": "agree"
+},
+"winesburg-ohio": {
+"form": "Fiction",
+"how": "agree"
+},
+"new-hampshire": {
+"form": "Poetry",
+"how": "agree"
+},
+"life-on-mississippi": {
+"form": "Life Writing",
+"how": "agree"
+},
+"uncle-toms-cabin": {
+"form": "Fiction",
+"how": "agree"
+},
+"sister-carrie": {
+"form": "Fiction",
+"how": "agree"
+},
+"little-house-in-big-woods": {
+"form": "Fiction",
+"how": "agree"
+},
+"to-kill-a-mockingbird": {
+"form": "Fiction",
+"how": "agree"
+},
+"color-purple": {
+"form": "Fiction",
+"how": "agree"
+},
+"sound-and-fury": {
+"form": "Fiction",
+"how": "agree"
+},
+"their-eyes-were-watching-god": {
+"form": "Fiction",
+"how": "agree"
+},
+"lonesome-dove": {
+"form": "Fiction",
+"how": "agree"
+},
+"virginian": {
+"form": "Fiction",
+"how": "agree"
+},
+"my-antonia": {
+"form": "Fiction",
+"how": "agree"
+},
+"o-pioneers": {
+"form": "Fiction",
+"how": "agree"
+},
+"grapes-of-wrath": {
+"form": "Fiction",
+"how": "agree"
+},
+"on-the-road": {
+"form": "Fiction",
+"how": "agree"
+},
+"travels-with-charley": {
+"form": "Life Writing",
+"how": "agree"
+},
+"angle-of-repose": {
+"form": "Fiction",
+"how": "agree"
+},
+"scarlet-letter": {
+"form": "Fiction",
+"how": "agree"
+},
+"age-of-innocence": {
+"form": "Fiction",
+"how": "agree"
+},
+"us-call-of-the-wild": {
+"form": "Fiction",
+"how": "agree"
+},
+"us-sea-wolf": {
+"form": "Fiction",
+"how": "agree"
+},
+"us-death-comes-for-the-archbishop": {
+"form": "Fiction",
+"how": "agree"
+},
+"us-little-house-on-the-prairie": {
+"form": "Fiction",
+"how": "agree"
+},
+"usgone-with-wind": {
+"form": "Fiction",
+"how": "agree"
+},
+"usmagnificent-ambersons": {
+"form": "Fiction",
+"how": "agree"
+},
+"in-our-time": {
+"form": "Fiction",
+"how": "agree"
+},
+"ustom-sawyer": {
+"form": "Fiction",
+"how": "agree"
+},
+"ushuckleberry-finn": {
+"form": "Fiction",
+"how": "agree"
+},
+"us-shunned-house": {
+"form": "Fiction",
+"how": "agree"
+},
+"us-shawshank": {
+"form": "Fiction",
+"how": "agree"
+},
+"us-flipped": {
+"form": "Fiction",
+"how": "agree"
+},
+"evangeline": {
+"form": "Poetry",
+"how": "agree"
+},
+"seven-gables": {
+"form": "Fiction",
+"how": "agree"
+},
+"bartleby": {
+"form": "Fiction",
+"how": "majority"
+},
+"leaves-of-grass": {
+"form": "Poetry",
+"how": "agree"
+},
+"douglass-narrative": {
+"form": "Life Writing",
+"how": "review"
+},
+"washington-square": {
+"form": "Fiction",
+"how": "agree"
+},
+"bostonians": {
+"form": "Fiction",
+"how": "agree"
+},
+"awakening": {
+"form": "Fiction",
+"how": "agree"
+},
+"red-badge": {
+"form": "Fiction",
+"how": "agree"
+},
+"last-of-mohicans": {
+"form": "Fiction",
+"how": "agree"
+},
+"american-tragedy": {
+"form": "Fiction",
+"how": "agree"
+},
+"martin-eden": {
+"form": "Fiction",
+"how": "review"
+},
+"house-of-mirth": {
+"form": "Fiction",
+"how": "majority"
+},
+"gift-of-magi": {
+"form": "Fiction",
+"how": "agree"
+},
+"north-of-boston": {
+"form": "Poetry",
+"how": "agree"
+},
+"beautiful-and-damned": {
+"form": "Fiction",
+"how": "agree"
+},
+"old-man-sea": {
+"form": "Fiction",
+"how": "agree"
+},
+"as-i-lay-dying": {
+"form": "Fiction",
+"how": "agree"
+},
+"light-in-august": {
+"form": "Fiction",
+"how": "agree"
+},
+"east-of-eden": {
+"form": "Fiction",
+"how": "agree"
+},
+"plum-creek": {
+"form": "Fiction",
+"how": "agree"
+},
+"native-son": {
+"form": "Fiction",
+"how": "agree"
+},
+"black-boy": {
+"form": "Life Writing",
+"how": "agree"
+},
+"our-town": {
+"form": "Drama",
+"how": "review"
+},
+"long-days-journey": {
+"form": "Drama",
+"how": "majority"
+},
+"call-of-cthulhu": {
+"form": "Fiction",
+"how": "agree"
+},
+"all-kings-men": {
+"form": "Fiction",
+"how": "agree"
+},
+"streetcar": {
+"form": "Drama",
+"how": "review"
+},
+"glass-menagerie": {
+"form": "Drama",
+"how": "agree"
+},
+"death-of-salesman": {
+"form": "Drama",
+"how": "agree"
+},
+"crucible": {
+"form": "Drama",
+"how": "agree"
+},
+"invisible-man": {
+"form": "Fiction",
+"how": "agree"
+},
+"augie-march": {
+"form": "Fiction",
+"how": "agree"
+},
+"humboldt": {
+"form": "Fiction",
+"how": "agree"
+},
+"go-tell-it": {
+"form": "Fiction",
+"how": "agree"
+},
+"another-country": {
+"form": "Fiction",
+"how": "agree"
+},
+"dharma-bums": {
+"form": "Fiction",
+"how": "agree"
+},
+"moviegoer": {
+"form": "Fiction",
+"how": "agree"
+},
+"wise-blood": {
+"form": "Fiction",
+"how": "agree"
+},
+"oconnor-stories": {
+"form": "Fiction",
+"how": "search"
+},
+"slaughterhouse-five": {
+"form": "Fiction",
+"how": "agree"
+},
+"sophies-choice": {
+"form": "Fiction",
+"how": "agree"
+},
+"bluest-eye": {
+"form": "Fiction",
+"how": "search"
+},
+"beloved": {
+"form": "Fiction",
+"how": "agree"
+},
+"sand-county": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"ironweed": {
+"form": "Fiction",
+"how": "agree"
+},
+"love-medicine": {
+"form": "Fiction",
+"how": "agree"
+},
+"round-house": {
+"form": "Fiction",
+"how": "agree"
+},
+"all-pretty-horses": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-road": {
+"form": "Fiction",
+"how": "agree"
+},
+"secret-history": {
+"form": "Fiction",
+"how": "agree"
+},
+"goldfinch": {
+"form": "Fiction",
+"how": "agree"
+},
+"kavalier-clay": {
+"form": "Fiction",
+"how": "agree"
+},
+"middlesex": {
+"form": "Fiction",
+"how": "agree"
+},
+"oscar-wao": {
+"form": "Fiction",
+"how": "agree"
+},
+"looking-alaska": {
+"form": "Fiction",
+"how": "agree"
+},
+"crawdads": {
+"form": "Fiction",
+"how": "agree"
+},
+"underground-railroad": {
+"form": "Fiction",
+"how": "agree"
+},
+"nickel-boys": {
+"form": "Fiction",
+"how": "agree"
+},
+"sing-unburied": {
+"form": "Fiction",
+"how": "agree"
+},
+"demon-copperhead": {
+"form": "Fiction",
+"how": "agree"
+},
+"james-everett": {
+"form": "Fiction",
+"how": "agree"
+},
+"stand-king": {
+"form": "Fiction",
+"how": "agree"
+},
+"shining": {
+"form": "Fiction",
+"how": "agree"
+},
+"martin-chuzzlewit": {
+"form": "Fiction",
+"how": "review"
+},
+"american-gods": {
+"form": "Fiction",
+"how": "agree"
+},
+"stoner": {
+"form": "Fiction",
+"how": "agree"
+},
+"no-country": {
+"form": "Fiction",
+"how": "agree"
+},
+"cold-mountain": {
+"form": "Fiction",
+"how": "agree"
+},
+"death-in-family": {
+"form": "Fiction",
+"how": "agree"
+},
+"great-world-spin": {
+"form": "Fiction",
+"how": "agree"
+},
+"from-here-eternity": {
+"form": "Fiction",
+"how": "search"
+},
+"goodbye-columbus": {
+"form": "Fiction",
+"how": "agree"
+},
+"little-fires": {
+"form": "Fiction",
+"how": "agree"
+},
+"bean-trees": {
+"form": "Fiction",
+"how": "search"
+},
+"overstory": {
+"form": "Fiction",
+"how": "agree"
+},
+"herzog": {
+"form": "Fiction",
+"how": "agree"
+},
+"optimists-daughter": {
+"form": "Fiction",
+"how": "agree"
+},
+"country-pointed-firs": {
+"form": "Fiction",
+"how": "review"
+},
+"cat-hot-tin-roof": {
+"form": "Drama",
+"how": "agree"
+},
+"wild-iris": {
+"form": "Poetry",
+"how": "review"
+},
+"education-adams": {
+"form": "Life Writing",
+"how": "agree"
+},
+"souls-black-folk": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"incidents-slave-girl": {
+"form": "Life Writing",
+"how": "agree"
+},
+"fire-next-time": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"between-world-me": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"worst-hard-time": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"just-kids": {
+"form": "Life Writing",
+"how": "agree"
+},
+"educated": {
+"form": "Life Writing",
+"how": "agree"
+},
+"glass-castle": {
+"form": "Life Writing",
+"how": "agree"
+},
+"boys-in-boat": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"just-mercy": {
+"form": "Life Writing",
+"how": "search"
+},
+"wizard-of-oz": {
+"form": "Fiction",
+"how": "agree"
+},
+"terabithia": {
+"form": "Fiction",
+"how": "agree"
+},
+"mixed-up-files": {
+"form": "Fiction",
+"how": "agree"
+},
+"blackbird-pond": {
+"form": "Fiction",
+"how": "agree"
+},
+"walk-two-moons": {
+"form": "Fiction",
+"how": "agree"
+},
+"bud-not-buddy": {
+"form": "Fiction",
+"how": "agree"
+},
+"out-of-dust": {
+"form": "Poetry",
+"how": "agree"
+},
+"caddie-woodlawn": {
+"form": "Fiction",
+"how": "agree"
+},
+"shiloh": {
+"form": "Fiction",
+"how": "search"
+},
+"absolutely-true-diary": {
+"form": "Fiction",
+"how": "agree"
+},
+"hate-u-give": {
+"form": "Fiction",
+"how": "agree"
+},
+"aristotle-dante": {
+"form": "Fiction",
+"how": "agree"
+},
+"catcher-in-the-rye": {
+"form": "Fiction",
+"how": "agree"
+},
+"winters-tale-helprin": {
+"form": "Fiction",
+"how": "agree"
+},
+"ragtime": {
+"form": "Fiction",
+"how": "agree"
+},
+"underworld-delillo": {
+"form": "Fiction",
+"how": "agree"
+},
+"autobiography-malcolm-x": {
+"form": "Life Writing",
+"how": "agree"
+},
+"tree-grows-brooklyn": {
+"form": "Fiction",
+"how": "agree"
+},
+"godfather-puzo": {
+"form": "Fiction",
+"how": "agree"
+},
+"year-magical-thinking": {
+"form": "Life Writing",
+"how": "agree"
+},
+"power-broker": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"plot-against-america": {
+"form": "Fiction",
+"how": "agree"
+},
+"american-pastoral": {
+"form": "Fiction",
+"how": "agree"
+},
+"portnoys-complaint": {
+"form": "Fiction",
+"how": "agree"
+},
+"independence-day-ford": {
+"form": "Fiction",
+"how": "agree"
+},
+"handmaids-tale": {
+"form": "Fiction",
+"how": "agree"
+},
+"separate-peace": {
+"form": "Fiction",
+"how": "agree"
+},
+"owen-meany": {
+"form": "Fiction",
+"how": "agree"
+},
+"charlottes-web": {
+"form": "Fiction",
+"how": "strong-over-weak"
+},
+"franklin-autobiography": {
+"form": "Life Writing",
+"how": "agree"
+},
+"rabbit-angstrom": {
+"form": "Fiction",
+"how": "agree"
+},
+"lovely-bones": {
+"form": "Fiction",
+"how": "agree"
+},
+"killer-angels": {
+"form": "Fiction",
+"how": "agree"
+},
+"confederacy-of-dunces": {
+"form": "Fiction",
+"how": "agree"
+},
+"salvage-the-bones": {
+"form": "Fiction",
+"how": "agree"
+},
+"heart-lonely-hunter": {
+"form": "Fiction",
+"how": "agree"
+},
+"deliverance-dickey": {
+"form": "Fiction",
+"how": "agree"
+},
+"yearling": {
+"form": "Fiction",
+"how": "agree"
+},
+"confessions-nat-turner": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-jungle": {
+"form": "Fiction",
+"how": "agree"
+},
+"main-street": {
+"form": "Fiction",
+"how": "agree"
+},
+"so-long-see-you-tomorrow": {
+"form": "Fiction",
+"how": "agree"
+},
+"gilead-robinson": {
+"form": "Fiction",
+"how": "agree"
+},
+"evicted-desmond": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"in-cold-blood": {
+"form": "Essays & Ideas",
+"how": "sample"
+},
+"the-outsiders": {
+"form": "Fiction",
+"how": "agree"
+},
+"bless-me-ultima": {
+"form": "Fiction",
+"how": "agree"
+},
+"blood-meridian": {
+"form": "Fiction",
+"how": "agree"
+},
+"maltese-falcon": {
+"form": "Fiction",
+"how": "agree"
+},
+"tales-of-the-city": {
+"form": "Fiction",
+"how": "agree"
+},
+"joy-luck-club": {
+"form": "Fiction",
+"how": "agree"
+},
+"day-of-the-locust": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-sympathizer": {
+"form": "Fiction",
+"how": "agree"
+},
+"red-harvest": {
+"form": "Fiction",
+"how": "agree"
+},
+"housekeeping-robinson": {
+"form": "Fiction",
+"how": "agree"
+},
+"bury-my-heart": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"pilgrim-tinker-creek": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"faulkner-collected-stories": {
+"form": "Fiction",
+"how": "agree"
+},
+"lolita": {
+"form": "Fiction",
+"how": "agree"
+},
+"tobacco-road": {
+"form": "Fiction",
+"how": "agree"
+},
+"hunt-red-october": {
+"form": "Fiction",
+"how": "agree"
+},
+"interpreter-of-maladies": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-hours": {
+"form": "Fiction",
+"how": "agree"
+},
+"absalom-absalom": {
+"form": "Fiction",
+"how": "agree"
+},
+"portrait-of-a-lady": {
+"form": "Fiction",
+"how": "agree"
+},
+"pale-fire": {
+"form": "Fiction",
+"how": "agree"
+},
+"poeta-en-nueva-york": {
+"form": "Poetry",
+"how": "review"
+},
+"by-grand-central-station": {
+"form": "Poetry",
+"how": "agree"
+},
+"trust-diaz": {
+"form": "Fiction",
+"how": "agree"
+},
+"bell-jar": {
+"form": "Fiction",
+"how": "agree"
+},
+"lathe-of-heaven": {
+"form": "Fiction",
+"how": "agree"
+},
+"always-coming-home": {
+"form": "Fiction",
+"how": "agree"
+},
+"new-york-trilogy": {
+"form": "Fiction",
+"how": "agree"
+},
+"moon-palace": {
+"form": "Fiction",
+"how": "agree"
+},
+"infinite-jest": {
+"form": "Fiction",
+"how": "agree"
+},
+"supposedly-fun-thing": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"a-little-life": {
+"form": "Fiction",
+"how": "agree"
+},
+"on-earth-were-briefly-gorgeous": {
+"form": "Fiction",
+"how": "agree"
+},
+"city-we-became": {
+"form": "Fiction",
+"how": "agree"
+},
+"freedom-franzen": {
+"form": "Fiction",
+"how": "agree"
+},
+"purity-franzen": {
+"form": "Fiction",
+"how": "agree"
+},
+"do-androids-dream": {
+"form": "Fiction",
+"how": "agree"
+},
+"slouching-towards-bethlehem": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"white-album-didion": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"nature-emerson": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"self-reliance": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"all-about-love": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"zami": {
+"form": "Life Writing",
+"how": "audit-1212"
+},
+"argonauts-nelson": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"gender-trouble": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"zen-motorcycle-maintenance": {
+"form": "Fiction",
+"how": "strong-over-weak"
+},
+"lost-children-archive": {
+"form": "Fiction",
+"how": "agree"
+},
+"breath-eyes-memory": {
+"form": "Fiction",
+"how": "agree"
+},
+"dune": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-raven": {
+"form": "Poetry",
+"how": "agree"
+},
+"ariel": {
+"form": "Poetry",
+"how": "agree"
+},
+"civil-disobedience": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"man-in-the-high-castle": {
+"form": "Fiction",
+"how": "agree"
+},
+"kindred-butler": {
+"form": "Fiction",
+"how": "agree"
+},
+"canticle-for-leibowitz": {
+"form": "Fiction",
+"how": "agree"
+},
+"fahrenheit-451": {
+"form": "Fiction",
+"how": "agree"
+},
+"parable-of-the-sower": {
+"form": "Fiction",
+"how": "agree"
+},
+"snow-crash": {
+"form": "Fiction",
+"how": "agree"
+},
+"flowers-for-algernon": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-windup-girl": {
+"form": "Fiction",
+"how": "agree"
+},
+"enders-game": {
+"form": "Fiction",
+"how": "agree"
+},
+"cats-cradle": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-forever-war": {
+"form": "Fiction",
+"how": "agree"
+},
+"left-hand-of-darkness": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-dispossessed": {
+"form": "Fiction",
+"how": "agree"
+},
+"wizard-of-earthsea": {
+"form": "Fiction",
+"how": "agree"
+},
+"poor-richards-almanack": {
+"form": "Essays & Ideas",
+"how": "search"
+},
+"sister-outsider": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"decoration-of-houses": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"breakfast-at-tiffanys": {
+"form": "Fiction",
+"how": "agree"
+},
+"heartbreaking-work": {
+"form": "Life Writing",
+"how": "agree"
+},
+"supernatural-horror-in-literature": {
+"form": "Essays & Ideas",
+"how": "agree"
+},
+"audacity-of-hope": {
+"form": "Essays & Ideas",
+"how": "audit-1212"
+},
+"hospital-sketches": {
+"form": "Life Writing",
+"how": "agree"
+},
+"the-open-boat": {
+"form": "Fiction",
+"how": "agree"
+},
+"mules-and-men": {
+"form": "Essays & Ideas",
+"how": "search"
+},
+"what-to-the-slave": {
+"form": "Essays & Ideas",
+"how": "search"
+},
+"on-writing-king": {
+"form": "Life Writing",
+"how": "agree"
+},
+"foundation": {
+"form": "Fiction",
+"how": "agree"
+},
+"i-robot": {
+"form": "Fiction",
+"how": "agree"
+},
+"stranger-in-a-strange-land": {
+"form": "Fiction",
+"how": "agree"
+},
+"martian-chronicles": {
+"form": "Fiction",
+"how": "agree"
+},
+"stars-my-destination": {
+"form": "Fiction",
+"how": "agree"
+},
+"fifth-season": {
+"form": "Fiction",
+"how": "agree"
+},
+"project-hail-mary": {
+"form": "Fiction",
+"how": "agree"
+},
+"84-charing-cross-road": {
+"form": "Life Writing",
+"how": "review"
+},
+"watchmen": {
+"form": "Comics",
+"how": "sample"
+},
+"maus": {
+"form": "Comics",
+"how": "agree"
+},
+"peanuts": {
+"form": "Comics",
+"how": "agree"
+},
+"jimmy-corrigan": {
+"form": "Comics",
+"how": "agree"
+},
+"bone-jeff-smith": {
+"form": "Comics",
+"how": "agree"
+},
+"fax-from-sarajevo": {
+"form": "Comics",
+"how": "agree"
+},
+"my-favorite-thing-is-monsters": {
+"form": "Comics",
+"how": "agree"
+},
+"laguardia-okorafor": {
+"form": "Comics",
+"how": "agree"
+},
+"night-wiesel": {
+"form": "Life Writing",
+"how": "agree"
+},
+"i-know-why-the-caged-bird-sings": {
+"form": "Life Writing",
+"how": "agree"
+},
+"autobiography-of-alice-b-toklas": {
+"form": "Life Writing",
+"how": "review"
+},
+"up-from-slavery": {
+"form": "Life Writing",
+"how": "agree"
+},
+"twelve-years-a-slave": {
+"form": "Life Writing",
+"how": "agree"
+},
+"this-boys-life": {
+"form": "Life Writing",
+"how": "review"
+},
+"dispatches-herr": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"cancer-ward": {
+"form": "Fiction",
+"how": "agree"
+},
+"bygone-days": {
+"form": "Fiction",
+"how": "agree"
+},
+"samarkand-maalouf": {
+"form": "Fiction",
+"how": "agree"
+},
+"railway": {
+"form": "Fiction",
+"how": "agree"
+},
+"agony-and-the-ecstasy": {
+"form": "Fiction",
+"how": "agree"
+},
+"sorrow-of-war": {
+"form": "Fiction",
+"how": "agree"
+},
+"dumb-luck": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-lover-duras": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-quiet-american": {
+"form": "Fiction",
+"how": "agree"
+},
+"tale-of-kieu": {
+"form": "Poetry",
+"how": "agree"
+},
+"tales-of-the-south-pacific": {
+"form": "Fiction",
+"how": "agree"
+},
+"getting-stoned-with-savages": {
+"form": "Life Writing",
+"how": "agree"
+},
+"der-papalagi": {
+"form": "Fiction",
+"how": "review"
+},
+"the-hostage-dammaj": {
+"form": "Fiction",
+"how": "agree"
+},
+"sanaa-an-open-city": {
+"form": "Fiction",
+"how": "agree"
+},
+"king-solomons-mines": {
+"form": "Fiction",
+"how": "agree"
+},
+"experiments-with-truth": {
+"form": "Life Writing",
+"how": "agree"
+},
+"cry-the-beloved-country": {
+"form": "Fiction",
+"how": "agree"
+},
+"long-walk-to-freedom": {
+"form": "Life Writing",
+"how": "agree"
+},
+"story-of-an-african-farm": {
+"form": "Fiction",
+"how": "search"
+},
+"disgrace": {
+"form": "Fiction",
+"how": "agree"
+},
+"life-and-times-of-michael-k": {
+"form": "Fiction",
+"how": "agree"
+},
+"a-dry-white-season": {
+"form": "Fiction",
+"how": "agree"
+},
+"burgers-daughter": {
+"form": "Fiction",
+"how": "agree"
+},
+"country-of-my-skull": {
+"form": "Essays & Ideas",
+"how": "review"
+},
+"down-second-avenue": {
+"form": "Life Writing",
+"how": "search"
+},
+"chaka-mofolo": {
+"form": "Fiction",
+"how": "agree"
+},
+"julys-people": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-conservationist": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-blood-knot": {
+"form": "Drama",
+"how": "agree"
+},
+"promise": {
+"form": "Fiction",
+"how": "agree"
+},
+"good-doctor": {
+"form": "Fiction",
+"how": "agree"
+},
+"old-drift-serpell": {
+"form": "Fiction",
+"how": "agree"
+},
+"nervous-conditions": {
+"form": "Fiction",
+"how": "agree"
+},
+"the-house-of-hunger": {
+"form": "Fiction",
+"how": "agree"
+},
+"butterfly-burning": {
+"form": "Fiction",
+"how": "agree"
+},
+"we-need-new-names": {
+"form": "Fiction",
+"how": "agree"
+},
+"maple-bridge": {
+"form": "Poetry",
+"how": "sample"
+},
+"shiji": {
+"form": "Essays & Ideas",
+"how": "sample"
+},
+"letters-of-madame-de-sevigne": {
+"form": "Life Writing",
+"how": "sample"
+},
+"anush-tumanyan": {
+"form": "Poetry",
+"how": "search2"
+},
+"land-of-nairi": {
+"form": "Fiction",
+"how": "search2"
+},
+"abu-lala-mahari": {
+"form": "Poetry",
+"how": "search2"
+},
+"mayombe-pepetela": {
+"form": "Fiction",
+"how": "search2"
+},
+"at-alpenkoenig": {
+"form": "Drama",
+"how": "search2-review"
+},
+"at-lumpazivagabundus": {
+"form": "Drama",
+"how": "search2"
+},
+"at-arme-spielmann": {
+"form": "Fiction",
+"how": "search2"
+},
+"at-steinklopfer": {
+"form": "Fiction",
+"how": "search2"
+},
+"at-waffen-nieder": {
+"form": "Fiction",
+"how": "search2"
+},
+"at-leutnant-gustl": {
+"form": "Fiction",
+"how": "search2"
+},
+"at-trakl-poems": {
+"form": "Poetry",
+"how": "search2"
+},
+"at-wie-ich-es-sehe": {
+"form": "Fiction",
+"how": "search2"
+},
+"at-dreissigste-jahr": {
+"form": "Fiction",
+"how": "search2"
+},
+"at-trafikant": {
+"form": "Fiction",
+"how": "search2"
+},
+"at-alte-koenig": {
+"form": "Life Writing",
+"how": "audit-1212"
+},
+"at-reisebilder": {
+"form": "Life Writing",
+"how": "search2-review"
+},
+"at-felder-leben": {
+"form": "Life Writing",
+"how": "search2"
+},
+"at-gerettete-zunge": {
+"form": "Life Writing",
+"how": "search2"
+},
+"ali-and-nino": {
+"form": "Fiction",
+"how": "search2"
+},
+"dvori-od-oraha": {
+"form": "Fiction",
+"how": "search2"
+},
+"lalsalu": {
+"form": "Fiction",
+"how": "search2"
+},
+"pallieter": {
+"form": "Fiction",
+"how": "search2"
+},
+"chapel-road": {
+"form": "Fiction",
+"how": "search2"
+},
+"angel-maker": {
+"form": "Fiction",
+"how": "search2"
+},
+"lijmen": {
+"form": "Fiction",
+"how": "search2"
+},
+"het-dwaallicht": {
+"form": "Fiction",
+"how": "search2"
+},
+"bezette-stad": {
+"form": "Poetry",
+"how": "search2"
+},
+"ballad-georg-henig": {
+"form": "Fiction",
+"how": "search2"
+},
+"doguicimi": {
+"form": "Fiction",
+"how": "search2"
+},
+"znak-biady": {
+"form": "Fiction",
+"how": "search2"
+},
+"na-rostaniakh": {
+"form": "Fiction",
+"how": "search2"
+},
+"engineer-of-human-souls": {
+"form": "Fiction",
+"how": "search2"
+},
+"temptations-of-big-bear": {
+"form": "Fiction",
+"how": "search2"
+},
+"broken-glass": {
+"form": "Fiction",
+"how": "search2"
+},
+"praise-of-folly": {
+"form": "Essays & Ideas",
+"how": "search2"
+},
+"prose-transsiberian": {
+"form": "Poetry",
+"how": "search2"
+},
+"climbie-dadie": {
+"form": "Fiction",
+"how": "search2-review"
+},
+"wives-and-concubines": {
+"form": "Fiction",
+"how": "search2"
+},
+"unica-mirando-al-mar": {
+"form": "Fiction",
+"how": "search2"
+},
+"mamita-yunai": {
+"form": "Fiction",
+"how": "search2"
+},
+"cecilia-valdes": {
+"form": "Fiction",
+"how": "search2"
+},
+"nuestra-america": {
+"form": "Essays & Ideas",
+"how": "search2"
+},
+"cz-tyrolske-elegie": {
+"form": "Poetry",
+"how": "search2"
+},
+"cz-filosofska-historie": {
+"form": "Fiction",
+"how": "search2"
+},
+"cz-noc-na-karlstejne": {
+"form": "Drama",
+"how": "search2"
+},
+"cz-lesni-samoty": {
+"form": "Fiction",
+"how": "search2"
+},
+"cz-slezske-pisne": {
+"form": "Poetry",
+"how": "search2"
+},
+"cz-stribrny-vitr": {
+"form": "Fiction",
+"how": "search2"
+},
+"cz-tezka-hodina": {
+"form": "Poetry",
+"how": "search2"
+},
+"cz-rozmarne-leto": {
+"form": "Fiction",
+"how": "search2"
+},
+"cz-bylo-nas-pet": {
+"form": "Fiction",
+"how": "search2"
+},
+"cz-smrt-krasnych-srncu": {
+"form": "Life Writing",
+"how": "search2"
+},
+"cz-vsecky-krasy": {
+"form": "Life Writing",
+"how": "search2-review"
+},
+"cz-mozart-prag": {
+"form": "Fiction",
+"how": "search2"
+},
+"cz-krambambuli": {
+"form": "Fiction",
+"how": "search2"
+},
+"cz-larenopfer": {
+"form": "Poetry",
+"how": "search2"
+},
+"cz-poema-gory": {
+"form": "Poetry",
+"how": "search2"
+},
+"cz-lovci-mamutu": {
+"form": "Fiction",
+"how": "search2"
+},
+"where-you-come-from": {
+"form": "Fiction",
+"how": "search2"
+},
+"an-heidelberg": {
+"form": "Poetry",
+"how": "search2"
+},
+"am-turme": {
+"form": "Poetry",
+"how": "search2"
+},
+"die-stadt-storm": {
+"form": "Poetry",
+"how": "search2"
+},
+"rheinsberg": {
+"form": "Fiction",
+"how": "search2"
+},
+"vertigo-sebald": {
+"form": "Fiction",
+"how": "search2"
+},
+"visitation": {
+"form": "Fiction",
+"how": "search2"
+},
+"kruso": {
+"form": "Fiction",
+"how": "search2"
+},
+"caspar-hauser": {
+"form": "Fiction",
+"how": "search2"
+},
+"gladius-dei": {
+"form": "Fiction",
+"how": "search2"
+},
+"de-der-wendepunkt": {
+"form": "Life Writing",
+"how": "search2"
+},
+"herz-auf-taille": {
+"form": "Poetry",
+"how": "search2"
+},
+"les-secrets-de-la-mer-rouge": {
+"form": "Life Writing",
+"how": "search2-review"
+},
+"bishop-of-borglum": {
+"form": "Fiction",
+"how": "search2"
+},
+"ib-and-christine": {
+"form": "Fiction",
+"how": "search2"
+},
+"the-bell-deep": {
+"form": "Fiction",
+"how": "search2"
+},
+"fairy-tale-of-my-life": {
+"form": "Life Writing",
+"how": "search2"
+},
+"golden-horns": {
+"form": "Poetry",
+"how": "search2"
+},
+"we-the-drowned": {
+"form": "Fiction",
+"how": "search2"
+},
+"jammers-minde": {
+"form": "Life Writing",
+"how": "search2"
+},
+"winters-tales": {
+"form": "Fiction",
+"how": "search2"
+},
+"mirror-shoulder-signal": {
+"form": "Fiction",
+"how": "search2"
+},
+"digte-1906": {
+"form": "Poetry",
+"how": "search2"
+},
+"la-grande-maison": {
+"form": "Fiction",
+"how": "search2"
+},
+"fantasia-algerian-cavalcade": {
+"form": "Fiction",
+"how": "search2"
+},
+"rehepapp": {
+"form": "Fiction",
+"how": "search2"
+},
+"seitsmes-rahukevad": {
+"form": "Fiction",
+"how": "search2"
+},
+"hobevalge": {
+"form": "Essays & Ideas",
+"how": "search2"
+},
+"when-the-doves-disappeared": {
+"form": "Fiction",
+"how": "search2"
+},
+"return-of-the-spirit": {
+"form": "Fiction",
+"how": "search2"
+},
+"no-one-sleeps-in-alexandria": {
+"form": "Fiction",
+"how": "search2"
+},
+"the-heron": {
+"form": "Fiction",
+"how": "search2"
+},
+"lamp-of-umm-hashim": {
+"form": "Fiction",
+"how": "search2"
+},
+"call-of-the-curlew": {
+"form": "Fiction",
+"how": "search2"
+},
+"sunset-oasis": {
+"form": "Fiction",
+"how": "search2"
+},
+"ottava-vibrazione": {
+"form": "Fiction",
+"how": "search2"
+},
+"caballero-de-olmedo": {
+"form": "Drama",
+"how": "search2"
+},
+"don-alvaro": {
+"form": "Drama",
+"how": "search2"
+},
+"rimas-y-leyendas": {
+"form": "Poetry",
+"how": "search2"
+},
+"insolacion": {
+"form": "Fiction",
+"how": "search2"
+},
+"la-barraca": {
+"form": "Fiction",
+"how": "search2"
+},
+"solitud": {
+"form": "Fiction",
+"how": "search2"
+},
+"zalacain": {
+"form": "Fiction",
+"how": "search2"
+},
+"shanti-andia": {
+"form": "Fiction",
+"how": "search2"
+},
+"sombra-del-cipres": {
+"form": "Fiction",
+"how": "search2"
+},
+"cipreses-creen-en-dios": {
+"form": "Fiction",
+"how": "search2"
+},
+"el-jarama": {
+"form": "Fiction",
+"how": "search2"
+},
+"cuarto-de-atras": {
+"form": "Fiction",
+"how": "search2"
+},
+"temps-de-les-cireres": {
+"form": "Fiction",
+"how": "search2"
+},
+"juegos-edad-tardia": {
+"form": "Fiction",
+"how": "search2"
+},
+"corazon-helado": {
+"form": "Fiction",
+"how": "search2"
+},
+"mala-costumbre": {
+"form": "Fiction",
+"how": "search2"
+},
+"fountains-of-silence": {
+"form": "Fiction",
+"how": "search2"
+},
+"rimas-tome-de-burguillos": {
+"form": "Poetry",
+"how": "search2"
+},
+"es-realidad": {
+"form": "Drama",
+"how": "audit-1212"
+},
+"tyomiehen-vaimo": {
+"form": "Drama",
+"how": "search2"
+},
+"my-first-murder": {
+"form": "Fiction",
+"how": "search2"
+},
+"true-totta": {
+"form": "Fiction",
+"how": "search2"
+},
+"meek-heritage": {
+"form": "Fiction",
+"how": "search2"
+},
+"fr-little-fadette": {
+"form": "Fiction",
+"how": "search2"
+},
+"fr-a-mans-place": {
+"form": "Life Writing",
+"how": "search2-review"
+},
+"fr-sido": {
+"form": "Fiction",
+"how": "search2-review"
+},
+"la-lezarde": {
+"form": "Fiction",
+"how": "search2"
+},
+"fr-memoirs-dutiful-daughter": {
+"form": "Life Writing",
+"how": "search2"
+},
+"fr-voices-of-silence": {
+"form": "Essays & Ideas",
+"how": "search2"
+},
+"the-eighth-life": {
+"form": "Fiction",
+"how": "search2"
+},
+"cosmopolitanism": {
+"form": "Essays & Ideas",
+"how": "search2-review"
+},
+"in-my-fathers-house": {
+"form": "Essays & Ideas",
+"how": "search2-review"
+},
+"by-night-the-mountain-burns": {
+"form": "Fiction",
+"how": "search2"
+},
+"life-in-tomb": {
+"form": "Fiction",
+"how": "search2"
+},
+"axion-esti": {
+"form": "Poetry",
+"how": "search2"
+},
+"third-wedding": {
+"form": "Fiction",
+"how": "search2"
+},
+"end-small-town": {
+"form": "Fiction",
+"how": "search2"
+},
+"prosperos-cell": {
+"form": "Life Writing",
+"how": "search2"
+},
+"marine-venus": {
+"form": "Life Writing",
+"how": "search2"
+},
+"the-thread": {
+"form": "Fiction",
+"how": "search2"
+},
+"la-hija-del-adelantado": {
+"form": "Fiction",
+"how": "search2"
+},
+"the-ultimate-tragedy": {
+"form": "Fiction",
+"how": "search2"
+},
+"molokai-brennert": {
+"form": "Fiction",
+"how": "search2"
+},
+"prision-verde": {
+"form": "Fiction",
+"how": "search2"
+},
+"zastave": {
+"form": "Fiction",
+"how": "search2"
+},
+"muzej-bezuvjetne-predaje": {
+"form": "Fiction",
+"how": "search2"
+},
+"sonnenschein": {
+"form": "Fiction",
+"how": "search2"
+},
+"a-dunanal": {
+"form": "Poetry",
+"how": "search2"
+},
+"az-alfold": {
+"form": "Poetry",
+"how": "search2"
+},
+"legy-jo-mindhalalig": {
+"form": "Fiction",
+"how": "search2"
+},
+"anna-edes": {
+"form": "Fiction",
+"how": "search2"
+},
+"bumi-manusia": {
+"form": "Fiction",
+"how": "search2"
+},
+"cantik-itu-luka": {
+"form": "Fiction",
+"how": "search2"
+},
+"negeri-5-menara": {
+"form": "Fiction",
+"how": "search2"
+},
+"perahu-kertas": {
+"form": "Fiction",
+"how": "search2"
+},
+"islandman": {
+"form": "Life Writing",
+"how": "search2-review"
+},
+"long-island": {
+"form": "Fiction",
+"how": "search2"
+},
+"beatlebone": {
+"form": "Fiction",
+"how": "search2"
+},
+"dark-witch": {
+"form": "Fiction",
+"how": "search2"
+},
+"mahabharata": {
+"form": "Poetry",
+"how": "search2"
+},
+"in-search-of-walid-masoud": {
+"form": "Fiction",
+"how": "search2"
+},
+"the-long-way-back": {
+"form": "Fiction",
+"how": "search2"
+},
+"khayyam-treatise-on-algebra": {
+"form": "Essays & Ideas",
+"how": "search2"
+},
+"advent-gunnarsson": {
+"form": "Fiction",
+"how": "search2"
+},
+"confessions-of-an-italian": {
+"form": "Fiction",
+"how": "search2"
+},
+"myricae": {
+"form": "Poetry",
+"how": "search2"
+},
+"the-silent-duchess": {
+"form": "Fiction",
+"how": "search2"
+},
+"accabadora": {
+"form": "Fiction",
+"how": "search2"
+},
+"davanti-san-guido": {
+"form": "Poetry",
+"how": "search2"
+},
+"twenty-three-days-of-alba": {
+"form": "Fiction",
+"how": "search2"
+},
+"ashes-of-gramsci": {
+"form": "Poetry",
+"how": "search2"
+},
+"de-vulgari-eloquentia": {
+"form": "Essays & Ideas",
+"how": "search2"
+},
+"alcyone": {
+"form": "Poetry",
+"how": "search2"
+},
+"sultana-halasa": {
+"form": "Fiction",
+"how": "search2"
+},
+"notebooks-of-the-bookseller": {
+"form": "Fiction",
+"how": "search2"
+},
+"kojiki": {
+"form": "Essays & Ideas",
+"how": "search2"
+},
+"sarashina-diary": {
+"form": "Life Writing",
+"how": "search2"
+},
+"chushingura": {
+"form": "Drama",
+"how": "search2"
+},
+"tono-monogatari": {
+"form": "Essays & Ideas",
+"how": "search2-review"
+},
+"koya-hijiri": {
+"form": "Fiction",
+"how": "search2"
+},
+"fugaku-hyakkei": {
+"form": "Fiction",
+"how": "search2"
+},
+"takasebune": {
+"form": "Fiction",
+"how": "search2"
+},
+"a-handful-of-sand": {
+"form": "Poetry",
+"how": "search2"
+},
+"at-kinosaki": {
+"form": "Fiction",
+"how": "search2"
+},
+"roof-tile-of-tempyo": {
+"form": "Fiction",
+"how": "search2"
+},
+"ryoma-ga-yuku": {
+"form": "Fiction",
+"how": "search2"
+},
+"ainu-shinyoshu": {
+"form": "Poetry",
+"how": "search2"
+},
+"konjiki-yasha": {
+"form": "Fiction",
+"how": "search2"
+},
+"dragon-ball": {
+"form": "Comics",
+"how": "search2"
+},
+"ke-ngaahika-ndeenda": {
+"form": "Drama",
+"how": "search2"
+},
+"the-square-choi": {
+"form": "Fiction",
+"how": "search2"
+},
+"wings-yi-sang": {
+"form": "Fiction",
+"how": "search2"
+},
+"three-generations-yom": {
+"form": "Fiction",
+"how": "search2"
+},
+"mujeong": {
+"form": "Fiction",
+"how": "search2"
+},
+"camellias-kim-yujeong": {
+"form": "Fiction",
+"how": "search2"
+},
+"throwing-sparks": {
+"form": "Fiction",
+"how": "search2"
+},
+"a-small-death": {
+"form": "Fiction",
+"how": "search2"
+},
+"voyage-of-the-cranes": {
+"form": "Fiction",
+"how": "search2"
+},
+"against-the-loveless-world": {
+"form": "Fiction",
+"how": "search2"
+},
+"path-of-abai": {
+"form": "Fiction",
+"how": "search2"
+},
+"gate-of-the-sun": {
+"form": "Fiction",
+"how": "search2"
+},
+"i-live-baalbaki": {
+"form": "Fiction",
+"how": "search2"
+},
+"gamperaliya": {
+"form": "Fiction",
+"how": "search2"
+},
+"pitseng": {
+"form": "Fiction",
+"how": "search2"
+},
+"silva-rerum": {
+"form": "Fiction",
+"how": "search2"
+},
+"pietinia-kronikas": {
+"form": "Fiction",
+"how": "search2"
+},
+"altoriu-sesely": {
+"form": "Fiction",
+"how": "search2"
+},
+"ragana-ir-lietus": {
+"form": "Fiction",
+"how": "search2"
+},
+"perl-oder-pica": {
+"form": "Fiction",
+"how": "search2"
+},
+"dveselu-putenis": {
+"form": "Fiction",
+"how": "search2"
+},
+"sacred-night": {
+"form": "Fiction",
+"how": "search2"
+},
+"povara-bunatatii-noastre": {
+"form": "Fiction",
+"how": "search2"
+},
+"beyond-the-rice-fields": {
+"form": "Fiction",
+"how": "search2"
+},
+"pirej": {
+"form": "Fiction",
+"how": "search2"
+},
+"fortunes-of-wangrin": {
+"form": "Fiction",
+"how": "search2"
+},
+"beasts-men-and-gods": {
+"form": "Life Writing",
+"how": "audit-1212"
+},
+"the-last-brother": {
+"form": "Fiction",
+"how": "search2"
+},
+"muerte-sin-fin": {
+"form": "Poetry",
+"how": "search2"
+},
+"niketche-chiziane": {
+"form": "Fiction",
+"how": "search2"
+},
+"purple-violet-oshaantu": {
+"form": "Fiction",
+"how": "search2"
+},
+"margarita-esta-linda-la-mar": {
+"form": "Fiction",
+"how": "search2"
+},
+"camera-obscura": {
+"form": "Fiction",
+"how": "search2"
+},
+"terug-naar-oegstgeest": {
+"form": "Fiction",
+"how": "search2"
+},
+"de-uitvreter": {
+"form": "Fiction",
+"how": "search2"
+},
+"amtmandens-dottre": {
+"form": "Fiction",
+"how": "search2"
+},
+"alberta-trilogy": {
+"form": "Fiction",
+"how": "search2"
+},
+"house-blind-glass-windows": {
+"form": "Fiction",
+"how": "search2"
+},
+"blue-mimosa": {
+"form": "Fiction",
+"how": "search2"
+},
+"the-garden-party": {
+"form": "Fiction",
+"how": "search2"
+},
+"smiths-dream": {
+"form": "Fiction",
+"how": "search2"
+},
+"tu-grace": {
+"form": "Fiction",
+"how": "search2"
+},
+"sandstorm-rollins": {
+"form": "Fiction",
+"how": "search2"
+},
+"noa-noa": {
+"form": "Life Writing",
+"how": "search2"
+},
+"pl-monachomachia": {
+"form": "Poetry",
+"how": "search2"
+},
+"pl-stara-basn": {
+"form": "Fiction",
+"how": "search2"
+},
+"pl-syzyfowe-prace": {
+"form": "Fiction",
+"how": "search2"
+},
+"pl-pozegnanie-jesieni": {
+"form": "Fiction",
+"how": "search2"
+},
+"pl-dwa-ksiezyce": {
+"form": "Fiction",
+"how": "search2"
+},
+"pl-panny-z-wilka": {
+"form": "Fiction",
+"how": "search2"
+},
+"pl-westerplatte-piesn": {
+"form": "Poetry",
+"how": "search2"
+},
+"pl-kronika-olsztynska": {
+"form": "Poetry",
+"how": "search2"
+},
+"pl-pamietnik-powstania": {
+"form": "Life Writing",
+"how": "search2"
+},
+"pl-erste-polka": {
+"form": "Fiction",
+"how": "search2"
+},
+"pl-zdazyc": {
+"form": "Essays & Ideas",
+"how": "search2"
+},
+"pl-mala-apokalipsa": {
+"form": "Fiction",
+"how": "search2"
+},
+"pl-weiser": {
+"form": "Fiction",
+"how": "search2"
+},
+"pl-hanemann": {
+"form": "Fiction",
+"how": "search2"
+},
+"pl-widnokrag": {
+"form": "Fiction",
+"how": "search2"
+},
+"pl-dukla": {
+"form": "Fiction",
+"how": "search2"
+},
+"pl-smierc-w-breslau": {
+"form": "Fiction",
+"how": "search2"
+},
+"pl-poczatek": {
+"form": "Fiction",
+"how": "search2"
+},
+"the-last-wish": {
+"form": "Fiction",
+"how": "search2"
+},
+"pl-krasnoludki": {
+"form": "Fiction",
+"how": "search2-review"
+},
+"la-charca": {
+"form": "Fiction",
+"how": "search2"
+},
+"passage-to-the-plaza": {
+"form": "Fiction",
+"how": "search2"
+},
+"a-mask-the-colour-of-the-sky": {
+"form": "Fiction",
+"how": "search2"
+},
+"madmen-of-bethlehem": {
+"form": "Fiction",
+"how": "search2"
+},
+"pt-barca-do-inferno": {
+"form": "Drama",
+"how": "search2"
+},
+"pt-portuguese-letters": {
+"form": "Fiction",
+"how": "search2"
+},
+"pt-viagens": {
+"form": "Fiction",
+"how": "search2"
+},
+"pt-pupilas": {
+"form": "Fiction",
+"how": "search2"
+},
+"pt-familia-inglesa": {
+"form": "Fiction",
+"how": "search2"
+},
+"pt-padre-amaro": {
+"form": "Fiction",
+"how": "search2"
+},
+"pt-os-maias": {
+"form": "Fiction",
+"how": "search2"
+},
+"pt-cesario-verde": {
+"form": "Poetry",
+"how": "search2"
+},
+"pt-charneca-em-flor": {
+"form": "Poetry",
+"how": "search2"
+},
+"pt-esteiros": {
+"form": "Fiction",
+"how": "search2"
+},
+"pt-contos-da-montanha": {
+"form": "Fiction",
+"how": "search2"
+},
+"pt-mau-tempo-no-canal": {
+"form": "Fiction",
+"how": "search2"
+},
+"pt-toada-de-portalegre": {
+"form": "Poetry",
+"how": "search2"
+},
+"pt-a-sibila": {
+"form": "Fiction",
+"how": "search2"
+},
+"pt-menina-do-mar": {
+"form": "Fiction",
+"how": "search2"
+},
+"pt-levantado-do-chao": {
+"form": "Fiction",
+"how": "search2"
+},
+"pt-manual-dos-inquisidores": {
+"form": "Fiction",
+"how": "search2"
+},
+"pt-regresso-caravelas": {
+"form": "Fiction",
+"how": "search2"
+},
+"pt-tratado-paixoes": {
+"form": "Fiction",
+"how": "search2"
+},
+"pt-sinais-de-fogo": {
+"form": "Fiction",
+"how": "search2"
+},
+"pt-guardador-rebanhos": {
+"form": "Poetry",
+"how": "search2"
+},
+"rebreanu-ion": {
+"form": "Fiction",
+"how": "search2"
+},
+"moara-cu-noroc": {
+"form": "Fiction",
+"how": "search2"
+},
+"enigma-otiliei": {
+"form": "Fiction",
+"how": "search2"
+},
+"ultima-noapte": {
+"form": "Fiction",
+"how": "search2"
+},
+"intunecare": {
+"form": "Fiction",
+"how": "search2"
+},
+"the-steppe": {
+"form": "Fiction",
+"how": "search2"
+},
+"poem-without-a-hero": {
+"form": "Poetry",
+"how": "search2"
+},
+"pushkin-house": {
+"form": "Fiction",
+"how": "search2"
+},
+"pushkin-hills": {
+"form": "Fiction",
+"how": "search2"
+},
+"reminiscences-tsarskoye": {
+"form": "Poetry",
+"how": "search2"
+},
+"on-the-field-of-kulikovo": {
+"form": "Poetry",
+"how": "search2"
+},
+"poems-about-moscow": {
+"form": "Poetry",
+"how": "search2"
+},
+"childhood-years-bagrov": {
+"form": "Fiction",
+"how": "search2"
+},
+"anna-snegina": {
+"form": "Poetry",
+"how": "search2"
+},
+"front-line-stalingrad": {
+"form": "Fiction",
+"how": "search2"
+},
+"heart-of-parma": {
+"form": "Fiction",
+"how": "search2"
+},
+"vasily-tyorkin": {
+"form": "Poetry",
+"how": "search2"
+},
+"from-siberia": {
+"form": "Life Writing",
+"how": "search2"
+},
+"in-the-depths-of-siberian-mines": {
+"form": "Poetry",
+"how": "search2"
+},
+"makars-dream": {
+"form": "Fiction",
+"how": "search2"
+},
+"my-sister-life": {
+"form": "Poetry",
+"how": "search2"
+},
+"letters-of-a-russian-traveller": {
+"form": "Life Writing",
+"how": "search2-review"
+},
+"murambi-book-of-bones": {
+"form": "Fiction",
+"how": "search2"
+},
+"cuentos-de-amor-locura-muerte": {
+"form": "Fiction",
+"how": "search2"
+},
+"el-olvido-que-seremos": {
+"form": "Life Writing",
+"how": "search2-review"
+},
+"el-pais-de-la-canela": {
+"form": "Fiction",
+"how": "search2"
+},
+"the-book-of-embraces": {
+"form": "Fiction",
+"how": "search2-review"
+},
+"sagarana": {
+"form": "Fiction",
+"how": "search2"
+},
+"o-quinze": {
+"form": "Fiction",
+"how": "search2"
+},
+"incident-in-antares": {
+"form": "Fiction",
+"how": "search2"
+},
+"child-of-the-dark": {
+"form": "Life Writing",
+"how": "search2"
+},
+"an-invincible-memory": {
+"form": "Fiction",
+"how": "search2-review"
+},
+"as-meninas": {
+"form": "Fiction",
+"how": "search2"
+},
+"o-avesso-da-pele": {
+"form": "Fiction",
+"how": "search2"
+},
+"la-grande-saer": {
+"form": "Fiction",
+"how": "search2"
+},
+"el-vuelo-de-la-reina": {
+"form": "Fiction",
+"how": "search2"
+},
+"lavoura-arcaica": {
+"form": "Fiction",
+"how": "search2"
+},
+"libertinagem": {
+"form": "Poetry",
+"how": "search2"
+},
+"um-defeito-de-cor": {
+"form": "Fiction",
+"how": "search2"
+},
+"cancao-para-ninar-menino-grande": {
+"form": "Fiction",
+"how": "search2"
+},
+"putas-asesinas": {
+"form": "Fiction",
+"how": "search2"
+},
+"el-mundo-es-ancho-y-ajeno": {
+"form": "Fiction",
+"how": "search2"
+},
+"la-palabra-del-mudo": {
+"form": "Fiction",
+"how": "search2"
+},
+"la-tejedora-de-coronas": {
+"form": "Fiction",
+"how": "search2"
+},
+"la-casa-grande": {
+"form": "Fiction",
+"how": "search2"
+},
+"el-desbarrancadero": {
+"form": "Fiction",
+"how": "search2"
+},
+"la-chaskanawi": {
+"form": "Fiction",
+"how": "search2"
+},
+"obscene-madame-d": {
+"form": "Fiction",
+"how": "search2"
+},
+"sao-bernardo": {
+"form": "Fiction",
+"how": "search2"
+},
+"poemas-humanos": {
+"form": "Poetry",
+"how": "search2"
+},
+"spain-take-this-chalice": {
+"form": "Poetry",
+"how": "search2"
+},
+"det-gar-an": {
+"form": "Fiction",
+"how": "search2"
+},
+"emil-of-lonneberga": {
+"form": "Fiction",
+"how": "search2-review"
+},
+"visoska-kronika": {
+"form": "Fiction",
+"how": "search2"
+},
+"to-noc-sem-jo-videl": {
+"form": "Fiction",
+"how": "search2"
+},
+"the-belly-of-the-atlantic": {
+"form": "Fiction",
+"how": "search2"
+},
+"maps-farah": {
+"form": "Fiction",
+"how": "search2"
+},
+"the-sail-and-the-storm": {
+"form": "Fiction",
+"how": "search2"
+},
+"bangkok-8": {
+"form": "Fiction",
+"how": "search2"
+},
+"hurramabad-volos": {
+"form": "Fiction",
+"how": "search2"
+},
+"thus-spoke-abu-huraira": {
+"form": "Fiction",
+"how": "search2"
+},
+"the-italian-mabkhout": {
+"form": "Fiction",
+"how": "search2"
+},
+"aylak-adam": {
+"form": "Fiction",
+"how": "search2"
+},
+"puslu-kitalar-atlasi": {
+"form": "Fiction",
+"how": "search2"
+},
+"bereketli-topraklar": {
+"form": "Fiction",
+"how": "search2"
+},
+"cevdet-bey": {
+"form": "Fiction",
+"how": "search2"
+},
+"season-in-hakkari": {
+"form": "Fiction",
+"how": "search2"
+},
+"the-shipmaster": {
+"form": "Fiction",
+"how": "search2"
+},
+"do-the-oxen-low": {
+"form": "Fiction",
+"how": "search2"
+},
+"stolen-happiness": {
+"form": "Drama",
+"how": "search2"
+},
+"tower-of-london-soseki": {
+"form": "Fiction",
+"how": "search2"
+},
+"paddington": {
+"form": "Fiction",
+"how": "search2"
+},
+"why-be-happy-when-you-could-be-normal": {
+"form": "Life Writing",
+"how": "search2"
+},
+"autobiography-mill": {
+"form": "Life Writing",
+"how": "search2"
+},
+"conquest-of-happiness": {
+"form": "Essays & Ideas",
+"how": "search2"
+},
+"autobiography-russell": {
+"form": "Life Writing",
+"how": "search2"
+},
+"richelieu-play": {
+"form": "Drama",
+"how": "search2"
+},
+"poe-tales": {
+"form": "Fiction",
+"how": "search2"
+},
+"my-first-summer": {
+"form": "Life Writing",
+"how": "search2"
+},
+"oliver-poems": {
+"form": "Poetry",
+"how": "search2"
+},
+"barbarian-days": {
+"form": "Life Writing",
+"how": "search2"
+},
+"poetics-of-relation": {
+"form": "Essays & Ideas",
+"how": "search2"
+},
+"upstream-oliver": {
+"form": "Essays & Ideas",
+"how": "search2"
+},
+"wanderlust-solnit": {
+"form": "Essays & Ideas",
+"how": "search2"
+},
+"bi-vo": {
+"form": "Fiction",
+"how": "search2"
+},
+"mountains-sing": {
+"form": "Fiction",
+"how": "search2"
+},
+"endless-field": {
+"form": "Fiction",
+"how": "search2"
+},
+"patchwork-banda-aaku": {
+"form": "Fiction",
+"how": "search2"
+},
+"bones-hove": {
+"form": "Fiction",
+"how": "search2"
+},
+"boris-i-rei-dandorra": {
+"form": "Fiction",
+"how": "site"
+},
+"sand-fish-gargash": {
+"form": "Fiction",
+"how": "site"
+},
+"temporary-people": {
+"form": "Fiction",
+"how": "site"
+},
+"three-apples-fell-from-the-sky": {
+"form": "Fiction",
+"how": "site"
+},
+"home-of-the-blizzard": {
+"form": "Life Writing",
+"how": "site"
+},
+"scotts-last-expedition": {
+"form": "Life Writing",
+"how": "site"
+},
+"the-south-pole-amundsen": {
+"form": "Life Writing",
+"how": "site"
+},
+"at-lenau-poems": {
+"form": "Poetry",
+"how": "site"
+},
+"at-stirring-times": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"at-ursache": {
+"form": "Life Writing",
+"how": "site"
+},
+"at-waldheimat": {
+"form": "Life Writing",
+"how": "site"
+},
+"rod-jergovic": {
+"form": "Fiction",
+"how": "site"
+},
+"amar-meyebela": {
+"form": "Life Writing",
+"how": "site"
+},
+"nirbachita-column": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"padma-nadir-majhi": {
+"form": "Fiction",
+"how": "site"
+},
+"comtesse-des-digues": {
+"form": "Fiction",
+"how": "site"
+},
+"happe-chair": {
+"form": "Fiction",
+"how": "site"
+},
+"het-been": {
+"form": "Fiction",
+"how": "site"
+},
+"oostakkerse-gedichten": {
+"form": "Poetry",
+"how": "site"
+},
+"crepuscule-des-temps-anciens": {
+"form": "Fiction",
+"how": "site"
+},
+"the-meeting-point": {
+"form": "Fiction",
+"how": "site"
+},
+"beyond-sky-and-earth": {
+"form": "Life Writing",
+"how": "site"
+},
+"circle-of-karma": {
+"form": "Fiction",
+"how": "site"
+},
+"radio-shangri-la": {
+"form": "Life Writing",
+"how": "site"
+},
+"dudka-bielaruskaja": {
+"form": "Poetry",
+"how": "site"
+},
+"kalasy-pad-siarpom-tvaim": {
+"form": "Fiction",
+"how": "site"
+},
+"liudzi-na-balocie": {
+"form": "Fiction",
+"how": "site"
+},
+"novaja-ziamlia": {
+"form": "Poetry",
+"how": "site"
+},
+"piesnia-pra-zubra": {
+"form": "Poetry",
+"how": "site"
+},
+"sliachcic-zavalnia": {
+"form": "Fiction",
+"how": "site"
+},
+"vianok": {
+"form": "Poetry",
+"how": "site"
+},
+"essex-county": {
+"form": "Comics",
+"how": "site"
+},
+"klondike-berton": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"the-birth-house": {
+"form": "Fiction",
+"how": "site"
+},
+"the-outlander-adamson": {
+"form": "Fiction",
+"how": "site"
+},
+"black-moses": {
+"form": "Fiction",
+"how": "site"
+},
+"atop-the-mountains": {
+"form": "Fiction",
+"how": "site"
+},
+"ballad-of-the-army-carts": {
+"form": "Poetry",
+"how": "site"
+},
+"brothers": {
+"form": "Fiction",
+"how": "site"
+},
+"cn-bus-stop": {
+"form": "Drama",
+"how": "site"
+},
+"criminal-lu-yanshi": {
+"form": "Fiction",
+"how": "site"
+},
+"crocodile-address": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"eastern-and-western-cultures-and-their-philosophies": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"first-brazier": {
+"form": "Fiction",
+"how": "site"
+},
+"five-spice-street": {
+"form": "Fiction",
+"how": "site"
+},
+"gazing-at-mount-tai": {
+"form": "Poetry",
+"how": "site"
+},
+"gone-rainy-season": {
+"form": "Fiction",
+"how": "site"
+},
+"half-of-man": {
+"form": "Fiction",
+"how": "site"
+},
+"i-ching": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"importance-of-living": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"instructions-for-practical-living": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"letter-to-my-wife": {
+"form": "Life Writing",
+"how": "site"
+},
+"liuzhou-city-tower": {
+"form": "Poetry",
+"how": "site"
+},
+"lotus-creek": {
+"form": "Fiction",
+"how": "site"
+},
+"lushan-waterfall": {
+"form": "Poetry",
+"how": "site"
+},
+"maverick-pig": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"mooring-on-the-qinhuai": {
+"form": "Poetry",
+"how": "site"
+},
+"passage-of-time": {
+"form": "Fiction",
+"how": "site"
+},
+"peking-man": {
+"form": "Drama",
+"how": "site"
+},
+"prime-minister-of-shu": {
+"form": "Poetry",
+"how": "site"
+},
+"red-cliff-ode": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"shijing": {
+"form": "Poetry",
+"how": "site"
+},
+"songs-of-tsangyang-gyatso": {
+"form": "Poetry",
+"how": "site"
+},
+"theory-of-rural-reconstruction": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"thoughts-on-ancient-sites": {
+"form": "Poetry",
+"how": "site"
+},
+"three-sisters-bi-feiyu": {
+"form": "Fiction",
+"how": "site"
+},
+"west-hunan-sketches": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"yellow-mud-street": {
+"form": "Fiction",
+"how": "site"
+},
+"yueyang-tower-record": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"isla-hombres-solos": {
+"form": "Fiction",
+"how": "site"
+},
+"la-edad-de-oro": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"la-novela-de-mi-vida": {
+"form": "Fiction",
+"how": "site"
+},
+"ammochostos-vasilevousa": {
+"form": "Poetry",
+"how": "site"
+},
+"cz-kytice": {
+"form": "Poetry",
+"how": "site"
+},
+"cz-sama-laska": {
+"form": "Poetry",
+"how": "site"
+},
+"cz-zahradnikuv-rok": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"elizabeth-in-rugen": {
+"form": "Fiction",
+"how": "site"
+},
+"laocoon": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"luther-bible": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"poetry-language-thought": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"todtnauberg": {
+"form": "Poetry",
+"how": "site"
+},
+"white-rose-leaflets": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"beowulf": {
+"form": "Poetry",
+"how": "site"
+},
+"line-in-the-world": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"lasnamae-lunastaja": {
+"form": "Fiction",
+"how": "site"
+},
+"sipsik": {
+"form": "Fiction",
+"how": "site"
+},
+"eg-women-and-sex": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"asmara-addio": {
+"form": "Fiction",
+"how": "site"
+},
+"es-retirado-en-la-paz": {
+"form": "Poetry",
+"how": "site"
+},
+"illuminations-benjamin": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"la-nave-de-los-locos": {
+"form": "Fiction",
+"how": "site"
+},
+"wounded-sea-nandan": {
+"form": "Fiction",
+"how": "site"
+},
+"being-and-having": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"fr-alsace-rust-gold": {
+"form": "Life Writing",
+"how": "site"
+},
+"fr-art-moderne": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"on-the-edge-of-the-primeval-forest": {
+"form": "Life Writing",
+"how": "site"
+},
+"travels-in-west-africa": {
+"form": "Life Writing",
+"how": "site"
+},
+"flower-valley": {
+"form": "Fiction",
+"how": "site"
+},
+"saga-of-erik-the-red": {
+"form": "Fiction",
+"how": "site"
+},
+"travels-interior-africa": {
+"form": "Life Writing",
+"how": "site"
+},
+"beggar": {
+"form": "Fiction",
+"how": "site"
+},
+"cavafy": {
+"form": "Poetry",
+"how": "site"
+},
+"discourses-of-epictetus": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"great-chimera": {
+"form": "Fiction",
+"how": "site"
+},
+"honour-money": {
+"form": "Fiction",
+"how": "site"
+},
+"ismail-ferik": {
+"form": "Fiction",
+"how": "site"
+},
+"karyotakis": {
+"form": "Poetry",
+"how": "site"
+},
+"makriyannis": {
+"form": "Life Writing",
+"how": "site"
+},
+"ritsos": {
+"form": "Poetry",
+"how": "site"
+},
+"schoolmistress": {
+"form": "Fiction",
+"how": "site"
+},
+"seferis": {
+"form": "Poetry",
+"how": "site"
+},
+"twilight-return": {
+"form": "Fiction",
+"how": "site"
+},
+"popol-vuh": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"house-of-pride": {
+"form": "Fiction",
+"how": "site"
+},
+"belladonna-drndic": {
+"form": "Fiction",
+"how": "site"
+},
+"dragojevic-poems": {
+"form": "Poetry",
+"how": "site"
+},
+"eeg-drndic": {
+"form": "Fiction",
+"how": "site"
+},
+"leica-format": {
+"form": "Fiction",
+"how": "site"
+},
+"ujevic-poems": {
+"form": "Poetry",
+"how": "site"
+},
+"irish-rm": {
+"form": "Fiction",
+"how": "site"
+},
+"kavanagh-poems": {
+"form": "Poetry",
+"how": "site"
+},
+"tain": {
+"form": "Fiction",
+"how": "site"
+},
+"this-is-happiness": {
+"form": "Fiction",
+"how": "site"
+},
+"what-the-wind-knows": {
+"form": "Fiction",
+"how": "site"
+},
+"yeats-poems": {
+"form": "Poetry",
+"how": "site"
+},
+"young-skins": {
+"form": "Fiction",
+"how": "site"
+},
+"destinies-madhoun": {
+"form": "Fiction",
+"how": "site"
+},
+"valley-of-strength": {
+"form": "Fiction",
+"how": "site"
+},
+"life-divine": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"way-of-the-bodhisattva": {
+"form": "Poetry",
+"how": "site"
+},
+"arabian-nights": {
+"form": "Fiction",
+"how": "site"
+},
+"epic-of-gilgamesh": {
+"form": "Poetry",
+"how": "site"
+},
+"bustan": {
+"form": "Poetry",
+"how": "site"
+},
+"deliverance-from-error": {
+"form": "Life Writing",
+"how": "site"
+},
+"gulistan": {
+"form": "Fiction",
+"how": "site"
+},
+"tadhkirat-al-awliya": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"laxdaela-saga": {
+"form": "Fiction",
+"how": "site"
+},
+"moonstone-sjon": {
+"form": "Fiction",
+"how": "site"
+},
+"njals-saga": {
+"form": "Fiction",
+"how": "site"
+},
+"nonni": {
+"form": "Fiction",
+"how": "site"
+},
+"skibe-paa-himlen": {
+"form": "Fiction",
+"how": "site"
+},
+"cuttlefish-bones": {
+"form": "Poetry",
+"how": "site"
+},
+"leper-of-aosta": {
+"form": "Fiction",
+"how": "site"
+},
+"little-flowers-of-st-francis": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"a-cow-called-boy": {
+"form": "Fiction",
+"how": "site"
+},
+"hurricane-salkey": {
+"form": "Fiction",
+"how": "site"
+},
+"my-father-sun-sun-johnson": {
+"form": "Fiction",
+"how": "site"
+},
+"the-cloud-with-the-silver-lining": {
+"form": "Fiction",
+"how": "site"
+},
+"the-harder-they-come": {
+"form": "Fiction",
+"how": "site"
+},
+"the-lunatic-winkler": {
+"form": "Fiction",
+"how": "site"
+},
+"story-of-a-city": {
+"form": "Life Writing",
+"how": "site"
+},
+"you-as-of-today": {
+"form": "Fiction",
+"how": "site"
+},
+"essays-in-zen-buddhism": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"shobogenzo": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"taketori": {
+"form": "Fiction",
+"how": "site"
+},
+"tale-of-the-heike": {
+"form": "Fiction",
+"how": "site"
+},
+"tales-of-ise": {
+"form": "Fiction",
+"how": "site"
+},
+"tsugaru": {
+"form": "Life Writing",
+"how": "site"
+},
+"coming-to-birth": {
+"form": "Fiction",
+"how": "site"
+},
+"river-and-the-source": {
+"form": "Fiction",
+"how": "site"
+},
+"epic-of-manas": {
+"form": "Poetry",
+"how": "site"
+},
+"a-girl-called-eel": {
+"form": "Fiction",
+"how": "site"
+},
+"a-state-of-independence": {
+"form": "Fiction",
+"how": "site"
+},
+"girl-with-seven-names": {
+"form": "Life Writing",
+"how": "site"
+},
+"the-guest-hwang": {
+"form": "Fiction",
+"how": "site"
+},
+"muddy-stream": {
+"form": "Fiction",
+"how": "site"
+},
+"mujin-gihaeng": {
+"form": "Fiction",
+"how": "site"
+},
+"toji-land": {
+"form": "Fiction",
+"how": "site"
+},
+"fur-immer-die-alpen": {
+"form": "Fiction",
+"how": "site"
+},
+"the-house-at-sugar-beach": {
+"form": "Life Writing",
+"how": "site"
+},
+"balta-drobule": {
+"form": "Fiction",
+"how": "site"
+},
+"mano-vardas-maryte": {
+"form": "Fiction",
+"how": "site"
+},
+"tula": {
+"form": "Fiction",
+"how": "site"
+},
+"vilniaus-pokeris": {
+"form": "Fiction",
+"how": "site"
+},
+"amok-forgiarini": {
+"form": "Fiction",
+"how": "site"
+},
+"bille": {
+"form": "Fiction",
+"how": "site"
+},
+"epifanijas": {
+"form": "Poetry",
+"how": "site"
+},
+"kakisa-dzirnavas": {
+"form": "Fiction",
+"how": "site"
+},
+"liktena-lidumnieki": {
+"form": "Fiction",
+"how": "site"
+},
+"pasakas-par-ziediem": {
+"form": "Fiction",
+"how": "site"
+},
+"din-calidor": {
+"form": "Fiction",
+"how": "site"
+},
+"hronicul-gainarilor": {
+"form": "Fiction",
+"how": "site"
+},
+"povestea-cu-cocosul-rosu": {
+"form": "Fiction",
+"how": "site"
+},
+"zbor-frant": {
+"form": "Fiction",
+"how": "site"
+},
+"presque-songes": {
+"form": "Poetry",
+"how": "site"
+},
+"melal": {
+"form": "Fiction",
+"how": "site"
+},
+"not-out-of-hate": {
+"form": "Fiction",
+"how": "site"
+},
+"secret-history-of-the-mongols": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"the-desert-and-the-drum": {
+"form": "Fiction",
+"how": "site"
+},
+"dun-karm-poems": {
+"form": "Poetry",
+"how": "site"
+},
+"i-will-try-kayira": {
+"form": "Life Writing",
+"how": "site"
+},
+"hikayat-hang-tuah": {
+"form": "Fiction",
+"how": "site"
+},
+"liu-su-di": {
+"form": "Fiction",
+"how": "site"
+},
+"sheltering-desert": {
+"form": "Life Writing",
+"how": "site"
+},
+"an-image-of-africa": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"lisica-ugresic": {
+"form": "Fiction",
+"how": "site"
+},
+"mariken-van-nieumeghen": {
+"form": "Drama",
+"how": "site"
+},
+"ministarstvo-boli": {
+"form": "Fiction",
+"how": "site"
+},
+"spaanschen-brabander": {
+"form": "Drama",
+"how": "site"
+},
+"titaantjes": {
+"form": "Fiction",
+"how": "site"
+},
+"ja-vi-elsker": {
+"form": "Poetry",
+"how": "site"
+},
+"nordlands-trompet": {
+"form": "Poetry",
+"how": "site"
+},
+"can-you-tolerate-this": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"frame-autobiography": {
+"form": "Life Writing",
+"how": "site"
+},
+"pounamu-pounamu": {
+"form": "Fiction",
+"how": "site"
+},
+"tangi": {
+"form": "Fiction",
+"how": "site"
+},
+"the-10pm-question": {
+"form": "Fiction",
+"how": "site"
+},
+"great-divide-henriquez": {
+"form": "Fiction",
+"how": "site"
+},
+"crocodile-eri": {
+"form": "Fiction",
+"how": "site"
+},
+"chakiwara-mein-visaal": {
+"form": "Fiction",
+"how": "site"
+},
+"pl-akropolis": {
+"form": "Drama",
+"how": "site"
+},
+"pl-czarny-ogrod": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"pl-eichendorff-gedichte": {
+"form": "Poetry",
+"how": "site"
+},
+"pl-jak-kochac-dziecko": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"pl-notes-life-letters": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"pl-poemat-lublin": {
+"form": "Poetry",
+"how": "site"
+},
+"pl-puszcza-jodlowa": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"pl-szosta-klepka": {
+"form": "Fiction",
+"how": "site"
+},
+"pl-tetmajer-poezje": {
+"form": "Poetry",
+"how": "site"
+},
+"pl-treblinka-hell": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"pl-w-tatrach": {
+"form": "Poetry",
+"how": "site"
+},
+"poema-en-veinte-surcos": {
+"form": "Poetry",
+"how": "site"
+},
+"leaves-of-olives": {
+"form": "Poetry",
+"how": "site"
+},
+"out-of-place": {
+"form": "Life Writing",
+"how": "site"
+},
+"pt-antero-sonnets": {
+"form": "Poetry",
+"how": "site"
+},
+"pt-aparicao": {
+"form": "Fiction",
+"how": "site"
+},
+"pt-beckford-alcobaca": {
+"form": "Life Writing",
+"how": "site"
+},
+"pt-bocage-sonnets": {
+"form": "Poetry",
+"how": "site"
+},
+"pt-cantigas-dinis": {
+"form": "Poetry",
+"how": "site"
+},
+"pt-cronica-joao-i": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"pt-galveias": {
+"form": "Fiction",
+"how": "site"
+},
+"pt-ilhas-desconhecidas": {
+"form": "Life Writing",
+"how": "site"
+},
+"pt-lendas-e-narrativas": {
+"form": "Fiction",
+"how": "site"
+},
+"pt-maranus": {
+"form": "Poetry",
+"how": "site"
+},
+"pt-os-meus-amores": {
+"form": "Fiction",
+"how": "site"
+},
+"pt-os-pescadores": {
+"form": "Life Writing",
+"how": "site"
+},
+"pt-pessoa-poems": {
+"form": "Poetry",
+"how": "site"
+},
+"pt-quando-os-lobos-uivam": {
+"form": "Fiction",
+"how": "site"
+},
+"pt-sophia-poems": {
+"form": "Poetry",
+"how": "site"
+},
+"love-comes-later": {
+"form": "Fiction",
+"how": "site"
+},
+"at-the-lucky-hand": {
+"form": "Fiction",
+"how": "site"
+},
+"my-familys-role-in-the-world-revolution": {
+"form": "Fiction",
+"how": "site"
+},
+"the-use-of-man": {
+"form": "Fiction",
+"how": "site"
+},
+"blockade-book": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"commandant-of-bugulma": {
+"form": "Fiction",
+"how": "site"
+},
+"dream-in-polar-fog": {
+"form": "Fiction",
+"how": "site"
+},
+"in-a-room-and-a-half": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"last-bow": {
+"form": "Fiction",
+"how": "site"
+},
+"life-of-avvakum": {
+"form": "Life Writing",
+"how": "site"
+},
+"meshchora-side": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"village-folk": {
+"form": "Fiction",
+"how": "site"
+},
+"voronezh-notebooks": {
+"form": "Poetry",
+"how": "site"
+},
+"zima-junction": {
+"form": "Poetry",
+"how": "site"
+},
+"a-hen-lispector": {
+"form": "Fiction",
+"how": "site"
+},
+"desolacion": {
+"form": "Poetry",
+"how": "site"
+},
+"dois-irmaos": {
+"form": "Fiction",
+"how": "site"
+},
+"el-astillero": {
+"form": "Fiction",
+"how": "site"
+},
+"juan-de-la-rosa": {
+"form": "Fiction",
+"how": "site"
+},
+"la-novela-luminosa": {
+"form": "Fiction",
+"how": "site"
+},
+"lo-que-no-tiene-nombre": {
+"form": "Life Writing",
+"how": "site"
+},
+"nunca-mas": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"o-som-do-rugido-da-onca": {
+"form": "Fiction",
+"how": "site"
+},
+"santo-oficio-de-la-memoria": {
+"form": "Fiction",
+"how": "site"
+},
+"silva-poesias": {
+"form": "Poetry",
+"how": "site"
+},
+"the-alternative-saunana": {
+"form": "Fiction",
+"how": "site"
+},
+"guitar-and-concertina": {
+"form": "Poetry",
+"how": "site"
+},
+"fistful-of-colours": {
+"form": "Fiction",
+"how": "site"
+},
+"state-of-emergency-tiang": {
+"form": "Fiction",
+"how": "site"
+},
+"ja-malkac": {
+"form": "Fiction",
+"how": "site"
+},
+"prostonarodne-slovenske-povesti": {
+"form": "Fiction",
+"how": "site"
+},
+"remarks-on-several-parts-of-italy": {
+"form": "Life Writing",
+"how": "site"
+},
+"chants-dombre": {
+"form": "Poetry",
+"how": "site"
+},
+"equador": {
+"form": "Fiction",
+"how": "site"
+},
+"revulsion-castellanos-moya": {
+"form": "Fiction",
+"how": "site"
+},
+"solito-zamora": {
+"form": "Life Writing",
+"how": "site"
+},
+"remorse-test": {
+"form": "Fiction",
+"how": "site"
+},
+"the-epidemic-rahib": {
+"form": "Fiction",
+"how": "site"
+},
+"the-vortex-kilani": {
+"form": "Fiction",
+"how": "site"
+},
+"weeding-the-flowerbeds": {
+"form": "Life Writing",
+"how": "site"
+},
+"luk-isan": {
+"form": "Fiction",
+"how": "site"
+},
+"rudaki-poems": {
+"form": "Poetry",
+"how": "site"
+},
+"magtymguly-poems": {
+"form": "Poetry",
+"how": "site"
+},
+"tale-of-aypi": {
+"form": "Fiction",
+"how": "site"
+},
+"the-pillar-of-salt": {
+"form": "Fiction",
+"how": "site"
+},
+"tales-of-the-tikongs": {
+"form": "Fiction",
+"how": "site"
+},
+"a-brighter-sun": {
+"form": "Fiction",
+"how": "site"
+},
+"the-year-in-san-fernando": {
+"form": "Fiction",
+"how": "site"
+},
+"where-the-hell-is-tuvalu": {
+"form": "Life Writing",
+"how": "site"
+},
+"utenzi-wa-vita-vya-uhuru": {
+"form": "Poetry",
+"how": "site"
+},
+"dancing-in-odessa": {
+"form": "Poetry",
+"how": "site"
+},
+"mesopotamia": {
+"form": "Fiction",
+"how": "site"
+},
+"on-the-wings-of-songs": {
+"form": "Poetry",
+"how": "site"
+},
+"after-babel": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"arnold-new-poems": {
+"form": "Poetry",
+"how": "site"
+},
+"art-of-travel": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"cambridge-i-knew": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"clare-poems": {
+"form": "Poetry",
+"how": "site"
+},
+"glens-of-antrim": {
+"form": "Poetry",
+"how": "site"
+},
+"hopkins-poems": {
+"form": "Poetry",
+"how": "site"
+},
+"if-only-they-could-talk": {
+"form": "Fiction",
+"how": "site"
+},
+"judith-hearne": {
+"form": "Fiction",
+"how": "site"
+},
+"keats-letters": {
+"form": "Life Writing",
+"how": "site"
+},
+"london-miscellany": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"saying-goodbye-cambridge": {
+"form": "Poetry",
+"how": "site"
+},
+"to-the-river": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"week-at-the-airport": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"yr-arwr": {
+"form": "Poetry",
+"how": "site"
+},
+"belonging-hooks": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"dickinson-poems": {
+"form": "Poetry",
+"how": "site"
+},
+"history-adams": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"loves-knowledge": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"playing-in-the-dark": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"savage-dreams": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"specimen-days": {
+"form": "Life Writing",
+"how": "site"
+},
+"stevens-collected-poems": {
+"form": "Poetry",
+"how": "site"
+},
+"devils-dance": {
+"form": "Fiction",
+"how": "site"
+},
+"spirits-in-the-dark": {
+"form": "Fiction",
+"how": "site"
+},
+"dust-child": {
+"form": "Fiction",
+"how": "site"
+},
+"miracle-of-mindfulness": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"leaves-of-the-banyan-tree": {
+"form": "Fiction",
+"how": "site"
+},
+"a-land-without-jasmine": {
+"form": "Fiction",
+"how": "site"
+},
+"boyhood-coetzee": {
+"form": "Fiction",
+"how": "site"
+},
+"native-life-in-south-africa": {
+"form": "Essays & Ideas",
+"how": "site"
+},
+"uncle-remus": {
+"form": "Fiction",
+"how": "site-new"
+},
+"riprap": {
+"form": "Poetry",
+"how": "site-new"
+},
+"the-rules-of-attraction": {
+"form": "Fiction",
+"how": "site-new"
+},
+"piskaryovskoye-epitaph": {
+"form": "Poetry",
+"how": "site-new"
+},
+"el-dulce-dano": {
+"form": "Poetry",
+"how": "site-new"
+},
+"the-vampyre": {
+"form": "Fiction",
+"how": "site-new"
+},
+"grasmere-journals": {
+"form": "Life Writing",
+"how": "site-new"
+},
+"wreath-of-sonnets": {
+"form": "Poetry",
+"how": "site-new"
+},
+"bridge-over-the-river-kwai": {
+"form": "Fiction",
+"how": "site-new"
+}
+}

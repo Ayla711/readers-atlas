@@ -70,7 +70,7 @@ def validate():
     check(60 <= len(places) <= 80, f'batch: expected 60–80 places, got {len(places)}')
     check(len(lines) == 60, f'batch: expected 60 lines, got {len(lines)}')
     for b in books:
-        required(b, ['title', 'title_zh', 'author', 'author_zh', 'year', 'orig_lang', 'source_url'], b['id'])
+        required(b, ['title', 'title_zh', 'author', 'author_zh', 'year', 'orig_lang', 'form', 'source_url'], b['id'])
         check(isinstance(b.get('public_domain'), bool), f"{b['id']}: public_domain boolean")
         check(b.get('orig_lang') == 'en', f"{b['id']}: non-English requires extra review")
     copyright_evidence = {}

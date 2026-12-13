@@ -104,9 +104,13 @@ def verse_lines(book, start, n):
                     return "\n".join(out)
     raise SystemExit(f"not found in {book}: {start}")
 
-def B(id, title, title_zh, author, author_zh, year, pg, pd=True):
+FORMS = ("Fiction", "Poetry", "Drama", "Essays & Ideas", "Life Writing", "Comics")
+
+def B(id, title, title_zh, author, author_zh, year, pg, pd=True, *, form):
+    """form is required: one of FORMS (rules in docs/genre-tags-proposal-1211.md)."""
+    assert form in FORMS, (id, form)
     return dict(id=id, title=title, title_zh=title_zh, author=author, author_zh=author_zh, year=year, orig_lang="en",
-                public_domain=pd, source_url=G + str(pg))
+                form=form, public_domain=pd, source_url=G + str(pg))
 
 def P(id, name, name_zh, lat, lon, st, su, type, **kw):
     d = dict(id=id, country=COUNTRY, name=name, name_zh=name_zh, lat=lat, lon=lon, place_type=type)

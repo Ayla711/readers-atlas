@@ -67,6 +67,7 @@ packs/<country>/            country 用 ISO 3166-1 两位小写代码：us、cn�
     "author_zh": "赫尔曼·梅尔维尔",
     "year": "1851",
     "orig_lang": "en",
+    "form": "Fiction",
     "public_domain": true,
     "source_url": "https://www.gutenberg.org/ebooks/2701",
     "aliases": ["Moby Dick", "The Whale"]
@@ -76,6 +77,7 @@ packs/<country>/            country 用 ISO 3166-1 两位小写代码：us、cn�
 
 - `public_domain` 按作者去世是否满 70 年判断（以网站所在的英国规则为准，不按美国的出版年规则）。**中国作品例外：按中国著作权法，作者去世满 50 年即为 `true`**（11-10 决定 A-23）。拿不准就填 `false`，宁可只写场景说明。
 - 原作不是英文的书，加 `title_orig`、`author_orig`（原文书名和作者名，只用于搜索），`orig_lang` 用 BCP-47（`zh`、`fr`、`de`、`ru`、`it`、`es`、`la`……）。
+- `form` 必填，是作品的类型，六选一：`Fiction`、`Poetry`、`Drama`、`Essays & Ideas`、`Life Writing`、`Comics`。怎么归按 [genre-tags-proposal-1211.md](genre-tags-proposal-1211.md) 的规则（比如书信体小说归 Fiction，诗剧归 Drama，亲身经历归 Life Writing、采访调查归 Essays & Ideas）；要有依据，拿不准就在交付说明里写明。
 - 一本书只填一位作者。合著的书，第二位作者放进 `aliases`，这样能搜到。
 - 同一位作者的 `author` 拼法在所有包里必须完全一致（比如都写 `Mark Twain`，不要一处 `Samuel Clemens`）。网站按这个字符串聚合作者页。
 
