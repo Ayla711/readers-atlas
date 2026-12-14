@@ -241,6 +241,7 @@ body.lang-zh .country-label .cl-counts { font-style: normal; }
 #map .marker:focus-visible .m-ring { opacity: 1; stroke: var(--ink); stroke-width: 2; }
 /* place photo (pilgrimage and film places): full panel width, credit line underneath */
 .place-photo { margin: 4px 0 16px; }
+.actions + .place-photo { margin-top: 16px; } /* a comic's picture on its book page, below the shelf buttons */
 .place-photo img {
   display: block; width: 100%; height: auto; border-radius: var(--radius-lg);
   border: 1px solid var(--paper-line); box-shadow: var(--shadow-card); background: var(--paper);

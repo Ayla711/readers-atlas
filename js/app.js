@@ -2613,6 +2613,7 @@
       fitBounds(cx - dx, cy - dy, cx + dx, cy + dy, chromeInsets(), true);
     }
   }
+  // A comic may carry one picture (b.image, same shape as a place photo): words alone say little about a drawn work.
   function renderBook(bid, keepScroll) {
     const t = T();
     const b = books.get(bid);
@@ -2632,6 +2633,7 @@
         <button class="btn ${shelf === "read" ? "is-on" : ""}" data-shelf="read" data-id="${bid}">${t.read}</button>
         <button class="btn ${me.faves.has(bid) ? "is-on" : ""}" data-fave="${bid}">${me.faves.has(bid) ? t.faved : t.fave}</button>
       </div>
+      ${b.image ? figureHTML(b.image) : ""}
       ${uniq.length ? `<h3>${t.placesOnMap}</h3><ul class="place-list">${uniq.map(placeRow).join("")}</ul>` : ""}
       ${lines.length ? `<h3>${t.bookExcerpts}</h3>${lines.map((l) => quoteHTML(l, "place")).join("")}` : `<p class="empty-note">${t.bookEmpty}</p>`}
       <h3>${t.myNotes}</h3>

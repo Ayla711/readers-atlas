@@ -127,6 +127,17 @@ for (const p of places) {
     if (ph.width && ph.height && ph.width < ph.height) err(`${label}: portrait images are not used`);
   });
 }
+// a comic may carry one picture on its book page (book.image): the licence rules of a place photo, and a caption saying what it shows.
+// A page of a comic may be upright, so a portrait picture is allowed here, up to 1.4 times as tall as it is wide.
+for (const b of books) {
+  if (!b.image) continue;
+  const label = `book ${b.id} image`, ph = b.image;
+  if (b.form !== "Comics") err(`${label}: only comics carry a picture`);
+  need(ph, ["file", "author", "license", "license_url", "source", "alt_en", "alt_zh", "caption_en", "caption_zh"], label);
+  if (ph.license && !PHOTO_LICENSE.test(ph.license)) err(`${label}: licence "${ph.license}" is not on the allowed list`);
+  if (ph.file && !fs.existsSync(path.join(__dirname, "..", ph.file))) err(`${label}: file ${ph.file} is missing`);
+  if (ph.width && ph.height && ph.height > ph.width * 1.4) err(`${label}: the picture is too tall (more than 1.4 times its width)`);
+}
 const placeRegion = {};
 for (const p of places) {
   const label = `place ${p.id}`;
