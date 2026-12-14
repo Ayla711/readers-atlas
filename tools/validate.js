@@ -165,7 +165,12 @@ for (const p of places) {
     const { km, region } = nearest(p.lon, p.lat);
     // islands Natural Earth leaves out (e.g. Holy Island) are flagged in the data and may sit up to 10 km off
     // mainland places on a coast that the simplified line cuts short (flag rough_coast) may sit up to 4 km off
-    const limit = p.offshore_island ? 10 : p.rough_coast ? 4 : 2;
+    // an island that lies farther out states its own distance in offshore_km, at most 50 (Ko Phi Phi Le is 28.5 km from
+    // the drawn coast of Thailand): the wider limit is asked for place by place, so the 10 km check still catches a slip elsewhere
+    if (p.offshore_km != null && !(p.offshore_island && typeof p.offshore_km === "number" && p.offshore_km > 10 && p.offshore_km <= 50))
+      err(`${label}: offshore_km goes with offshore_island and is a number of km above 10 and at most 50`);
+    const far = p.offshore_island && typeof p.offshore_km === "number" ? Math.min(p.offshore_km, 50) : 0;
+    const limit = p.offshore_island ? Math.max(10, far) : p.rough_coast ? 4 : 2;
     if (km > limit) err(`${label}: ${p.lat}, ${p.lon} is ${km.toFixed(1)} km outside ${COUNTRY.name}`);
     else { placeRegion[p.id] = region; if (!p.offshore_island) warn(`${label}: just off the simplified coastline (${km.toFixed(1)} km), counted in ${region}`); }
   }

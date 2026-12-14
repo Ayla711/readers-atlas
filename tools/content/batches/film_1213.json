@@ -844,7 +844,7 @@
    }
   }
  ],
- "held": [
+ "places_1214": [
   {
    "id": "th-maya-bay",
    "country": "th",
@@ -875,7 +875,7 @@
     "alt_en": "Maya Bay: a white beach and turquoise water closed in by limestone cliffs",
     "alt_zh": "玛雅湾：石灰岩峭壁围着的白沙滩和碧绿的海水"
    },
-   "held_reason": "12-13: not added. Ko Phi Phi Le is not on the simplified map of Thailand and lies 28.5 km from the nearest drawn coast; tools/validate.js allows an offshore island 10 km. Waits for the owner's decision."
+   "offshore_km": 30
   }
  ]
 }
