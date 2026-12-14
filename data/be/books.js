@@ -28,5 +28,7 @@ window.RA_DATA.books = [
   { id: "oostakkerse-gedichten", title: "The Oostakker Poems", title_zh: "奥斯塔克诗抄", title_orig: "De Oostakkerse gedichten", author: "Hugo Claus", author_zh: "雨果·克劳斯", author_orig: "Hugo Claus", year: "1955", orig_lang: "nl", form: "Poetry", public_domain: false, source_url: null, aliases: ["De Oostakkerse gedichten"] },
   { id: "the-blue-bird", title: "The Blue Bird", title_zh: "青鸟", title_orig: "L'Oiseau bleu", author: "Maurice Maeterlinck", author_zh: "莫里斯·梅特林克", author_orig: "Maurice Maeterlinck", year: "1908", orig_lang: "fr", form: "Drama", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/38849", aliases: ["L'Oiseau bleu", "Tyltyl", "Mytyl"] },
   // —— 12-08: comics and manga (tools/content/batches/add_batch7_1208.py) ——
-  { id: "the-blue-lotus", title: "The Blue Lotus", title_zh: "蓝莲花", title_orig: "Le Lotus bleu", author: "Hergé", author_zh: "埃尔热", year: "1934–1935", orig_lang: "fr", form: "Comics", public_domain: false, source_url: null }
+  { id: "the-blue-lotus", title: "The Blue Lotus", title_zh: "蓝莲花", title_orig: "Le Lotus bleu", author: "Hergé", author_zh: "埃尔热", year: "1934–1935", orig_lang: "fr", form: "Comics", public_domain: false, source_url: null },
+  // —— 12-13: more comics and manga (tools/content/batches/add_comics_1213.py) ——
+  { id: "gaston-lagaffe", title: "Gaston", title_zh: "加斯东", title_orig: "Gaston", author: "André Franquin", author_zh: "安德烈·弗朗坎", year: "1957–", orig_lang: "fr", form: "Comics", public_domain: false, source_url: null }
 ];

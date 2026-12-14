@@ -319,5 +319,13 @@ window.RA_DATA.books = [
   // —— 12-11: books named in place notes; excerpts for batch-8 books ——
   { id: "uncle-remus", title: "Uncle Remus, His Songs and His Sayings", title_zh: "雷木斯大叔", author: "Joel Chandler Harris", author_zh: "乔尔·钱德勒·哈里斯", year: "1881", orig_lang: "en", form: "Fiction", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/2306", aliases: ["Uncle Remus", "Br'er Rabbit"] },
   { id: "riprap", title: "Riprap", title_zh: "砌石", author: "Gary Snyder", author_zh: "加里·斯奈德", year: "1959", orig_lang: "en", form: "Poetry", public_domain: false, source_url: null },
-  { id: "the-rules-of-attraction", title: "The Rules of Attraction", title_zh: "吸引力法则", author: "Bret Easton Ellis", author_zh: "布雷特·伊斯顿·埃利斯", year: "1987", orig_lang: "en", form: "Fiction", public_domain: false, source_url: null }
+  { id: "the-rules-of-attraction", title: "The Rules of Attraction", title_zh: "吸引力法则", author: "Bret Easton Ellis", author_zh: "布雷特·伊斯顿·埃利斯", year: "1987", orig_lang: "en", form: "Fiction", public_domain: false, source_url: null },
+  // —— 12-13: more comics and manga (tools/content/batches/add_comics_1213.py) ——
+  { id: "calvin-and-hobbes", title: "Calvin and Hobbes", title_zh: "凯文的幻虎世界", author: "Bill Watterson", author_zh: "比尔·沃特森", year: "1985–1995", orig_lang: "en", form: "Comics", public_domain: false, source_url: null },
+  { id: "krazy-kat", title: "Krazy Kat", title_zh: "疯狂猫", author: "George Herriman", author_zh: "乔治·赫里曼", year: "1913–1944", orig_lang: "en", form: "Comics", public_domain: false, source_url: null },
+  { id: "pogo", title: "Pogo", title_zh: "波戈", author: "Walt Kelly", author_zh: "沃尔特·凯利", year: "1948–1975", orig_lang: "en", form: "Comics", public_domain: false, source_url: null },
+  { id: "garfield", title: "Garfield", title_zh: "加菲猫", author: "Jim Davis", author_zh: "吉姆·戴维斯", year: "1978–", orig_lang: "en", form: "Comics", public_domain: false, source_url: null },
+  { id: "superman", title: "Superman", title_zh: "超人", author: "Jerry Siegel and Joe Shuster", author_zh: "杰里·西格尔、乔·舒斯特", year: "1938–", orig_lang: "en", form: "Comics", public_domain: false, source_url: null },
+  { id: "spider-man", title: "Spider-Man", title_zh: "蜘蛛侠", author: "Stan Lee and Steve Ditko", author_zh: "斯坦·李、史蒂夫·迪特科", year: "1962–", orig_lang: "en", form: "Comics", public_domain: false, source_url: null },
+  { id: "safe-area-gorazde", title: "Safe Area Goražde", title_zh: "安全区戈拉日代", author: "Joe Sacco", author_zh: "乔·萨科", year: "2000", orig_lang: "en", form: "Comics", public_domain: false, source_url: null }
 ];

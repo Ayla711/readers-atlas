@@ -337,5 +337,8 @@ window.RA_DATA.books = [
   { id: "lady-chatterleys-lover", title: "Lady Chatterley's Lover", title_zh: "查泰莱夫人的情人", author: "D. H. Lawrence", author_zh: "劳伦斯", year: "1928", orig_lang: "en", form: "Fiction", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/73144" },
   // —— 12-11: books named in place notes; excerpts for batch-8 books ——
   { id: "the-vampyre", title: "The Vampyre", title_zh: "吸血鬼", author: "John William Polidori", author_zh: "约翰·威廉·波利多里", year: "1819", orig_lang: "en", form: "Fiction", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/6087" },
-  { id: "grasmere-journals", title: "The Grasmere Journals", title_zh: "格拉斯米尔日记", author: "Dorothy Wordsworth", author_zh: "多萝西·华兹华斯", year: "1800–1803", orig_lang: "en", form: "Life Writing", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/42856", aliases: ["Grasmere Journal", "Journals of Dorothy Wordsworth"] }
+  { id: "grasmere-journals", title: "The Grasmere Journals", title_zh: "格拉斯米尔日记", author: "Dorothy Wordsworth", author_zh: "多萝西·华兹华斯", year: "1800–1803", orig_lang: "en", form: "Life Writing", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/42856", aliases: ["Grasmere Journal", "Journals of Dorothy Wordsworth"] },
+  // —— 12-13: more comics and manga (tools/content/batches/add_comics_1213.py) ——
+  { id: "v-for-vendetta", title: "V for Vendetta", title_zh: "V字仇杀队", author: "Alan Moore and David Lloyd", author_zh: "阿兰·摩尔、大卫·劳埃德", year: "1982–1989", orig_lang: "en", form: "Comics", public_domain: false, source_url: null },
+  { id: "from-hell", title: "From Hell", title_zh: "来自地狱", author: "Alan Moore and Eddie Campbell", author_zh: "阿兰·摩尔、埃迪·坎贝尔", year: "1989–1998", orig_lang: "en", form: "Comics", public_domain: false, source_url: null }
 ];

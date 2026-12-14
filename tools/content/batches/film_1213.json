@@ -1,0 +1,881 @@
+{
+ "places": [
+  {
+   "id": "cn-qiao-family-compound",
+   "country": "cn",
+   "name": "Qiao Family Compound, Qi County (Raise the Red Lantern)",
+   "name_zh": "祁县 · 乔家大院（《大红灯笼高高挂》）",
+   "lat": 37.40607222,
+   "lon": 112.42998056,
+   "place_type": "film_location",
+   "coord_label": "Qiao Family Compound",
+   "coord_source": "English Wikipedia 'Qiao Family Compound', article coordinates — https://en.wikipedia.org/wiki/Qiao_Family_Compound",
+   "adaptation": {
+    "title": "Raise the Red Lantern",
+    "year": 1991,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "wives-and-concubines"
+   ],
+   "scene_en": "The courtyard house of the financier Qiao Zhiyong in Qi County, Shanxi, begun in 1756 under the Qianlong Emperor, with 313 rooms in six large courtyards and nineteen smaller ones. It is the chief location of Raise the Red Lantern, the film Zhang Yimou made in 1991 from Su Tong's novella Wives and Concubines",
+   "scene_zh": "山西祁县，票号商人乔致庸的宅院，乾隆年间 1756 年始建，六个大院、十九个小院，共 313 间房。1991 年张艺谋把苏童的《妻妾成群》拍成电影《大红灯笼高高挂》，这里是主要的拍摄地",
+   "fact_source": "https://en.wikipedia.org/wiki/Qiao_Family_Compound ('It is the residential compound of financier Qiao Zhiyong'; 'Construction began in 1756 during the reign of the Qianlong Emperor'; '313 rooms with within 6 large courtyards and 19 smaller courtyards'; 'It is the chief location in the Zhang Yimou film Raise the Red Lantern.') ; https://zh.wikipedia.org/wiki/乔家大院 ('电影《大红灯笼高高挂》的拍摄场地山西乔家大院之静怡院') ; https://en.wikipedia.org/wiki/Raise_the_Red_Lantern ('Raise the Red Lantern is a 1991 period drama film directed by Zhang Yimou ... an adaptation by Ni Zhen of the 1990 novella Raise the Red Lantern (originally Wives and Concubines) by Su Tong')",
+   "photo": {
+    "author": "Underbar dk",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Qiao_Family_Compound,_Jinyiyuan.JPG",
+    "alt_en": "A courtyard of the Qiao Family Compound hung with red lanterns",
+    "alt_zh": "乔家大院的一进院落，檐下挂着红灯笼"
+   }
+  },
+  {
+   "id": "cn-kashgar-kite-runner",
+   "country": "cn",
+   "name": "Kashgar (Kabul in The Kite Runner)",
+   "name_zh": "喀什（《追风筝的人》里的喀布尔）",
+   "lat": 39.4681,
+   "lon": 75.9938,
+   "place_type": "film_location",
+   "coord_label": "Kashgar",
+   "coord_source": "English Wikipedia 'Kashgar', article coordinates — https://en.wikipedia.org/wiki/Kashgar",
+   "adaptation": {
+    "title": "The Kite Runner",
+    "year": 2007,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "the-kite-runner"
+   ],
+   "scene_en": "Marc Forster's 2007 film of Khaled Hosseini's novel is set mostly in Afghanistan, but those parts were mostly shot in Kashgar, in Xinjiang, because filming in Afghanistan was too dangerous at the time. Kashgar looks in many ways like Kabul",
+   "scene_zh": "马克·福斯特 2007 年把胡赛尼的小说拍成电影。故事大半发生在阿富汗，但当时在阿富汗拍摄太危险，这些戏大多是在新疆喀什拍的；喀什和喀布尔看上去有不少相似的地方",
+   "fact_source": "https://en.wikipedia.org/wiki/The_Kite_Runner_(film) ('The Kite Runner is a 2007 American drama film directed by Marc Forster ... based on the 2003 novel of the same name by Khaled Hosseini'; 'Though most of the film is set in Afghanistan, these parts were mostly shot in Kashgar in Xinjiang, China, due to the dangers of filming in Afghanistan at the time'; 'much of the film was instead shot in the western Chinese city of Kashgar, which ... shares many visual similarities')",
+   "photo": {
+    "author": "N509FZ",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:H%C3%ABytgah_Mosque,_Kashi_(20230923100109).jpg",
+    "alt_en": "Id Kah Mosque and the square in front of it, Kashgar",
+    "alt_zh": "喀什的艾提尕尔清真寺和寺前广场"
+   }
+  },
+  {
+   "id": "jp-fushimi-inari",
+   "country": "jp",
+   "name": "Fushimi Inari-taisha, Kyoto (Memoirs of a Geisha)",
+   "name_zh": "京都 · 伏见稻荷大社（《艺伎回忆录》）",
+   "lat": 34.96722222,
+   "lon": 135.77277778,
+   "place_type": "film_location",
+   "coord_label": "Fushimi Inari-taisha",
+   "coord_source": "English Wikipedia 'Fushimi Inari-taisha', article coordinates — https://en.wikipedia.org/wiki/Fushimi_Inari-taisha",
+   "adaptation": {
+    "title": "Memoirs of a Geisha",
+    "year": 2005,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "memoirs-of-a-geisha"
+   ],
+   "scene_en": "Rob Marshall's 2005 film of Arthur Golden's novel was shot partly in California and partly in Kyoto, at Kiyomizu temple and at this shrine. The young Chiyo runs through its orange gateways",
+   "scene_zh": "罗伯·马歇尔 2005 年把阿瑟·高顿的小说拍成电影，一部分在加州拍，一部分在京都拍，京都的外景有清水寺和这座神社。小千代跑着穿过的那一长排橙红色鸟居就在这里",
+   "fact_source": "https://en.wikipedia.org/wiki/Memoirs_of_a_Geisha_(film) ('Memoirs of a Geisha is a 2005 American epic period drama film directed by Rob Marshall and adapted ... from the 1997 novel of the same name by Arthur Golden'; 'Production was split between southern and northern California and a number of locations in Kyoto, including the Kiyomizu temple and the Fushimi Inari shrine'; caption: 'The orange gateways at the Fushimi Inari shrine ... used in the scene where a young Chiyo runs through them')",
+   "photo": {
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg",
+    "alt_en": "The path under the torii gates of Fushimi Inari-taisha",
+    "alt_zh": "伏见稻荷大社鸟居下的小路"
+   }
+  },
+  {
+   "id": "lk-kitulgala",
+   "country": "lk",
+   "name": "Kitulgala (the bridge of The Bridge on the River Kwai)",
+   "name_zh": "基图尔格拉（《桂河大桥》里的那座桥）",
+   "lat": 6.99722222,
+   "lon": 80.41111111,
+   "place_type": "film_location",
+   "coord_label": "Kitulgala",
+   "coord_source": "English Wikipedia 'Kitulgala', article coordinates — https://en.wikipedia.org/wiki/Kitulgala",
+   "adaptation": {
+    "title": "The Bridge on the River Kwai",
+    "year": 1957,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "bridge-over-the-river-kwai"
+   ],
+   "scene_en": "David Lean's 1957 film of Pierre Boulle's novel was made in Sri Lanka, much of it around this small town, the blowing up of the bridge included. The bridge stood on the Kelani River near Kitulgala; only its concrete foundations remain",
+   "scene_zh": "大卫·里恩 1957 年把皮埃尔·布尔的小说拍成电影，外景在斯里兰卡，很多场戏就在这个小镇一带拍，炸桥那一场也是。桥架在基图尔格拉附近的凯拉尼河上，现在只剩混凝土的桥基",
+   "fact_source": "https://en.wikipedia.org/wiki/Kitulgala ('The Academy Award-winning The Bridge on the River Kwai was filmed on the Kelani River near Kitulgala, although nothing remains now except the concrete foundations for the bridge'; 'The Bridge on the River Kwai is a 1957 British World War II film by David Lean based on the novel The Bridge over the River Kwai by French writer Pierre Boulle'; 'The scene creation of the film was done in Sri Lanka and many of them were at Kitulgala area including the bridge explosion')",
+   "photo": {
+    "author": "Pol van den Scheetek…",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kelani_Ganga_at_Kithulgala_Rest_House_-_panoramio_(1).jpg",
+    "alt_en": "The Kelani River at Kitulgala",
+    "alt_zh": "基图尔格拉的凯拉尼河"
+   }
+  },
+  {
+   "id": "in-savandurga",
+   "country": "in",
+   "name": "Savandurga (the Marabar Caves of A Passage to India)",
+   "name_zh": "萨万杜尔加山（电影《印度之行》里的马拉巴山洞）",
+   "lat": 12.9195,
+   "lon": 77.2921,
+   "place_type": "film_location",
+   "coord_label": "Savandurga",
+   "coord_source": "English Wikipedia 'Savandurga', article coordinates — https://en.wikipedia.org/wiki/Savandurga",
+   "adaptation": {
+    "title": "A Passage to India",
+    "year": 1984,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "passage-to-india"
+   ],
+   "scene_en": "Forster's Marabar Caves are based on the Barabar Caves in Bihar. David Lean went to see them before making his 1984 film and found them flat and unattractive, so he used the hills of Savandurga and Ramadevarabetta, some tens of kilometres from Bangalore, and had small cave entrances carved for the film",
+   "scene_zh": "福斯特笔下的马拉巴山洞，原型是比哈尔邦的巴拉巴尔石窟。大卫·里恩 1984 年拍电影之前去看过，觉得那里平淡，不好看，就改用班加罗尔几十公里外的萨万杜尔加山和拉马德瓦拉贝塔山，洞口是剧组凿出来的",
+   "fact_source": "https://en.wikipedia.org/wiki/A_Passage_to_India_(film) ('A Passage to India is a 1984 epic period drama film written, directed and edited by David Lean. The screenplay is based on the 1924 novel of the same name by E. M. Forster'; 'The Marabar Caves are based on the Barabar Caves ... Lean visited the caves during pre-production, and found them flat and unattractive ... Instead he used the hills of Savandurga and Ramadevarabetta some tens of kilometers from Bangalore, where much of the principal filming took place; small cave entrances were carved out by the production company')",
+   "photo": {
+    "author": "Pravega",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Savandurga_Hill_02.jpg",
+    "alt_en": "The bare rock hill of Savandurga seen from the south",
+    "alt_zh": "从南面看萨万杜尔加的石山"
+   }
+  },
+  {
+   "id": "nz-hobbiton",
+   "country": "nz",
+   "name": "Hobbiton Movie Set, Matamata",
+   "name_zh": "玛塔玛塔 · 霍比屯片场",
+   "lat": -37.8575,
+   "lon": 175.67972222,
+   "place_type": "film_location",
+   "coord_label": "Hobbiton Movie Set",
+   "coord_source": "English Wikipedia 'Hobbiton Movie Set', article coordinates — https://en.wikipedia.org/wiki/Hobbiton_Movie_Set",
+   "adaptation": {
+    "title": "The Lord of the Rings",
+    "year": 2001,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "lord-of-the-rings",
+    "the-hobbit"
+   ],
+   "scene_en": "A family farm near Matamata in Waikato. Peter Jackson saw it from the air in 1998 while looking for locations and thought it 'like a slice of ancient England'; work on Hobbiton and other parts of the Shire began here in March 1999, with the fronts of 37 hobbit holes. The set was rebuilt to last in 2010 for The Hobbit: An Unexpected Journey, and 44 hobbit holes can now be seen on a guided tour. The inside of Bag End was shot in a studio in Wellington",
+   "scene_zh": "怀卡托地区玛塔玛塔附近的一座家庭农场。1998 年彼得·杰克逊坐飞机找外景时看中了这里，说它“像一小块古老的英格兰”；1999 年 3 月开始在农场上搭霍比屯和夏尔的其他布景，做了 37 个霍比特洞的门脸。2010 年为拍《霍比特人：意外之旅》，布景改用耐久的材料重建，现在跟着导览可以看到 44 个霍比特洞。袋底洞的内景是在惠灵顿的摄影棚里拍的",
+   "fact_source": "https://en.wikipedia.org/wiki/Hobbiton_Movie_Set ('a significant location used for The Lord of the Rings film trilogy and The Hobbit film trilogy'; 'situated on a family-run farm ... southwest of Matamata, in Waikato'; 'he first saw the Alexander Farm during an aerial search in 1998 and concluded that the area was \"like a slice of ancient England\"'; 'work commenced in transforming part of the farm into sets for Hobbiton and other parts of J. R. R. Tolkien's Shire in March 1999 ... building the facades for 37 hobbit holes'; 'In 2010, the set was rebuilt in a more permanent fashion for The Hobbit: An Unexpected Journey'; 'There are now 44 hobbit holes on view'; 'The interior of Bag End was shot in a studio in Wellington') ; https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_(film_series) ('a trilogy of epic fantasy films directed by Peter Jackson ... The Fellowship of the Ring (2001), The Two Towers (2002), and The Return of the King (2003)')",
+   "photo": {
+    "author": "Jackie.lck",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hobbit_holes_reflected_in_water.jpg",
+    "alt_en": "Hobbit holes on a green hillside, reflected in the water, at Hobbiton",
+    "alt_zh": "霍比屯的山坡和霍比特洞倒映在水里"
+   }
+  },
+  {
+   "id": "nz-tongariro",
+   "country": "nz",
+   "name": "Tongariro National Park (Mordor in The Lord of the Rings)",
+   "name_zh": "汤加里罗国家公园（《魔戒》里的魔多）",
+   "lat": -39.29083333,
+   "lon": 175.56222222,
+   "place_type": "film_location",
+   "coord_label": "Tongariro National Park",
+   "coord_source": "English Wikipedia 'Tongariro National Park', article coordinates — https://en.wikipedia.org/wiki/Tongariro_National_Park",
+   "adaptation": {
+    "title": "The Lord of the Rings",
+    "year": 2001,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "lord-of-the-rings"
+   ],
+   "scene_en": "Peter Jackson shot scenes of his Lord of the Rings films on Mount Ruapehu, in this park, for Mordor, Ithilien and Mount Doom. Mount Ngauruhoe, in the same park, is often called Mount Doom, and tour operators have been asked to stop calling it that",
+   "scene_zh": "彼得·杰克逊拍《魔戒》时，魔多、伊希利恩和末日山的一些戏是在公园里的鲁阿佩胡山上拍的。同在公园里的瑙鲁赫伊山常被人叫作“末日山”，公园方面已经要求旅游经营者别再这样称呼它",
+   "fact_source": "https://en.wikipedia.org/wiki/Tongariro_National_Park ('Peter Jackson shot scenes on Mount Ruapehu for The Lord of the Rings film trilogy including locations representing Mt Doom, Ithilien and Mordor'; 'The notice also asked tourist operators to ... stop referring to Mt Ngauruhoe as Mt Doom') ; https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_(film_series) ('a trilogy of epic fantasy films directed by Peter Jackson ... The Fellowship of the Ring (2001), The Two Towers (2002), and The Return of the King (2003)')",
+   "photo": {
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Northern_slope_of_Mount_Ruapehu_06.jpg",
+    "alt_en": "A patch of snow among dark rocks on the northern slope of Mount Ruapehu, in cloud",
+    "alt_zh": "鲁阿佩胡山北坡，云雾里的黑色乱石和一片残雪"
+   }
+  },
+  {
+   "id": "nz-elephant-rocks",
+   "country": "nz",
+   "name": "Elephant Rocks, Duntroon (Aslan's camp)",
+   "name_zh": "邓特伦 · 象岩（阿斯兰的营地）",
+   "lat": -44.8935,
+   "lon": 170.6562,
+   "place_type": "film_location",
+   "coord_label": "Elephant Rocks (New Zealand)",
+   "coord_source": "English Wikipedia 'Elephant Rocks (New Zealand)', article coordinates — https://en.wikipedia.org/wiki/Elephant_Rocks_(New_Zealand)",
+   "adaptation": {
+    "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+    "year": 2005,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "lion-witch-wardrobe"
+   ],
+   "scene_en": "Large weathered limestone rocks on a private farm 5 kilometres south of Duntroon. Andrew Adamson's 2005 film of C. S. Lewis's novel was shot in New Zealand, and this place was turned into Aslan's camp",
+   "scene_zh": "邓特伦以南 5 公里一座私人农场上的一片风化石灰岩巨石。安德鲁·亚当森 2005 年把 C. S. 刘易斯的小说拍成电影，外景在新西兰，这里被布置成阿斯兰的营地",
+   "fact_source": "https://en.wikipedia.org/wiki/Elephant_Rocks_(New_Zealand) ('a collection of large weathered limestone rocks. They are located on a private farm 5 kilometres (3 mi) south of Duntroon') ; https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe ('a 2005 high fantasy film directed by Andrew Adamson ... based on the 1950 novel The Lion, the Witch and the Wardrobe'; 'Shooting locations in the South Island included Flock Hill in Canterbury, the area known as Elephant Rocks near Duntroon in North Otago, which was transformed into Aslan's camp')",
+   "photo": {
+    "author": "Bernard Spragg. NZ",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Elephant_Rocks_near_Duntroon_in_North_Otago,_New_Zealand;_February_2014.jpg",
+    "alt_en": "The Elephant Rocks: large limestone boulders on grassland near Duntroon",
+    "alt_zh": "邓特伦附近草地上的象岩巨石"
+   }
+  },
+  {
+   "id": "au-martindale-hall",
+   "country": "au",
+   "name": "Martindale Hall, Mintaro (Picnic at Hanging Rock)",
+   "name_zh": "明塔罗 · 马丁代尔庄园（《悬崖下的野餐》）",
+   "lat": -33.9378,
+   "lon": 138.7294,
+   "place_type": "film_location",
+   "coord_label": "Martindale Hall",
+   "coord_source": "English Wikipedia 'Martindale Hall', article coordinates — https://en.wikipedia.org/wiki/Martindale_Hall",
+   "adaptation": {
+    "title": "Picnic at Hanging Rock",
+    "year": 1975,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "picnic-at-hanging-rock"
+   ],
+   "scene_en": "A Georgian-style mansion near Mintaro in South Australia. It appears in Peter Weir's 1975 film of Joan Lindsay's novel",
+   "scene_zh": "南澳大利亚明塔罗附近一座乔治风格的宅邸。彼得·威尔 1975 年根据琼·林赛的小说拍的电影里出现过它",
+   "fact_source": "https://en.wikipedia.org/wiki/Martindale_Hall ('Martindale Hall is a Georgian style mansion near Mintaro, South Australia which appeared in the film Picnic at Hanging Rock') ; https://en.wikipedia.org/wiki/Picnic_at_Hanging_Rock_(film) ('Picnic at Hanging Rock is a 1975 Australian mystery film directed by Peter Weir ... based on the 1967 novel by Joan Lindsay')",
+   "photo": {
+    "author": "Marionlad",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Martindale_Hall.JPG",
+    "alt_en": "Martindale Hall, a two-storey stone mansion",
+    "alt_zh": "马丁代尔庄园，一座两层的石砌宅邸"
+   }
+  },
+  {
+   "id": "hr-dubrovnik-kings-landing",
+   "country": "hr",
+   "name": "Walls of Dubrovnik (King's Landing)",
+   "name_zh": "杜布罗夫尼克城墙（君临城）",
+   "lat": 42.64027778,
+   "lon": 18.10833333,
+   "place_type": "film_location",
+   "coord_label": "Dubrovnik",
+   "coord_source": "English Wikipedia 'Dubrovnik', article coordinates — https://en.wikipedia.org/wiki/Dubrovnik",
+   "adaptation": {
+    "title": "Game of Thrones",
+    "year": 2011,
+    "kind": "电视剧"
+   },
+   "book_ids": [
+    "a-game-of-thrones"
+   ],
+   "scene_en": "From its second season on, HBO's Game of Thrones used Dubrovnik for King's Landing, and also for Qarth; the city walls are the best known of its locations here. In the first season, the one made from this book, King's Landing was filmed at Mdina in Malta",
+   "scene_zh": "HBO 的《权力的游戏》从第二季起用杜布罗夫尼克拍君临城，也拍过魁尔斯，城墙是最常出现的一处。第一季（也就是这本书对应的那一季）的君临城是在马耳他的姆迪纳拍的",
+   "fact_source": "https://en.wikipedia.org/wiki/Dubrovnik ('The HBO series Game of Thrones used Dubrovnik as a filming location, representing the cities of King's Landing and Qarth, primarily the former, from season 2 onwards'; 'The walls of Dubrovnik have also been a popular filming location for the fictional city of King's Landing in the HBO television series Game of Thrones') ; https://en.wikipedia.org/wiki/Mdina ('In the first season of HBO's Game of Thrones, Mdina was the filming location for the series' fictional capital city of King's Landing') ; https://en.wikipedia.org/wiki/Game_of_Thrones ('the first adaptation of A Song of Ice and Fire, a series of high fantasy novels by George R. R. Martin ... premiered on HBO in the United States on April 17, 2011')",
+   "photo": {
+    "author": "Zysko serhii",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg",
+    "alt_en": "The walled old town of Dubrovnik seen from above",
+    "alt_zh": "从高处看杜布罗夫尼克带城墙的老城"
+   }
+  },
+  {
+   "id": "uk-castle-ward",
+   "country": "uk",
+   "name": "Castle Ward, County Down (Winterfell)",
+   "name_zh": "唐郡 · 沃德城堡（临冬城）",
+   "lat": 54.373,
+   "lon": -5.579,
+   "place_type": "film_location",
+   "coord_label": "Castle Ward",
+   "coord_source": "English Wikipedia 'Castle Ward', article coordinates — https://en.wikipedia.org/wiki/Castle_Ward",
+   "adaptation": {
+    "title": "Game of Thrones",
+    "year": 2011,
+    "kind": "电视剧"
+   },
+   "book_ids": [
+    "a-game-of-thrones"
+   ],
+   "scene_en": "An 18th-century house of the National Trust near the village of Strangford, overlooking Strangford Lough. It was used as a filming location for Winterfell in HBO's Game of Thrones",
+   "scene_zh": "斯特兰福德村附近一座 18 世纪的宅邸，现属国民信托，俯瞰斯特兰福德湾。HBO 的《权力的游戏》在这里拍过临冬城的戏",
+   "fact_source": "https://en.wikipedia.org/wiki/Castle_Ward ('Castle Ward is an 18th-century National Trust property located near the village of Strangford, in County Down, Northern Ireland ... It overlooks Strangford Lough'; 'Castle Ward was used as a filming location for Winterfell in the HBO television series Game of Thrones') ; https://en.wikipedia.org/wiki/Game_of_Thrones ('the first adaptation of A Song of Ice and Fire, a series of high fantasy novels by George R. R. Martin ... premiered on HBO in the United States on April 17, 2011')",
+   "photo": {
+    "author": "Irishdeltaforce",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Castle_Ward_2.JPG",
+    "alt_en": "The south-west front of Castle Ward",
+    "alt_zh": "沃德城堡的西南立面"
+   }
+  },
+  {
+   "id": "uk-haddon-hall",
+   "country": "uk",
+   "name": "Haddon Hall, Derbyshire (Jane Eyre)",
+   "name_zh": "德比郡 · 哈登庄园（《简·爱》）",
+   "lat": 53.1939,
+   "lon": -1.6498,
+   "place_type": "film_location",
+   "coord_label": "Haddon Hall",
+   "coord_source": "English Wikipedia 'Haddon Hall', article coordinates — https://en.wikipedia.org/wiki/Haddon_Hall",
+   "adaptation": {
+    "title": "Jane Eyre",
+    "year": 2011,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "jane-eyre"
+   ],
+   "scene_en": "Haddon Hall has been a location for three screen versions of Charlotte Brontë's novel: the 1996 film, the 2006 television series and Cary Joji Fukunaga's 2011 film",
+   "scene_zh": "夏洛蒂·勃朗特这部小说有三个影视版本在哈登庄园取过景：1996 年的电影、2006 年的电视剧，还有凯瑞·福永 2011 年的电影",
+   "fact_source": "https://en.wikipedia.org/wiki/Haddon_Hall ('The hall has been used as a location for the filming of the television series ... Jane Eyre (2006)'; 'It was also a location used in the feature films ... Jane Eyre (1996) ... Jane Eyre (2011)') ; https://en.wikipedia.org/wiki/Jane_Eyre_(2011_film) ('Jane Eyre is a 2011 romantic gothic drama film directed by Cary Joji Fukunaga ... based on Charlotte Brontë's 1847 novel of the same name')",
+   "photo": {
+    "author": "Jeff Buck",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Haddon_Hall,_Derbyshire_-_geograph.org.uk_-_3842223.jpg",
+    "alt_en": "Haddon Hall seen across its garden lawn",
+    "alt_zh": "隔着花园草坪看哈登庄园"
+   }
+  },
+  {
+   "id": "uk-lacock-abbey",
+   "country": "uk",
+   "name": "Lacock Abbey, Wiltshire (Wolf Hall)",
+   "name_zh": "威尔特郡 · 莱科克修道院（《狼厅》）",
+   "lat": 51.4147,
+   "lon": -2.1172,
+   "place_type": "film_location",
+   "coord_label": "Lacock Abbey",
+   "coord_source": "English Wikipedia 'Lacock Abbey', article coordinates — https://en.wikipedia.org/wiki/Lacock_Abbey",
+   "adaptation": {
+    "title": "Wolf Hall",
+    "year": 2015,
+    "kind": "电视剧"
+   },
+   "book_ids": [
+    "wolf-hall"
+   ],
+   "scene_en": "Scenes of the BBC's serial of Hilary Mantel's novel, first shown in January 2015, were filmed here in 2014. The interior of the abbey had earlier been used for the BBC's 1995 Pride and Prejudice",
+   "scene_zh": "BBC 根据希拉里·曼特尔的小说拍的电视剧 2015 年 1 月首播，2014 年在这里拍过戏。更早的时候，BBC 1995 年版的《傲慢与偏见》也用过修道院的内景",
+   "fact_source": "https://en.wikipedia.org/wiki/Lacock_Abbey ('The interior of the abbey was used in the 1995 BBC/A&E production of Jane Austen's Pride and Prejudice ... and scenes for the BBC's historical TV serial Wolf Hall, by Hilary Mantel, were filmed here in 2014') ; https://en.wikipedia.org/wiki/Wolf_Hall_(TV_series) ('The six-part first series, based on the novels Wolf Hall and Bring Up the Bodies, was initially broadcast on BBC Two in January 2015')",
+   "photo": {
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lacock_Abbey_from_south,_Wiltshire,_UK_-_Diliff.jpg",
+    "alt_en": "Lacock Abbey from the south",
+    "alt_zh": "从南面看莱科克修道院"
+   }
+  },
+  {
+   "id": "uk-montacute-house",
+   "country": "uk",
+   "name": "Montacute House, Somerset (Sense and Sensibility)",
+   "name_zh": "萨默塞特 · 蒙塔丘特庄园（《理智与情感》）",
+   "lat": 50.9525,
+   "lon": -2.71611111,
+   "place_type": "film_location",
+   "coord_label": "Montacute House",
+   "coord_source": "English Wikipedia 'Montacute House', article coordinates — https://en.wikipedia.org/wiki/Montacute_House",
+   "adaptation": {
+    "title": "Sense and Sensibility",
+    "year": 1995,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "sense-and-sensibility"
+   ],
+   "scene_en": "Several scenes of Ang Lee's 1995 film of Jane Austen's novel were filmed at Montacute. In May and June 2014 the house was also one of the locations of the BBC's Wolf Hall",
+   "scene_zh": "李安 1995 年把简·奥斯汀的小说拍成电影，有几场戏是在蒙塔丘特拍的。2014 年 5 月到 6 月，BBC 的《狼厅》也在这里取过景",
+   "fact_source": "https://en.wikipedia.org/wiki/Montacute_House ('Several scenes of the 1995 film version of Jane Austen's novel Sense and Sensibility were filmed at Montacute'; 'In May–June 2014 the house was used as one of the locations for the BBC's adaption of Hilary Mantel's novel, Wolf Hall') ; https://en.wikipedia.org/wiki/Sense_and_Sensibility_(1995_film) ('Sense and Sensibility is a 1995 period drama film directed by Ang Lee and based on the 1811 novel by Jane Austen')",
+   "photo": {
+    "author": "Peter Jeffery",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_East_Front,_Montacute_House_-_geograph.org.uk_-_6224657.jpg",
+    "alt_en": "The east front of Montacute House",
+    "alt_zh": "蒙塔丘特庄园的东立面"
+   }
+  },
+  {
+   "id": "uk-old-royal-naval-college",
+   "country": "uk",
+   "name": "Old Royal Naval College, Greenwich (Les Misérables)",
+   "name_zh": "格林尼治 · 旧皇家海军学院（《悲惨世界》）",
+   "lat": 51.48361111,
+   "lon": -0.00583333,
+   "place_type": "film_location",
+   "coord_label": "Old Royal Naval College",
+   "coord_source": "English Wikipedia 'Old Royal Naval College', article coordinates — https://en.wikipedia.org/wiki/Old_Royal_Naval_College",
+   "adaptation": {
+    "title": "Les Misérables",
+    "year": 2012,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "fr-les-miserables"
+   ],
+   "scene_en": "Built between 1696 and 1712 to Christopher Wren's design as the Royal Navy's Greenwich Hospital. In April 2012 the barricade scenes of Tom Hooper's film of the musical Les Misérables, itself made from Victor Hugo's novel, were shot here",
+   "scene_zh": "1696 年到 1712 年按克里斯托弗·雷恩的设计建成，原是皇家海军的格林尼治医院。2012 年 4 月，汤姆·霍珀在这里拍了音乐剧电影《悲惨世界》里街垒的戏；这部音乐剧改编自雨果的小说",
+   "fact_source": "https://en.wikipedia.org/wiki/Old_Royal_Naval_College ('the old college was originally constructed to serve as the Royal Navy's Greenwich Hospital, designed by Christopher Wren, and built between 1696 and 1712'; 'In April 2012 the site was used for the iconic barricade scenes in the film adaption of the musical Les Miserables') ; https://en.wikipedia.org/wiki/Les_Misérables_(2012_film) ('Les Misérables is a 2012 musical film directed by Tom Hooper ... based on the stage musical of the same name ... which in turn is based on the 1862 novel Les Misérables by Victor Hugo')",
+   "photo": {
+    "author": "Dmitry Tonkonog",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Naval_College_Greenwich_view_from_the_Thames.jpg",
+    "alt_en": "The Old Royal Naval College seen across the Thames",
+    "alt_zh": "隔着泰晤士河看旧皇家海军学院"
+   }
+  },
+  {
+   "id": "it-savoca",
+   "country": "it",
+   "name": "Bar Vitelli, Savoca (The Godfather)",
+   "name_zh": "萨沃卡 · 维泰利酒吧（《教父》）",
+   "lat": 37.95583333,
+   "lon": 15.33944444,
+   "place_type": "film_location",
+   "coord_label": "Savoca",
+   "coord_source": "English Wikipedia 'Savoca', article coordinates — https://en.wikipedia.org/wiki/Savoca",
+   "adaptation": {
+    "title": "The Godfather",
+    "year": 1972,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "godfather-puzo"
+   ],
+   "scene_en": "Savoca and nearby Forza d'Agrò stood in for Corleone in Francis Ford Coppola's The Godfather (1972). At Bar Vitelli, which is still open, Michael Corleone asks Apollonia's father to let him meet his daughter",
+   "scene_zh": "科波拉 1972 年拍《教父》时，柯里昂村的戏是在萨沃卡和附近的福尔扎达格罗拍的。迈克尔·柯里昂请求阿波罗妮亚的父亲让他见女儿，那场戏就在维泰利酒吧，酒吧现在还开着",
+   "fact_source": "https://en.wikipedia.org/wiki/Savoca ('The town, together with Forza d'Agrò, was the location for the scenes set in Corleone of Francis Ford Coppola's The Godfather (1972). Bar Vitelli in Savoca, which is still a functioning establishment, was featured in the motion picture as the place where Michael Corleone asked Apollonia's father to meet his daughter')",
+   "photo": {
+    "author": "Pan Peter12",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Savoca,_Bar_Vitelli.JPG",
+    "alt_en": "Bar Vitelli in Savoca, its front covered in climbing plants",
+    "alt_zh": "萨沃卡的维泰利酒吧，门前爬满藤蔓"
+   }
+  },
+  {
+   "id": "it-palazzo-gangi",
+   "country": "it",
+   "name": "Palazzo Valguarnera-Gangi, Palermo (The Leopard)",
+   "name_zh": "巴勒莫 · 瓦尔瓜尔内拉-甘吉宫（《豹》）",
+   "lat": 38.11475,
+   "lon": 13.36577,
+   "place_type": "film_location",
+   "coord_label": "Palazzo Valguarnera-Gangi",
+   "coord_source": "English Wikipedia 'Palazzo Valguarnera-Gangi', article coordinates — https://en.wikipedia.org/wiki/Palazzo_Valguarnera-Gangi",
+   "adaptation": {
+    "title": "The Leopard",
+    "year": 1963,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "the-leopard"
+   ],
+   "scene_en": "In 1963 the palace, and above all its ballroom, was the setting of Luchino Visconti's film of The Leopard. The ballroom can be hired for events and some rooms can be visited by reservation; the rest of the house is still a private home",
+   "scene_zh": "1963 年维斯康蒂拍《豹》，在这座宫殿里取景，最出名的是它的舞厅。舞厅现在可以租来办活动，部分房间预约后可以参观，其余仍是私人住宅",
+   "fact_source": "https://en.wikipedia.org/wiki/Palazzo_Valguarnera-Gangi ('In 1963 the palazzo, and most memorably its ballroom, were the setting for Luchino Visconti's film Il Gattopardo (The Leopard)'; 'while the famous ballroom may be hired for events, and some rooms toured by reservation; the rest of the house is still used as a private residence') ; https://en.wikipedia.org/wiki/The_Leopard_(1963_film) ('a 1963 epic historical drama film directed by Luchino Visconti ... an adaptation of the 1958 novel by Giuseppe Tomasi di Lampedusa')",
+   "photo": {
+    "author": "Wolfgang Moroder",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Piazza_Croce_dei_Vespri_Palazzo_Valguarnera_Gangi_Palermo.jpg",
+    "alt_en": "The front of Palazzo Valguarnera-Gangi on Piazza Croce dei Vespri, Palermo",
+    "alt_zh": "巴勒莫晚祷十字广场上的瓦尔瓜尔内拉-甘吉宫正面"
+   }
+  },
+  {
+   "id": "it-salina-postino",
+   "country": "it",
+   "name": "Salina (Il Postino)",
+   "name_zh": "萨利纳岛（《邮差》）",
+   "lat": 38.56527778,
+   "lon": 14.83333333,
+   "place_type": "film_location",
+   "coord_label": "Salina, Sicily",
+   "coord_source": "English Wikipedia 'Salina, Sicily', article coordinates — https://en.wikipedia.org/wiki/Salina,_Sicily",
+   "adaptation": {
+    "title": "Il Postino: The Postman",
+    "year": 1994,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "ardiente-paciencia"
+   ],
+   "scene_en": "One of the Aeolian Islands north of Sicily. Michael Radford's 1994 film Il Postino, made from Antonio Skármeta's novel Burning Patience, was shot here and on Procida; in the film the postman who becomes Pablo Neruda's friend lives on an Italian island",
+   "scene_zh": "西西里以北埃奥利群岛中的一座。迈克尔·雷德福 1994 年把斯卡尔梅达的小说《火热的耐心》拍成电影《邮差》，外景在这里和普罗奇达岛；片中和聂鲁达结下友谊的邮差，成了意大利海岛上的人",
+   "fact_source": "https://en.wikipedia.org/wiki/Salina,_Sicily ('Salina is one of the Aeolian Islands north of Sicily ... It is the second largest island in the archipelago'; 'The 1994 Michael Radford film Il Postino: The Postman was filmed on the island of Procida and on Salina') ; https://en.wikipedia.org/wiki/Il_Postino:_The_Postman ('a 1994 comedy-drama film ... directed by English filmmaker Michael Radford. Based on the 1985 novel Ardiente paciencia (English translation: \"Burning Patience\") by Antonio Skármeta ... the real life Chilean poet Pablo Neruda forms a friendship with a simple Procida postman')",
+   "offshore_island": true,
+   "photo": {
+    "author": "Carsten Steger",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Salina_(view_from_the_southwest).jpg",
+    "alt_en": "The island of Salina seen from the air, from the south-west",
+    "alt_zh": "从西南方空中看萨利纳岛"
+   }
+  },
+  {
+   "id": "de-eberbach-abbey",
+   "country": "de",
+   "name": "Eberbach Abbey (The Name of the Rose)",
+   "name_zh": "埃伯巴赫修道院（《玫瑰的名字》）",
+   "lat": 50.0425,
+   "lon": 8.04666667,
+   "place_type": "film_location",
+   "coord_label": "Eberbach Abbey",
+   "coord_source": "English Wikipedia 'Eberbach Abbey', article coordinates — https://en.wikipedia.org/wiki/Eberbach_Abbey",
+   "adaptation": {
+    "title": "The Name of the Rose",
+    "year": 1986,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "the-name-of-the-rose"
+   ],
+   "scene_en": "In the winter of 1985–86 some of the interior scenes of Jean-Jacques Annaud's film of Umberto Eco's novel, released in 1986, were shot in this abbey",
+   "scene_zh": "让-雅克·阿诺根据艾柯的小说拍的电影 1986 年上映；1985 年到 1986 年的冬天，有一部分内景是在这座修道院里拍的",
+   "fact_source": "https://en.wikipedia.org/wiki/Eberbach_Abbey ('In the winter of 1985/86 some of the interior scenes of the film The Name of the Rose were shot here') ; https://en.wikipedia.org/wiki/The_Name_of_the_Rose_(film) ('The Name of the Rose is a 1986 historical mystery film directed by Jean-Jacques Annaud, based on the 1980 novel of the same title by Umberto Eco')",
+   "photo": {
+    "author": "Fritz Geller-Grimm",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Kloster_Eberbach_fg01.JPG",
+    "alt_en": "Eberbach Abbey seen from above, among woods",
+    "alt_zh": "从高处看树林环抱的埃伯巴赫修道院"
+   }
+  },
+  {
+   "id": "de-goerlitz",
+   "country": "de",
+   "name": "Görlitz (The Reader and The Book Thief)",
+   "name_zh": "格尔利茨（《朗读者》《偷书贼》）",
+   "lat": 51.15277778,
+   "lon": 14.98722222,
+   "place_type": "film_location",
+   "coord_label": "Görlitz",
+   "coord_source": "English Wikipedia 'Görlitz', article coordinates — https://en.wikipedia.org/wiki/Görlitz",
+   "adaptation": {
+    "title": "The Reader",
+    "year": 2008,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "the-reader",
+    "the-book-thief"
+   ],
+   "scene_en": "Görlitz is known for its well-preserved old town and is often used as a film location. The hero's teenage years in Stephen Daldry's 2008 film of The Reader were shot here, and so was the 2013 film of The Book Thief",
+   "scene_zh": "格尔利茨的老城保存完好，常被用来拍电影。斯蒂芬·戴德利 2008 年的《朗读者》里，主人公少年时代的戏是在这里拍的；2013 年的《偷书贼》也在这里取景",
+   "fact_source": "https://en.wikipedia.org/wiki/Görlitz ('Today, Görlitz is renowned for its well-preserved historic architecture and frequent use as a film location'; 'Other films shot in Görlitz include the 2013 war drama The Book Thief and the teen years in The Reader') ; https://en.wikipedia.org/wiki/The_Reader_(2008_film) ('The Reader is a 2008 romantic drama film directed by Stephen Daldry ... adapting the 1995 German novel Der Vorleser by Bernhard Schlink') ; https://en.wikipedia.org/wiki/The_Book_Thief_(film) ('The Book Thief is a 2013 war drama film directed by Brian Percival ... based on the 2005 novel of the same name by Markus Zusak')",
+   "photo": {
+    "author": "Martin Kraft",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MKr361484_St._Peter_und_Paul_(G%C3%B6rlitz).jpg",
+    "alt_en": "The old town bridge and the church of St Peter and Paul in Görlitz, at dusk",
+    "alt_zh": "黄昏时格尔利茨的老城桥和圣彼得与保罗教堂"
+   }
+  },
+  {
+   "id": "es-plaza-de-espana-seville",
+   "country": "es",
+   "name": "Plaza de España, Seville (Lawrence of Arabia)",
+   "name_zh": "塞维利亚 · 西班牙广场（《阿拉伯的劳伦斯》）",
+   "lat": 37.37694444,
+   "lon": -5.98694444,
+   "place_type": "film_location",
+   "coord_label": "Plaza de España, Seville",
+   "coord_source": "English Wikipedia 'Plaza de España, Seville', article coordinates — https://en.wikipedia.org/wiki/Plaza_de_España,_Seville",
+   "adaptation": {
+    "title": "Lawrence of Arabia",
+    "year": 1962,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "seven-pillars-of-wisdom"
+   ],
+   "scene_en": "Scenes of David Lean's Lawrence of Arabia (1962) were filmed in this square. The film is based on the life of T. E. Lawrence and on his book Seven Pillars of Wisdom",
+   "scene_zh": "大卫·里恩 1962 年的《阿拉伯的劳伦斯》有几场戏是在这座广场拍的。电影取材于 T. E. 劳伦斯的生平和他的《智慧的七柱》",
+   "fact_source": "https://en.wikipedia.org/wiki/Plaza_de_España,_Seville ('The Plaza de España has been used as a filming location, including scenes for Lawrence of Arabia (1962)') ; https://en.wikipedia.org/wiki/Lawrence_of_Arabia_(film) ('Lawrence of Arabia is a 1962 epic biographical war drama film directed by David Lean ... It is based on the life of T. E. Lawrence and his 1926 book Seven Pillars of Wisdom')",
+   "photo": {
+    "author": "Carlos Delgado",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_(Sevilla)_-_01.jpg",
+    "alt_en": "The Plaza de España in Seville, with its curved building and canal",
+    "alt_zh": "塞维利亚西班牙广场的弧形建筑和水渠"
+   }
+  },
+  {
+   "id": "us-timberline-lodge",
+   "country": "us",
+   "name": "Timberline Lodge, Mount Hood (the Overlook Hotel in The Shining)",
+   "name_zh": "胡德山 · 廷伯莱恩旅馆（《闪灵》里的远望酒店）",
+   "lat": 45.33111111,
+   "lon": -121.71,
+   "place_type": "film_location",
+   "coord_label": "Timberline Lodge",
+   "coord_source": "English Wikipedia 'Timberline Lodge', article coordinates — https://en.wikipedia.org/wiki/Timberline_Lodge",
+   "adaptation": {
+    "title": "The Shining",
+    "year": 1980,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "shining"
+   ],
+   "scene_en": "Exterior views of this lodge are the Overlook Hotel in Stanley Kubrick's 1980 film of Stephen King's novel. The first Overlook Film Festival was held here in 2017",
+   "scene_zh": "库布里克 1980 年把斯蒂芬·金的小说拍成电影，片中远望酒店的外景就是这座旅馆。2017 年，第一届“远望电影节”在这里举办",
+   "fact_source": "https://en.wikipedia.org/wiki/Timberline_Lodge ('Exterior views of Timberline Lodge were used in The Shining (1980), Stanley Kubrick's film adaptation of Stephen King's 1977 novel set at the fictional Overlook Hotel'; 'In 2017, the inaugural Overlook Film Festival was held at Timberline Lodge')",
+   "photo": {
+    "author": "Chris Light",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Timberline_Lodge_pan_7906.jpg",
+    "alt_en": "The east wing of Timberline Lodge with Mount Hood behind",
+    "alt_zh": "廷伯莱恩旅馆的东翼，背后是胡德山"
+   }
+  },
+  {
+   "id": "us-bradbury-building",
+   "country": "us",
+   "name": "Bradbury Building, Los Angeles (Blade Runner)",
+   "name_zh": "洛杉矶 · 布拉德伯里大楼（《银翼杀手》）",
+   "lat": 34.05053611,
+   "lon": -118.24786111,
+   "place_type": "film_location",
+   "coord_label": "Bradbury Building",
+   "coord_source": "English Wikipedia 'Bradbury Building', article coordinates — https://en.wikipedia.org/wiki/Bradbury_Building",
+   "adaptation": {
+    "title": "Blade Runner",
+    "year": 1982,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "do-androids-dream"
+   ],
+   "scene_en": "In Ridley Scott's Blade Runner (1982), made from Philip K. Dick's novel, this building is J. F. Sebastian's apartment and the place of the climactic rooftop scene",
+   "scene_zh": "雷德利·斯科特 1982 年把菲利普·迪克的小说拍成《银翼杀手》，片中 J. F. 塞巴斯蒂安的公寓就在这座大楼里，结尾屋顶上的那场戏也在这里",
+   "fact_source": "https://en.wikipedia.org/wiki/Bradbury_Building ('Most notably, the building is a setting in the 1982 science fiction film Blade Runner, for the character J. F. Sebastian's apartment, and the climactic rooftop scene') ; https://en.wikipedia.org/wiki/Blade_Runner ('Blade Runner is a 1982 science fiction film directed by Ridley Scott ... an adaptation of the 1968 novel Do Androids Dream of Electric Sheep? by Philip K. Dick')",
+   "photo": {
+    "author": "Carol M. Highsmith",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Bradbury_building_Los_Angeles_c2005_01383u_crop.jpg",
+    "alt_en": "The Bradbury Building, a five-storey brick block on a street corner in Los Angeles",
+    "alt_zh": "洛杉矶街角的布拉德伯里大楼，一座五层的砖楼"
+   }
+  },
+  {
+   "id": "us-tallulah-gorge",
+   "country": "us",
+   "name": "Tallulah Gorge, Georgia (Deliverance)",
+   "name_zh": "佐治亚州 · 塔卢拉峡谷（《解救》）",
+   "lat": 34.725,
+   "lon": -83.37027778,
+   "place_type": "film_location",
+   "coord_label": "Tallulah Gorge",
+   "coord_source": "English Wikipedia 'Tallulah Gorge', article coordinates — https://en.wikipedia.org/wiki/Tallulah_Gorge",
+   "adaptation": {
+    "title": "Deliverance",
+    "year": 1972,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "deliverance-dickey"
+   ],
+   "scene_en": "Parts of the 1972 film of James Dickey's novel were filmed in this gorge",
+   "scene_zh": "1972 年根据詹姆斯·迪基的小说拍的电影，有一部分是在这道峡谷里拍的",
+   "fact_source": "https://en.wikipedia.org/wiki/Tallulah_Gorge ('Parts of the 1972 film Deliverance were filmed in the gorge.')",
+   "photo": {
+    "author": "David Dugan",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:15-18-001,_Tallulah_Gorge_-_panoramio.jpg",
+    "alt_en": "Tallulah Gorge, wooded on both sides",
+    "alt_zh": "两岸长满树木的塔卢拉峡谷"
+   }
+  },
+  {
+   "id": "us-tiffany-flagship",
+   "country": "us",
+   "name": "Tiffany & Co., Fifth Avenue (Breakfast at Tiffany's)",
+   "name_zh": "第五大道 · 蒂芙尼旗舰店（《蒂凡尼的早餐》）",
+   "lat": 40.7626,
+   "lon": -73.9738,
+   "place_type": "film_location",
+   "coord_label": "Tiffany & Co. flagship store",
+   "coord_source": "English Wikipedia 'Tiffany & Co. flagship store', article coordinates — https://en.wikipedia.org/wiki/Tiffany_&_Co._flagship_store",
+   "adaptation": {
+    "title": "Breakfast at Tiffany's",
+    "year": 1961,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "breakfast-at-tiffanys"
+   ],
+   "scene_en": "The store of Truman Capote's novella. In 1961 its interior and exterior were filmed for Breakfast at Tiffany's; the fifth floor now shows photographs of Audrey Hepburn and a dress she wore in the film",
+   "scene_zh": "卡波特这部中篇小说写的就是这家店。1961 年拍电影时，店里店外都取了景；现在五楼陈列着奥黛丽·赫本的照片和她在片中穿过的一条裙子",
+   "fact_source": "https://en.wikipedia.org/wiki/Tiffany_&_Co._flagship_store ('The store has been featured in multiple works of film and literature, such as Truman Capote's novella Breakfast at Tiffany's (1958) and the films Breakfast at Tiffany's (1961)'; 'In 1961, the store's interior and exterior were filmed for Breakfast at Tiffany's'; 'The fifth floor contains memorabilia such as photos of Audrey Hepburn and a minidress that she wore in the film Breakfast at Tiffany's')",
+   "photo": {
+    "author": "Epicgenius",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:5_Av_May_2022_39.jpg",
+    "alt_en": "The Tiffany & Co. building at 57th Street and Fifth Avenue, May 2022",
+    "alt_zh": "第五大道和 57 街路口的蒂芙尼大楼，2022 年 5 月"
+   }
+  },
+  {
+   "id": "hi-manawaiopuna-falls",
+   "country": "hi",
+   "name": "Mānāwaiopuna Falls, Kauai (Jurassic Park)",
+   "name_zh": "考艾岛 · 马纳怀奥普纳瀑布（《侏罗纪公园》）",
+   "lat": 21.98833333,
+   "lon": -159.52555556,
+   "place_type": "film_location",
+   "coord_label": "Mānāwaiopuna Falls",
+   "coord_source": "English Wikipedia 'Mānāwaiopuna Falls', article coordinates — https://en.wikipedia.org/wiki/Mānāwaiopuna_Falls",
+   "adaptation": {
+    "title": "Jurassic Park",
+    "year": 1993,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "jurassic-park"
+   ],
+   "scene_en": "A waterfall in Hanapēpē Valley on Kauaʻi, known as Jurassic Falls: it is in the background of several scenes of Steven Spielberg's 1993 film",
+   "scene_zh": "考艾岛哈纳佩佩谷里的一道瀑布，人称“侏罗纪瀑布”：斯皮尔伯格 1993 年的电影里，有好几场戏的背景就是它",
+   "fact_source": "https://en.wikipedia.org/wiki/Mānāwaiopuna_Falls ('Mānāwaiopuna Falls (colloquially known as Jurassic Falls) is a waterfall in the Hawaiian Islands, located in Hanapēpē Valley on Kauaʻi Island ... It featured in the background of several scenes in the 1993 Steven Spielberg film Jurassic Park')",
+   "photo": {
+    "author": "Cyril Fluck",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Manawaiopuna_Falls.jpg",
+    "alt_en": "Mānāwaiopuna Falls dropping down a green cliff",
+    "alt_zh": "从绿色山崖上落下的马纳怀奥普纳瀑布"
+   }
+  },
+  {
+   "id": "ie-youghal",
+   "country": "ie",
+   "name": "Youghal (New Bedford in Moby Dick)",
+   "name_zh": "约尔（电影《白鲸》里的新贝德福德）",
+   "lat": 51.95167,
+   "lon": -7.84562,
+   "place_type": "film_location",
+   "coord_label": "Youghal",
+   "coord_source": "English Wikipedia 'Youghal', article coordinates — https://en.wikipedia.org/wiki/Youghal",
+   "adaptation": {
+    "title": "Moby Dick",
+    "year": 1956,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "moby-dick"
+   ],
+   "scene_en": "Most of the exterior shots of New Bedford in John Huston's 1956 film of Moby-Dick were made in Youghal, because New Bedford itself had changed too much in a hundred years. A pub in the town is named after the film",
+   "scene_zh": "约翰·休斯顿 1956 年的电影《白鲸》里，新贝德福德的外景大多是在约尔拍的，因为一百年过去，新贝德福德自己已经变得太多。镇上有一家酒吧就用了电影的名字",
+   "fact_source": "https://en.wikipedia.org/wiki/Youghal ('In the 1950s, most exterior shots of \"New Bedford\" in John Huston's movie adaptation of Moby Dick were filmed in Youghal, as New Bedford itself had changed too much in the intervening century to be usable for this purpose'; 'A pub in the town bears the name of the movie') ; https://en.wikipedia.org/wiki/Moby_Dick_(1956_film) ('Moby Dick is a 1956 adventure film directed and produced by John Huston, adapted by Huston and Ray Bradbury from Herman Melville's 1851 novel Moby-Dick')",
+   "photo": {
+    "author": "Will McGoldrick",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Youghal_town_harbour.jpg",
+    "alt_en": "Youghal seen from its harbour, with boats at the quay",
+    "alt_zh": "从港口看约尔，码头边停着小船"
+   }
+  },
+  {
+   "id": "ie-curracloe-strand",
+   "country": "ie",
+   "name": "Curracloe Strand (Brooklyn)",
+   "name_zh": "克拉克洛海滩（《布鲁克林》）",
+   "lat": 52.3929,
+   "lon": -6.3885,
+   "place_type": "film_location",
+   "coord_label": "Curracloe",
+   "coord_source": "English Wikipedia 'Curracloe', article coordinates — https://en.wikipedia.org/wiki/Curracloe",
+   "adaptation": {
+    "title": "Brooklyn",
+    "year": 2015,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "brooklyn"
+   ],
+   "scene_en": "The long sandy beach east of the village of Curracloe. The Irish beach scene of John Crowley's 2015 film of Colm Tóibín's novel was shot here; the D-Day landing of Saving Private Ryan was filmed on the same strand",
+   "scene_zh": "克拉克洛村东边一道很长的沙滩。约翰·克劳利 2015 年根据科尔姆·托宾的小说拍的电影里，爱尔兰海边的那场戏是在这里拍的；《拯救大兵瑞恩》的诺曼底登陆也是在这片海滩拍的",
+   "fact_source": "https://en.wikipedia.org/wiki/Curracloe ('It is linked to the long and sandy Curracloe Strand (beach) to the east'; 'Ballinesker Beach and Curracloe Strand, Ballinesker, were used for the filming of the D-Day sequence in Saving Private Ryan'; 'Curracloe Strand was also used for the Irish beach scene in the movie Brooklyn') ; https://en.wikipedia.org/wiki/Brooklyn_(film) ('Brooklyn is a 2015 romantic period drama film directed by John Crowley ... based on the 2009 novel by Colm Tóibín')",
+   "photo": {
+    "author": "Andreas F. Borchert",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Curracloe_Beach_2012_10_01.jpg",
+    "alt_en": "Curracloe beach at the White Gap, looking north",
+    "alt_zh": "克拉克洛海滩，从白色隘口向北望"
+   }
+  }
+ ],
+ "held": [
+  {
+   "id": "th-maya-bay",
+   "country": "th",
+   "name": "Maya Bay, Ko Phi Phi Le (The Beach)",
+   "name_zh": "小皮皮岛 · 玛雅湾（《海滩》）",
+   "lat": 7.67888889,
+   "lon": 98.765,
+   "place_type": "film_location",
+   "coord_label": "Ko Phi Phi Le",
+   "coord_source": "English Wikipedia 'Ko Phi Phi Le', article coordinates — https://en.wikipedia.org/wiki/Ko_Phi_Phi_Le",
+   "adaptation": {
+    "title": "The Beach",
+    "year": 2000,
+    "kind": "电影"
+   },
+   "book_ids": [
+    "the-beach-garland"
+   ],
+   "scene_en": "The beach of the 2000 film of Alex Garland's novel. Ko Phi Phi Le is a ring of steep limestone hills around two shallow bays, Maya Bay and Loh Samah. The production bulldozed and landscaped the natural beach to make it look more like paradise, which caused a controversy; in 2018 the bay was closed to visitors because of the damage done by overtourism",
+   "scene_zh": "2000 年根据亚历克斯·加兰的小说拍的电影，那片海滩就在这里。小皮皮岛是一圈陡峭的石灰岩山，围着玛雅湾和罗萨马湾两个浅湾。剧组为了让海滩更像“天堂”，用推土机改动过天然的沙滩，引起了争议；2018 年，因为游客太多造成的环境破坏，玛雅湾对游客关闭",
+   "fact_source": "https://en.wikipedia.org/wiki/Ko_Phi_Phi_Le ('Ko Phi Phi Le is home of the famous Maya Bay Beach, which was used in the 2000 film The Beach'; 'The island consists of a ring of steep limestone hills surrounding two shallow bays, Maya Bay and Loh Samah'; 'Controversy arose regarding the 1999 production of the film The Beach ... due to 20th Century Fox bulldozing and landscaping the natural beach setting of Ko Phi Phi Le to make it more \"paradise-like\"'; 'In 2018, the Maya Bay cove and beach closed temporarily, and then indefinitely to visitors because of environmental issues caused by overtourism') ; https://en.wikipedia.org/wiki/The_Beach_(film) ('The Beach is a 2000 psychological thriller film directed by Danny Boyle ... based on the 1996 novel by Alex Garland ... It was filmed on the Thai island of Ko Phi Phi Le')",
+   "offshore_island": true,
+   "photo": {
+    "author": "Mikecleggphoto",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maya_Bay,_Thailand_by_Mike_Clegg_Photography.jpg",
+    "alt_en": "Maya Bay: a white beach and turquoise water closed in by limestone cliffs",
+    "alt_zh": "玛雅湾：石灰岩峭壁围着的白沙滩和碧绿的海水"
+   },
+   "held_reason": "12-13: not added. Ko Phi Phi Le is not on the simplified map of Thailand and lies 28.5 km from the nearest drawn coast; tools/validate.js allows an offshore island 10 km. Waits for the owner's decision."
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+"""12-13: more comics. With the genre filter showing 29 comics the owner found them too few and relaxed the rule of
+12-08 (two independent lists): one of the lists recorded in docs/memoir-letters-comics-audit-1208.md is now enough,
+provided the work has a place that says something about it. She approved fourteen works, V for Vendetta among them,
+and asked for the famous Japanese series to come back in: twenty-one comics, nineteen new places, twenty-one scene
+notes (V for Vendetta and From Hell sit on places already in the atlas). All in copyright: scene notes only, draft.
+Facts from the Wikipedia pages named in fact_source, fetched 12-13. Photos are Wikimedia Commons files under a free
+licence, landscape, taken as 960 px thumbnails and resized to 800 px with sips (macOS).
+Lists: sales (Crayon Shin-chan, KochiKame, Detective Conan, Attack on Titan, Naruto, Garfield, Superman, Spider-Man);
+Japan Media Arts 100 and sales (Hunter × Hunter, Fullmetal Alchemist); Tezuka Osamu Cultural Prize (Golden Kamuy;
+Kingdom, also on the sales list); Angoulême best album (V for Vendetta 1990, Calvin and Hobbes 1992, Jerusalem 2012,
+The Arab of the Future 2015); Eisner best album (From Hell 2000, Safe Area Goražde 2001); The Comics Journal's top
+three (Krazy Kat, Pogo); Le Monde's 100 books (Gaston).
+Usage: python3 -I add_comics_1213.py <app_dir> <dir with the downloaded thumbnails, named <place id>.jpg>"""
+import json, os, re, subprocess, sys
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import batchlib as b
+
+APP, IMG = sys.argv[1], sys.argv[2]
+SRC = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "comics_1213.json"), encoding="utf-8"))
+M = "12-13: more comics and manga (tools/content/batches/add_comics_1213.py)"
+PD = "https://creativecommons.org/publicdomain/mark/1.0/"
+
+def ids(path):
+    return set(re.findall(r'\{ id: "([^"]+)"', open(path, encoding="utf-8").read())) if os.path.exists(path) else set()
+
+def by(items, key):
+    out = {}
+    for x in items:
+        out.setdefault(key(x), []).append(x)
+    return out
+
+def size(path):
+    out = subprocess.run(["sips", "-g", "pixelWidth", "-g", "pixelHeight", path], capture_output=True, text=True, check=True).stdout
+    return int(re.search(r"pixelWidth: (\d+)", out).group(1)), int(re.search(r"pixelHeight: (\d+)", out).group(1))
+
+all_books, all_places = set(), set()
+for cc in os.listdir(f"{APP}/data"):
+    all_books |= ids(f"{APP}/data/{cc}/books.js")
+    all_places |= ids(f"{APP}/data/{cc}/places.js")
+
+# ---- books
+BOOK_KEYS = ["id", "title", "title_zh", "title_orig", "author", "author_zh", "author_orig", "year", "orig_lang", "form", "public_domain", "source_url"]
+for cc, bs in sorted(by(SRC["books"], lambda x: x["country"]).items()):
+    recs = []
+    for x in bs:
+        assert x["id"] not in all_books, x["id"]
+        x = dict(x, form="Comics")
+        recs.append({k: x[k] for k in BOOK_KEYS if x.get(k) not in (None, "") or k == "source_url"})
+    b.append(f"{APP}/data/{cc}/books.js", recs, M)
+new_books = {x["id"] for x in SRC["books"]}
+
+# ---- places, each with its picture
+credits = []
+for cc, ps in sorted(by(SRC["places"], lambda x: x["country"]).items()):
+    b.init(APP, "", cc, "2026-12-13")
+    recs = []
+    for p in ps:
+        assert p["id"] not in all_places, p["id"]
+        # place notes are stored without a closing full stop: the app adds one
+        args = (p["id"], p["name"], p["name_zh"], p["lat"], p["lon"], p["coord_label"], p["coord_source"],
+                p["note_en"].rstrip().rstrip("."), p["note_zh"].rstrip().rstrip("。"))
+        kw = {"fact_source": p["fact_source"]}
+        t = p["place_type"]
+        if t == "original":
+            rec = b.ORIG(*args, **kw)
+        elif t == "prototype":
+            rec = b.PROTO(*args, **kw)
+        else:
+            assert t == "pilgrimage" and all(x in new_books | all_books for x in p["book_ids"]), p["id"]
+            rec = b.PIL(*args, p["book_ids"], **kw)
+        ph = p["photo"]
+        src, rel = f"{IMG}/{p['id']}.jpg", f"images/places/{p['id']}.jpg"
+        subprocess.run(["sips", "--resampleWidth", "800", "-s", "format", "jpeg", "-s", "formatOptions", "82", src, "--out", f"{APP}/{rel}"],
+                       capture_output=True, check=True)
+        w, h = size(f"{APP}/{rel}")
+        assert w == 800 and w > h, (p["id"], w, h)
+        lic_url = ph["license_url"] or (PD if ph["license"] == "Public domain" else "")
+        assert lic_url, p["id"]
+        rec["photo"] = {"file": rel, "width": w, "height": h, "author": ph["author"], "license": ph["license"], "license_url": lic_url,
+                        "source": ph["source"], "alt_en": ph["alt_en"], "alt_zh": ph["alt_zh"]}
+        recs.append(rec)
+        credits.append(f"| {p['name']} | {ph['author']} | [{ph['license']}]({lic_url}) | [Commons]({ph['source']}) |\n")
+    b.append(b.data("places.js"), recs, M)
+new_places = {p["id"] for p in SRC["places"]}
+
+# ---- scene notes
+for cc, ls in sorted(by(SRC["lines"], lambda x: x["id"].split("-")[0]).items()):
+    b.init(APP, "", cc, "2026-12-13")
+    have = ids(b.data("lines.js"))
+    recs = []
+    for l in ls:
+        assert l["id"] not in have and l["book_id"] in new_books and l["place_id"] in new_places | all_places, l["id"]
+        recs.append(b.S(l["id"], l["book_id"], l["place_id"], l["location"], l["location_zh"], l["text_en"].rstrip().rstrip("."),
+                        l["text_zh"].rstrip().rstrip("。"), l["highlight_en"], l["highlight_zh"], l["fact_source"]))
+    b.append(b.data("lines.js"), recs, M)
+
+with open(f"{APP}/docs/photo-credits.md", "a", encoding="utf-8") as f:
+    f.writelines(credits)
+print(len(SRC["books"]), "books,", len(SRC["places"]), "places,", len(SRC["lines"]), "scene notes")

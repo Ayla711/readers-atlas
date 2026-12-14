@@ -79,5 +79,7 @@ window.RA_DATA.books = [
   { id: "ca-hateship", title: "Hateship, Friendship, Courtship, Loveship, Marriage", title_zh: "恨、友谊、追求、爱情、婚姻", author: "Alice Munro", author_zh: "艾丽丝·门罗", author_orig: "Alice Munro", year: "2001", orig_lang: "en", form: "Fiction", public_domain: false, source_url: null, aliases: ["Hateship"] },
   // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
   { id: "neuromancer", title: "Neuromancer", title_zh: "神经漫游者", author: "William Gibson", author_zh: "威廉·吉布森", year: "1984", orig_lang: "en", form: "Fiction", public_domain: false, source_url: null },
-  { id: "pattern-recognition", title: "Pattern Recognition", title_zh: "模式识别", author: "William Gibson", author_zh: "威廉·吉布森", year: "2003", orig_lang: "en", form: "Fiction", public_domain: false, source_url: null }
+  { id: "pattern-recognition", title: "Pattern Recognition", title_zh: "模式识别", author: "William Gibson", author_zh: "威廉·吉布森", year: "2003", orig_lang: "en", form: "Fiction", public_domain: false, source_url: null },
+  // —— 12-13: more comics and manga (tools/content/batches/add_comics_1213.py) ——
+  { id: "jerusalem-delisle", title: "Jerusalem: Chronicles from the Holy City", title_zh: "耶路撒冷纪事", title_orig: "Chroniques de Jérusalem", author: "Guy Delisle", author_zh: "盖·德利尔", year: "2012", orig_lang: "fr", form: "Comics", public_domain: false, source_url: null }
 ];
