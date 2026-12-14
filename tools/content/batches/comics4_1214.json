@@ -1,0 +1,63 @@
+{
+ "books": [
+  {
+   "id": "akira",
+   "title": "Akira",
+   "title_zh": "阿基拉",
+   "title_orig": "アキラ",
+   "author": "Katsuhiro Otomo",
+   "author_zh": "大友克洋",
+   "author_orig": "大友克洋",
+   "year": "1982–1990",
+   "orig_lang": "ja",
+   "public_domain": false,
+   "source_url": null,
+   "country": "jp"
+  }
+ ],
+ "places": [
+  {
+   "id": "jp-tome-otomo",
+   "country": "jp",
+   "name": "Tome, Miyagi (Katsuhiro Otomo's birthplace)",
+   "name_zh": "宫城县 · 登米（大友克洋的出生地）",
+   "lat": 38.69183333,
+   "lon": 141.18775,
+   "place_type": "pilgrimage",
+   "coord_label": "Tome, Miyagi",
+   "coord_source": "English Wikipedia 'Tome, Miyagi', article coordinates — https://en.wikipedia.org/wiki/Tome,_Miyagi",
+   "note_en": "A country city in the north of Miyagi Prefecture, made in 2005 from nine towns. Katsuhiro Otomo was born here in 1954 and grew up in Tome District; he has said that in so rural a part of Tōhoku there was nothing for a child to do, so he read a great deal of manga, and he learned to draw it properly from a how-to book by Shotaro Ishinomori, who also came from Tome. At nineteen he went to Tokyo to work as a manga artist. Akira is set in an invented Neo-Tokyo, so it is pinned on the place its author came from. The picture shows a street at Teraike in Toyoma, one of the towns of the city",
+   "note_zh": "宫城县北部的乡间城市，2005 年由九个町合并而成。大友克洋 1954 年生在这里，在登米郡长大；他说东北乡下的孩子没什么可做，于是看了很多漫画，后来读了同是登米人的石森章太郎的《漫画家入门》，才明白漫画该怎么画。十九岁那年他去了东京，开始当漫画家。《阿基拉》写的是虚构的新东京，所以挂在作者的家乡。照片是市内登米町寺池的街景",
+   "fact_source": "https://en.wikipedia.org/wiki/Katsuhiro_Otomo ('Katsuhiro Otomo was born in Tome, Miyagi Prefecture and grew up in Tome District. He said that living in the very rural Tōhoku region left him with nothing to do as a child, so he read a lot of manga'; 'it was after reading Shotaro Ishinomori's How to Draw Manga that he understood how to draw manga properly'; 'began his career in Tokyo as a 19-year old professional manga artist'; 'It was serialized for eight years and 2000 pages of artwork') ; https://en.wikipedia.org/wiki/Tome,_Miyagi ('The city of Tome was established on April 1, 2005, from the merger of the towns of Hasama, Ishikoshi, Minamikata, Nakada, Toyoma, Towa, Toyosato, Tsuyama, and Yoneyama'; 'Noted people from Tome: ... Shotaro Ishinomori, manga artist; Katsuhiro Otomo, manga artist')",
+   "book_ids": [
+    "akira"
+   ],
+   "photo": {
+    "author": "石巻敎祖",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyomach%C5%8D-Teraike,_Tome,_Miyagi.jpg",
+    "alt_en": "A street at Teraike in Toyoma, Tome",
+    "alt_zh": "登米市登米町寺池的街景"
+   }
+  }
+ ],
+ "lines": [
+  {
+   "id": "jp-akira-1",
+   "book_id": "akira",
+   "place_id": "jp-tome-otomo",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Akira is a manga by Katsuhiro Otomo, serialised in Kodansha's Young Magazine from December 1982 to June 1990: 120 chapters and some two thousand pages, collected in six volumes. In Neo-Tokyo, more than three decades after a mysterious explosion destroyed the old city, Kaneda, the teenage leader of a biker gang, tries with others to stop his childhood friend Tetsuo from laying the city waste with his telekinetic powers and waking a being called Akira. It is widely regarded as a landmark of cyberpunk, and it did much to make manga popular outside Japan, above all in the United States and France. Neo-Tokyo is invented, so the series is pinned on Tome, where Otomo was born",
+   "text_zh": "《阿基拉》是大友克洋的漫画，1982 年 12 月到 1990 年 6 月在讲谈社的《Young Magazine》上连载，120 话，约两千页，合成六卷。一场神秘的爆炸毁掉东京三十多年之后，在新东京，少年暴走族的头领金田和另外几个人想拦住他的童年好友铁雄：铁雄的念动力正在失控，要毁掉这座城，还要唤醒一个叫“阿基拉”的存在。它被广泛看作赛博朋克的里程碑，也大大推动了漫画在日本以外的流行，尤其是在美国和法国。新东京是虚构的，所以挂在大友克洋的出生地登米",
+   "highlight_en": [
+    "Tome"
+   ],
+   "highlight_zh": [
+    "登米"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Akira_(manga) ('a Japanese manga series written and illustrated by Katsuhiro Otomo. It was serialized biweekly in Kodansha's seinen manga magazine Young Magazine from December 20, 1982, to June 25, 1990, with its 120 chapters collected into six tankōbon volumes'; 'Set in the post-apocalyptic and futuristic city of Neo-Tokyo, more than three decades after a mysterious explosion destroyed the city, the story centers on teenage biker gang leader Shotaro Kaneda ... who attempt to prevent Tetsuo Shima, Kaneda's mentally unbalanced childhood friend, from using his unstable and destructive telekinetic abilities to ravage the city and awaken a mysterious entity with powerful psychic abilities named \"Akira\"'; 'Widely regarded as a landmark work in cyberpunk'; 'Akira was instrumental in the surge in popularity of manga outside Japan, especially in the United States and France. The manga won several awards, including the Kodansha Manga Award, a Harvey Award, and four Eisner Awards') ; https://en.wikipedia.org/wiki/Katsuhiro_Otomo ('Katsuhiro Otomo was born in Tome, Miyagi Prefecture and grew up in Tome District. He said that living in the very rural Tōhoku region left him with nothing to do as a child, so he read a lot of manga'; 'it was after reading Shotaro Ishinomori's How to Draw Manga that he understood how to draw manga properly'; 'began his career in Tokyo as a 19-year old professional manga artist'; 'It was serialized for eight years and 2000 pages of artwork')"
+  }
+ ]
+}

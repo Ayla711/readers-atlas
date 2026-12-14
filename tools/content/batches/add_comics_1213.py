@@ -17,6 +17,7 @@ A third file, comics3_1214.json (12-14), holds five Chinese comics, one for each
 Zikai Manhua (literati cartoons), He Youzhi's Great Changes in a Mountain Village (lianhuanhua), Old Master Q (Hong Kong),
 Tsai Chih-chung's Zhuangzi Speaks (Taiwan) and Li Kunwu's A Chinese Life (contemporary). The facts on He Youzhi come from
 the newspaper pages quoted in fact_source; the statue of Old Master Q is cropped to landscape from a portrait photograph.
+A fourth file, comics4_1214.json (12-14), holds Akira, which the owner approved with only the author's birthplace to pin it on.
 Usage: python3 -I add_comics_1213.py <app_dir> <dir with the downloaded thumbnails, named <place id>.jpg> [json file name]"""
 import json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -25,9 +26,10 @@ import batchlib as b
 APP, IMG = sys.argv[1], sys.argv[2]
 NAME = sys.argv[3] if len(sys.argv) > 3 else "comics_1213.json"
 SRC = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), NAME), encoding="utf-8"))
-DATE = "2026-12-14" if NAME == "comics3_1214.json" else "2026-12-13"
+DATE = "2026-12-14" if NAME in ("comics3_1214.json", "comics4_1214.json") else "2026-12-13"
 M = ("12-13: more comics and manga (tools/content/batches/add_comics_1213.py)" if NAME == "comics_1213.json"
      else f"12-14: Chinese comics, one for each tradition (tools/content/batches/add_comics_1213.py, {NAME})" if NAME == "comics3_1214.json"
+     else f"12-14: Akira (tools/content/batches/add_comics_1213.py, {NAME})" if NAME == "comics4_1214.json"
      else f"12-13: comics from other countries (tools/content/batches/add_comics_1213.py, {NAME})")
 PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 

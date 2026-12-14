@@ -128,5 +128,7 @@ window.RA_DATA.books = [
   { id: "hunter-x-hunter", title: "Hunter × Hunter", title_zh: "全职猎人", title_orig: "HUNTER×HUNTER", author: "Yoshihiro Togashi", author_zh: "富坚义博", author_orig: "冨樫義博", year: "1998–", orig_lang: "ja", form: "Comics", public_domain: false, source_url: null },
   { id: "kingdom-hara", title: "Kingdom", title_zh: "王者天下", title_orig: "キングダム", author: "Yasuhisa Hara", author_zh: "原泰久", author_orig: "原泰久", year: "2006–", orig_lang: "ja", form: "Comics", public_domain: false, source_url: null },
   { id: "naruto", title: "Naruto", title_zh: "火影忍者", title_orig: "NARUTO -ナルト-", author: "Masashi Kishimoto", author_zh: "岸本齐史", author_orig: "岸本斉史", year: "1999–2014", orig_lang: "ja", form: "Comics", public_domain: false, source_url: null },
-  { id: "fullmetal-alchemist", title: "Fullmetal Alchemist", title_zh: "钢之炼金术师", title_orig: "鋼の錬金術師", author: "Hiromu Arakawa", author_zh: "荒川弘", author_orig: "荒川弘", year: "2001–2010", orig_lang: "ja", form: "Comics", public_domain: false, source_url: null }
+  { id: "fullmetal-alchemist", title: "Fullmetal Alchemist", title_zh: "钢之炼金术师", title_orig: "鋼の錬金術師", author: "Hiromu Arakawa", author_zh: "荒川弘", author_orig: "荒川弘", year: "2001–2010", orig_lang: "ja", form: "Comics", public_domain: false, source_url: null },
+  // —— 12-14: Akira (tools/content/batches/add_comics_1213.py, comics4_1214.json) ——
+  { id: "akira", title: "Akira", title_zh: "阿基拉", title_orig: "アキラ", author: "Katsuhiro Otomo", author_zh: "大友克洋", author_orig: "大友克洋", year: "1982–1990", orig_lang: "ja", form: "Comics", public_domain: false, source_url: null }
 ];
