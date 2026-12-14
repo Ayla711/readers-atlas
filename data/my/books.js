@@ -8,5 +8,7 @@ window.RA_DATA.books = [
   { id: "liu-su-di", title: "Liu Su Di", title_zh: "流俗地", title_orig: "流俗地", author: "Li Zishu", author_zh: "黎紫书", year: "2020", orig_lang: "zh", form: "Fiction", public_domain: false, source_url: null, aliases: ["流俗地", "Liusudi", "Li Zi Shu", "Gu Yinxia", "古银霞", "锡都", "楼上楼"] },
   // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
   { id: "harmony-silk-factory", title: "The Harmony Silk Factory", title_zh: "丝之谜", author: "Tash Aw", author_zh: "欧大旭", year: "2005", orig_lang: "en", form: "Fiction", public_domain: false, source_url: null },
-  { id: "five-star-billionaire", title: "Five Star Billionaire", title_zh: "五星豪门", author: "Tash Aw", author_zh: "欧大旭", year: "2013", orig_lang: "en", form: "Fiction", public_domain: false, source_url: null }
+  { id: "five-star-billionaire", title: "Five Star Billionaire", title_zh: "五星豪门", author: "Tash Aw", author_zh: "欧大旭", year: "2013", orig_lang: "en", form: "Fiction", public_domain: false, source_url: null },
+  // —— 12-13: comics from other countries (tools/content/batches/add_comics_1213.py, comics2_1213.json) ——
+  { id: "the-kampung-boy", title: "The Kampung Boy", title_zh: "甘榜小子", author: "Lat", author_zh: "拉特", year: "1979", orig_lang: "en", form: "Comics", public_domain: false, source_url: null }
 ];

@@ -130,5 +130,13 @@ window.RA_DATA.books = [
   { id: "shiji", title: "Records of the Grand Historian (Shiji)", title_zh: "史记", title_orig: "史記", author: "Sima Qian", author_zh: "司马迁", author_orig: "司馬遷", year: "late 2nd–early 1st century BC", orig_lang: "zh", form: "Essays & Ideas", public_domain: true, source_url: "https://zh.wikisource.org/wiki/史記" },
   { id: "peach-blossom-fan", title: "The Peach Blossom Fan", title_zh: "桃花扇", title_orig: "桃花扇", author: "Kong Shangren", author_zh: "孔尚任", author_orig: "孔尚任", year: "1699", orig_lang: "zh", form: "Drama", public_domain: true, source_url: "https://zh.wikisource.org/wiki/桃花扇" },
   // —— 12-11: Yu Qiuyu ——
-  { id: "a-bitter-journey-through-culture", title: "A Bitter Journey through Culture", title_zh: "文化苦旅", title_orig: "文化苦旅", author: "Yu Qiuyu", author_zh: "余秋雨", author_orig: "余秋雨", year: "1992", orig_lang: "zh", form: "Essays & Ideas", public_domain: false, source_url: null }
+  { id: "a-bitter-journey-through-culture", title: "A Bitter Journey through Culture", title_zh: "文化苦旅", title_orig: "文化苦旅", author: "Yu Qiuyu", author_zh: "余秋雨", author_orig: "余秋雨", year: "1992", orig_lang: "zh", form: "Essays & Ideas", public_domain: false, source_url: null },
+  // —— 12-13: comics from other countries (tools/content/batches/add_comics_1213.py, comics2_1213.json) ——
+  { id: "turn-left-turn-right", title: "Turn Left, Turn Right", title_zh: "向左走·向右走", author: "Jimmy Liao", author_zh: "几米", year: "1999", orig_lang: "zh", form: "Comics", public_domain: false, source_url: null },
+  // —— 12-14: Chinese comics, one for each tradition (tools/content/batches/add_comics_1213.py, comics3_1214.json) ——
+  { id: "zikai-manhua", title: "Zikai Manhua", title_zh: "子恺漫画", title_orig: "子愷漫畫", author: "Feng Zikai", author_zh: "丰子恺", author_orig: "豐子愷", year: "1925", orig_lang: "zh", form: "Comics", public_domain: false, source_url: null },
+  { id: "shanxiang-jubian-lianhuanhua", title: "Great Changes in a Mountain Village (picture-story book)", title_zh: "山乡巨变（连环画）", author: "He Youzhi", author_zh: "贺友直", year: "1960s", orig_lang: "zh", form: "Comics", public_domain: false, source_url: null },
+  { id: "old-master-q", title: "Old Master Q", title_zh: "老夫子", author: "Alfonso Wong (Wong Chak)", author_zh: "王泽（王家禧）", author_orig: "王澤（王家禧）", year: "1962–", orig_lang: "zh", form: "Comics", public_domain: false, source_url: null },
+  { id: "zhuangzi-speaks", title: "Zhuangzi Speaks", title_zh: "庄子说", title_orig: "自然的簫聲──莊子說", author: "Tsai Chih-chung", author_zh: "蔡志忠", year: "1986", orig_lang: "zh", form: "Comics", public_domain: false, source_url: null },
+  { id: "a-chinese-life", title: "A Chinese Life", title_zh: "从小李到老李：一个中国人的一生", title_orig: "Une vie chinoise", author: "Li Kunwu and Philippe Ôtié", author_zh: "李昆武、欧励行", year: "2009–2011", orig_lang: "fr", form: "Comics", public_domain: false, source_url: null }
 ];

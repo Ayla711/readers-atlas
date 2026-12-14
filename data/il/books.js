@@ -14,5 +14,7 @@ window.RA_DATA.books = [
   { id: "eichmann-in-jerusalem", title: "Eichmann in Jerusalem: A Report on the Banality of Evil", title_zh: "艾希曼在耶路撒冷", author: "Hannah Arendt", author_zh: "汉娜·阿伦特", year: "1963", orig_lang: "en", form: "Essays & Ideas", public_domain: false, source_url: null },
   { id: "guide-for-the-perplexed", title: "The Guide for the Perplexed", title_zh: "迷途指津", title_orig: "دلالة الحائرين (Dalālat al-Ḥāʾirīn)", author: "Maimonides", author_zh: "迈蒙尼德", author_orig: "משה בן מימון", year: "c. 1185–1190", orig_lang: "ar", form: "Essays & Ideas", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/73584" },
   // —— 12-08: gaps found in the check of 12-07 (tools/content/batches/add_batch4_1208.py) ——
-  { id: "sapiens", title: "Sapiens: A Brief History of Humankind", title_zh: "人类简史", title_orig: "קיצור תולדות האנושות", author: "Yuval Noah Harari", author_zh: "尤瓦尔·赫拉利", year: "2011", orig_lang: "he", form: "Essays & Ideas", public_domain: false, source_url: null }
+  { id: "sapiens", title: "Sapiens: A Brief History of Humankind", title_zh: "人类简史", title_orig: "קיצור תולדות האנושות", author: "Yuval Noah Harari", author_zh: "尤瓦尔·赫拉利", year: "2011", orig_lang: "he", form: "Essays & Ideas", public_domain: false, source_url: null },
+  // —— 12-13: comics from other countries (tools/content/batches/add_comics_1213.py, comics2_1213.json) ——
+  { id: "exit-wounds", title: "Exit Wounds", title_zh: "出口伤", author: "Rutu Modan", author_zh: "鲁图·莫丹", year: "2007", orig_lang: "he", form: "Comics", public_domain: false, source_url: null }
 ];

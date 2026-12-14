@@ -1,0 +1,275 @@
+{
+ "books": [
+  {
+   "id": "zikai-manhua",
+   "title": "Zikai Manhua",
+   "title_zh": "子恺漫画",
+   "author": "Feng Zikai",
+   "author_zh": "丰子恺",
+   "year": "1925",
+   "orig_lang": "zh",
+   "public_domain": false,
+   "source_url": null,
+   "country": "cn",
+   "title_orig": "子愷漫畫",
+   "author_orig": "豐子愷"
+  },
+  {
+   "id": "shanxiang-jubian-lianhuanhua",
+   "title": "Great Changes in a Mountain Village (picture-story book)",
+   "title_zh": "山乡巨变（连环画）",
+   "author": "He Youzhi",
+   "author_zh": "贺友直",
+   "year": "1960s",
+   "orig_lang": "zh",
+   "public_domain": false,
+   "source_url": null,
+   "country": "cn"
+  },
+  {
+   "id": "old-master-q",
+   "title": "Old Master Q",
+   "title_zh": "老夫子",
+   "author": "Alfonso Wong (Wong Chak)",
+   "author_zh": "王泽（王家禧）",
+   "year": "1962–",
+   "orig_lang": "zh",
+   "public_domain": false,
+   "source_url": null,
+   "country": "cn",
+   "author_orig": "王澤（王家禧）"
+  },
+  {
+   "id": "zhuangzi-speaks",
+   "title": "Zhuangzi Speaks",
+   "title_zh": "庄子说",
+   "author": "Tsai Chih-chung",
+   "author_zh": "蔡志忠",
+   "year": "1986",
+   "orig_lang": "zh",
+   "public_domain": false,
+   "source_url": null,
+   "country": "cn",
+   "title_orig": "自然的簫聲──莊子說"
+  },
+  {
+   "id": "a-chinese-life",
+   "title": "A Chinese Life",
+   "title_zh": "从小李到老李：一个中国人的一生",
+   "author": "Li Kunwu and Philippe Ôtié",
+   "author_zh": "李昆武、欧励行",
+   "year": "2009–2011",
+   "orig_lang": "fr",
+   "public_domain": false,
+   "source_url": null,
+   "country": "cn",
+   "title_orig": "Une vie chinoise"
+  }
+ ],
+ "places": [
+  {
+   "id": "cn-yuanyuantang-shimen",
+   "country": "cn",
+   "name": "Yuanyuan Hall, Shimen (Feng Zikai's home)",
+   "name_zh": "桐乡石门镇 · 缘缘堂（丰子恺故居）",
+   "lat": 30.622513,
+   "lon": 120.438881,
+   "place_type": "pilgrimage",
+   "coord_label": "丰子恺故居 20240406.jpg",
+   "coord_source": "Wikimedia Commons file '丰子恺故居 20240406.jpg', camera location of the photograph of the house — https://commons.wikimedia.org/wiki/File:丰子恺故居_20240406.jpg",
+   "note_en": "Feng Zikai was born in 1898 at Shimenwan, now the town of Shimen in Tongxiang, where his family kept a dye shop. In the autumn of 1932 he built Yuanyuan Hall here with his royalties and his share in the Kaiming bookshop, and went back and forth between Shimenwan and Hangzhou until the war drove him away in 1937. The house was destroyed by Japanese shelling in 1938. The county government rebuilt it in 1984; it is now the Feng Zikai house, at 39 Miansha Lane. The picture shows the gate to its inner courtyard",
+   "note_zh": "丰子恺 1898 年生在石门湾（今桐乡市石门镇），家里开着染坊。1932 年秋天，他用版税和开明书店的分红在家乡造了缘缘堂，往返于石门湾和杭州之间，1937 年抗战爆发后离乡逃难。1938 年缘缘堂毁于日军炮火。1984 年桐乡县人民政府重建缘缘堂，现在是丰子恺故居，在石门镇棉纱弄 39 号。照片是故居内院的入口",
+   "fact_source": "https://zh.wikipedia.org/wiki/豐子愷 ('1898年11月9日 ... 豐子愷在浙江省石門縣（今嘉兴桐乡市石门镇）石門灣出生 ... 在故鄉開了一家染坊'; '他在舊書攤上看到《夢二畫集·春之卷》 ... 豐子愷認為，這些畫作簡直就是「無聲的詩」。從竹久夢二的作品中，豐子愷找到了日後美術的途徑。1922年12月開始漫畫創作'; '1925年，《文學周報》開始連續刊載豐子愷的畫作，鄭振鐸給這些畫定了「子愷漫畫」的標題'; '1932年秋天，丰子恺用版税和开明书店的分红，得以在家乡石门湾建造真正的缘缘堂。后往返于石门湾和杭州之间，1937年抗战爆发，从江西一路逃到桂林'; '他的漫畫造形簡約，畫風樸實，饒富童趣') ; https://zh.wikipedia.org/wiki/石门镇_(桐乡市) ('石门也是著名漫画家丰子恺的故乡。1938年其画房“缘缘堂”毁于侵华日军炮火。1984年，桐乡县人民政府重建“缘缘堂”，并被列为县级重点文物保护单位'; 文物保护单位表: '丰子恺故居 — 二十世纪八十年代 — 石门镇棉纱弄39号') ; https://en.wikipedia.org/wiki/Feng_Zikai ('his unique style of paintings came to be called manhua'; 'In 1925, Feng introduced the term manhua to China'; 'The Fengs owned a dye shop')",
+   "book_ids": [
+    "zikai-manhua"
+   ],
+   "photo": {
+    "author": "Uuongkinghe",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%B0%E5%AD%90%E6%81%BA%E6%95%85%E5%B1%85_20240406.jpg",
+    "alt_en": "The gate to the inner courtyard of Feng Zikai's house at Shimen",
+    "alt_zh": "石门镇丰子恺故居内院的入口"
+   }
+  },
+  {
+   "id": "cn-qingxi-village-yiyang",
+   "country": "cn",
+   "name": "Qingxi Village, Yiyang (the village of Great Changes in a Mountain Village)",
+   "name_zh": "益阳 · 清溪村（《山乡巨变》的原型）",
+   "lat": 28.542198,
+   "lon": 112.326124,
+   "place_type": "prototype",
+   "coord_label": "Former Residence of Zhou Libo",
+   "coord_source": "English Wikipedia 'Former Residence of Zhou Libo', article coordinates — https://en.wikipedia.org/wiki/Former_Residence_of_Zhou_Libo",
+   "note_en": "A village south of the city of Yiyang and the home of the novelist Zhou Libo, who made it the model for the hill township of his novel Great Changes in a Mountain Village. In the early spring of 1959 the Shanghai artist He Youzhi, who was to turn the novel into a picture-story book, came here and lodged with a village family, eating, living and working with the villagers; in nearly half a year he made several hundred sketches, and he came back for a second stay. Zhou's family house, built in 1788, is in the town of Xielingang. Pictures and figures from the picture-story book now stand along the village roads. The picture shows Zhou Libo's house",
+   "note_zh": "益阳市区以南的一个村子，作家周立波的家乡；他以这里为原型，写了长篇小说《山乡巨变》里的那个丘陵乡。1959 年初春，要把小说画成连环画的上海画家贺友直来到清溪村，住在乡亲家里，和乡亲们同吃、同住、同劳动，近半年里画了几百张素描稿，后来又回来住过一次。周立波故居在谢林港镇，建于 1788 年。如今村里的路上随处可见《山乡巨变》连环画和人物雕像。照片是周立波故居",
+   "fact_source": "https://m.voc.com.cn/xhn/news/202403/19600447.html (湖南日报·新湖南, 肖中仁《贺友直与清溪村》, 2024-03-15: '1959年初春。贺友直 ... 来到湖南省益阳市清溪村，接待他的村主任安排他住在当地农村乡亲家'; '贺友直和当地乡亲们同吃、同住、同劳动'; '近半年时间在乡亲家一间小屋里埋头伏案画了几百张连环画素描稿'; '又返回益阳清溪村，进行第二次更专注的创作'; '1963年全国第一届连环画创作评奖大会 ... 贺友直创作绘制的《山乡巨变》连环画荣获“绘画一等奖”'; '道路上随处可见《山乡巨变》连环画及人物雕像') ; https://paper.people.com.cn/rmrbwap/html/2022-02/14/nw.D110000renmrb_20220214_8-01.htm (人民日报《山乡巨变有新篇》, 2022-02-14: '湖南益阳市区向南，来到小说《山乡巨变》里“离城二十来里的丘陵乡”的原型村——清溪村，这里也是作家周立波的家乡'; '上世纪50年代，周立波以故乡清溪村为创作原型，完成了长篇小说《山乡巨变》'; '参观了周立波故居') ; https://en.wikipedia.org/wiki/Former_Residence_of_Zhou_Libo ('where Zhou Libo was born and lived from 1908 to 1924. It is located in the town of Xielingang, Heshan District of Yiyang, Hunan'; 'The traditional folk house style residence was built in 1788'; 'From 1955 to 1965, he wrote Great Changes Across the Land (山乡巨变) here')",
+   "photo": {
+    "author": "Huangdan2060",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Former_Residence_of_Zhou_Libo,_Picture3.jpg",
+    "alt_en": "Zhou Libo's family house at Qingxi, Yiyang",
+    "alt_zh": "益阳清溪村的周立波故居"
+   }
+  },
+  {
+   "id": "cn-avenue-of-comic-stars-hk",
+   "country": "cn",
+   "name": "Hong Kong Avenue of Comic Stars, Kowloon Park",
+   "name_zh": "香港 · 九龙公园漫画星光大道",
+   "lat": 22.301604,
+   "lon": 114.17163,
+   "place_type": "pilgrimage",
+   "coord_label": "Hong Kong Avenue of Comic Stars",
+   "coord_source": "Wikidata Q15904120 (Hong Kong Avenue of Comic Stars), coordinate location (P625) — https://www.wikidata.org/wiki/Q15904120",
+   "note_en": "A walk about a hundred metres long in Kowloon Park, opened on 27 September 2012, the first avenue of stars in the world given to comics. Painted statues of characters from Hong Kong comics stand along it, 24 at first and 36 since 2024, with the bronze handprints of cartoonists set beside them. Old Master Q was one of the six characters the public liked best in the vote, and his statue is 2.7 metres tall; the handprints of Wong Chak, father and son, are here too. The picture shows the statue of Old Master Q",
+   "note_zh": "九龙公园里一条约百米长的步道，2012 年 9 月 27 日开幕，是世界上第一条以漫画为主题的星光大道。两旁立着香港漫画经典角色的彩绘雕塑，起初 24 座，2024 年增至 36 座，旁边是漫画家的铜手印。老夫子是公众投票里最受欢迎的六个角色之一，雕塑高 2.7 米；手印里也有王泽父子的。照片是老夫子的雕塑",
+   "fact_source": "https://zh.wikipedia.org/wiki/香港漫畫星光大道 ('位於香港九龍油尖旺區尖沙咀九龍公園功夫閣和藝趣坊之間，長約百米，為世界上首條以漫畫為主題的星光大道。香港漫畫星光大道上有香港漫畫家的手印，星光大道兩旁則有24座巨型的香港漫畫經典角色的彩繪雕塑'; '於2012年9月27日開幕'; '公眾投票選舉結果中最受歡迎的6個角色 ... 其彩繪雕塑高2.7米，當中包括了牛仔、王小虎、老夫子、步驚雲、13點和華英雄'; '漫畫星光大道第四期於2024年開幕，角色增至36個'; 手印列表: '王澤父子') ; https://en.wikipedia.org/wiki/Hong_Kong_Avenue_of_Comic_Stars ('an area of Kowloon Park in Hong Kong which has statues of characters from Hong Kong comics ranging from the 1960s to the 2010s')",
+   "book_ids": [
+    "old-master-q"
+   ],
+   "photo": {
+    "author": "倪少寅 (cropped to landscape)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Master_Q_of_Hong_Kong_Comic_Avenue_of_Comic_Star.jpg",
+    "alt_en": "The statue of Old Master Q on the Hong Kong Avenue of Comic Stars",
+    "alt_zh": "香港漫画星光大道上的老夫子雕塑"
+   }
+  },
+  {
+   "id": "cn-huatan-changhua",
+   "country": "cn",
+   "name": "Huatan, Changhua (Tsai Chih-chung's birthplace)",
+   "name_zh": "彰化 · 花坛乡（蔡志忠的出生地）",
+   "lat": 24.03163889,
+   "lon": 120.55791667,
+   "place_type": "pilgrimage",
+   "coord_label": "Huatan",
+   "coord_source": "English Wikipedia 'Huatan', article coordinates — https://en.wikipedia.org/wiki/Huatan",
+   "note_en": "A rural township on the Changhua plain, backed by the Bagua hills, which grows rice and is known for its jasmine tea. Tsai Chih-chung was born in the village of Sanjia here on 2 February 1948; his father was the township's calligrapher. He went to Sanchun primary school, fell for comics after he got into Changhua middle school, and at fifteen left home alone for Taipei to draw them for a living. The picture shows the view from County Road 139 near Huatan",
+   "note_zh": "彰化平原上的一个乡，背靠八卦山脉，种水稻，茉莉花茶有名。蔡志忠 1948 年 2 月 2 日生在花坛乡三家村，父亲是乡里的书法家。他小学读的是三春国小，考上彰化中学后迷上了漫画，十五岁离乡，只身到台北画漫画。照片是花坛附近 139 县道旁的远眺",
+   "fact_source": "https://en.wikipedia.org/wiki/Tsai_Chih-chung ('C. C. Tsai was born on February 2, 1948, in Sanjia, Huatan, Zhanghua, Taiwan 台灣彰化縣花壇鄉三家村. In 1963, when he was 15 years old, he answered an ad for a comic artist and was hired. He dropped out of school and moved to Taipei'; 'Tsai developed a plan to adapt the major Chinese classics into comic book format. The first was Zhuangzi Speaks 莊子說：自然的簫聲 (1986), which immediately shot up the best-sellers list and stayed at the number 1 spot for 10 months'; 'In 1991, Tsai entered the China market when Joint Publishing 三聯書店 published his 27 volume Classics of China comic book series 中國古籍漫畫系列, with an initial print run of 5 million volumes'; 'Tsai's books have sold over 500 million copies in 59 countries') ; https://zh.wikipedia.org/wiki/蔡志忠 ('1948年2月2日出生於彰化縣花壇鄉 ... 父親是花壇鄉書法家 ... 國小就讀花壇鄉三春國小'; '13歲考上彰化中學後癡迷漫畫'; '15歲離鄉，放棄學業，隻身到台北全職畫漫畫'; '一個人到日本東京四年，畫《莊子說》、《老子說》、《孫子兵法》、《論語》等，從事一系列中文典籍的漫畫化創作'; 作品一覽: '《自然的簫聲──莊子說Ⅰ》，1986年。《智者的低語──老子說Ⅰ》，1987年。《御風而行的哲思──列子說》，1987年。《仁者的叮嚀──孔子說》，1987年') ; https://zh.wikipedia.org/wiki/花壇鄉 ('本鄉位於彰化平原，以務農且生產水稻為大宗 ... 三家春村的茉莉花燻茶、製茶產業揚名國際。倚靠八卦山脈山區')",
+   "book_ids": [
+    "zhuangzi-speaks"
+   ],
+   "photo": {
+    "author": "lienyuan lee",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:County_Road_139_%E7%B8%A3%E9%81%93%E4%B8%80%E4%B8%89%E4%B9%9D_-_panoramio.jpg",
+    "alt_en": "The plain seen from County Road 139 near Huatan",
+    "alt_zh": "从花坛附近的 139 县道远眺平原"
+   }
+  },
+  {
+   "id": "cn-kunming-li-kunwu",
+   "country": "cn",
+   "name": "Kunming (Li Kunwu's home town)",
+   "name_zh": "昆明（李昆武的家乡）",
+   "lat": 25.0464,
+   "lon": 102.7094,
+   "place_type": "pilgrimage",
+   "coord_label": "Kunming",
+   "coord_source": "English Wikipedia 'Kunming', article coordinates — https://en.wikipedia.org/wiki/Kunming",
+   "note_en": "Li Kunwu, born in 1955, comes from Kunming. He never went to art school and taught himself to draw; he joined the army in the 1970s, painted farmers for the Department of Propaganda, and then worked for the newspaper Yunnan Ribao for thirty years. A Chinese Life is the story of his own life. The picture shows the skyline of Wuhua District",
+   "note_zh": "李昆武 1955 年生，昆明人。他没有上过美术学校，靠自学学画；1970 年代参军，给宣传部门画过农民，后来在《云南日报》工作了三十年。《从小李到老李》画的就是他自己的一生。照片是昆明五华区的天际线",
+   "fact_source": "https://en.wikipedia.org/wiki/Li_Kunwu ('He originated from Kunming, Yunnan'; 'Li is a self-taught artist and never attended art school'; 'in the 1970s, becoming a member of the People's Liberation Army'; 'He painted pictures of farmers for the Department of Propaganda and worked for the Yunnan Ribao (云南日报); he worked at the latter for thirty years') ; https://en.wikipedia.org/wiki/A_Chinese_Life ('a 2012 French graphic novel co-written by Li Kunwu and Philippe Ôtié, and illustrated by Li Kunwu ... The book describes Li Kunwu's life during the Cultural Revolution. Kana published the French version'; 'Li Kunwu (born 1955), an artist, received a proposal to make a graphic novel about his life in 2005. The co-writer, Ôtié, worked for the French Embassy as a commercial counselor/advisor to Yunnan. It was first published in France; the first volume was published in 2009, and the third and final volume was published in 2011. In 2012 the English version was published in one volume')",
+   "book_ids": [
+    "a-chinese-life"
+   ],
+   "photo": {
+    "author": "瑞丽江的河水",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg",
+    "alt_en": "The skyline of Wuhua District, Kunming, from the air",
+    "alt_zh": "航拍昆明五华区的天际线"
+   }
+  }
+ ],
+ "lines": [
+  {
+   "id": "cn-zikai-manhua-1",
+   "book_id": "zikai-manhua",
+   "place_id": "cn-yuanyuantang-shimen",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Zikai Manhua is the name under which Feng Zikai's cartoons became known. He began to draw them in December 1922; in 1925 the magazine Literature Weekly (Wenxue Zhoubao) started to print them in a run, and Zheng Zhenduo gave them the heading 'Zikai manhua'. The word manhua, now the Chinese for cartoons and comics, came into use in China with them. The drawings are simple in form, plain in manner and full of a child's delight. He found his way to them as a student in Tokyo, where he came upon a picture book by the Japanese artist Takehisa Yumeji at a second-hand bookstall and thought its pictures were poems without sound. It is pinned on Yuanyuan Hall, the house he built in his home town",
+   "text_zh": "《子恺漫画》是丰子恺的漫画。他 1922 年 12 月开始画漫画；1925 年《文学周报》开始连续刊载他的画，郑振铎给这些画定了“子恺漫画”的标题，“漫画”这个词也由此在中国叫开。他的画造型简约，画风朴实，富有童趣。这条路是他在东京留学时找到的：他在旧书摊上看到日本画家竹久梦二的《梦二画集·春之卷》，觉得那些画简直是“无声的诗”。这部作品挂在他在家乡造的缘缘堂",
+   "highlight_en": [
+    "Yuanyuan Hall"
+   ],
+   "highlight_zh": [
+    "缘缘堂"
+   ],
+   "fact_source": "https://zh.wikipedia.org/wiki/豐子愷 ('1898年11月9日 ... 豐子愷在浙江省石門縣（今嘉兴桐乡市石门镇）石門灣出生 ... 在故鄉開了一家染坊'; '他在舊書攤上看到《夢二畫集·春之卷》 ... 豐子愷認為，這些畫作簡直就是「無聲的詩」。從竹久夢二的作品中，豐子愷找到了日後美術的途徑。1922年12月開始漫畫創作'; '1925年，《文學周報》開始連續刊載豐子愷的畫作，鄭振鐸給這些畫定了「子愷漫畫」的標題'; '1932年秋天，丰子恺用版税和开明书店的分红，得以在家乡石门湾建造真正的缘缘堂。后往返于石门湾和杭州之间，1937年抗战爆发，从江西一路逃到桂林'; '他的漫畫造形簡約，畫風樸實，饒富童趣') ; https://en.wikipedia.org/wiki/Feng_Zikai ('his unique style of paintings came to be called manhua'; 'In 1925, Feng introduced the term manhua to China'; 'The Fengs owned a dye shop') ; https://zh.wikipedia.org/wiki/子恺漫画 ('在1925年《文学周报》上供稿，郑振铎将这些画稿叫“子恺漫画”')"
+  },
+  {
+   "id": "cn-shanxiang-jubian-1",
+   "book_id": "shanxiang-jubian-lianhuanhua",
+   "place_id": "cn-qingxi-village-yiyang",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Great Changes in a Mountain Village is a lianhuanhua, a picture-story book, drawn by He Youzhi from Zhou Libo's novel of the same name, with the text adapted by Dong Ziwei: 396 pictures in four volumes, where six had been planned. It has been called a milestone in the history of Chinese picture-story books, and in 1963 it took a first prize at the first national awards for them. The novel tells of a quiet mountain township in Hunan in 1956, when farming was being organised into co-operatives. To draw it He Youzhi went to live in Qingxi, the village behind the novel, in 1959; he threw out two sets of drawings before he settled, at the third attempt, on plain ink line (baimiao)",
+   "text_zh": "《山乡巨变》是贺友直根据周立波的同名长篇小说画的连环画，董子畏改编，共 396 幅；原计划出六册，最后完成四册。它被称为中国连环画史上里程碑式的杰作，1963 年在第一届全国连环画评奖中获一等奖。小说写的是 1956 年农业合作化时期湖南一个僻静的山乡。为了画它，贺友直 1959 年住进小说的原型村清溪村；画稿两次被推翻，第三稿改用白描才定下来",
+   "highlight_en": [
+    "Qingxi"
+   ],
+   "highlight_zh": [
+    "清溪村"
+   ],
+   "fact_source": "https://i.ifeng.com/c/8li93BOb7Dr (乐祥海《贺友直连环画艺术》, 凤凰网·中国美术, 2025-08-10: '以周立波的长篇同名小说为脚本创作而成'; '小说描述了一九五六年中国农村合作化时期湖南省一个僻静的山乡'; '打开长达三百九十六幅的《山乡巨变》'; '试着用白描的方法画了几张，终于找到了感觉'; '第一次推翻，第二次又推翻，第三次才定下来'; '原计划出版六册的《山乡巨变》，最终只完成了四册'; '于一九六三年在文化部与中国美术家协会举办的全国第一届连环画评奖会上获的一等奖') ; https://www.thepaper.cn/newsDetail_forward_1621206 (程佳《1950年代上海连环画业的改造》, 澎湃新闻·档案春秋, 2017-02-28: '《山乡巨变》（周立波原著，董子畏改编）'; '被称为中国连环画史上里程碑式的杰作') ; https://www.thepaper.cn/newsDetail_forward_13396751 (澎湃新闻, 2021-07-02: '曾经几度到益阳体验生活，两次推翻画稿，第三稿才找到满意的表现方法'; '以白描的手法创作的《山乡巨变》是中国连环画创作的一座高峰') ; https://m.voc.com.cn/xhn/news/202403/19600447.html (湖南日报·新湖南, 肖中仁《贺友直与清溪村》, 2024-03-15: '1959年初春。贺友直 ... 来到湖南省益阳市清溪村，接待他的村主任安排他住在当地农村乡亲家'; '贺友直和当地乡亲们同吃、同住、同劳动'; '近半年时间在乡亲家一间小屋里埋头伏案画了几百张连环画素描稿'; '又返回益阳清溪村，进行第二次更专注的创作'; '1963年全国第一届连环画创作评奖大会 ... 贺友直创作绘制的《山乡巨变》连环画荣获“绘画一等奖”'; '道路上随处可见《山乡巨变》连环画及人物雕像')"
+  },
+  {
+   "id": "cn-old-master-q-1",
+   "book_id": "old-master-q",
+   "place_id": "cn-avenue-of-comic-stars-hk",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Old Master Q is a Hong Kong comic by Alfonso Wong, who signed it with the name of his eldest son, Wong Chak. It first appeared in Hong Kong newspapers and magazines in 1962 and has come out in book form since 1964; still published today, it is the oldest Asian comic series in publication. In strips of a few panels it follows Old Master Q and his friends Big Potato and Mr. Chin through the daily life of Chinese people from the 1960s on. Wong was born in Tianjin in 1923 and moved to Hong Kong in 1956. It is pinned on the Avenue of Comic Stars in Kowloon Park, where a statue of Old Master Q stands",
+   "text_zh": "《老夫子》是香港漫画家王家禧的作品，他用长子王泽的名字做笔名。1962 年起在香港的报章杂志上发表，1964 年起由吴兴记书报社出单行本，至今仍在出版，是亚洲仍在出版的漫画系列里最老的一部。它用几格漫画画老夫子和他的朋友大番薯、秦先生，画出 1960 年代以来华人的生活和人生百态。王家禧 1923 年生在天津，1956 年移居香港。这部作品挂在九龙公园的香港漫画星光大道，那里立着老夫子的雕塑",
+   "highlight_en": [
+    "Avenue of Comic Stars"
+   ],
+   "highlight_zh": [
+    "香港漫画星光大道"
+   ],
+   "fact_source": "https://zh.wikipedia.org/wiki/老夫子 ('香港漫畫家王家禧以王澤為筆名創作的漫畫作品，以數格漫畫的形式描繪一個名為老夫子的虛構人物，呈現了1960年代以來華人的生活底蘊與人生百態。《老夫子》自1962年開始在香港的報章雜誌刊載，隨後於1964年開始由香港吳興記書報社發行單行本'; '老夫子、大番薯和秦先生都是王澤筆下的人物') ; https://en.wikipedia.org/wiki/Old_Master_Q ('The cartoon first appeared in the newspapers and magazines in Hong Kong on 3 February 1962, and later serialised in 1964. The comic is still in publication today, and is the oldest Asian comic series in publication') ; https://zh.wikipedia.org/wiki/王家禧 ('筆名王澤，漫畫家，生於中国天津 ... 1956年移居香港'; '其笔名王泽亦是取于其长子之名')"
+  },
+  {
+   "id": "cn-zhuangzi-speaks-1",
+   "book_id": "zhuangzi-speaks",
+   "place_id": "cn-huatan-changhua",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Zhuangzi Speaks, published in 1986, is the first of the books in which the Taiwanese cartoonist Tsai Chih-chung turned the Chinese classics into comics; he drew it during four years alone in Tokyo. It went straight up the best-seller list and stayed at the top for ten months, and Laozi, Liezi and Confucius followed in 1987. In 1991 Joint Publishing brought the series out in mainland China in 27 volumes, with a first printing of five million copies. It is pinned on Huatan, where he was born; the Zhuangzi itself is pinned on Minquan in Henan",
+   "text_zh": "《庄子说》（全名《自然的箫声——庄子说》）1986 年出版，是台湾漫画家蔡志忠把中国典籍画成漫画的第一本，是他一个人在东京的四年里画的。书一出就登上畅销榜，连续十个月排在第一；1987 年又有《老子说》《列子说》《孔子说》。1991 年三联书店在大陆出版他的“中国古籍漫画系列”，共 27 册，首印 500 万册。这部作品挂在他的出生地花坛乡；《庄子》本身挂在河南民权县",
+   "highlight_en": [
+    "Huatan"
+   ],
+   "highlight_zh": [
+    "花坛乡"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Tsai_Chih-chung ('C. C. Tsai was born on February 2, 1948, in Sanjia, Huatan, Zhanghua, Taiwan 台灣彰化縣花壇鄉三家村. In 1963, when he was 15 years old, he answered an ad for a comic artist and was hired. He dropped out of school and moved to Taipei'; 'Tsai developed a plan to adapt the major Chinese classics into comic book format. The first was Zhuangzi Speaks 莊子說：自然的簫聲 (1986), which immediately shot up the best-sellers list and stayed at the number 1 spot for 10 months'; 'In 1991, Tsai entered the China market when Joint Publishing 三聯書店 published his 27 volume Classics of China comic book series 中國古籍漫畫系列, with an initial print run of 5 million volumes'; 'Tsai's books have sold over 500 million copies in 59 countries') ; https://zh.wikipedia.org/wiki/蔡志忠 ('1948年2月2日出生於彰化縣花壇鄉 ... 父親是花壇鄉書法家 ... 國小就讀花壇鄉三春國小'; '13歲考上彰化中學後癡迷漫畫'; '15歲離鄉，放棄學業，隻身到台北全職畫漫畫'; '一個人到日本東京四年，畫《莊子說》、《老子說》、《孫子兵法》、《論語》等，從事一系列中文典籍的漫畫化創作'; 作品一覽: '《自然的簫聲──莊子說Ⅰ》，1986年。《智者的低語──老子說Ⅰ》，1987年。《御風而行的哲思──列子說》，1987年。《仁者的叮嚀──孔子說》，1987年')"
+  },
+  {
+   "id": "cn-a-chinese-life-1",
+   "book_id": "a-chinese-life",
+   "place_id": "cn-kunming-li-kunwu",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "A Chinese Life (Une vie chinoise) is a graphic novel written by Li Kunwu and Philippe Ôtié and drawn by Li Kunwu, first published in French by Kana: the first volume in 2009, the third and last in 2011, and an English edition in one volume in 2012. It tells Li Kunwu's own life, the years of the Cultural Revolution among them. The idea was put to him in 2005; Ôtié was then working at the French embassy as commercial adviser for Yunnan. It is pinned on Kunming, where Li comes from",
+   "text_zh": "《从小李到老李：一个中国人的一生》（Une vie chinoise）是李昆武和法国人欧励行合写、李昆武绘画的图像小说，先由 Kana 出版社用法语出版：2009 年出第一卷，2011 年出第三卷也是最后一卷，2012 年出了单卷的英文版。书里讲的是李昆武自己的一生，其中有文化大革命的年月。2005 年有人提议他把自己的经历画出来；欧励行当时在法国使馆任职，负责云南的商务。这部作品挂在他的家乡昆明",
+   "highlight_en": [
+    "Kunming"
+   ],
+   "highlight_zh": [
+    "昆明"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/A_Chinese_Life ('a 2012 French graphic novel co-written by Li Kunwu and Philippe Ôtié, and illustrated by Li Kunwu ... The book describes Li Kunwu's life during the Cultural Revolution. Kana published the French version'; 'Li Kunwu (born 1955), an artist, received a proposal to make a graphic novel about his life in 2005. The co-writer, Ôtié, worked for the French Embassy as a commercial counselor/advisor to Yunnan. It was first published in France; the first volume was published in 2009, and the third and final volume was published in 2011. In 2012 the English version was published in one volume') ; https://en.wikipedia.org/wiki/Li_Kunwu ('He originated from Kunming, Yunnan'; 'Li is a self-taught artist and never attended art school'; 'in the 1970s, becoming a member of the People's Liberation Army'; 'He painted pictures of farmers for the Department of Propaganda and worked for the Yunnan Ribao (云南日报); he worked at the latter for thirty years') ; https://zh.wikipedia.org/wiki/从小李到老李 ('《从小李到老李：一个中国人的一生》(Une vie chinoise)是法国漫画，作者是李昆武和欧励行（Philippe Ôtié），画插图者是李昆武')"
+  }
+ ]
+}

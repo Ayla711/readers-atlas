@@ -30,5 +30,7 @@ window.RA_DATA.books = [
   // —— 12-08: comics and manga (tools/content/batches/add_batch7_1208.py) ——
   { id: "the-blue-lotus", title: "The Blue Lotus", title_zh: "蓝莲花", title_orig: "Le Lotus bleu", author: "Hergé", author_zh: "埃尔热", year: "1934–1935", orig_lang: "fr", form: "Comics", public_domain: false, source_url: null },
   // —— 12-13: more comics and manga (tools/content/batches/add_comics_1213.py) ——
-  { id: "gaston-lagaffe", title: "Gaston", title_zh: "加斯东", title_orig: "Gaston", author: "André Franquin", author_zh: "安德烈·弗朗坎", year: "1957–", orig_lang: "fr", form: "Comics", public_domain: false, source_url: null }
+  { id: "gaston-lagaffe", title: "Gaston", title_zh: "加斯东", title_orig: "Gaston", author: "André Franquin", author_zh: "安德烈·弗朗坎", year: "1957–", orig_lang: "fr", form: "Comics", public_domain: false, source_url: null },
+  // —— 12-13: comics from other countries (tools/content/batches/add_comics_1213.py, comics2_1213.json) ——
+  { id: "suske-en-wiske", title: "Suske en Wiske", title_zh: "苏斯克和维斯克", author: "Willy Vandersteen", author_zh: "威利·范德斯滕", year: "1945–", orig_lang: "nl", form: "Comics", public_domain: false, source_url: null }
 ];

@@ -1,0 +1,433 @@
+{
+ "books": [
+  {
+   "id": "vater-und-sohn",
+   "title": "Father and Son",
+   "title_zh": "父与子",
+   "author": "e.o.plauen",
+   "author_zh": "埃·奥·卜劳恩",
+   "year": "1934–1937",
+   "orig_lang": "de",
+   "public_domain": false,
+   "source_url": null,
+   "country": "de",
+   "title_orig": "Vater und Sohn",
+   "author_orig": "Erich Ohser"
+  },
+  {
+   "id": "the-kampung-boy",
+   "title": "The Kampung Boy",
+   "title_zh": "甘榜小子",
+   "author": "Lat",
+   "author_zh": "拉特",
+   "year": "1979",
+   "orig_lang": "en",
+   "public_domain": false,
+   "source_url": null,
+   "country": "my"
+  },
+  {
+   "id": "histoire-de-mr-vieux-bois",
+   "title": "Histoire de Mr. Vieux Bois",
+   "title_zh": "维厄·布瓦先生的故事",
+   "author": "Rodolphe Töpffer",
+   "author_zh": "鲁道夫·托普佛",
+   "year": "1837",
+   "orig_lang": "fr",
+   "public_domain": true,
+   "source_url": null,
+   "country": "ch"
+  },
+  {
+   "id": "suske-en-wiske",
+   "title": "Suske en Wiske",
+   "title_zh": "苏斯克和维斯克",
+   "author": "Willy Vandersteen",
+   "author_zh": "威利·范德斯滕",
+   "year": "1945–",
+   "orig_lang": "nl",
+   "public_domain": false,
+   "source_url": null,
+   "country": "be"
+  },
+  {
+   "id": "condorito",
+   "title": "Condorito",
+   "title_zh": "小秃鹰",
+   "author": "Pepo",
+   "author_zh": "佩波",
+   "year": "1949–",
+   "orig_lang": "es",
+   "public_domain": false,
+   "source_url": null,
+   "country": "sa",
+   "author_orig": "René Ríos"
+  },
+  {
+   "id": "monica-and-friends",
+   "title": "Monica and Friends",
+   "title_zh": "莫妮卡和朋友们",
+   "author": "Mauricio de Sousa",
+   "author_zh": "毛里西奥·德索萨",
+   "year": "1959–",
+   "orig_lang": "pt",
+   "public_domain": false,
+   "source_url": null,
+   "country": "sa",
+   "title_orig": "Turma da Mônica"
+  },
+  {
+   "id": "exit-wounds",
+   "title": "Exit Wounds",
+   "title_zh": "出口伤",
+   "author": "Rutu Modan",
+   "author_zh": "鲁图·莫丹",
+   "year": "2007",
+   "orig_lang": "he",
+   "public_domain": false,
+   "source_url": null,
+   "country": "il"
+  },
+  {
+   "id": "diabolik",
+   "title": "Diabolik",
+   "title_zh": "迪亚波利克",
+   "author": "Angela and Luciana Giussani",
+   "author_zh": "安杰拉·朱萨尼、卢恰娜·朱萨尼",
+   "year": "1962–",
+   "orig_lang": "it",
+   "public_domain": false,
+   "source_url": null,
+   "country": "it"
+  },
+  {
+   "id": "turn-left-turn-right",
+   "title": "Turn Left, Turn Right",
+   "title_zh": "向左走·向右走",
+   "author": "Jimmy Liao",
+   "author_zh": "几米",
+   "year": "1999",
+   "orig_lang": "zh",
+   "public_domain": false,
+   "source_url": null,
+   "country": "cn"
+  }
+ ],
+ "places": [
+  {
+   "id": "de-plauen-ohser",
+   "country": "de",
+   "name": "Plauen (e.o.plauen's home town)",
+   "name_zh": "普劳恩（卜劳恩的家乡）",
+   "lat": 50.48333333,
+   "lon": 12.11666667,
+   "place_type": "pilgrimage",
+   "coord_label": "Plauen",
+   "coord_source": "English Wikipedia 'Plauen', article coordinates — https://en.wikipedia.org/wiki/Plauen",
+   "note_en": "Erich Ohser, who drew Father and Son, was born at Untergettengrün in the Vogtland and moved to Plauen with his family at the age of four. Banned from his profession, he could publish the strip only under a pen name, and made one from his initials and the town of his childhood: e.o.plauen. A statue of the father and the son stands in the town, which also has a gallery of his work, the Erich-Ohser-Haus. The picture shows the statue",
+   "note_zh": "《父与子》的作者埃里希·奥泽尔生在福格特兰的下格滕格林，四岁时随家人搬到普劳恩。他当时被禁止从业，只能用笔名发表这部漫画，就用自己姓名的首字母加上童年的家乡，取名“埃·奥·卜劳恩”（e.o.plauen）。城里立着父亲和儿子的雕像，还有一座陈列他作品的美术馆 Erich-Ohser-Haus。照片是这组雕像",
+   "fact_source": "https://en.wikipedia.org/wiki/E._O._Plauen ('E. O. Plauen (often stylized as e.o.plauen) was the pseudonym of Erich Ohser ... a German cartoonist best known for his strip Vater und Sohn'; 'Ohser was born in Untergettengrün, now an outlying centre of Adorf, in the Vogtland. When he was four years old, his family moved to Plauen'; 'he could only work under pseudonym because of his occupational ban, and he settled upon the pen name \"E. O. Plauen\", based on his initials and his childhood home of the town of Plauen'; 'his \"Vater und Sohn\" characters have a statue in his hometown') ; https://en.wikipedia.org/wiki/Plauen (external links: 'Galerie e.o.plauen – Kunstmuseum Erich Ohser - Erich-Ohser-Haus')",
+   "book_ids": [
+    "vater-und-sohn"
+   ],
+   "photo": {
+    "author": "Aagnverglaser",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Vater_und_Sohn_(e.o.plauen)_in_Plauen_(2).jpg",
+    "alt_en": "Painted statues of the father and the son from Vater und Sohn, in Plauen",
+    "alt_zh": "普劳恩街头《父与子》里父亲和儿子的彩绘雕像"
+   }
+  },
+  {
+   "id": "my-gopeng-lat",
+   "country": "my",
+   "name": "Gopeng, Perak (Lat's birthplace)",
+   "name_zh": "霹雳州 · 务边（拉特的出生地）",
+   "lat": 4.4717,
+   "lon": 101.1654,
+   "place_type": "pilgrimage",
+   "coord_label": "Gopeng",
+   "coord_source": "English Wikipedia 'Gopeng', article coordinates — https://en.wikipedia.org/wiki/Gopeng",
+   "note_en": "Lat, the Malaysian cartoonist, was born on 5 March 1951 in Kota Bharu, a small settlement in Gopeng, and grew up in a kampung, a village of wooden houses on stilts, before moving to the city at eleven. The Kampung Boy is the story of that childhood in rural Perak. The picture shows shophouses in Gopeng",
+   "note_zh": "马来西亚漫画家拉特 1951 年 3 月 5 日生在务边的小聚落哥打峇鲁，在“甘榜”（村子）里长大，住的是高脚木屋，十一岁才搬进城里。《甘榜小子》写的就是他在霹雳州乡下的童年。照片是务边的店屋",
+   "fact_source": "https://en.wikipedia.org/wiki/Lat_(cartoonist) ('Born in a village, Lat spent his youth in the countryside before moving to the city at the age of 11'; 'Mohammad Nor Mohd Khalid was born on 5 March 1951 in Kota Bharu, a small settlement located in Gopeng, Perak, Malaysia'; caption: 'Lat grew up in a kampung, where wooden houses are built on stilts and surrounded by countryside') ; https://en.wikipedia.org/wiki/Gopeng ('a town located in Mukim Teja, Kampar District, Perak, Malaysia'; notable people: 'Lat - Malaysian cartoonist')",
+   "book_ids": [
+    "the-kampung-boy"
+   ],
+   "photo": {
+    "author": "Firebird909",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jlnkampongrawatocentralgopeng.JPG",
+    "alt_en": "Shophouses along a street in Gopeng",
+    "alt_zh": "务边一条街两旁的店屋"
+   }
+  },
+  {
+   "id": "cl-san-miguel-condorito",
+   "country": "cl",
+   "name": "San Miguel, Santiago (the Condorito statue)",
+   "name_zh": "圣地亚哥 · 圣米格尔区（小秃鹰雕像）",
+   "lat": -33.48583333,
+   "lon": -70.64944444,
+   "place_type": "pilgrimage",
+   "coord_label": "San Miguel, Chile",
+   "coord_source": "English Wikipedia 'San Miguel, Chile', article coordinates — https://en.wikipedia.org/wiki/San_Miguel,_Chile",
+   "note_en": "A commune of Santiago where a statue of Condorito and Washington stands. Condorito, a condor in human form who lives in the invented small town of Pelotillehue, was created by the Chilean cartoonist René Ríos, known as Pepo, and first published on 6 August 1949; he is meant to stand for the Chilean people. The picture shows the town hall of San Miguel",
+   "note_zh": "圣地亚哥的一个区，这里立着小秃鹰和 Washington 的雕像。小秃鹰是一只人模人样的秃鹰，住在虚构的小镇佩洛蒂列韦，由智利漫画家雷内·里奥斯（笔名佩波）创造，1949 年 8 月 6 日首次发表；他代表的是智利人自己。照片是圣米格尔区政府",
+   "fact_source": "https://en.wikipedia.org/wiki/Condorito ('a Chilean comic book and comic strip series that features an anthropomorphic condor living in a fictitious town named Pelotillehue, a typical small Chilean provincial town. He is meant to be a representation of the Chilean people'; 'Condorito was first published on August 6, 1949, created by the Chilean cartoonist René Ríos, known as Pepo'; 'In order for readers in other Spanish-speaking countries to understand the jokes, many of them had to be modified: excessively marked Chileanisms were removed'; caption: 'A statue of \"Condorito\" and \"Washington\" in San Miguel (Santiago Province, Chile)') ; https://en.wikipedia.org/wiki/San_Miguel,_Chile ('a commune in the Santiago Province of the Santiago Metropolitan Region in Chile')",
+   "book_ids": [
+    "condorito"
+   ],
+   "photo": {
+    "author": "Rjcastillo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Municipalidad_de_San_Miguel_-_A740030.jpg",
+    "alt_en": "The town hall of San Miguel, Santiago",
+    "alt_zh": "圣地亚哥圣米格尔区政府"
+   }
+  },
+  {
+   "id": "br-mogi-das-cruzes",
+   "country": "br",
+   "name": "Mogi das Cruzes (a model for the Lemon Tree District of Monica and Friends)",
+   "name_zh": "莫日-达斯克鲁济斯（《莫妮卡和朋友们》里柠檬树街区的原型之一）",
+   "lat": -23.52277778,
+   "lon": -46.18777778,
+   "place_type": "prototype",
+   "coord_label": "Mogi das Cruzes",
+   "coord_source": "English Wikipedia 'Mogi das Cruzes', article coordinates — https://en.wikipedia.org/wiki/Mogi_das_Cruzes",
+   "note_en": "The children of Monica and Friends live in an invented neighbourhood of São Paulo, the Lemon Tree District (Bairro do Limoeiro). It was inspired by the neighbourhood of Cambuí in Campinas and by Mogi das Cruzes, the city where Mauricio de Sousa spent his childhood. The picture shows Mogi das Cruzes from the Pico do Urubu",
+   "note_zh": "《莫妮卡和朋友们》里的孩子们住在圣保罗一个虚构的街区“柠檬树街区”（Bairro do Limoeiro）。它的原型是坎皮纳斯的坎布伊街区，还有毛里西奥·德索萨度过童年的城市莫日-达斯克鲁济斯。照片是从乌鲁布峰看莫日-达斯克鲁济斯",
+   "fact_source": "https://en.wikipedia.org/wiki/Monica_and_Friends ('a Brazilian comic book series and media franchise created by Mauricio de Sousa. The series originated in a comic strip first published by the newspaper Folha da Manhã in 1959, in which the protagonists were Blu (Bidu) and Franklin (Franjinha), however, in the following years the series was shaped towards its current identity with the introduction of new characters such as Monica (Mônica) and Jimmy Five (Cebolinha) who became the new protagonists. The stories revolve around a group of children who live in a fictional neighborhood in São Paulo known as Lemon Tree District (Bairro do Limoeiro) ... inspired by the neighborhood of Cambuí in Campinas and the city of Mogi das Cruzes, where Mauricio spent his childhood')",
+   "photo": {
+    "author": "Henrique Boney",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vista_de_Mogi_das_Cruzes_a_partir_do_Pico_do_Urubu.JPG",
+    "alt_en": "Mogi das Cruzes seen from the Pico do Urubu",
+    "alt_zh": "从乌鲁布峰看莫日-达斯克鲁济斯"
+   }
+  },
+  {
+   "id": "il-tel-aviv",
+   "country": "il",
+   "name": "Tel Aviv (Exit Wounds)",
+   "name_zh": "特拉维夫（《出口伤》）",
+   "lat": 32.08,
+   "lon": 34.78,
+   "place_type": "original",
+   "coord_label": "Tel Aviv",
+   "coord_source": "English Wikipedia 'Tel Aviv', article coordinates — https://en.wikipedia.org/wiki/Tel_Aviv",
+   "note_en": "Rutu Modan's graphic novel Exit Wounds is set in modern Tel Aviv, in a tense time of bomb attacks: a search for a man who is a missing lover and a missing father. Modan was born at Tel HaShomer in 1966, and her family moved to Afeka, in the north of Tel Aviv, when she was ten. The picture shows towers along Rothschild Boulevard",
+   "note_zh": "鲁图·莫丹的图像小说《出口伤》写的是当代的特拉维夫，炸弹袭击频发的紧张年月：一场寻人，要找的那个人既是失踪的情人，也是失踪的父亲。莫丹 1966 年生在特尔哈绍梅尔，十岁时全家搬到特拉维夫北部的阿费卡。照片是罗斯柴尔德大道一带的高楼",
+   "fact_source": "https://en.wikipedia.org/wiki/Exit_Wounds_(graphic_novel) ('a graphic novel written and drawn by Rutu Modan about a search of a missing lover and a missing father in modern Tel Aviv, during the tense time of bombs attack in Israel'; 'published in Hardcover on 2007 by Drawn & Quarterly'; 'It won the 2008 Eisner Award for Best New Graphic Novel') ; https://en.wikipedia.org/wiki/Rutu_Modan ('an Israeli illustrator and comic book artist'; 'born in Tel HaShomer, Israel, in 1966 ... The family moved to Afeka in north Tel Aviv when she was ten')",
+   "photo": {
+    "author": "Eduard Marmet",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Tel_Aviv_(34324506705).jpg",
+    "alt_en": "Rooftops of Tel Aviv with the towers of Rothschild Boulevard behind",
+    "alt_zh": "特拉维夫的屋顶，远处是罗斯柴尔德大道的高楼"
+   }
+  },
+  {
+   "id": "it-milano-cadorna",
+   "country": "it",
+   "name": "Milano Cadorna station (Diabolik)",
+   "name_zh": "米兰 · 卡多纳火车站（《迪亚波利克》）",
+   "lat": 45.468618,
+   "lon": 9.175196,
+   "place_type": "pilgrimage",
+   "coord_label": "Milano Cadorna railway station",
+   "coord_source": "Wikidata Q801185 (Milano Cadorna railway station), coordinate location (P625) — https://www.wikidata.org/wiki/Q801185",
+   "note_en": "A commuter railway station near the Castello Sforzesco. Angela Giussani, who created Diabolik with her sister, lived near it, and thought of making comics in a pocket format that travellers could carry; the first issue, Il Re del Terrore, came out on 1 November 1962. The first station here opened in 1879 and was destroyed by bombing in the Second World War",
+   "note_zh": "斯福尔扎城堡附近的一座通勤火车站。和妹妹一起创作《迪亚波利克》的安杰拉·朱萨尼就住在车站附近，她想到把漫画做成口袋本，方便乘车的人带着看；第一期《恐怖之王》1962 年 11 月 1 日出版。这里最早的车站 1879 年启用，二战中毁于轰炸",
+   "fact_source": "https://en.wikipedia.org/wiki/Diabolik ('an Italian comic series created by the Giussani sisters. One of the most popular series in the history of Italian comics, Diabolik was created in 1962 and consists of more than 900 volumes, and has led to the birth of the fumetti neri comic subgenre. The series takes place in the fictional town Clerville and stars the titular Diabolik, initially represented as a ruthless and cruel thief ... aided by his partner and lover Eva Kant'; 'Co-creator Angela Giussani, who lived near Milano Cadorna railway station, thought of making comics in a format designed for travelling and carrying in one's pocket'; 'The first issue, Il Re del Terrore ... appeared in print on 1 November 1962'; 'a fictional town, Clerville, loosely inspired by Geneva, Switzerland') ; https://en.wikipedia.org/wiki/Milano_Cadorna_railway_station ('a commuter railway station located near the Castello Sforzesco in Milan, Italy. The original station, built in wood in the style of a chalet, was opened in 1879. This was enlarged in 1920, but the station was destroyed during the bombing raids of the city in the Second World War')",
+   "book_ids": [
+    "diabolik"
+   ],
+   "photo": {
+    "author": "MarkusMark",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Milano_-_Piazzale_Cadorna_e_Stazione_Ferrovie_Nord_-_panoramio.jpg",
+    "alt_en": "Milano Cadorna station on Piazzale Cadorna",
+    "alt_zh": "卡多纳广场上的米兰卡多纳火车站"
+   }
+  },
+  {
+   "id": "cn-jimmy-plaza-yilan",
+   "country": "cn",
+   "name": "Jimmy Plaza, Yilan",
+   "name_zh": "宜兰 · 几米广场",
+   "lat": 24.7546,
+   "lon": 121.75813333,
+   "place_type": "pilgrimage",
+   "coord_label": "Yilan railway station",
+   "coord_source": "English Wikipedia 'Yilan railway station', article coordinates; the plaza is about 200 metres south of the station (Chinese Wikipedia 幾米廣場) — https://en.wikipedia.org/wiki/Yilan_railway_station",
+   "note_en": "A square about 200 metres south of Yilan railway station, opened at the end of June 2013 on the site of old railway dormitories. Jimmy Liao comes from Yilan; scenes from his picture books are set up here as installations among the old buildings and trees. It was the first square in Taiwan given over to his work",
+   "note_zh": "宜兰火车站南侧约两百米的一处广场，2013 年 6 月底开幕，原是铁路局的旧宿舍区。几米是宜兰人；他绘本里的场景被做成装置，摆在保留下来的老房子和老树之间。这是台湾第一座几米主题广场",
+   "fact_source": "https://zh.wikipedia.org/wiki/幾米廣場 ('幾米廣場位於臺灣宜蘭縣宜蘭市宜蘭火車站南側約兩百公尺處'; '該廣場位於2013年6月底正式開幕。由於幾米是宜蘭人 ... 利用宜蘭火車站前站南側的原鐵路局舊宿舍區改造再利用，除了保留原有的歷史建築與老樹綠蔭外，並將原本廢棄的空間規劃成全台第一座幾米主題廣場，幾米將其作品中的場景，搭配已有的空間做裝置藝術的布置')",
+   "book_ids": [
+    "turn-left-turn-right"
+   ],
+   "photo": {
+    "author": "Padai",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jimmy_Plaza_1.jpg",
+    "alt_en": "Visitors under a canopy at Jimmy Plaza, Yilan",
+    "alt_zh": "宜兰几米广场的棚架下的游客"
+   }
+  }
+ ],
+ "lines": [
+  {
+   "id": "de-vater-sohn-1",
+   "book_id": "vater-und-sohn",
+   "place_id": "de-plauen-ohser",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Father and Son is a wordless comic strip by the German cartoonist e.o.plauen (Erich Ohser), which ran in the magazine Berliner Illustrirte Zeitung from December 1934 to December 1937, 157 strips in all. A plump, bald father and his small son meet one mishap after another in their daily life and get out of it together; Ohser drew on his life with his own son, Christian. It is pinned on Plauen, the town he took his pen name from",
+   "text_zh": "《父与子》是德国漫画家埃·奥·卜劳恩的无字连环漫画，1934 年 12 月到 1937 年 12 月在《柏林画报》上连载，共 157 篇。胖乎乎的光头父亲和他的小不点儿子，在日常生活里不断遇上各种意外，又一起把它们对付过去；素材来自作者和儿子克里斯蒂安的生活。这部作品挂在普劳恩，他的笔名就取自这座城",
+   "highlight_en": [
+    "Plauen"
+   ],
+   "highlight_zh": [
+    "普劳恩"
+   ],
+   "fact_source": "https://zh.wikipedia.org/wiki/父与子_(漫画) ('德国漫画家埃·奥·卜劳恩所创作的无字连环幽默漫画，于1934年12月至1937年12月连载 ... 讲述了胖乎乎的光头父亲和他的小不点儿子之间，不断遭遇各种突发事件并予之解决的日常生活。漫画的素材取自作者与其子克里斯蒂安的生活经历'; '1934年12月13日，第一篇《父与子》漫画 ... 在《柏林画报》上刊登'; '《柏林画报》上共计刊载了157篇父与子漫画') ; https://en.wikipedia.org/wiki/E._O._Plauen ('E. O. Plauen (often stylized as e.o.plauen) was the pseudonym of Erich Ohser ... a German cartoonist best known for his strip Vater und Sohn'; 'Ohser was born in Untergettengrün, now an outlying centre of Adorf, in the Vogtland. When he was four years old, his family moved to Plauen'; 'he could only work under pseudonym because of his occupational ban, and he settled upon the pen name \"E. O. Plauen\", based on his initials and his childhood home of the town of Plauen'; 'his \"Vater und Sohn\" characters have a statue in his hometown') ; https://en.wikipedia.org/wiki/Plauen (external links: 'Galerie e.o.plauen – Kunstmuseum Erich Ohser - Erich-Ohser-Haus')"
+  },
+  {
+   "id": "my-kampung-boy-1",
+   "book_id": "the-kampung-boy",
+   "place_id": "my-gopeng-lat",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "The Kampung Boy is a graphic novel by the Malaysian cartoonist Lat, published in 1979, about a boy growing up in rural Perak in the 1950s: his adventures in the jungle and the tin mines, his circumcision, his family and school. It is the artist's own childhood, told in English with a sprinkling of Malay; the first printing sold out within four months. It is pinned on Gopeng, where he was born",
+   "text_zh": "《甘榜小子》是马来西亚漫画家拉特 1979 年出版的图像小说，写一个男孩 1950 年代在霹雳州乡下长大：在丛林和锡矿里的冒险、割礼、家人和学校。这是作者自己的童年，用英语讲述，夹着一些马来语；初版不到四个月就卖完了。这部作品挂在他的出生地务边",
+   "highlight_en": [
+    "Gopeng"
+   ],
+   "highlight_zh": [
+    "务边"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Kampung_Boy ('a graphic novel by Malaysian cartoonist Lat, about a young boy's experience growing up in rural Perak, Malaya, during the 1950s. The book is an autobiographical account of the artist's life, telling of his adventures in the jungles and tin mines, his circumcision, family, and school life'; 'First published in 1979 by Berita Publishing ... its first printing ... was sold out within four months of its release. Narrated in English with a smattering of Malay') ; https://en.wikipedia.org/wiki/Lat_(cartoonist) ('Born in a village, Lat spent his youth in the countryside before moving to the city at the age of 11'; 'Mohammad Nor Mohd Khalid was born on 5 March 1951 in Kota Bharu, a small settlement located in Gopeng, Perak, Malaysia'; caption: 'Lat grew up in a kampung, where wooden houses are built on stilts and surrounded by countryside') ; https://en.wikipedia.org/wiki/Gopeng ('a town located in Mukim Teja, Kampar District, Perak, Malaysia'; notable people: 'Lat - Malaysian cartoonist')"
+  },
+  {
+   "id": "ch-vieux-bois-1",
+   "book_id": "histoire-de-mr-vieux-bois",
+   "place_id": "ch-geneva",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Histoire de Mr. Vieux Bois is a picture story by the Genevan teacher and caricaturist Rodolphe Töpffer, drawn in 1827 and first published in Geneva in 1837; in English Mr. Vieux Bois became Obadiah Oldbuck. Töpffer's illustrated books are possibly the earliest European comics, and he is known as the father of the comic strip. He was born in Geneva on 31 January 1799, and a monument to him stands in the city",
+   "text_zh": "《维厄·布瓦先生的故事》是日内瓦教师、漫画家鲁道夫·托普佛的图画故事，1827 年画成，1837 年在日内瓦首次出版；英文版里，维厄·布瓦先生改名叫奥巴代亚·奥尔德巴克。托普佛的这类图画书可能是欧洲最早的漫画，他也被称为“连环漫画之父”。他 1799 年 1 月 31 日生在日内瓦，城里有他的纪念碑",
+   "highlight_en": [
+    "Geneva"
+   ],
+   "highlight_zh": [
+    "日内瓦"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Histoire_de_Mr._Vieux_Bois ('a 19th-century publication written and illustrated by the Swiss caricaturist Rodolphe Töpffer. It was created in 1827 and published first in Geneva, Switzerland in 1837 as Histoire de Mr. Vieux Bois ... Obadiah Oldbuck, published in New York') ; https://en.wikipedia.org/wiki/Rodolphe_Töpffer ('a Swiss teacher, author, painter, cartoonist, and caricaturist. He is best known for his illustrated books (littérature en estampes, \"graphic literature\"), which are possibly the earliest European comics. He is known as the father of comic strips'; 'born ... on 31 January 1799, in Geneva'; caption: 'Töpffer Monument in Geneva')"
+  },
+  {
+   "id": "be-suske-wiske-1",
+   "book_id": "suske-en-wiske",
+   "place_id": "be-antwerp",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Suske en Wiske, known in English as Spike and Suzy among other titles, is a Belgian comics series created by Willy Vandersteen and first published in the newspaper De Nieuwe Standaard in 1945. Vandersteen was born in Antwerp in 1913 and grew up in the Seefhoek, a poor quarter of the city; Suske began as a headlong fighter like the boys of that quarter, and in the first album the battle cry 'Seefhoek vooruit!' sends him out of control. A statue of the two children stands in Antwerp Zoo",
+   "text_zh": "《苏斯克和维斯克》（Suske en Wiske，英文版有 Spike and Suzy 等几个译名）是威利·范德斯滕创作的比利时系列漫画，1945 年起在《新标准报》上发表。范德斯滕 1913 年生在安特卫普，在城里的穷街区 Seefhoek 长大；男孩苏斯克一开始就是那个街区少年的样子，冲动好斗，第一本里他一听到“Seefhoek，冲啊！”就会失控。两个孩子的雕像立在安特卫普动物园里",
+   "highlight_en": [
+    "Antwerp"
+   ],
+   "highlight_zh": [
+    "安特卫普"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Suske_en_Wiske ('translated into English as Willy and Wanda (1976–1987), Bob and Bobette (1989–2006), Spike and Suzy (1998–2001), and Luke and Lucy (2011–2025), is a Belgian comics series created by the late comics author Willy Vandersteen. It was first published in De Nieuwe Standaard in 1945 and soon became popular'; 'He started out as a hyperactive and headlong fighter, not unlike many a young male adolescent in the \"Seefhoek\", the Antwerp neighbourhood where Vandersteen grew up. Only in the first album, Spike would get totally out of control when he heard the battle cry \"Seefhoek vooruit!\"'; 'Suske and Wiske have their own statue in the Antwerp Zoo in Antwerp') ; https://en.wikipedia.org/wiki/Willy_Vandersteen ('born in Antwerp on 15 February 1913 ... His family lived in the Seefhoek, a poor quarter of the city')"
+  },
+  {
+   "id": "cl-condorito-1",
+   "book_id": "condorito",
+   "place_id": "cl-san-miguel-condorito",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Condorito is a Chilean comic created by the cartoonist René Ríos, known as Pepo, and first published on 6 August 1949. Its hero is a condor in human form who lives in Pelotillehue, an invented but typical small provincial town, and is meant to represent the Chilean people; for readers in other Spanish-speaking countries many of the jokes were rewritten without their Chileanisms. A statue of him stands in San Miguel, in Santiago",
+   "text_zh": "《小秃鹰》（Condorito）是智利漫画家雷内·里奥斯（笔名佩波）创作的漫画，1949 年 8 月 6 日首次发表。主角是一只人模人样的秃鹰，住在佩洛蒂列韦，一个虚构的、典型的智利外省小镇；他代表的是智利人自己。为了让别的西语国家的读者看懂，许多笑话后来改掉了太重的智利土话。他的雕像立在圣地亚哥的圣米格尔区",
+   "highlight_en": [
+    "San Miguel"
+   ],
+   "highlight_zh": [
+    "圣米格尔区"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Condorito ('a Chilean comic book and comic strip series that features an anthropomorphic condor living in a fictitious town named Pelotillehue, a typical small Chilean provincial town. He is meant to be a representation of the Chilean people'; 'Condorito was first published on August 6, 1949, created by the Chilean cartoonist René Ríos, known as Pepo'; 'In order for readers in other Spanish-speaking countries to understand the jokes, many of them had to be modified: excessively marked Chileanisms were removed'; caption: 'A statue of \"Condorito\" and \"Washington\" in San Miguel (Santiago Province, Chile)')"
+  },
+  {
+   "id": "br-monica-1",
+   "book_id": "monica-and-friends",
+   "place_id": "br-mogi-das-cruzes",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Monica and Friends (Turma da Mônica) is a Brazilian comic created by Mauricio de Sousa. It began as a strip in the newspaper Folha da Manhã in 1959, with Blu and Franklin as its heroes; Monica and Jimmy Five came in the following years and took over. The children live in the Lemon Tree District, an invented neighbourhood of São Paulo modelled in part on Mogi das Cruzes, where the author spent his childhood",
+   "text_zh": "《莫妮卡和朋友们》（Turma da Mônica）是毛里西奥·德索萨创作的巴西漫画。1959 年它在《圣保罗晨报》（Folha da Manhã）上开始连载，最初的主角是 Bidu 和 Franjinha；随后几年莫妮卡和 Cebolinha 登场，成了新的主角。孩子们住在圣保罗一个虚构的“柠檬树街区”，原型之一是作者度过童年的莫日-达斯克鲁济斯",
+   "highlight_en": [
+    "Mogi das Cruzes"
+   ],
+   "highlight_zh": [
+    "莫日-达斯克鲁济斯"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Monica_and_Friends ('a Brazilian comic book series and media franchise created by Mauricio de Sousa. The series originated in a comic strip first published by the newspaper Folha da Manhã in 1959, in which the protagonists were Blu (Bidu) and Franklin (Franjinha), however, in the following years the series was shaped towards its current identity with the introduction of new characters such as Monica (Mônica) and Jimmy Five (Cebolinha) who became the new protagonists. The stories revolve around a group of children who live in a fictional neighborhood in São Paulo known as Lemon Tree District (Bairro do Limoeiro) ... inspired by the neighborhood of Cambuí in Campinas and the city of Mogi das Cruzes, where Mauricio spent his childhood')"
+  },
+  {
+   "id": "il-exit-wounds-1",
+   "book_id": "exit-wounds",
+   "place_id": "il-tel-aviv",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Exit Wounds is a graphic novel written and drawn by the Israeli artist Rutu Modan, published by Drawn & Quarterly in 2007. In modern Tel Aviv, in a tense time of bomb attacks, it follows a search for a man who is one person's missing lover and another's missing father. It won the Eisner Award for best new graphic novel in 2008",
+   "text_zh": "《出口伤》（Exit Wounds）是以色列画家鲁图·莫丹编绘的图像小说，2007 年由 Drawn & Quarterly 出版。在炸弹袭击频发的当代特拉维夫，有人在找一个失踪的男人：对一个人来说他是情人，对另一个人来说他是父亲。2008 年获艾斯纳奖最佳新图像小说",
+   "highlight_en": [
+    "Tel Aviv"
+   ],
+   "highlight_zh": [
+    "特拉维夫"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Exit_Wounds_(graphic_novel) ('a graphic novel written and drawn by Rutu Modan about a search of a missing lover and a missing father in modern Tel Aviv, during the tense time of bombs attack in Israel'; 'published in Hardcover on 2007 by Drawn & Quarterly'; 'It won the 2008 Eisner Award for Best New Graphic Novel')"
+  },
+  {
+   "id": "it-diabolik-1",
+   "book_id": "diabolik",
+   "place_id": "it-milano-cadorna",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Diabolik is an Italian comic series created by the Giussani sisters in 1962, one of the most popular in the history of Italian comics, with more than 900 volumes; it gave rise to the subgenre known as fumetti neri. Its hero is a ruthless thief, helped by his partner and lover Eva Kant, in the invented town of Clerville, loosely inspired by Geneva. The pocket format was Angela Giussani's idea: she lived near Milano Cadorna station and wanted comics that travellers could carry",
+   "text_zh": "《迪亚波利克》（Diabolik）是朱萨尼姐妹 1962 年创作的意大利系列漫画，是意大利漫画史上最受欢迎的作品之一，已出九百多册，还带出了“黑色漫画”（fumetti neri）这个类型。主角是个冷酷的大盗，搭档兼情人是伊娃·康特，故事发生在虚构的城市克莱维尔，大致以日内瓦为蓝本。口袋本是安杰拉·朱萨尼的主意：她住在米兰卡多纳火车站附近，想做一种乘车的人能随身带的漫画",
+   "highlight_en": [
+    "Milano Cadorna"
+   ],
+   "highlight_zh": [
+    "卡多纳火车站"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Diabolik ('an Italian comic series created by the Giussani sisters. One of the most popular series in the history of Italian comics, Diabolik was created in 1962 and consists of more than 900 volumes, and has led to the birth of the fumetti neri comic subgenre. The series takes place in the fictional town Clerville and stars the titular Diabolik, initially represented as a ruthless and cruel thief ... aided by his partner and lover Eva Kant'; 'Co-creator Angela Giussani, who lived near Milano Cadorna railway station, thought of making comics in a format designed for travelling and carrying in one's pocket'; 'The first issue, Il Re del Terrore ... appeared in print on 1 November 1962'; 'a fictional town, Clerville, loosely inspired by Geneva, Switzerland')"
+  },
+  {
+   "id": "cn-turn-left-1",
+   "book_id": "turn-left-turn-right",
+   "place_id": "cn-jimmy-plaza-yilan",
+   "location": "The work as a whole",
+   "location_zh": "全书",
+   "text_en": "Turn Left, Turn Right is a picture book by the Taiwanese artist Jimmy Liao, first published in Taiwan in 1999; it was his first long work about love between a man and a woman and is one of the books he is best known for. She is used to turning left, he to turning right, and they never meet. It is pinned on the square in Yilan, his home town, where scenes from his books stand as installations",
+   "text_zh": "《向左走·向右走》是台湾绘本作家几米的作品，1999 年在台湾初版，是他第一部写男女感情的长篇图文创作，也是他的代表作之一。“她习惯向左走，他习惯向右走，他们始终不曾相遇。”这部作品挂在他的家乡宜兰的几米广场，那里把他绘本里的场景做成了装置",
+   "highlight_en": [
+    "Yilan"
+   ],
+   "highlight_zh": [
+    "宜兰"
+   ],
+   "fact_source": "https://zh.wikipedia.org/wiki/向左走·向右走 ('《向左走·向右走》是台灣繪本作家幾米的作品，於1999年首度在台灣出版'; '“她习惯向左走，他习惯向右走，他们始终不曾相遇。”《向左走·向右走》是几米首次表现男女感情的长篇图文创作'; '是几米相当成熟的作品，也是代表作之一') ; https://zh.wikipedia.org/wiki/幾米廣場 ('幾米廣場位於臺灣宜蘭縣宜蘭市宜蘭火車站南側約兩百公尺處'; '該廣場位於2013年6月底正式開幕。由於幾米是宜蘭人 ... 利用宜蘭火車站前站南側的原鐵路局舊宿舍區改造再利用，除了保留原有的歷史建築與老樹綠蔭外，並將原本廢棄的空間規劃成全台第一座幾米主題廣場，幾米將其作品中的場景，搭配已有的空間做裝置藝術的布置')"
+  }
+ ]
+}

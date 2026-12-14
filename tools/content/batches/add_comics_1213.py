@@ -10,14 +10,25 @@ Japan Media Arts 100 and sales (Hunter × Hunter, Fullmetal Alchemist); Tezuka O
 Kingdom, also on the sales list); Angoulême best album (V for Vendetta 1990, Calvin and Hobbes 1992, Jerusalem 2012,
 The Arab of the Future 2015); Eisner best album (From Hell 2000, Safe Area Goražde 2001); The Comics Journal's top
 three (Krazy Kat, Pogo); Le Monde's 100 books (Gaston).
-Usage: python3 -I add_comics_1213.py <app_dir> <dir with the downloaded thumbnails, named <place id>.jpg>"""
+A second file, comics2_1213.json, holds nine comics from other countries that the owner approved the same day (Father and
+Son, The Kampung Boy, Töpffer's Histoire de Mr. Vieux Bois, Suske en Wiske, Condorito, Monica and Friends, Exit Wounds,
+Diabolik, and Jimmy Liao's Turn Left, Turn Right): most are on none of the lists; each article states the work's standing.
+A third file, comics3_1214.json (12-14), holds five Chinese comics, one for each tradition, as the owner asked: Feng Zikai's
+Zikai Manhua (literati cartoons), He Youzhi's Great Changes in a Mountain Village (lianhuanhua), Old Master Q (Hong Kong),
+Tsai Chih-chung's Zhuangzi Speaks (Taiwan) and Li Kunwu's A Chinese Life (contemporary). The facts on He Youzhi come from
+the newspaper pages quoted in fact_source; the statue of Old Master Q is cropped to landscape from a portrait photograph.
+Usage: python3 -I add_comics_1213.py <app_dir> <dir with the downloaded thumbnails, named <place id>.jpg> [json file name]"""
 import json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import batchlib as b
 
 APP, IMG = sys.argv[1], sys.argv[2]
-SRC = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "comics_1213.json"), encoding="utf-8"))
-M = "12-13: more comics and manga (tools/content/batches/add_comics_1213.py)"
+NAME = sys.argv[3] if len(sys.argv) > 3 else "comics_1213.json"
+SRC = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), NAME), encoding="utf-8"))
+DATE = "2026-12-14" if NAME == "comics3_1214.json" else "2026-12-13"
+M = ("12-13: more comics and manga (tools/content/batches/add_comics_1213.py)" if NAME == "comics_1213.json"
+     else f"12-14: Chinese comics, one for each tradition (tools/content/batches/add_comics_1213.py, {NAME})" if NAME == "comics3_1214.json"
+     else f"12-13: comics from other countries (tools/content/batches/add_comics_1213.py, {NAME})")
 PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 
 def ids(path):
@@ -52,7 +63,7 @@ new_books = {x["id"] for x in SRC["books"]}
 # ---- places, each with its picture
 credits = []
 for cc, ps in sorted(by(SRC["places"], lambda x: x["country"]).items()):
-    b.init(APP, "", cc, "2026-12-13")
+    b.init(APP, "", cc, DATE)
     recs = []
     for p in ps:
         assert p["id"] not in all_places, p["id"]
@@ -85,7 +96,7 @@ new_places = {p["id"] for p in SRC["places"]}
 
 # ---- scene notes
 for cc, ls in sorted(by(SRC["lines"], lambda x: x["id"].split("-")[0]).items()):
-    b.init(APP, "", cc, "2026-12-13")
+    b.init(APP, "", cc, DATE)
     have = ids(b.data("lines.js"))
     recs = []
     for l in ls:

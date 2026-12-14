@@ -131,5 +131,7 @@ window.RA_DATA.books = [
   { id: "theory-of-colours", title: "Theory of Colours", title_zh: "颜色论", title_orig: "Zur Farbenlehre", author: "Johann Wolfgang von Goethe", author_zh: "歌德", author_orig: "Johann Wolfgang von Goethe", year: "1810", orig_lang: "de", form: "Essays & Ideas", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/50572" },
   { id: "herz-auf-taille", title: "Heart on the Waistline", title_zh: "腰间的心", title_orig: "Herz auf Taille", author: "Erich Kästner", author_zh: "埃里希·凯斯特纳", author_orig: "Erich Kästner", year: "1928", orig_lang: "de", form: "Poetry", public_domain: false, source_url: null },
   // —— 12-08: memoirs and letters (tools/content/batches/add_batch8_1208.py) ——
-  { id: "storm-of-steel", title: "Storm of Steel", title_zh: "钢铁风暴", title_orig: "In Stahlgewittern", author: "Ernst Jünger", author_zh: "恩斯特·云格尔", year: "1920", orig_lang: "de", form: "Life Writing", public_domain: false, source_url: null }
+  { id: "storm-of-steel", title: "Storm of Steel", title_zh: "钢铁风暴", title_orig: "In Stahlgewittern", author: "Ernst Jünger", author_zh: "恩斯特·云格尔", year: "1920", orig_lang: "de", form: "Life Writing", public_domain: false, source_url: null },
+  // —— 12-13: comics from other countries (tools/content/batches/add_comics_1213.py, comics2_1213.json) ——
+  { id: "vater-und-sohn", title: "Father and Son", title_zh: "父与子", title_orig: "Vater und Sohn", author: "e.o.plauen", author_zh: "埃·奥·卜劳恩", author_orig: "Erich Ohser", year: "1934–1937", orig_lang: "de", form: "Comics", public_domain: false, source_url: null }
 ];
