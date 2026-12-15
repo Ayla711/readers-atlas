@@ -1,0 +1,48 @@
+{
+ "images": [
+  {
+   "book": "dragon-ball",
+   "country": "jp",
+   "title": "Dragon Ball",
+   "what": "the mural in La Victoria, Lima",
+   "author": "Mayimbú",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mural_de_Dragon_Ball_en_La_Victoria,_Lima_(6).jpg",
+   "alt_en": "Gotenks, the young Gohan and Piccolo painted on a wall, with a Dragon Ball in front of them",
+   "alt_zh": "壁画上的悟天克斯、少年孙悟饭和比克，前面一颗龙珠",
+   "caption_en": "The Dragon Ball mural in homage to Akira Toriyama in La Victoria, Lima, in 2024",
+   "caption_zh": "利马拉维多利亚区纪念鸟山明的《龙珠》壁画，2024 年",
+   "cropped": true
+  },
+  {
+   "book": "persepolis",
+   "country": "ir",
+   "title": "Persepolis",
+   "what": "the cover of the first Hungarian volume",
+   "author": "Nyitott Könyvműhely Kiadó",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Persepolis_(k%C3%A9preg%C3%A9ny)_I_bor%C3%ADt%C3%B3.jpg",
+   "alt_en": "A dark blue cover with an oval frame showing two girls in headscarves",
+   "alt_zh": "深蓝底封面，椭圆框里两个戴头巾的女孩",
+   "caption_en": "The cover of the first volume of the Hungarian edition, 2007; the publisher released it under a free licence",
+   "caption_zh": "《我在伊朗长大》匈牙利文版第一册封面，2007 年，出版社以自由授权发布",
+   "cropped": true
+  },
+  {
+   "book": "el-eternauta",
+   "country": "sa",
+   "title": "The Eternaut",
+   "what": "the title lettering of the first page, 1957",
+   "author": "Francisco Solano López",
+   "license": "Public domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:El_Eternauta_-_logo.jpg",
+   "alt_en": "White title lettering on black: el ETERNAUTA, with a line of small capitals above and below",
+   "alt_zh": "黑底白字的标题：el ETERNAUTA，上下各一行小字",
+   "caption_en": "The title on the first page of The Eternaut in Hora Cero Suplemento Semanal no. 1, 4 September 1957, with the names of the writer Oesterheld and the artist Solano López",
+   "caption_zh": "1957 年 9 月 4 日《Hora Cero》周刊增刊第 1 期上《永航员》第一页的标题，下方是编剧奥斯特赫尔德和画家索拉诺·洛佩斯的名字"
+  }
+ ]
+}

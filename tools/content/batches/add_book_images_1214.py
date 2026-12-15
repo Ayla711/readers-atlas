@@ -7,11 +7,13 @@ Each entry of book_images_1214.json names the book, the Commons file page, autho
 (caption and alt text in both languages) and whether it was cropped. The picture is resized to 800 px with sips (macOS; a smaller one keeps its size)
 into images/books/<book id>.jpg, written into the book record as `image` (same shape as a place photo, with a caption),
 and credited in docs/photo-credits.md. A book that already has an image is skipped.
-Usage: python3 -I add_book_images_1214.py <app_dir> <dir with the prepared pictures, named <book id>.jpg>"""
+12-15: a second round for the 42 comics left without a picture; most have no acceptable one (statues and murals
+in Japan, the US, Italy and Argentina are not covered by freedom of panorama), so book_images_1215.json holds three.
+Usage: python3 -I add_book_images_1214.py <app_dir> <dir with the prepared pictures, named <book id>.jpg> [json file, default book_images_1214.json]"""
 import json, os, re, subprocess, sys
 
 APP, IMG = sys.argv[1], sys.argv[2]
-SRC = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "book_images_1214.json"), encoding="utf-8"))
+SRC = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), sys.argv[3] if len(sys.argv) > 3 else "book_images_1214.json"), encoding="utf-8"))
 ALLOWED = re.compile(r"^(CC BY(-SA)? [0-9.]+( [a-z]{2})?|CC0|Public domain)$")
 PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 
