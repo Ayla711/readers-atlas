@@ -10,9 +10,9 @@ The Reader's Atlas is a literary map of the world. Every marker is a real place 
 
 | Books | Excerpts | Places | Countries and territories |
 |---:|---:|---:|---:|
-| 3,083 | 3,427 | 2,963 | 203 |
+| 3,093 | 3,437 | 2,972 | 203 |
 
-<sub>Counted on 2026-12-11 with `node tools/world_stats.js "$PWD"`.</sub>
+<sub>Counted on 2026-12-15 with `node tools/world_stats.js "$PWD"`.</sub>
 
 ---
 

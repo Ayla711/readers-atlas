@@ -18,6 +18,11 @@ Zikai Manhua (literati cartoons), He Youzhi's Great Changes in a Mountain Villag
 Tsai Chih-chung's Zhuangzi Speaks (Taiwan) and Li Kunwu's A Chinese Life (contemporary). The facts on He Youzhi come from
 the newspaper pages quoted in fact_source; the statue of Old Master Q is cropped to landscape from a portrait photograph.
 A fourth file, comics4_1214.json (12-14), holds Akira, which the owner approved with only the author's birthplace to pin it on.
+A fifth file, comics5_1215.json (12-15), holds one comic for each of ten countries that had none, from the shortlist in
+docs/comics-by-country-shortlist-1214.md, which the owner approved as a whole: Ginger Meggs (au), Footrot Flats (nz),
+Tom Poes (nl), Dooly the Little Dinosaur (kr), Bamse (se), Rasmus Klump (dk), the Moomin comic strips (fi), Čtyřlístek (cz),
+Zé Povinho (pt) and Corridor (in). Nine new places; the Moomin strips go on the Moomin Museum in Tampere, already in the
+atlas, whose book_ids the file's "existing_places" extends.
 Usage: python3 -I add_comics_1213.py <app_dir> <dir with the downloaded thumbnails, named <place id>.jpg> [json file name]"""
 import json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -26,8 +31,9 @@ import batchlib as b
 APP, IMG = sys.argv[1], sys.argv[2]
 NAME = sys.argv[3] if len(sys.argv) > 3 else "comics_1213.json"
 SRC = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), NAME), encoding="utf-8"))
-DATE = "2026-12-14" if NAME in ("comics3_1214.json", "comics4_1214.json") else "2026-12-13"
-M = ("12-13: more comics and manga (tools/content/batches/add_comics_1213.py)" if NAME == "comics_1213.json"
+DATE = "2026-12-15" if NAME == "comics5_1215.json" else "2026-12-14" if NAME in ("comics3_1214.json", "comics4_1214.json") else "2026-12-13"
+M = (f"12-15: a comic for each of ten countries that had none (tools/content/batches/add_comics_1213.py, {NAME})" if NAME == "comics5_1215.json"
+     else "12-13: more comics and manga (tools/content/batches/add_comics_1213.py)" if NAME == "comics_1213.json"
      else f"12-14: Chinese comics, one for each tradition (tools/content/batches/add_comics_1213.py, {NAME})" if NAME == "comics3_1214.json"
      else f"12-14: Akira (tools/content/batches/add_comics_1213.py, {NAME})" if NAME == "comics4_1214.json"
      else f"12-13: comics from other countries (tools/content/batches/add_comics_1213.py, {NAME})")
@@ -95,6 +101,19 @@ for cc, ps in sorted(by(SRC["places"], lambda x: x["country"]).items()):
         credits.append(f"| {p['name']} | {ph['author']} | [{ph['license']}]({lic_url}) | [Commons]({ph['source']}) |\n")
     b.append(b.data("places.js"), recs, M)
 new_places = {p["id"] for p in SRC["places"]}
+
+# ---- places already in the atlas that take a new book (comics5_1215.json)
+for pid, extra in SRC.get("existing_places", {}).items():
+    cc = pid.split("-")[0]
+    path = f"{APP}/data/{cc}/places.js"
+    text = open(path, encoding="utf-8").read()
+    m = re.search(r'(\{ id: "' + re.escape(pid) + r'",.*?book_ids: \[)([^\]]*)(\])', text)
+    assert m and all(x in new_books for x in extra), pid
+    have = re.findall(r'"([^"]+)"', m.group(2))
+    add = [x for x in extra if x not in have]
+    if add:
+        text = text[:m.end(2)] + "".join(f', "{x}"' for x in add) + text[m.end(2):]
+        open(path, "w", encoding="utf-8").write(text)
 
 # ---- scene notes
 for cc, ls in sorted(by(SRC["lines"], lambda x: x["id"].split("-")[0]).items()):

@@ -25,5 +25,7 @@ window.RA_DATA.books = [
   { id: "moominpappa-at-sea", title: "Moominpappa at Sea", title_zh: "姆明爸爸航海记", title_orig: "Pappan och havet", author: "Tove Jansson", author_zh: "托芙·扬松", author_orig: "Tove Jansson", year: "1965", orig_lang: "sv", form: "Fiction", public_domain: false, source_url: null },
   { id: "moominvalley-in-november", title: "Moominvalley in November", title_zh: "姆明谷的十一月", title_orig: "Sent i november", author: "Tove Jansson", author_zh: "托芙·扬松", author_orig: "Tove Jansson", year: "1970", orig_lang: "sv", form: "Fiction", public_domain: false, source_url: null },
   // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
-  { id: "fi-nummisuutarit", title: "Heath Cobblers", title_zh: "荒原鞋匠", title_orig: "Nummisuutarit", author: "Aleksis Kivi", author_zh: "阿莱克西斯·基维", year: "1864", orig_lang: "fi", form: "Drama", public_domain: true, source_url: null }
+  { id: "fi-nummisuutarit", title: "Heath Cobblers", title_zh: "荒原鞋匠", title_orig: "Nummisuutarit", author: "Aleksis Kivi", author_zh: "阿莱克西斯·基维", year: "1864", orig_lang: "fi", form: "Drama", public_domain: true, source_url: null },
+  // —— 12-15: a comic for each of ten countries that had none (tools/content/batches/add_comics_1213.py, comics5_1215.json) ——
+  { id: "moomin-comic-strips", title: "Moomin (comic strips)", title_zh: "姆明漫画全集", title_orig: "Mumintrollet", author: "Tove Jansson and Lars Jansson", author_zh: "托芙·扬松、拉尔斯·扬松", year: "1954–1971", orig_lang: "en", form: "Comics", public_domain: false, source_url: null }
 ];

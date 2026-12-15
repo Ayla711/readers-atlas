@@ -38,5 +38,7 @@ window.RA_DATA.books = [
   { id: "line-in-the-world", title: "A Line in the World: A Year on the North Sea Coast", title_zh: "世界上的一条线", title_orig: "En linje i verden", author: "Dorthe Nors", author_zh: "多尔特·诺尔斯", year: "2021", orig_lang: "da", form: "Essays & Ideas", public_domain: false, source_url: null },
   // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
   { id: "the-employees", title: "The Employees", title_zh: "明日雇员停摆事件", title_orig: "De ansatte", author: "Olga Ravn", author_zh: "奥尔加·拉文", author_orig: "Olga Ravn", year: "2018", orig_lang: "da", form: "Fiction", public_domain: false, source_url: null },
-  { id: "digte-1906", title: "Poems 1906", title_zh: "诗集（1906）", title_orig: "Digte", author: "Johannes V. Jensen", author_zh: "约翰内斯·延森", author_orig: "Johannes V. Jensen", year: "1906", orig_lang: "da", form: "Poetry", public_domain: true, source_url: null }
+  { id: "digte-1906", title: "Poems 1906", title_zh: "诗集（1906）", title_orig: "Digte", author: "Johannes V. Jensen", author_zh: "约翰内斯·延森", author_orig: "Johannes V. Jensen", year: "1906", orig_lang: "da", form: "Poetry", public_domain: true, source_url: null },
+  // —— 12-15: a comic for each of ten countries that had none (tools/content/batches/add_comics_1213.py, comics5_1215.json) ——
+  { id: "rasmus-klump", title: "Rasmus Klump", title_zh: "皮皮熊", author: "Carla and Vilhelm Hansen", author_zh: "卡拉·汉森、维尔海姆·汉森", year: "1951–", orig_lang: "da", form: "Comics", public_domain: false, source_url: null }
 ];

@@ -1,0 +1,206 @@
+{
+ "books": [
+  {"id": "ginger-meggs", "title": "Ginger Meggs", "title_zh": "金杰·梅格斯", "author": "Jimmy Bancks", "author_zh": "吉米·班克斯", "year": "1921–2023", "orig_lang": "en", "public_domain": false, "source_url": null, "country": "au"},
+  {"id": "footrot-flats", "title": "Footrot Flats", "title_zh": "脚腐农场", "author": "Murray Ball", "author_zh": "默里·鲍尔", "year": "1976–1994", "orig_lang": "en", "public_domain": false, "source_url": null, "country": "nz"},
+  {"id": "tom-poes", "title": "Tom Puss", "title_zh": "汤姆·普斯", "title_orig": "Tom Poes", "author": "Marten Toonder", "author_zh": "马尔滕·通德", "year": "1941–1986", "orig_lang": "nl", "public_domain": false, "source_url": null, "country": "nl"},
+  {"id": "dooly-the-little-dinosaur", "title": "Dooly the Little Dinosaur", "title_zh": "小恐龙杜里", "title_orig": "아기공룡 둘리", "author": "Kim Soo-jung", "author_zh": "金水正", "author_orig": "김수정", "year": "1983–1993", "orig_lang": "ko", "public_domain": false, "source_url": null, "country": "kr"},
+  {"id": "bamse", "title": "Bamse – the World's Strongest Bear", "title_zh": "巴姆斯——世界上最强壮的熊", "title_orig": "Bamse – Världens starkaste björn", "author": "Rune Andréasson", "author_zh": "鲁内·安德烈亚松", "year": "1966–", "orig_lang": "sv", "public_domain": false, "source_url": null, "country": "se"},
+  {"id": "rasmus-klump", "title": "Rasmus Klump", "title_zh": "皮皮熊", "author": "Carla and Vilhelm Hansen", "author_zh": "卡拉·汉森、维尔海姆·汉森", "year": "1951–", "orig_lang": "da", "public_domain": false, "source_url": null, "country": "dk"},
+  {"id": "moomin-comic-strips", "title": "Moomin (comic strips)", "title_zh": "姆明漫画全集", "title_orig": "Mumintrollet", "author": "Tove Jansson and Lars Jansson", "author_zh": "托芙·扬松、拉尔斯·扬松", "year": "1954–1971", "orig_lang": "en", "public_domain": false, "source_url": null, "country": "fi"},
+  {"id": "ctyrlistek", "title": "Čtyřlístek (Four-leaf Clover)", "title_zh": "四叶草", "title_orig": "Čtyřlístek", "author": "Jaroslav Němeček", "author_zh": "雅罗斯拉夫·涅梅切克", "year": "1969–", "orig_lang": "cs", "public_domain": false, "source_url": null, "country": "cz"},
+  {"id": "ze-povinho", "title": "Zé Povinho", "title_zh": "泽·波维尼奥", "author": "Rafael Bordalo Pinheiro", "author_zh": "拉斐尔·博尔达洛·皮涅罗", "year": "1875–1904", "orig_lang": "pt", "public_domain": true, "source_url": null, "country": "pt"},
+  {"id": "corridor-banerjee", "title": "Corridor", "title_zh": "走廊", "author": "Sarnath Banerjee", "author_zh": "萨尔纳特·班纳吉", "year": "2004", "orig_lang": "en", "public_domain": false, "source_url": null, "country": "in"}
+ ],
+ "existing_places": {"fi-moomin": ["moomin-comic-strips"]},
+ "places": [
+  {
+   "id": "au-ginger-meggs-park", "country": "au",
+   "name": "Ginger Meggs Park, Hornsby", "name_zh": "霍恩斯比 · 金杰·梅格斯公园",
+   "lat": -33.7020507, "lon": 151.0812484, "place_type": "pilgrimage",
+   "coord_label": "Ginger Meggs Park, Valley Road, Hornsby",
+   "coord_source": "OpenStreetMap Nominatim, 'Ginger Meggs Park, Sydney, New South Wales' (way 15647905), 2026-12-15",
+   "note_en": "A park on Valley Road in Hornsby, in the north of Sydney. In 1997 it was named Ginger Meggs Park in honour of Jimmy Bancks, the cartoonist who created Ginger Meggs, because Bancks spent much of his childhood in this area. The picture shows the plaque put up when it was named",
+   "note_zh": "悉尼北部霍恩斯比 Valley Road 上的一座公园。1997 年，它以“金杰·梅格斯”命名，纪念创作这部漫画的吉米·班克斯，因为班克斯童年常在这一带。照片是命名时立的铭牌",
+   "fact_source": "https://en.wikipedia.org/wiki/Ginger_Meggs ('In 1997, a park in Valley Road, Hornsby, was officially named Ginger Meggs Park. Bancks had spent much time in the area during his childhood.') ; plaque in the photograph ('Named Saturday 26th July, 1997 ... to commemorate the work of cartoonist and creator of Ginger Meggs character Jimmy Bancks. This park marks an area where Jimmy Bancks spent much of his time as a child.')",
+   "book_ids": ["ginger-meggs"],
+   "photo": {"author": "Sardaka", "license": "CC BY 3.0", "license_url": "https://creativecommons.org/licenses/by/3.0", "source": "https://commons.wikimedia.org/wiki/File:(1)Ginger_Meggs_Park_Hornsby.jpg", "alt_en": "The bronze plaque naming Ginger Meggs Park", "alt_zh": "金杰·梅格斯公园的命名铜牌"}
+  },
+  {
+   "id": "nz-footrot-flats-statue", "country": "nz",
+   "name": "Wal and the Dog statue, Gisborne", "name_zh": "吉斯伯恩 · 瓦尔和狗的雕像",
+   "lat": -38.6651849, "lon": 178.0256353, "place_type": "pilgrimage",
+   "coord_label": "Wal and Dog sculpture, Gisborne",
+   "coord_source": "Wikimedia Commons, Category:Wal and Dog, category coordinates — https://commons.wikimedia.org/wiki/Category:Wal_and_Dog",
+   "note_en": "A sculpture of Wal Footrot and his border collie, the Dog, made by Wētā Workshop and set up in Gisborne in 2016. It first stood in front of the Lawson Field Theatre and was then moved to the front of the H. B. Williams Memorial Library. The idea came out of talks in 2009 between Murray Ball, his wife Pam and the mayor of Gisborne, Meng Foon",
+   "note_zh": "瓦尔·福特洛特和他的边境牧羊犬“狗”的雕像，由维塔工作室制作，2016 年立在吉斯伯恩。它先放在 Lawson Field 剧院门前，后来移到 H. B. 威廉斯纪念图书馆门前。立像的主意来自 2009 年默里·鲍尔、他的妻子帕姆和吉斯伯恩市长孟·傅恩的商谈",
+   "fact_source": "https://en.wikipedia.org/wiki/Footrot_Flats ('A statue of Wal and the Dog created by Wētā Workshop was installed in Gisborne in 2016. It was initially placed in front of the Lawson Field Theatre before being installed in front of the H. B. Williams Memorial Library. The concept for the sculpture arose from discussions between Murray and Pam Ball and Gisborne Mayor Meng Foon in 2009.')",
+   "book_ids": ["footrot-flats"],
+   "photo": {"author": "David Thomsen", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Sculpture_of_Wal_and_Dog_from_Footrot_Flats.jpg", "alt_en": "A bronze farmer in gumboots and a bronze dog on a plinth in Gisborne", "alt_zh": "吉斯伯恩一座台座上的青铜雕像：穿胶靴的农夫和一只狗"}
+  },
+  {
+   "id": "nl-bommel-tom-poes-museum", "country": "nl",
+   "name": "Bommel en Tom Poes Museum, Assen", "name_zh": "阿森 · 博默尔与汤姆·普斯博物馆",
+   "lat": 52.99315, "lon": 6.567218, "place_type": "pilgrimage",
+   "coord_label": "Bommel en Tom Poes museum, Stationsstraat, Assen",
+   "coord_source": "OpenStreetMap Nominatim, 'Bommel en Tom Poes museum, Stationsstraat, Centrum, Assen' (way 272242038), 2026-12-15",
+   "note_en": "A museum of Marten Toonder's stories of Tom Poes and Oliver B. Bommel, opened in July 2022 on Stationsstraat in the centre of Assen, in Drenthe",
+   "note_zh": "马尔滕·通德笔下汤姆·普斯和奥利弗·B·博默尔故事的博物馆，2022 年 7 月在德伦特省阿森市中心的车站街开馆",
+   "fact_source": "https://nl.wikipedia.org/wiki/Tom_Poes ('In juli 2022 opende in Assen het Bommel en Tom Poesmuseum.') ; address from OpenStreetMap (Stationsstraat, Centrum, Assen)",
+   "book_ids": ["tom-poes"],
+   "photo": {"author": "Sneeuwvlakte", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Bommel_en_Tom_Poes_Museum_(2025).jpg", "alt_en": "The building of the Bommel and Tom Poes Museum on a street in Assen", "alt_zh": "阿森街边的博默尔与汤姆·普斯博物馆"}
+  },
+  {
+   "id": "kr-dooly-museum", "country": "kr",
+   "name": "Dooly Museum, Ssangmun-dong", "name_zh": "首尔双门洞 · 杜里博物馆",
+   "lat": 37.6523289, "lon": 127.0274796, "place_type": "pilgrimage",
+   "coord_label": "Dooly Museum, Ssangmun-dong, Dobong-gu, Seoul",
+   "coord_source": "OpenStreetMap Nominatim, '둘리뮤지엄, 시루봉로1길, 쌍문동, 도봉구, 서울특별시' (way 543821273), 2026-12-15",
+   "note_en": "A museum of exhibitions and things to do built around Kim Soo-jung's Dooly the Little Dinosaur, opened on 24 July 2015 in Ssangmun-dong, Dobong District, in the north of Seoul. It stands here because the story is set in Ssangmun-dong, where Dooly, carried on a block of ice, settles in the house of Go Gil-dong. The picture shows scenes from the comic built inside",
+   "note_zh": "以金水正《小恐龙杜里》为主题的展览和体验场馆，2015 年 7 月 24 日在首尔北部道峰区双门洞开馆。建在这里，是因为故事就发生在双门洞：杜里乘着冰块漂来，在高吉东家住了下来。照片是馆内按漫画场景做的布景",
+   "fact_source": "https://ko.wikipedia.org/wiki/둘리뮤지엄 ('둘리뮤지엄(둘리Museum)은 2015년 7월 만화캐릭터 ‘아기공룡 둘리’를 주제로 온 가족이 즐길 수 있는 전시 및 체험형 복합공간으로 건립되었으며, 둘리가 빙하타고 쌍문동에 정착하게 된 「아기공룡 둘리」의 이야기를 기반으로 조성되었다'; '07. 24. 둘리뮤지엄 개관') ; https://ko.wikipedia.org/wiki/아기공룡_둘리 ('실제 둘리의 주소지는 ... 서울특별시 도봉구 쌍문동에 소재한 고길동 명의의 집으로 되어 있다')",
+   "book_ids": ["dooly-the-little-dinosaur"],
+   "photo": {"author": "Republic of Korea", "license": "CC BY-SA 2.0", "license_url": "https://creativecommons.org/licenses/by-sa/2.0", "source": "https://commons.wikimedia.org/wiki/File:Kim_Soojung_Dooly_Museum_03_(19141840116).jpg", "alt_en": "Inside the Dooly Museum: Dooly and his friends riding a whale-shaped craft beside a painted sea", "alt_zh": "杜里博物馆里：杜里和朋友们乘着鲸鱼形的船，旁边是画出来的大海"}
+  },
+  {
+   "id": "se-bamses-varld", "country": "se",
+   "name": "Bamses Värld, Kolmården Wildlife Park", "name_zh": "科尔莫登野生动物园 · 巴姆斯的世界",
+   "lat": 58.66527778, "lon": 16.46638889, "place_type": "pilgrimage",
+   "coord_label": "Kolmården Wildlife Park (Bamses Värld is inside the park)",
+   "coord_source": "English Wikipedia 'Kolmården Wildlife Park', article coordinates — https://en.wikipedia.org/wiki/Kolm%C3%A5rden_Wildlife_Park",
+   "note_en": "Bamse's World, an area of Kolmården Wildlife Park opened in 1998, with theatre shows, restaurants and houses from Rune Andréasson's comic. The picture shows its square",
+   "note_zh": "科尔莫登野生动物园里的“巴姆斯的世界”，1998 年开放，有戏剧表演、餐馆，还有照鲁内·安德烈亚松漫画盖的房子。照片是园里的广场",
+   "fact_source": "https://en.wikipedia.org/wiki/Bamse ('In 1998, the theme park Bamses Värld ('Bamse's World') started as an attraction at the Kolmården Wildlife Park, with theater performances, restaurants and houses from the comic.')",
+   "book_ids": ["bamse"],
+   "photo": {"author": "Kigsz", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Kolm%C3%A5rdens_Djurpark_Bamses_V%C3%A4rld_(14).jpg", "alt_en": "The square of Bamses Värld, with painted wooden houses round a small statue", "alt_zh": "巴姆斯的世界的广场，彩色木屋围着一座小雕像"}
+  },
+  {
+   "id": "dk-rasmus-klumps-verden", "country": "dk",
+   "name": "Rasmus Klumps Verden, Tivoli Gardens", "name_zh": "哥本哈根蒂沃利公园 · 皮皮熊的世界",
+   "lat": 55.67461, "lon": 12.56933, "place_type": "pilgrimage",
+   "coord_label": "Rasmus Klumps Verden (Petzi's World), Tivoli Gardens, Copenhagen",
+   "coord_source": "Wikimedia Commons, Category:Petzi's World (Tivoli Gardens), category coordinates — https://commons.wikimedia.org/wiki/Category:Petzi%27s_World_(Tivoli_Gardens)",
+   "note_en": "A playground in Tivoli Gardens in Copenhagen, opened in 2010 and built after the stories of Rasmus Klump; the area is called Rasmus Klumps Verden, Rasmus Klump's World. It has his boat Mary, which he builds with his friends in the first story",
+   "note_zh": "哥本哈根蒂沃利公园里的一座游乐场，2010 年开放，照皮皮熊的故事搭建，这一片叫“皮皮熊的世界”。里面有他的船“玛丽号”，就是第一个故事里他和朋友们一起造的那条",
+   "fact_source": "https://da.wikipedia.org/wiki/Rasmus_Klump ('I 2010 åbnede en ny legeplads i forlystelsesparken Tivoli i København, der var opbygget efter fortællingerne om Rasmus Klump, og området hedder Rasmus Klumps Verden.') ; https://commons.wikimedia.org/wiki/File:Rasmus_Klumps_Verden_01.jpg ('The ship Mary from the Danish comic Rasmus Klump in the area Rasmus Klumps Verden in the amusement park Tivoli in Copenhagen') ; https://en.wikipedia.org/wiki/Rasmus_Klump ('travels the world on board his boat Mary, which he builds with his friends in the first episode')",
+   "book_ids": ["rasmus-klump"],
+   "photo": {"author": "Leif Jørgensen", "license": "CC BY-SA 3.0", "license_url": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Rasmus_Klumps_Verden.JPG", "alt_en": "The Rasmus Klump playground in Tivoli, with a lighthouse, a striped tower and a whale-shaped house", "alt_zh": "蒂沃利公园里的皮皮熊游乐场，有灯塔、条纹塔楼和鲸鱼形的小屋"}
+  },
+  {
+   "id": "cz-muzeum-ctyrlistek", "country": "cz",
+   "name": "Čtyřlístek Museum, Doksy Castle", "name_zh": "多克西城堡 · 四叶草博物馆",
+   "lat": 50.565, "lon": 14.6527, "place_type": "pilgrimage",
+   "coord_label": "Doksy Castle (zámek Doksy)",
+   "coord_source": "Czech Wikipedia 'Doksy (zámek)', article coordinates — https://cs.wikipedia.org/wiki/Doksy_(z%C3%A1mek)",
+   "note_en": "A museum of the Czech comic Čtyřlístek, opened in 2011 in the attic of the cultural centre and library of Doksy and moved into Doksy Castle in 2019; it was the only museum of its kind. It is in Doksy because the comic's village of Třeskoprsky is really Doksy, near where its artist Jaroslav Němeček has a cottage: the pond Blaťák is Lake Mácha and the castle of Bezzub is Bezděz. A trail of more than 12 km, with the four characters on its boards, leads from here round the lake",
+   "note_zh": "捷克漫画《四叶草》的博物馆，2011 年开在多克西文化中心兼图书馆的阁楼里，2019 年迁进多克西城堡，开馆时是独一份。它设在多克西，是因为漫画里的村子特热斯科普尔斯基其实就是多克西，画家雅罗斯拉夫·涅梅切克在附近有一座乡间小屋：布拉塔克池塘就是马哈湖，贝兹祖布城堡就是贝兹杰兹。从这里有一条十二公里多的步道绕湖而行，路牌上画着四个主角",
+   "fact_source": "https://cs.wikipedia.org/wiki/Muzeum_%C4%8Cty%C5%99l%C3%ADstek ('Muzeum Čtyřlístek je expozice věnovaná známému českému komiksu Čtyřlístek autora Jaroslava Němečka. Nachází se na zámku v Doksech (dříve bylo v půdních prostorách městského kulturního střediska)'; 'Muzeum bylo otevřeno 11. prosince 2011 jako jediné svého druhu'; 'Komiksové městečko Třeskoprsky, ve kterém Čtyřlístek žije, jsou ve skutečnosti Doksy. Rybník Blaťák je pak Máchovo jezero, hrad Bezzub zase Bezděz'; 'V roce 2019 bylo přestěhováno do dokeského zámku'; 'přes 12 kilometrů dlouhá naučná stezka Se Čtyřlístkem okolo Blaťáku') ; https://cs.wikipedia.org/wiki/%C4%8Cty%C5%99l%C3%ADstek_(komiks) ('Předlohou pro Třeskoprsky byly severočeské Doksy, v jejichž blízkosti má autor komiksu Jaroslav Němeček chalupu')",
+   "book_ids": ["ctyrlistek"],
+   "photo": {"author": "Palickap", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Doksy,_z%C3%A1mek.jpg", "alt_en": "Doksy Castle, a yellow building with red roofs and an onion-domed tower", "alt_zh": "多克西城堡：红屋顶的黄色楼房和一座洋葱顶塔楼"}
+  },
+  {
+   "id": "pt-museu-bordalo-pinheiro", "country": "pt",
+   "name": "Museu Bordalo Pinheiro, Campo Grande, Lisbon", "name_zh": "里斯本 · 博尔达洛·皮涅罗博物馆",
+   "lat": 38.7588988, "lon": -9.154147, "place_type": "pilgrimage",
+   "coord_label": "Museu Bordalo Pinheiro, Campo Grande 382, Lisbon",
+   "coord_source": "OpenStreetMap Nominatim, 'Museu Bordalo Pinheiro, 382, Campo Grande, Alvalade, Lisboa' (node 4711868424), 2026-12-15",
+   "note_en": "A museum at Campo Grande 382 in Lisbon given wholly to the life and work of Rafael Bordalo Pinheiro, draughtsman, ceramicist and caricaturist, who drew Zé Povinho. It began as the collection of the poet Arthur Ernesto Santa Cruz Magalhães, who had this house built in 1913 to show it and first opened it to the public in 1916. The picture shows the way in",
+   "note_zh": "里斯本大田野 382 号的一座博物馆，专门展示拉斐尔·博尔达洛·皮涅罗的生平和作品；这位画家、陶艺家和漫画家画出了泽·波维尼奥。它起源于诗人阿图尔·埃内斯托·桑塔·克鲁斯·马加良斯的收藏：他 1913 年请人盖了这座房子来陈列藏品，1916 年第一次对公众开放。照片是入口",
+   "fact_source": "https://pt.wikipedia.org/wiki/Museu_Rafael_Bordalo_Pinheiro ('O Museu Bordalo Pinheiro, situado no Campo Grande, n.º 382, em Lisboa, é um museu inteiramente dedicado à vida e obra de Rafael Bordalo Pinheiro, desenhador, aguarelista, ilustrador, decorador, ceramista, caricaturista e autor da representação popular do Zé Povinho'; 'o poeta Arthur Ernesto Santa Cruz Magalhães (1864-1928) encomendou ao arquiteto Álvaro Augusto Machado (1874-1944) o projeto de construção de uma moradia no Campo Grande em 1913, abrindo finalmente as portas ao público pela primeira vez ... em 1916')",
+   "book_ids": ["ze-povinho"],
+   "photo": {"author": "GualdimG", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Museu_Rafael_Bordalo_Pinheiro_01.jpg", "alt_en": "A path under a wisteria arbour leading to the entrance of the Bordalo Pinheiro Museum", "alt_zh": "紫藤架下通往博尔达洛·皮涅罗博物馆入口的小路"}
+  },
+  {
+   "id": "in-connaught-place", "country": "in",
+   "name": "Connaught Place, New Delhi", "name_zh": "新德里 · 康诺特广场",
+   "lat": 28.63277778, "lon": 77.21972222, "place_type": "original",
+   "coord_label": "Connaught Place (Rajiv Chowk), New Delhi",
+   "coord_source": "English Wikipedia 'Connaught Place, New Delhi', article coordinates — https://en.wikipedia.org/wiki/Connaught_Place,_New_Delhi",
+   "note_en": "One of the main commercial centres of New Delhi, built in 1929–1933 as a showpiece of Lutyens' Delhi and named after Prince Arthur, Duke of Connaught; it is also called Rajiv Chowk. In Sarnath Banerjee's Corridor the second-hand bookseller Jehangir Rangoonwalla keeps his shop here, and the story is played out in its corridors. The picture shows one of its colonnade passages",
+   "note_zh": "新德里主要的商业中心之一，1929 到 1933 年作为“勒琴斯的德里”的门面工程建成，以康诺特公爵阿瑟王子命名，也叫拉吉夫广场。在萨尔纳特·班纳吉的《走廊》里，旧书商贾汉吉尔·兰贡瓦拉的店就开在这里，故事在它的回廊里展开。照片是一条柱廊通道",
+   "fact_source": "https://en.wikipedia.org/wiki/Connaught_Place,_New_Delhi ('Connaught Place, also known as Rajiv Chowk, is one of the main financial, commercial and business centres in New Delhi'; 'Developed as a showpiece of Lutyens' Delhi'; 'Christened after Prince Arthur, 1st Duke of Connaught and Strathearn,it saw construction begin in 1929 and was completed in 1933') ; https://en.wikipedia.org/wiki/Corridor_(comics) ('A bookstore owner who sees himself as living near the center of the universe in Connaught Place'; 'Played out in the corridors of Connaught Place and Calcutta')",
+   "photo": {"author": "Arjuncm3", "license": "CC BY-SA 3.0", "license_url": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Connaught_Place_passage.JPG", "alt_en": "A long white colonnade passage in Connaught Place, with shuttered shops on one side", "alt_zh": "康诺特广场一条长长的白色柱廊通道，一侧是拉下卷帘门的店铺"}
+  }
+ ],
+ "lines": [
+  {
+   "id": "au-ginger-meggs-1", "book_id": "ginger-meggs", "place_id": "au-ginger-meggs-park",
+   "location": "The strip as a whole", "location_zh": "全作",
+   "text_en": "Ginger Meggs is a comic strip created by Jimmy Bancks. Ginger first appeared on 13 November 1921 in Bancks's strip Us Fellers, in the 'Sunbeams' section of the Sydney Sunday Sun. The strip follows the escapades of a red-haired mischief-maker who lives in an inner-suburban working-class household. Bancks drew it until his death in 1952; others carried it on until 2023, a run of 101 years and 9 months. It is called one of Australia's most popular comic strips, and it was the most widely syndicated Australian strip, appearing in more than 120 newspapers in 34 countries",
+   "text_zh": "《金杰·梅格斯》是吉米·班克斯创作的连环漫画。金杰 1921 年 11 月 13 日在悉尼《星期日太阳报》“阳光”副刊上班克斯的《我们这帮小子》里第一次登场。漫画讲的是一个住在内城工人家庭、一头红发的捣蛋鬼闯的各种祸。班克斯一直画到 1952 年去世，之后由别人接着画到 2023 年，前后一百零一年零九个月。它被称为澳大利亚最受欢迎的连环漫画之一，也是转载最广的澳大利亚连环漫画，在 34 个国家的 120 多家报纸上刊登过",
+   "highlight_en": ["Ginger Meggs"], "highlight_zh": ["金杰"],
+   "fact_source": "https://en.wikipedia.org/wiki/Ginger_Meggs ('Ginger Meggs, created in 1921 by Jimmy Bancks, is one of Australia's most popular and the longest-running comic strip. The strip follows the escapades of a red-haired prepubescent mischief-maker who lives in an inner suburban working-class household'; 'Ginger first appeared in Us Fellers on 13 November 1921'; 'in the \"Sunbeams\" section of the Sunday Sun'; 'Bancks created, wrote, drew, and syndicated Ginger Meggs from 1921 until 1952, when he died unexpectedly of a heart attack'; 'The strip ran for a total of 101 years and 9 months'; 'The strip was the most widely syndicated Australian comic strip, appearing in over 120 newspapers in 34 countries')"
+  },
+  {
+   "id": "nz-footrot-flats-1", "book_id": "footrot-flats", "place_id": "nz-footrot-flats-statue",
+   "location": "The strip as a whole", "location_zh": "全作",
+   "text_en": "Footrot Flats is a comic strip by the New Zealand cartoonist Murray Ball that ran in newspapers from 1976 to 1994. Its hero is a border collie known only as 'the Dog', whose thoughts appear in bubbles; he belongs to Wal Footrot, who runs a sheep and cattle farm near the invented town of Raupo. The humour comes from the foibles of the characters and the daily struggle of farming, which many farmers recognised around them. Wal was based on Ball's cousin, a sheep shearer. At its height in the mid-1980s the books sold millions of copies in Australia and New Zealand, and the strip led to a stage musical, an animated film and a fun park in Auckland",
+   "text_zh": "《脚腐农场》是新西兰漫画家默里·鲍尔的连环漫画，1976 到 1994 年在报纸上连载。主角是一只边境牧羊犬，大家只叫它“狗”，它的心思写在气泡里；它的主人瓦尔·福特洛特在虚构的小镇劳波附近经营一座养羊养牛的农场。笑料来自人物的毛病和农活的日常艰辛，许多农夫在身边都认得出来。瓦尔的原型是鲍尔当剪羊毛工的表兄。上世纪八十年代中期最红的时候，单行本在澳新卖出几百万册，还改编成音乐剧、动画电影，在奥克兰开过一座主题乐园",
+   "highlight_en": ["Wal Footrot", "the Dog"], "highlight_zh": ["瓦尔·福特洛特", "狗"],
+   "fact_source": "https://en.wikipedia.org/wiki/Footrot_Flats ('Footrot Flats is a comic strip by New Zealand cartoonist Murray Ball that ran from 16 February 1976 to April 1994 in newspapers'; 'The strips inspired a stage musical, an animated feature film called Footrot Flats: the Dog's Tail Tale, and the Footrot Flats Fun Park in Auckland'; 'The strip reached its peak of popularity in the mid-1980s, with the books selling millions of copies in Australasia'; 'The comic's protagonist is a border-collie sheepdog known as \"the Dog\", owned by Wal Footrot, who runs a sheep and cattle farm called Footrot Flats near the fictional rural town of Raupo'; 'The Dog's thoughts are voiced in thought bubbles'; 'The humour draws on the foibles of the characters, which many farmers found easy to recognise around them'; 'Wal Footrot, is based on Murray Ball's cousin Arthur Waugh, who was a sheep shearer')"
+  },
+  {
+   "id": "nl-tom-poes-1", "book_id": "tom-poes", "place_id": "nl-bommel-tom-poes-museum",
+   "location": "The series as a whole", "location_zh": "全作",
+   "text_en": "Tom Poes is a talking-animal comic by Marten Toonder, published as a text comic, with the pictures above blocks of text. Its heroes are Tom Poes, a white cat, and his best friend, the bear lord Oliver B. Bommel. The first story, 'The Secret of the Blue Earth', appeared in the newspaper De Telegraaf on 16 March 1941, in place of Mickey Mouse, and the series ran until 1986. Its world is a fantasy of no fixed age, peopled with satirical animal types, and in the Netherlands it came to be regarded as a work of literature. In 2002 a six-metre monument to its characters was put up in Rotterdam",
+   "text_zh": "《汤姆·普斯》是马尔滕·通德的动物漫画，用“文字漫画”的形式刊登，画在上面，文字在下面。主角是白猫汤姆·普斯和他最好的朋友、熊老爷奥利弗·B·博默尔。第一个故事《蓝色大地的秘密》1941 年 3 月 16 日登在《电讯报》上，取代了米老鼠，连载一直到 1986 年。故事发生在一个说不清年代的幻想世界，满是讽刺各种动物脾性的角色；在荷兰，它被当作文学作品看待。2002 年鹿特丹为它的角色立了一座六米高的纪念碑",
+   "highlight_en": ["Tom Poes", "Oliver B. Bommel"], "highlight_zh": ["汤姆·普斯", "博默尔"],
+   "fact_source": "https://en.wikipedia.org/wiki/Tom_Puss ('Tom Poes was a talking animal comic, published in text comics format. The main protagonists are Tom Poes, a white cat, and his best friend, the bear lord Oliver B. Bumble (Olivier B. Bommel in Dutch)'; 'In the Netherlands Tom Poes became regarded as a work of literature'; 'On March 16, 1941, the first Tom Poes comic, Het Geheim der Blauwe Aarde (\"The Secret of the Blue Earth\") was published in the newspaper De Telegraaf, written and drawn by Toonder, replacing the Mickey Mouse comic'; 'The series is set in a fantasy world of an undetermined age'; 'to the end of Tom Poes in 1986'; 'On July 12, 2002, a six-meter public monument was built in Rotterdam, honoring several characters from the franchise')"
+  },
+  {
+   "id": "kr-dooly-1", "book_id": "dooly-the-little-dinosaur", "place_id": "kr-dooly-museum",
+   "location": "The series as a whole", "location_zh": "全作",
+   "text_en": "Dooly the Little Dinosaur is a manhwa by Kim Soo-jung, serialised from April 1983 for about ten years, first in the monthly magazine Bomulseom (Treasure Island). Dooly, a baby dinosaur given superpowers by aliens, sleeps in a glacier for a hundred million years until pieces of the ice float down the Han River into Seoul; he lands in the house of Go Gil-dong in Ssangmun-dong, who cannot stand him, and is joined by the alien Douner, the ostrich Ddochi and the would-be singer Michol next door. Kim wanted a mischievous hero who answered back to grown-ups; at a time when comics were made to show model children, he made him a dinosaur millions of years old, older than any adult he defies. In South Korea it is the one cartoon character known to parents and children alike",
+   "text_zh": "《小恐龙杜里》是金水正的漫画，1983 年 4 月起先在月刊《宝物岛》上连载，前后约十年。小恐龙杜里被外星人赋予了超能力，在冰川里睡了一亿年，直到冰块顺着汉江漂进首尔；他落脚在双门洞高吉东家，高吉东看他百般不顺眼，后来又来了外星人图纳、鸵鸟多奇，还有隔壁想当歌手的麦克尔。金水正想画一个顶撞大人的捣蛋孩子；那时漫画里的孩子只许规规矩矩，他就把主角画成一只几千万岁的恐龙，比他顶撞的任何大人都老。在韩国，父母和孩子都熟悉的漫画角色只有杜里一个",
+   "highlight_en": ["Ssangmun-dong"], "highlight_zh": ["双门洞"],
+   "fact_source": "https://en.wikipedia.org/wiki/Dooly_the_Little_Dinosaur ('Dooly the Little Dinosaur was first serialized by its creator Soo-Jung Kim in the monthly manhwa (Korean comics) magazine Bo-Mool Sum (Treasure Island). It was first shown in the first week of April 1983, and ended about ten years later'; 'Dooly, a baby dinosaur, was trapped in a huge iceberg 100 million years ago ... One day, pieces of iceberg flowed into the Han River, and Dooly ... accidentally stayed at the house of Kildong Go, a small citizen living in Ssangmun-dong'; 'Alien Douner, Ddochi Ostrich, and aspiring singer Michol'; 'Michael (마이콜) is an aspiring singer who lives next to Kildong') ; https://ko.wikipedia.org/wiki/아기공룡_둘리 ('김수정이 꼬마 공룡을 소재로 하여 1983년부터 1993년까지 연재한 대한민국의 만화다'; '김수정이 그리려고 했던 어린이는 어른에게 반항적이고 무례한 모습이었던 탓에, 만화 속의 어린이가 오직 교과서적인 행동만 할 것을 강요하던 시대 배경에 의해 ... 공룡을 주인공으로 정하기에 이렀다'; '둘리의 나이는 이미 수천만 살이라는 설정을 뒀는데 이는 ... 자신보다 나이가 많은 사람에게 버르장머리 없는 행동을 보이는 것을 회피하기 위함이었다'; '대한민국에서는 부모와 자녀 모두에게 친숙한 캐릭터로 유일하다')"
+  },
+  {
+   "id": "se-bamse-1", "book_id": "bamse", "place_id": "se-bamses-varld",
+   "location": "The series as a whole", "location_zh": "全作",
+   "text_en": "Bamse – the World's Strongest Bear is a Swedish cartoon by Rune Andréasson, begun in 1966 as television shorts and a weekly Sunday strip, with its own comic magazine since 1973. Bamse, a brown bear, becomes the strongest bear in the world by eating the 'thunder honey' his grandmother makes for him; he is also the kindest, and his slogan is 'Nobody gets better from being beaten'. His best friends are Skalman, an ingenious tortoise ruled by his food-and-sleep clock, and Lille Skutt, a fast but frightened rabbit. The stories stand against racism, bullying and violence, and the magazine became one of the best-selling comic books in Sweden",
+   "text_zh": "《巴姆斯——世界上最强壮的熊》是鲁内·安德烈亚松创作的瑞典漫画，1966 年以电视短片和每周一次的星期天连环画起步，1973 年起有了自己的漫画杂志。棕熊巴姆斯吃了奶奶特制的“雷霆蜂蜜”，成了世界上最强壮的熊；他也是最善良的熊，口头禅是“挨揍的人不会因此变好”。他最好的朋友是听命于“吃饭睡觉钟”的发明家乌龟斯卡尔曼，和跑得快却胆小的兔子小斯库特。故事反对种族主义、欺凌和暴力，这本杂志成了瑞典最畅销的漫画之一",
+   "highlight_en": ["Bamse"], "highlight_zh": ["巴姆斯"],
+   "fact_source": "https://en.wikipedia.org/wiki/Bamse ('Bamse – Världens starkaste björn ... is a Swedish cartoon created by Rune Andréasson. The highly popular children's cartoon first emerged as a series of television short films as well as a weekly half-page Sunday strip in 1966, before being published periodically in its own comic magazine since 1973'; 'Bamse, the main character, is a brown bear who becomes the world's strongest bear by eating a type of honey called dunderhonung (lit. 'thunder-honey'), specially prepared for him by his grandmother'; 'Bamse is also the kindest bear in the world'; 'Nobody gets better from being beaten'; 'Lille Skutt ... is Bamse's and Skalman's best friend. He is a very fast but notoriously frightened white rabbit'; 'Skalman ... is an ingenious tortoise'; 'the food-and-sleep clock, whose calls he follows slavishly'; 'They are strongly opposed to racism, bullying and violence'; 'The magazine went on to become one of the best-selling comic books in Sweden')"
+  },
+  {
+   "id": "dk-rasmus-klump-1", "book_id": "rasmus-klump", "place_id": "dk-rasmus-klumps-verden",
+   "location": "The series as a whole", "location_zh": "全作",
+   "text_en": "Rasmus Klump is a Danish children's comic created by the wife-and-husband team Carla and Vilhelm Hansen; it began as a newspaper strip in Berlingske Aftenavis on 17 November 1951. The bear cub Rasmus Klump, always in red dungarees with white polka dots, sails round the world with his friends, among them Pingo the penguin and Pelle the pelican, on board the boat Mary, which they build together in the first story. The strips tell their story in captions under the pictures rather than in speech balloons. Translated into many languages, as Petzi in French and German and as Pipi Xiong in Chinese, it has sold more than 30 million copies",
+   "text_zh": "《皮皮熊》是丹麦夫妇卡拉·汉森和维尔海姆·汉森合作的儿童漫画，1951 年 11 月 17 日起在《贝林时报晚报》上连载。小熊皮皮熊总穿着白点红背带裤，和企鹅平戈、鹈鹕佩勒等朋友乘着“玛丽号”周游世界，这条船是他们在第一个故事里一起造的。漫画不用对话气泡，故事写在画下面的说明文字里。它被译成多种语言，法文和德文叫 Petzi，中文叫皮皮熊，销量超过三千万册",
+   "highlight_en": ["Mary"], "highlight_zh": ["玛丽号"],
+   "fact_source": "https://en.wikipedia.org/wiki/Rasmus_Klump ('Rasmus Klump ... is a Danish comic strip series for children created in 1951 by the Danish wife-and-husband team Carla and Vilhelm Hansen'; 'the bearcub Rasmus Klump and his friends: Pingo (a penguin), Pelle (a pelican), Pildskadden (a turtle), Skæg (a seal) and others. Always dressed in red dungarees with white polka dots, Rasmus Klump travels the world on board his boat Mary, which he builds with his friends in the first episode'; 'The comic strips do not make use of speech balloons but rather captions'; 'Rasmus Klump began as a newspaper strip in Berlingske Aftenavis (now Weekendavisen) on 17 November 1951'; 'with total sales running over 30 million'; 'Petzi in French (Casterman), German (Carlsen Comics)'; 'Pipi xiong (皮皮熊) in Chinese')"
+  },
+  {
+   "id": "fi-moomin-strips-1", "book_id": "moomin-comic-strips", "place_id": "fi-moomin",
+   "location": "The strips as a whole", "location_zh": "全作",
+   "text_en": "The Moomin comic strips were made by Tove Jansson and, from 1960, by her brother Lars alone, who had first helped her with translations and scripts. The main series was made for the British market: it began in London's Evening News, then the largest afternoon newspaper in the world, on 20 September 1954, and ran in newspapers until 1971. At its peak it appeared in some 120 newspapers in about 40 countries, with more than 20 million readers a day. Its humour is warm and slow and laughs at no one, but the strips also let Moomintroll try drugs and Moominpappa nurse a whisky hangover, and they mock modern art and gurus. Tove and Lars Jansson received the Finnish Comics Society's Puupää hat in 1980",
+   "text_zh": "姆明连环漫画由托芙·扬松创作；她的弟弟拉尔斯先帮她翻译、编脚本，1960 年起独自接手。主系列是为英国市场画的：1954 年 9 月 20 日在伦敦《晚报》上开始连载，那是当时世界上发行量最大的晚报，一直刊登到 1971 年。最盛时它在大约 40 个国家的 120 家报纸上刊登，每天有两千多万读者。它的幽默温和、舒缓，不拿任何人取笑；可漫画里姆明也试过毒品，姆明爸爸喝威士忌宿醉，现代艺术和“大师”们也挨了嘲讽。1980 年托芙和拉尔斯获得芬兰漫画协会的 Puupää 帽奖",
+   "highlight_en": ["Moomin"], "highlight_zh": ["姆明"],
+   "fact_source": "https://en.wikipedia.org/wiki/Moomin_comic_strips ('The main series of Moomin comic strips was made directly for the British market: they were distributed by the Associated Newspapers comic strip syndicate, initially appearing in London's Evening News newspaper. The series was printed in newspapers from 1954 to 1971. At its peak, Moomin appeared in around 40 countries and some 120 newspapers, with over 20 million readers daily'; 'It was the largest afternoon newspaper in the world at the time ... and started to publish the Moomin comic strip on 20 September 1954'; 'Lars Jansson helped with the work: he began by helping to translate the comic strips into English, then started to help create scripts in 1957, and finally took over the entire process by 1960'; 'they use a warm humour, not laughing at anyone's expense, and that the humour relies on slow narrative'; 'Moomintroll tries drugs; Moominpappa drinks whisky and gets a hangover; there is a parody of excessive publicity; modern art and its pundits are mocked; and Moomintroll is warned of the dangers of gurus'; 'Tove and Lars Jansson received the Finnish Comics Society's Puupää's Hat award in 1980')"
+  },
+  {
+   "id": "cz-ctyrlistek-1", "book_id": "ctyrlistek", "place_id": "cz-muzeum-ctyrlistek",
+   "location": "The series as a whole", "location_zh": "全作",
+   "text_en": "Čtyřlístek (Four-leaf Clover) is a Czech comic for children, drawn by Jaroslav Němeček and published in its own magazine since 15 May 1969; in the early decades most of its scripts were written by Ljuba Štíplová. Its four heroes share a cottage in the invented village of Třeskoprsky, by the pond Blaťák below the castle of Bezzub. Němeček modelled the village on Doksy, near his own cottage, and gave the heroes' cottage green furniture because his own had it. It is one of the longest-running Czech comics: a 2009 poll counted it among the ten best Czech comics of all time, and in a 2014 survey it was the favourite comic of Czech children",
+   "text_zh": "《四叶草》是捷克儿童漫画，雅罗斯拉夫·涅梅切克作画，1969 年 5 月 15 日起在同名杂志上连载；头几十年的脚本大多出自柳芭·什蒂普洛娃之手。四个主角合住在虚构的村子特热斯科普尔斯基的一座小屋里，村子在贝兹祖布城堡下的布拉塔克池塘边。涅梅切克照他乡间小屋附近的多克西画了这个村子，小屋里的家具画成绿色，因为他自己小屋里的家具就是绿的。它是出版时间最长的捷克漫画之一：2009 年的评选把它列入史上十佳捷克漫画，2014 年的调查里它是捷克孩子最喜欢的漫画",
+   "highlight_en": ["Třeskoprsky", "Doksy"], "highlight_zh": ["特热斯科普尔斯基", "多克西"],
+   "fact_source": "https://cs.wikipedia.org/wiki/%C4%8Cty%C5%99l%C3%ADstek_(komiks) ('Čtyřlístek je jeden z nejznámějších a nejdéle česky vycházejících komiksů, mezi českými dětmi se podle průzkumu v roce 2014 jedná o komiks nejoblíbenější. Komiks vychází od 15. května 1969 ve stejnojmenném časopisu a jeho ilustrátorem a prvním autorem je Jaroslav Němeček (* 1944), většinu scénářů v prvních desetiletích psala Ljuba Štíplová'; 'v roce 2009 byl v anketě webu Komiksárium vyhlášen desátým nejlepším českým komiksem všech dob'; 'Seriál má čtyři hlavní hrdiny, žijící ve společném domku ve fiktivní obci Třeskoprsky, která se nachází u rybníka Blaťáku pod hradem Bezzubem. Předlohou pro Třeskoprsky byly severočeské Doksy, v jejichž blízkosti má autor komiksu Jaroslav Němeček chalupu'; 'V domku je zelený nábytek, protože zelený nábytek měl na chalupě i Jaroslav Němeček') ; https://en.wikipedia.org/wiki/Czech_comics ('Čtyřlístek, one of the most popular comic books for children in Czechoslovakia, has been published continuously since 1969')"
+  },
+  {
+   "id": "pt-ze-povinho-1", "book_id": "ze-povinho", "place_id": "pt-museu-bordalo-pinheiro",
+   "location": "A Lanterna Mágica, no. 5, 12 June 1875, and after", "location_zh": "《魔灯》第 5 期，1875 年 6 月 12 日，及以后",
+   "text_en": "Zé Povinho is Rafael Bordalo Pinheiro's cartoon figure of the Portuguese everyman. He first appeared on 12 June 1875, in the fifth issue of the paper A Lanterna Mágica, in a cartoon on taxes: the minister of finance takes a three-coin alms from him for Saint Anthony of Lisbon while the commander of the Municipal Guard stands by with a whip. In the issues that followed he stands open-mouthed and does nothing, resigned to corruption and injustice, bent under the weight of taxes. Bordalo drew him in several papers until 1904. His mark is the manguito, the rude arm gesture ('Toma!') of his insolence and revolt. Called the first hero of Portuguese comics, he became the symbol of the Portuguese common people and the unofficial personification of Portugal",
+   "text_zh": "泽·波维尼奥是拉斐尔·博尔达洛·皮涅罗笔下的葡萄牙普通人。他 1875 年 6 月 12 日在《魔灯》第五期上第一次出现，那是一幅讽刺赋税的漫画：财政大臣从他手里收走三个铜板，说是给里斯本的圣安东尼的捐献，市卫队长拿着鞭子站在一旁。之后几期里，他总是张着嘴、什么也不做，对腐败和不公逆来顺受，被赋税压得跪在地上。博尔达洛在几份报纸上一直画他到 1904 年。他的招牌是“曼吉托”，一个表示“给你！”的粗鲁手势，代表他的无礼和反抗。他被称为葡萄牙漫画的第一位主角，后来成了葡萄牙普通百姓的象征，也是葡萄牙非正式的国家化身",
+   "highlight_en": ["Zé Povinho"], "highlight_zh": ["泽·波维尼奥"],
+   "fact_source": "https://en.wikipedia.org/wiki/Z%C3%A9_Povinho ('Zé Povinho is the cartoon character of a Portuguese everyman created by Rafael Bordalo Pinheiro'; 'before the last drawing by the original creator in November 1904'; 'became first a symbol of the Portuguese working-class people, and eventually into the unofficial personification of Portugal'; 'It made its first appearance in the 5th edition of the A Lanterna Mágica newspaper, on 12 June 1875 ... alluding to taxes'; 'the character with his mouth open and not intervening, resigned when faced with the corruption and injustice, kneeled by the tax load') ; https://pt.wikipedia.org/wiki/Z%C3%A9_Povinho ('a sacar ao Zé Povinho uma esmola de três tostões para Santo António de Lisboa'; 'tendo ao lado o comandante da Guarda Municipal, de chicote na mão'; 'O personagem tem como característica principal o gesto do manguito (o \"Toma!\"), representando a sua faceta de revolta e insolência') ; https://pt.wikipedia.org/wiki/Banda_desenhada_em_Portugal ('a revista em que aparece o primeiro herói da banda desenhada portuguesa, o famoso Zé Povinho')"
+  },
+  {
+   "id": "in-corridor-1", "book_id": "corridor-banerjee", "place_id": "in-connaught-place",
+   "location": "The book as a whole", "location_zh": "全书",
+   "text_en": "Corridor is a graphic novel written and drawn by Sarnath Banerjee, published by Penguin India in 2004 and marketed as India's first graphic novel, though Orijit Sen's River of Stories had come out ten years before. In the heart of Lutyens' Delhi sits Jehangir Rangoonwalla, a dispenser of tea, wisdom and second-hand books, who believes he lives near the centre of the universe in Connaught Place. Among his customers are Brighu, a collector who wants obscure books and a love life; Digital Dutta, a computer engineer torn between Karl Marx and an American work visa; and the newly married Shintu, searching the back lanes of old Delhi for the ultimate aphrodisiac. The book is played out in the corridors of Connaught Place and in Calcutta",
+   "text_zh": "《走廊》是萨尔纳特·班纳吉自编自画的图像小说，2004 年由企鹅印度出版，当时宣传为印度第一部图像小说，其实奥里吉特·森的《故事之河》早十年就出了。在勒琴斯的德里中心坐着贾汉吉尔·兰贡瓦拉，他卖茶、卖人生道理、卖旧书，觉得自己住在宇宙中心附近的康诺特广场。来店里的有：想找冷门书、也想找个恋人的收藏家布里古；在马克思和美国工作签证之间左右为难的电脑工程师“数码”杜塔；还有刚结婚、在旧德里的小巷里找终极春药的辛图。故事在康诺特广场的回廊和加尔各答展开",
+   "highlight_en": ["Connaught Place"], "highlight_zh": ["康诺特广场"],
+   "fact_source": "https://en.wikipedia.org/wiki/Sarnath_Banerjee ('His first novel, Corridor (2004), published by Penguin Books, India, was commissioned as a part of a fellowship awarded by the MacArthur Foundation, Chicago and marketed as India's first graphic novel. However, River of Stories, a graphic novel by Orijit Sen published in 1994, actually holds this honor') ; https://en.wikipedia.org/wiki/Corridor_(comics) ('Corridor is an Indian graphic novel, written and illustrated by Sarnath Banerjee, set in contemporary Delhi'; 'In the heart of Lutyens' Delhi sits Jehangir Rangoonwalla, enlightened dispenser of tea, wisdom and second-hand books. Among his customers are Brighu, a postmodern Ibn Batuta looking for obscure collectibles and a love life; Digital Dutta who lives mostly in his head, torn between Karl Marx and an H-1B visa; and the newly married Shintu, looking for the ultimate aphrodisiac in the seedy by-lanes of old Delhi. Played out in the corridors of Connaught Place and Calcutta'; 'A bookstore owner who sees himself as living near the center of the universe in Connaught Place')"
+  }
+ ]
+}

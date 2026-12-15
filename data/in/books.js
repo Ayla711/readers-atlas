@@ -26,5 +26,7 @@ window.RA_DATA.books = [
   // —— 12-08: gaps found in the check of 12-07 (tools/content/batches/add_batch4_1208.py) ——
   { id: "home-and-the-world", title: "The Home and the World", title_zh: "家庭与世界", title_orig: "ঘরে বাইরে", author: "Rabindranath Tagore", author_zh: "罗宾德拉纳特·泰戈尔", year: "1916", orig_lang: "bn", form: "Fiction", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/7166" },
   // —— 12-08: memoirs and letters (tools/content/batches/add_batch8_1208.py) ——
-  { id: "autobiography-of-a-yogi", title: "Autobiography of a Yogi", title_zh: "一个瑜伽行者的自传", author: "Paramahansa Yogananda", author_zh: "帕拉宏撒·尤迦南达", year: "1946", orig_lang: "en", form: "Life Writing", public_domain: false, source_url: null }
+  { id: "autobiography-of-a-yogi", title: "Autobiography of a Yogi", title_zh: "一个瑜伽行者的自传", author: "Paramahansa Yogananda", author_zh: "帕拉宏撒·尤迦南达", year: "1946", orig_lang: "en", form: "Life Writing", public_domain: false, source_url: null },
+  // —— 12-15: a comic for each of ten countries that had none (tools/content/batches/add_comics_1213.py, comics5_1215.json) ——
+  { id: "corridor-banerjee", title: "Corridor", title_zh: "走廊", author: "Sarnath Banerjee", author_zh: "萨尔纳特·班纳吉", year: "2004", orig_lang: "en", form: "Comics", public_domain: false, source_url: null }
 ];

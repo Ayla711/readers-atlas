@@ -31,5 +31,7 @@ window.RA_DATA.books = [
   { id: "ministarstvo-boli", title: "The Ministry of Pain", title_zh: "痛苦部", title_orig: "Ministarstvo boli", author: "Dubravka Ugrešić", author_zh: "杜布拉夫卡·乌格雷西奇", author_orig: "Dubravka Ugrešić", year: "2004", orig_lang: "hr", form: "Fiction", public_domain: false, source_url: null, aliases: ["Ministarstvo boli"] },
   { id: "lisica-ugresic", title: "Fox", title_zh: "狐狸", title_orig: "Lisica", author: "Dubravka Ugrešić", author_zh: "杜布拉夫卡·乌格雷西奇", author_orig: "Dubravka Ugrešić", year: "2017", orig_lang: "hr", form: "Fiction", public_domain: false, source_url: null, aliases: ["Lisica"] },
   // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
-  { id: "the-discomfort-of-evening", title: "The Discomfort of Evening", title_zh: "不安之夜", title_orig: "De avond is ongemak", author: "Marieke Lucas Rijneveld", author_zh: "玛丽克·卢卡斯·莱纳菲尔德", year: "2018", orig_lang: "nl", form: "Fiction", public_domain: false, source_url: null }
+  { id: "the-discomfort-of-evening", title: "The Discomfort of Evening", title_zh: "不安之夜", title_orig: "De avond is ongemak", author: "Marieke Lucas Rijneveld", author_zh: "玛丽克·卢卡斯·莱纳菲尔德", year: "2018", orig_lang: "nl", form: "Fiction", public_domain: false, source_url: null },
+  // —— 12-15: a comic for each of ten countries that had none (tools/content/batches/add_comics_1213.py, comics5_1215.json) ——
+  { id: "tom-poes", title: "Tom Puss", title_zh: "汤姆·普斯", title_orig: "Tom Poes", author: "Marten Toonder", author_zh: "马尔滕·通德", year: "1941–1986", orig_lang: "nl", form: "Comics", public_domain: false, source_url: null }
 ];

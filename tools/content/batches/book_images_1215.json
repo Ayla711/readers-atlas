@@ -1,0 +1,53 @@
+{
+ "images": [
+  {
+   "book": "ginger-meggs", "country": "au", "title": "Ginger Meggs", "what": "the first Us Fellers page, 1921",
+   "author": "Jimmy Bancks (1889–1952)", "license": "Public domain", "license_url": "",
+   "source": "https://commons.wikimedia.org/wiki/File:Us_Fellers,_Jimmy_Bancks,_1921-11-13.jpg",
+   "alt_en": "A six-panel coloured comic page of boys playing cricket in a street, headed Us Fellers",
+   "alt_zh": "六格彩色漫画页，标题《我们这帮小子》，一群男孩在街上打板球",
+   "caption_en": "Us Fellers in the Sydney Sunday Sun, 13 November 1921: the first appearance of Ginger Meggs",
+   "caption_zh": "1921 年 11 月 13 日悉尼《星期日太阳报》上的《我们这帮小子》，金杰·梅格斯第一次登场"
+  },
+  {
+   "book": "footrot-flats", "country": "nz", "title": "Footrot Flats", "what": "the statue of Wal and the Dog in Gisborne",
+   "author": "David Thomsen", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sculpture_of_Wal_and_Dog_from_Footrot_Flats.jpg",
+   "alt_en": "A bronze of Wal Footrot in gumboots and a hat, with the Dog sitting beside him",
+   "alt_zh": "穿胶靴、戴帽子的瓦尔·福特洛特青铜像，“狗”坐在他身旁",
+   "caption_en": "Wal and the Dog, by Wētā Workshop, in Gisborne",
+   "caption_zh": "吉斯伯恩的瓦尔和狗，维塔工作室制作",
+   "cropped": true
+  },
+  {
+   "book": "dooly-the-little-dinosaur", "country": "kr", "title": "Dooly the Little Dinosaur", "what": "the figures at the entrance of the Dooly Museum",
+   "author": "Republic of Korea", "license": "CC BY-SA 2.0", "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kim_Soojung_Dooly_Museum_02_(18980325550).jpg",
+   "alt_en": "Large figures of the green dinosaur Dooly, Douner, Ddochi the ostrich, Heedong and Michol outside a glass building",
+   "alt_zh": "玻璃大楼前的大型塑像：绿色小恐龙杜里、图纳、鸵鸟多奇、喜东和麦克尔",
+   "caption_en": "Dooly and his friends greeting visitors at the entrance of the Dooly Museum, Ssangmun-dong, 2015",
+   "caption_zh": "双门洞杜里博物馆门口迎客的杜里和朋友们，2015 年",
+   "cropped": true
+  },
+  {
+   "book": "bamse", "country": "se", "title": "Bamse", "what": "a stage show at Bamses Värld, Kolmården",
+   "author": "Kigsz", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kolm%C3%A5rdens_Djurpark_Bamses_V%C3%A4rld_(13).jpg",
+   "alt_en": "Costumed characters on an outdoor stage: a red fox, a brown bear in a blue cap, a tortoise and a white rabbit",
+   "alt_zh": "露天舞台上的扮装角色：红狐狸、戴蓝帽子的棕熊、乌龟和白兔",
+   "caption_en": "The play Bamse och tårttjuven at Kolmården: from left Reinard the fox, Bamse, Skalman and Lille Skutt",
+   "caption_zh": "科尔莫登上演的《巴姆斯和偷蛋糕的贼》：左起狐狸雷纳德、巴姆斯、斯卡尔曼和小斯库特",
+   "cropped": true
+  },
+  {
+   "book": "ze-povinho", "country": "pt", "title": "Zé Povinho", "what": "Bordalo's portrait of him in the Álbum das Glórias, 1882",
+   "author": "Rafael Bordalo Pinheiro", "license": "Public domain", "license_url": "",
+   "source": "https://commons.wikimedia.org/wiki/File:Z%C3%A9_Povinho_(%C3%81lbum_das_Gl%C3%B3rias,_n.%C2%BA_32,_Setembro_1882).png",
+   "alt_en": "A coloured caricature of a grinning man in a brown hat and waistcoat, hands in his pockets",
+   "alt_zh": "彩色漫画像：戴棕帽、穿马甲、双手插兜咧嘴笑的男人",
+   "caption_en": "Zé Povinho in Bordalo's Álbum das Glórias, no. 32, September 1882",
+   "caption_zh": "博尔达洛《荣耀画册》第 32 期（1882 年 9 月）里的泽·波维尼奥",
+   "cropped": true
+  }
+ ]
+}
