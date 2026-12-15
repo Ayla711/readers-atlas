@@ -8,6 +8,8 @@ Each entry of book_images_1214.json names the book, the Commons file page, autho
 into images/books/<book id>.jpg, written into the book record as `image` (same shape as a place photo, with a caption),
 and credited in docs/photo-credits.md. A book that already has an image is skipped.
 12-15: a second file, book_images_1215.json, holds the pictures for comics added that day (comics5_1215.json).
+12-15: a second round for the 42 comics left without a picture; most have no acceptable one (statues and murals
+in Japan, the US, Italy and Argentina are not covered by freedom of panorama), and three of them are in book_images_1215.json too.
 Usage: python3 -I add_book_images_1214.py <app_dir> <dir with the prepared pictures, named <book id>.jpg> [json file name]"""
 import json, os, re, subprocess, sys
 
