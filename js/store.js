@@ -202,5 +202,51 @@
       return n;
     },
   };
+  // ---------- two copies of one reader's records ----------
+  // Both documents have the shape exportData() returns. `base` is the copy both sides last agreed on (null: not
+  // known). Against it an addition can be told from a removal: what one side took out stays out, what either side
+  // added is kept. Where both changed the same thing, the later diary entry wins, an edited entry wins over its
+  // removal, two different notes on one book are both kept, and for the rest this browser's copy wins.
+  API.mergeDocs = function (base, ours, theirs) {
+    const list = (d, k) => (d && Array.isArray(d[k]) ? d[k] : []);
+    const keep = (inBase, a, b) => (a && b) || (!inBase && (a || b));
+    const three = (b, o, t) => (o === b ? t : o); // unchanged here: theirs
+    const bySet = (k, key) => {
+      const maps = [base, ours, theirs].map((d) => new Map(list(d, k).map((x) => [key(x), x])));
+      const out = [];
+      for (const id of new Set([...maps[1].keys(), ...maps[2].keys()])) if (keep(maps[0].has(id), maps[1].has(id), maps[2].has(id))) out.push(maps[1].get(id) || maps[2].get(id));
+      return out;
+    };
+    const books = [base, ours, theirs].map((d) => new Map(list(d, "user_books").map((x) => [x.book_id, x])));
+    const user_books = [];
+    for (const id of new Set([...books[1].keys(), ...books[2].keys()])) {
+      const [b, o, t] = books.map((m) => { const x = m.get(id) || {}; return { shelf: x.shelf || null, fav: !!x.favourite, note: x.note || "" }; });
+      let note = three(b.note, o.note, t.note);
+      if (o.note !== b.note && t.note !== b.note && o.note && t.note) note = o.note.includes(t.note) ? o.note : t.note.includes(o.note) ? t.note : t.note + "\n\n" + o.note;
+      const x = { book_id: id, shelf: three(b.shelf, o.shelf, t.shelf), favourite: three(b.fav, o.fav, t.fav), note };
+      if (x.shelf || x.favourite || x.note) user_books.push(x);
+    }
+    const js = [base, ours, theirs].map((d) => new Map(list(d, "journal_entries").filter((e) => e && e.id).map((e) => [e.id, e])));
+    const journal_entries = [];
+    for (const id of new Set([...js[1].keys(), ...js[2].keys()])) {
+      const b = js[0].get(id), o = js[1].get(id), t = js[2].get(id);
+      if (o && t) journal_entries.push((t.updated_at || "") > (o.updated_at || "") ? t : o);
+      else if (!b || ((o || t).updated_at || "") > (b.updated_at || "")) journal_entries.push(o || t);
+    }
+    const one = (k) => three((base && base[k]) || null, ours[k] || null, (theirs && theirs[k]) || null);
+    return { ...ours, user_places: bySet("user_places", (p) => p.kind + "|" + p.place_id), user_trips: bySet("user_trips", (t) => `${t.place_id}|${t.date}|${t.note || ""}`),
+      user_books, journal_entries, portrait: one("portrait"), name: one("name"),
+      last_view: typeof ours.last_view === "string" ? ours.last_view : theirs.last_view };
+  };
+  /** True when two documents hold the same records (the view last open is not a record). */
+  API.sameDocs = function (a, b) {
+    const flat = (d) => JSON.stringify([
+      (d.user_places || []).map((p) => p.kind + "|" + p.place_id).sort(),
+      (d.user_trips || []).map((t) => `${t.place_id}|${t.date}|${t.note || ""}`).sort(),
+      (d.user_books || []).filter((b) => b.shelf || b.favourite || b.note).map((b) => JSON.stringify([b.book_id, b.shelf || null, !!b.favourite, b.note || ""])).sort(),
+      (d.journal_entries || []).map((e) => JSON.stringify([e.id, e.place_id, e.visit_date || "", e.text || "", e.book_ids || [], (e.photos || []).map((p) => [p.id, p.caption || ""]), e.updated_at || ""])).sort(),
+      d.portrait || null, d.name || null]);
+    return flat(a) === flat(b);
+  };
   window.RA_STORE = API;
 })();

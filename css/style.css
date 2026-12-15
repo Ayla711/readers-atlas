@@ -366,6 +366,14 @@ body.lang-zh .country-label .cl-counts { font-style: normal; }
   font-size: 12px; font-weight: 500; white-space: nowrap;
 }
 
+/* a message over the page, e.g. a country that could not be loaded */
+.notice {
+  position: fixed; left: 50%; bottom: 64px; transform: translateX(-50%); z-index: 70; margin: 0; max-width: min(420px, calc(100vw - 40px)); box-sizing: border-box;
+  background: var(--ink); color: var(--paper-raised); padding: 8px 14px; border-radius: var(--radius-tool); font: 500 13px/1.45 var(--font-ui); text-align: center;
+}
+.notice[hidden] { display: none; }
+.panel:focus, .reader:focus, .reader h2:focus { outline: none; } /* focus put there by the page (the skip link, a new page): nothing to press */
+
 /* ---------- the sidebar (cartogram.earth: 340px, flat paper, hairline edge) ---------- */
 .panel {
   position: absolute; top: 0; right: 0; bottom: 0; width: var(--sidebar-width); z-index: 6;
@@ -729,6 +737,10 @@ body.lang-zh .brand-zh { font-size: 12px; letter-spacing: 0.2em; }
   .reader { overflow: visible; }
   .map-controls, .compass, .attribution { right: 26px; }
   .frame { right: 14px; }
+  /* the map's credits take two lines here: the legend stands above them */
+  .attribution { left: 30px; bottom: 24px; }
+  .legend { bottom: 66px; width: 214px; padding: 5px 12px; }
+  .legend label { padding-top: 5px; padding-bottom: 5px; font-size: 12.5px; }
   body.panel-closed .panel { transform: none; visibility: visible; }
   .panel-handle, .panel-close { display: none; }
   .cover { right: 0; }

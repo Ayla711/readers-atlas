@@ -8,9 +8,15 @@
   <link rel="apple-touch-icon" href="images/icon/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bona+Nova:ital,wght@0,400;0,700;1,400&family=Cedarville+Cursive&family=IBM+Plex+Mono:wght@400;500&family=Josefin+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet">
+  <!-- the web fonts never hold the page up: their style sheet is fetched as if for print and applied once it is here, and
+       until then the page uses the system's fonts. RA_FONTS: when the fonts it brings are in, or it has failed -->
+  <script>
+    window.RA_FONTS = new Promise((done) => { window.RA_FONTS_IN = (link) => { if (link) link.media = "all"; setTimeout(() => (document.fonts && document.fonts.ready ? document.fonts.ready.then(done) : done()), 50); }; });
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Bona+Nova:ital,wght@0,400;0,700;1,400&family=Cedarville+Cursive&family=IBM+Plex+Mono:wght@400;500&family=Josefin+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.onload = null; RA_FONTS_IN(this)" onerror="RA_FONTS_IN()">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Bona+Nova:ital,wght@0,400;0,700;1,400&family=Cedarville+Cursive&family=IBM+Plex+Mono:wght@400;500&family=Josefin+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="js/vendor/maplibre-gl.css">
-  <link rel="stylesheet" href="css/style.css?v=96">
+  <link rel="stylesheet" href="css/style.css?v=97">
 </head>
 <body class="is-loading panel-closed">
   <!-- a sheet of parchment (css: .portrait-sheet). Its outline is the box drawn in 7px, pushed out of true by a slow
@@ -148,6 +154,8 @@
     </aside>
   </main>
 
+  <p class="notice" id="notice" role="alert" hidden></p>
+
   <dialog id="trip-dialog" class="trip-dialog">
     <form method="dialog" id="trip-form">
       <h2 id="trip-title"></h2>
@@ -213,26 +221,27 @@
   </dialog>
 
   <script src="data/world-geo.js?v=8"></script>
-  <script src="data/countries.js?v=227"></script>
+  <script src="data/countries.js?v=228"></script>
   <script src="data/portraits.js?v=35"></script>
   <script src="data/sheet-emblems.js?v=1"></script>
   <script src="data/intro-geo.js?v=3"></script>
   <script src="js/vendor/maplibre-gl.js"></script>
   <script src="js/basemap.js?v=13"></script>
-  <script src="js/i18n.js?v=120"></script>
-  <script src="js/intro.js?v=14"></script>
+  <script src="js/i18n.js?v=121"></script>
+  <script src="js/intro.js?v=15"></script>
   <!-- data.js loads each country's data files (data/<code>/…) on demand; data-v is their cache-busting version -->
-  <script src="js/data.js?v=2" data-v="312"></script>
-  <script src="js/store.js?v=3"></script>
-  <script src="js/journal-store.js?v=3"></script>
+  <script src="js/data.js?v=2" data-v="313"></script>
+  <script src="js/store.js?v=4"></script>
+  <script src="js/journal-store.js?v=4"></script>
   <!-- account: the Supabase client (vendored, v2.119.2) the reader's portrait and the sign-in dialog; all optional, the app runs without them -->
   <script src="js/vendor/supabase.js?v=1"></script>
   <script src="js/portrait.js?v=2"></script>
-  <script src="js/cloud.js?v=9"></script>
+  <script src="js/cloud.js?v=10"></script>
   <script src="js/shelf.js?v=14"></script>
   <script src="js/sounds.js?v=2"></script>
   <script src="js/bookopen.js?v=5"></script>
-  <script src="js/app.js?v=109"></script>
+  <script src="js/hant.js?v=1"></script>
+  <script src="js/app.js?v=110"></script>
   <script src="js/tour.js?v=17"></script>
 </body>
 </html>

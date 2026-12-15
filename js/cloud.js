@@ -13,7 +13,7 @@
    visited places, trips, shelf, favourites, notes, diary text, chosen portrait and the view they had open last, as one JSON document that only
    they can read or write (row-level security). store.js keeps a working copy per reader in this browser. Signing in
    reads the row; a change here is written back a moment later; coming back to the tab reads it again, so two
-   browsers on one account follow each other. Diary photos are not uploaded: they stay in the browser that added them.
+   browsers on one account follow each other, and changes made in both are merged (see "How a save stays safe"). Diary photos are not uploaded: they stay in the browser that added them.
 
    Opened as a local file (file://) there is no account: gated is false and everything stays in this browser.
    Where the reader was. When a reader signs in and their records have arrived, onArrive(fn) listeners get
@@ -113,8 +113,9 @@
     if ((user && user.id) === was) { paintButton(); return; }
     // another reader, or nobody: their records, not the last reader's
     clearTimeout(timer);
-    rev = 0; moved = 0; status = user ? "busy" : "off";
+    rev = 0; moved = 0; ready = false; status = user ? "busy" : "off";
     RS.account(user ? user.id : null);
+    loadNote();
     if (user && RS.takeUnclaimed()) mark();
     paintButton();
     tell();
@@ -189,15 +190,37 @@
   });
 
   // ---------- the reader's records, kept with the account ----------
+  // How a save stays safe. Nothing is written before this page has read the row once (`ready`), so a failed or slow
+  // first read can never put an empty copy over the reader's records. Each write names the version it was made from
+  // (the row's updated_at) and the database changes nothing when the row has moved on since; then the row is read
+  // again and the two copies are merged against the one both last agreed on (`base`, RS.mergeDocs), so what was
+  // removed on either side stays removed. One exchange runs at a time.
   const TABLE = "user_data";
   let status = "off"; // off | busy | saved | failed
   let rev = 0, timer = null, applying = false, lastPull = 0;
   let moved = 0; // the reader has moved to another view since the last save (kept apart from `dirty`: it is not a change to their records)
+  let ready = false; // this page has read the row of the reader who is signed in
+  // what this page knows of the row: `at` its updated_at when they last matched, `dirty` changes not yet written,
+  // `base` the records as they were then. Held here, because two tabs of one browser may be at different versions,
+  // and written to the browser so that the next visit starts from it.
+  let mem = { at: null, dirty: false, base: null };
   const tell = () => { for (const fn of listeners) { try { fn(user); } catch (e) { /* listener error */ } } };
-  const note = () => RS.mine.get("sync", {}) || {}; // { at: the row's time when this browser last matched it, dirty: changes not yet written }
-  const mark = () => { rev++; RS.mine.set("sync", { ...note(), dirty: true }); };
+  const note = () => mem;
+  function keepNote() {
+    RS.mine.set("sync", { at: mem.at, dirty: mem.dirty });
+    const b = RS.mine.get("base", null);
+    if ((b && b.at) === mem.at) return;
+    if (!mem.base || !RS.mine.set("base", { at: mem.at, data: mem.base })) RS.mine.remove("base"); // no room: merge without it
+  }
+  function loadNote() {
+    const n = RS.mine.get("sync", {}) || {}, b = RS.mine.get("base", null);
+    mem = { at: n.at || null, dirty: !!n.dirty, base: b && b.at && b.at === n.at ? b.data : null };
+  }
+  const mark = () => { rev++; mem.dirty = true; keepNote(); };
   const setStatus = (v) => { status = v; const line = dlg.querySelector(".acct-sync"); if (line) line.textContent = syncLine(); };
   function syncLine() { const t = T(); return status === "saved" ? t.acctSaved : status === "failed" ? t.acctSaveFailed : status === "busy" ? t.acctSaving : ""; }
+  // the database writes the same moment another way (+00:00 for Z)
+  const sameAt = (a, b) => a === b || (!!a && !!b && Date.parse(a) === Date.parse(b));
   const usable = (d) => !!d && d.app === "readers-atlas" && Array.isArray(d.user_places);
   function doc() {
     const d = RS.exportData();
@@ -206,53 +229,100 @@
     d.name = myName() || null;
     return d;
   }
-  // put what the account holds into this browser; `merge` keeps what is only here as well
-  function take(d, merge) {
+  // put `d` into this browser as the reader's records
+  function take(d) {
     applying = true;
     const here = moved ? RS.where.get() : null; // where this browser is now is newer than where the account says
     try {
-      if (merge) RS.importData(d); else RS.replaceData(d);
+      RS.replaceData(d);
       if (here !== null) RS.where.set(here);
-      if (P.keys.includes(d.portrait) && !(merge && picks()[user.id])) { const n = picks(); n[user.id] = d.portrait; RS.prefs.set("portrait", n); }
-      if (!(merge && myName())) { const n = names(), v = tidyName(d.name); if (v) n[user.id] = v; else delete n[user.id]; RS.prefs.set("name", n); }
+      if (P.keys.includes(d.portrait)) { const n = picks(); n[user.id] = d.portrait; RS.prefs.set("portrait", n); }
+      const n = names(), v = tidyName(d.name); if (v) n[user.id] = v; else delete n[user.id]; RS.prefs.set("name", n);
     } finally { applying = false; }
   }
-  async function push() {
-    if (!user) return false;
-    const uid = user.id, mine = rev, was = moved, at = new Date().toISOString();
-    setStatus("busy");
-    let error = null;
-    try { ({ error } = await client.from(TABLE).upsert({ user_id: uid, data: doc(), updated_at: at })); } catch (err) { error = err; }
-    if (!user || user.id !== uid) return false;
-    if (error) { setStatus("failed"); clearTimeout(timer); timer = setTimeout(push, 20000); return false; }
-    RS.mine.set("sync", { at, dirty: rev !== mine });
+  const later = (ms) => { clearTimeout(timer); timer = setTimeout(push, ms); };
+  const failed = () => { setStatus("failed"); later(20000); return false; };
+  // Write this browser's copy over the version of the row it was made from (null: there is no row yet).
+  // Resolves to "ok", "stale" (the row has changed, or someone else has made one) or "error".
+  async function write(uid, from) {
+    const at = rev, was = moved, sent = doc(), row = { data: sent, updated_at: new Date().toISOString() };
+    let data = null, error = null;
+    try {
+      const q = from === null ? client.from(TABLE).insert({ user_id: uid, ...row }) : client.from(TABLE).update(row).eq("user_id", uid).eq("updated_at", from);
+      ({ data, error } = await q.select("updated_at"));
+    } catch (err) { error = err; }
+    if (!user || user.id !== uid) return "error";
+    if (error) return from === null && error.code === "23505" ? "stale" : "error";
+    if (!data || !data.length) return "stale";
+    mem = { at: data[0].updated_at, dirty: rev !== at, base: sent };
+    keepNote();
     if (moved === was) moved = 0;
-    setStatus(rev !== mine ? "busy" : "saved");
-    return true;
+    return "ok";
   }
-  async function pull() {
-    if (!user) return;
-    const uid = user.id;
-    lastPull = Date.now();
-    let row = null, error = null;
-    try { ({ data: row, error } = await client.from(TABLE).select("data, updated_at").eq("user_id", uid).maybeSingle()); } catch (err) { error = err; }
-    if (!user || user.id !== uid) return;
-    if (error) { setStatus("failed"); return; }
-    const n = note(), unsaved = n.dirty || (!n.at && RS.hasRecords());
-    if (!row || !usable(row.data)) { await push(); return; } // nothing kept with the account yet
-    if (unsaved) { take(row.data, true); paintButton(); tell(); await push(); return; } // both sides have something: keep both
-    if (row.updated_at !== n.at) { take(row.data, false); RS.mine.set("sync", { at: row.updated_at, dirty: false }); paintButton(); if (dlg.open && view === "account") paint(); tell(); }
-    if (moved) { await push(); return; }
-    setStatus("saved");
+  // Read the row and bring the two copies together; write when this browser has something the row has not.
+  async function exchange(uid) {
+    for (let tries = 0; tries < 5; tries++) {
+      lastPull = Date.now();
+      let row = null, error = null;
+      try { ({ data: row, error } = await client.from(TABLE).select("data, updated_at").eq("user_id", uid).maybeSingle()); } catch (err) { error = err; }
+      if (!user || user.id !== uid) return false;
+      if (error) return failed();
+      const had = !!row && usable(row.data);
+      let send = moved > 0;
+      if (had) {
+        // a row that has not changed since we last matched it is itself the base
+        const same = sameAt(row.updated_at, mem.at), base = same ? row.data : mem.at ? mem.base : null;
+        const unsaved = mem.dirty || (!mem.at && RS.hasRecords());
+        const next = !unsaved ? (same ? null : row.data) : same ? null : RS.mergeDocs(base, doc(), row.data);
+        if (next && !RS.sameDocs(next, doc())) { take(next); paintButton(); if (dlg.open && view === "account") paint(); tell(); }
+        else if (next && !unsaved && !moved && typeof row.data.last_view === "string") { applying = true; try { RS.where.set(row.data.last_view); } finally { applying = false; } }
+        mem = { at: row.updated_at, dirty: unsaved, base: row.data };
+        keepNote();
+        send = send || (unsaved && !RS.sameDocs(doc(), row.data));
+        if (unsaved && !send) { mem.dirty = false; keepNote(); }
+      } else send = true; // nothing kept with the account yet
+      ready = true;
+      if (!send) { setStatus("saved"); return true; }
+      const done = await write(uid, row ? row.updated_at : null);
+      if (!user || user.id !== uid) return false;
+      if (done === "ok") { setStatus(mem.dirty ? "busy" : "saved"); if (mem.dirty) later(1200); return true; }
+      if (done === "error") return failed();
+      // "stale": someone else wrote in between; read again
+    }
+    return failed();
   }
+  let running = null; // one exchange at a time; a call made meanwhile waits for it, then does its own
+  function inTurn(fn) {
+    const p = (running || Promise.resolve()).then(fn, fn);
+    running = p;
+    p.catch(() => {}).then(() => { if (running === p) running = null; });
+    return p;
+  }
+  function push() {
+    return inTurn(async () => {
+      if (!user) return false;
+      clearTimeout(timer);
+      const uid = user.id;
+      setStatus("busy");
+      if (!ready || !mem.at) return exchange(uid);
+      if (!mem.dirty && !moved) { setStatus("saved"); return true; }
+      const done = await write(uid, mem.at);
+      if (!user || user.id !== uid) return false;
+      if (done === "error") return failed();
+      if (done === "stale") return exchange(uid);
+      setStatus(mem.dirty ? "busy" : "saved");
+      if (mem.dirty) later(1200);
+      return true;
+    });
+  }
+  const pull = () => inTurn(() => (user ? exchange(user.id) : false));
   RS.onChange((k) => {
     if (!user || applying || k === "account" || (k.startsWith("prefs:") && k !== "prefs:portrait" && k !== "prefs:name")) return;
     // moving to another view is saved too, but quietly and less often, and it never counts as an unsaved record
-    if (k === "last") { moved++; clearTimeout(timer); timer = setTimeout(push, note().dirty ? 1200 : 4000); return; }
+    if (k === "last") { moved++; later(mem.dirty ? 1200 : 4000); return; }
     mark();
     setStatus("busy");
-    clearTimeout(timer);
-    timer = setTimeout(push, 1200);
+    later(1200);
   });
   // Where this reader stands among readers (docs/cloud-sync.sql, reader_rank): the database counts from the row
   // saved with the account, so unsaved changes are written first. Resolves to the numbers, or null when there is

@@ -274,7 +274,7 @@
     // loading: plain paper and one line of text; start once fonts are in (or after LOADING_MAX)
     ctx.fillStyle = C.paper;
     ctx.fillRect(0, 0, vw, vh);
-    const ready = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+    const ready = window.RA_FONTS || Promise.resolve(); // index.html
     Promise.race([ready, new Promise((res) => setTimeout(res, LOADING_MAX))]).then(() => {
       // wait two frames so the page's own start-up work is out of the way before the globe moves
       requestAnimationFrame(() => requestAnimationFrame(() => { if (!done) begin(); }));

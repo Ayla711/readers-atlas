@@ -145,8 +145,10 @@
         created_at: old ? old.created_at : now,
         updated_at: now,
       };
+      const before = entries.slice();
       if (old) entries[entries.indexOf(old)] = rec; else entries.push(rec);
-      if (!persist()) throw new Error("storage_full");
+      // not saved: the list goes back to what it was, or each new try would add the entry once more
+      if (!persist()) { entries = before; throw new Error("storage_full"); }
       for (const p of dropped) await API._dropPhoto(p.id);
       return view(rec);
     },

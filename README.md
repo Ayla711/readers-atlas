@@ -10,7 +10,7 @@ The Reader's Atlas is a literary map of the world. Every marker is a real place 
 
 | Books | Excerpts | Places | Countries and territories |
 |---:|---:|---:|---:|
-| 3,093 | 3,437 | 2,972 | 203 |
+| 3,093 | 3,448 | 2,972 | 203 |
 
 <sub>Counted on 2026-12-15 with `node tools/world_stats.js "$PWD"`.</sub>
 
@@ -83,6 +83,7 @@ review.html           review page for excerpts (rules: docs/review-rules.md)
 css/style.css         all styles; design tokens at the top
 js/app.js             map, routing, panels, search, travels, reading
 js/i18n.js            every interface string, English and Chinese
+js/hant.js            traditional to simplified characters, for the search
 js/data.js            on-demand loading of country data
 js/store.js           personal records (single read/write entry point)
 js/cloud.js           sign-in and sync (Supabase)

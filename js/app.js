@@ -929,7 +929,7 @@
     }
   }
   // with the fonts in, the title's words take their real width: measure the cover again and re-place the country names
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { labelSizes.clear(); coverCache = null; placeCountryLabels(); regionLayoutDone = false; scheduleRegionLayout(); });
+  if (window.RA_FONTS) window.RA_FONTS.then(() => { labelSizes.clear(); coverCache = null; placeCountryLabels(); regionLayoutDone = false; scheduleRegionLayout(); });
 
   // marker shapes in screen pixels; each marker group is counter-scaled on zoom
   function shape(type) {
@@ -1298,7 +1298,7 @@
     const t = T();
     document.documentElement.lang = t.htmlLang;
     document.title = t.pageTitle;
-    const str = (v) => (typeof v === "function" ? v(countryShort(), countryLabel(), OPEN.length > 1) : v); // a few strings name the open country (short form, full name)
+    const str = (v) => (typeof v === "function" ? v(countryShort(), countryLabel(), OPEN.length > 1, window.innerWidth <= 900) : v); // a few strings name the open country (short form, full name)
     for (const n of document.querySelectorAll("[data-i18n]")) n.textContent = str(t[n.dataset.i18n]);
     for (const n of document.querySelectorAll("[data-i18n-placeholder]")) n.placeholder = t[n.dataset.i18nPlaceholder];
     for (const n of document.querySelectorAll("[data-i18n-aria]")) n.setAttribute("aria-label", str(t[n.dataset.i18nAria]));
@@ -1327,6 +1327,16 @@
     buildSearchIndex();
     renderFocusChip();
   }
+  // "Skip to the panel": the address holds the atlas's own routes, so the link moves the focus itself
+  document.querySelector(".skip-link").addEventListener("click", (e) => {
+    e.preventDefault();
+    setPanel(true);
+    const panel = document.getElementById("panel");
+    panel.tabIndex = -1;
+    panel.focus();
+  });
+  const smallScreen = window.matchMedia("(max-width: 900px)"); // as in css/style.css: the panel lies under the map
+  smallScreen.addEventListener("change", () => applyLanguage());
   document.getElementById("lang-toggle").addEventListener("click", () => {
     lang = zh() ? "en" : "zh";
     store.set("lang", lang);
@@ -1520,7 +1530,14 @@
   // browser to restyle thousands of outlines right then, which is what made zooming and dragging stutter
   let svgSize = null;
   function size() { if (!svgSize) { const r = svg.getBoundingClientRect(); svgSize = [r.width, r.height]; } return svgSize; }
-  if (window.ResizeObserver) new ResizeObserver(() => { svgSize = null; }).observe(svg);
+  // a page opened in a hidden or zero-width pane has no map size to fit to: fit the view once there is one
+  let hadSize = true;
+  if (window.ResizeObserver) new ResizeObserver(() => {
+    svgSize = null;
+    const now = size()[0] > 0 && size()[1] > 0;
+    if (now && !hadSize && started && !document.body.classList.contains("intro-running")) refitView();
+    hadSize = now;
+  }).observe(svg);
   window.addEventListener("resize", () => { svgSize = null; });
   // the reading panel covers the right side of the map; keep fitted content clear of it
   function panelOffset() {
@@ -1533,7 +1550,7 @@
     const [w0, hgt] = size();
     const w = w0 - panelOffset();
     const P = typeof pad === "number" ? { t: pad, r: pad, b: pad, l: pad } : pad; // a number, or insets per side
-    const iw = w - P.l - P.r, ih = hgt - P.t - P.b;
+    const iw = Math.max(20, w - P.l - P.r), ih = Math.max(20, hgt - P.t - P.b); // never zero or less: a scale of 0 or NaN would stay in the view for good
     const k = Math.min(iw / (x1 - x0), ih / (y1 - y0));
     return { k, x: P.l + iw / 2 - k * (x0 + x1) / 2, y: P.t + ih / 2 - k * (y0 + y1) / 2 };
   }
@@ -1573,7 +1590,7 @@
   function zoomBy(f, cx, cy) {
     const [w, hgt] = size();
     cx = cx == null ? w / 2 : cx; cy = cy == null ? hgt / 2 : cy;
-    const k = Math.max(1.5, Math.min(60000, view.k * f));
+    const k = Math.max(Math.min(1.5, worldView().k), Math.min(60000, view.k * f)); // a phone's world page is smaller than 1.5
     const r = k / view.k;
     view.x = cx - (cx - view.x) * r;
     view.y = cy - (cy - view.y) * r;
@@ -1627,14 +1644,29 @@
   }
 
   // drag + wheel
-  let drag = null;
+  // two fingers: pinch to zoom, about the point between them (12-15: the second finger used to pan the map)
+  let drag = null, pinch = null;
+  const fingers = new Map(); // pointerId -> [x, y]
+  const between = () => { const [a, b] = [...fingers.values()]; return { d: Math.max(1, Math.hypot(a[0] - b[0], a[1] - b[1])), x: (a[0] + b[0]) / 2, y: (a[1] + b[1]) / 2 }; };
   svg.addEventListener("pointerdown", (e) => {
     if (e.button !== 0) return;
     autoFit = null; // the reader is moving the map: leave it where they put it
-    drag = { x: e.clientX, y: e.clientY, vx: view.x, vy: view.y, moved: false };
+    if (fingers.size >= 2) return; // a third finger changes nothing
+    fingers.set(e.pointerId, [e.clientX, e.clientY]);
     svg.setPointerCapture(e.pointerId);
+    if (fingers.size === 2) { drag = null; pinch = between(); cancelAnimationFrame(raf); return; }
+    drag = { x: e.clientX, y: e.clientY, vx: view.x, vy: view.y, moved: false };
   });
   svg.addEventListener("pointermove", (e) => {
+    if (fingers.has(e.pointerId)) fingers.set(e.pointerId, [e.clientX, e.clientY]);
+    if (pinch) {
+      if (!fingers.has(e.pointerId)) return;
+      const now = between(), r = svg.getBoundingClientRect();
+      view.x += now.x - pinch.x; view.y += now.y - pinch.y;
+      zoomBy(now.d / pinch.d, now.x - r.left, now.y - r.top);
+      pinch = now;
+      return;
+    }
     if (!drag) return;
     const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
     if (!drag.moved && Math.hypot(dx, dy) < 4) return;
@@ -1644,7 +1676,17 @@
     view.x = drag.vx + dx; view.y = drag.vy + dy;
     applyView();
   });
+  // a finger lifted; true when that ended (part of) a pinch
+  function liftFinger(e) {
+    fingers.delete(e.pointerId);
+    if (!pinch) return false;
+    pinch = null;
+    const rest = [...fingers.values()][0]; // the finger still down goes on dragging, and is no click when it lifts
+    drag = rest ? { x: rest[0], y: rest[1], vx: view.x, vy: view.y, moved: true } : null;
+    return true;
+  }
   svg.addEventListener("pointerup", (e) => {
+    if (!fingers.has(e.pointerId) || liftFinger(e)) return;
     const wasDrag = drag && drag.moved;
     drag = null;
     svg.classList.remove("is-dragging");
@@ -1652,6 +1694,11 @@
     // a click: find what is under the pointer (pointer capture retargets the event to the svg)
     svg.releasePointerCapture(e.pointerId);
     handleMapClick(document.elementFromPoint(e.clientX, e.clientY), e.clientX, e.clientY);
+  });
+  svg.addEventListener("pointercancel", (e) => { // the browser took the gesture over: no click, nothing left dragging
+    if (!fingers.has(e.pointerId) || liftFinger(e)) return;
+    drag = null;
+    svg.classList.remove("is-dragging");
   });
   svg.addEventListener("wheel", (e) => {
     e.preventDefault();
@@ -1705,7 +1752,7 @@
       if (other && mounted.has(other.code)) return goCountry(other.code, true);
       if (other) { // an open country not yet on the map: load it, then go there
         showTip(T().countryOpening(countryName(target)), lastPointer);
-        ensureCountry(other.code).then(() => { hideTip(); goCountry(other.code, true); }, () => showTip(T().countryFailed(countryName(target)), lastPointer));
+        ensureCountry(other.code).then(() => { hideTip(); goCountry(other.code, true); }, () => { hideTip(); loadFailed(other.code); });
         return;
       }
       showTip(T().countrySoon(countryName(target)), lastPointer);
@@ -1749,6 +1796,16 @@
     tooltip.style.top = y + 14 + "px";
   }
   function hideTip() { tooltip.hidden = true; }
+  // a short message over the page (a country that could not be loaded); it goes by itself
+  const noticeBox = document.getElementById("notice");
+  let noticeTimer = null;
+  function notice(text) {
+    noticeBox.textContent = text;
+    noticeBox.hidden = false;
+    clearTimeout(noticeTimer);
+    noticeTimer = setTimeout(() => { noticeBox.hidden = true; }, 7000);
+  }
+  function loadFailed(code) { notice(T().countryFailed(countryLabel(COUNTRIES.find((c) => c.code === code)))); }
 
   // ---------- app state ----------
   const state = { country: null, region: null, place: null, book: null, author: null, tab: "map", world: false };
@@ -1859,6 +1916,7 @@
     else history.pushState(from, "", location.pathname + location.search);
   }
   const has = (kind, id) => (kind === "region" ? regions : kind === "place" ? places : kind === "book" ? books : authors).has(id);
+  // true when found, false when no country has it, or the code of the country that has it and could not be loaded
   async function loadUntilFound(kind, id) {
     // data/index.js says which countries hold the id: load just those (the one with the record first, then the
     // others with its places and lines). Without the index, or for an id it does not list, look through them all.
@@ -1869,6 +1927,8 @@
         if (!mounted.has(code) && OPEN.some((c) => c.code === code)) { try { await ensureCountry(code); } catch (e) { /* shown without that country */ } }
       }
       if (has(kind, id)) return true;
+      const failed = codes.find((code) => !mounted.has(code));
+      if (failed) return failed;
     }
     for (const c of OPEN) {
       if (mounted.has(c.code)) continue;
@@ -1898,13 +1958,14 @@
         const cfg = OPEN.find((c) => c.code === kind);
         if (!cfg) return false;
         if (mounted.has(kind)) goCountry(kind, animate);
-        else ensureCountry(kind).then(() => goCountry(kind, animate), () => { routing = true; goWorld(animate); routing = false; });
+        else ensureCountry(kind).then(() => goCountry(kind, animate), () => { routing = true; goWorld(animate); routing = false; loadFailed(kind); });
       }
       else if (!["travel", "reading"].includes(kind) && !has(kind, id)) {
         // an id from a country not loaded yet: load the open countries until one has it, then come back here
         if (!OPEN.some((c) => !mounted.has(c.code))) return false;
         loadUntilFound(kind, id).then((found) => {
-          if (found) applyRoute(hash, animate);
+          if (found === true) applyRoute(hash, animate);
+          else if (found) { routing = true; goWorld(animate); routing = false; loadFailed(found); } // the address stays, so a reload tries again
           else { history.replaceState(null, "", location.pathname + location.search); routing = true; goWorld(animate); routing = false; }
         });
       }
@@ -1939,11 +2000,15 @@
   // every move to another view remembers the view being left; "‹ <name>" at the top of the panel returns
   // to it with its map focus and scroll position. Breadcrumbs and the top tabs start a fresh trail.
   const trail = [];
+  // on a narrow screen the panel lies under the map and the whole page scrolls, not the panel
+  const narrow = () => window.innerWidth <= 900;
+  const scrollNow = () => (narrow() ? window.scrollY : reader.scrollTop);
+  const scrollBackTo = (y) => { if (narrow()) window.scrollTo(0, y); else reader.scrollTop = y; };
   function remember() {
     const route = currentRoute();
     const top = trail[trail.length - 1];
-    if (top && top.route === route) { top.scroll = reader.scrollTop; return; }
-    trail.push({ route, scroll: reader.scrollTop });
+    if (top && top.route === route) { top.scroll = scrollNow(); return; }
+    trail.push({ route, scroll: scrollNow() });
     if (trail.length > 30) trail.shift();
   }
   function forget() { trail.length = 0; freshTrail = true; }
@@ -1964,7 +2029,7 @@
     if (kind === "region" && regions.has(id)) return regionName(regions.get(id));
     return countryLabel();
   }
-  function restoreScroll(y) { requestAnimationFrame(() => requestAnimationFrame(() => { reader.scrollTop = y; })); }
+  function restoreScroll(y) { requestAnimationFrame(() => requestAnimationFrame(() => scrollBackTo(y))); }
   function goBack() {
     prune();
     const top = trail[trail.length - 1];
@@ -2092,7 +2157,7 @@
     // right as the map unfolded (12-06); the page is drawn when the animation hands over, so do it then
     if (document.body.classList.contains("intro-running") && !left) { accountWaiting = true; return; }
     syncFlags(); updateMarkers();
-    if (left) { forget(); goWorld(true); } else rerender();
+    if (left) { forget(); goWorld(true); } else redrawPanel();
   });
   // A reader has signed in and their records are here.
   // - An account that has been here before goes back to the view it had open last (on this or another device). If
@@ -2127,15 +2192,47 @@
     if (b) { forget(); setTab(b.dataset.view); }
   });
 
+  // the same control on a page drawn anew: by its id, or by its data attributes
+  function controlKey(n) {
+    if (n.id) return "#" + CSS.escape(n.id);
+    const at = [...n.attributes].filter((a) => a.name.startsWith("data-"));
+    return at.length ? n.tagName.toLowerCase() + at.map((a) => `[${a.name}="${CSS.escape(a.value)}"]`).join("") : null;
+  }
   function show(fragment, keepScroll) {
-    const top = reader.scrollTop;
+    const top = scrollNow(), small = narrow(), start = small ? reader.getBoundingClientRect().top + window.scrollY : 0;
+    // the control that had the focus goes with the old page: its successor takes it over (a note box with its
+    // cursor), or on another page the heading does, so that the keyboard goes on from here and not from the page's top
+    const act = document.activeElement, had = act && act !== reader && reader.contains(act) ? act : null;
+    const key = had && controlKey(had), caret = had && had.tagName === "TEXTAREA" ? [had.selectionStart, had.selectionEnd, had.scrollTop] : null;
+    panelOwed = false;
     reader.replaceChildren(fragment);
     if (window.RA_SHELF) RA_SHELF.fit(reader);
     if (window.RA_BOOKOPEN) RA_BOOKOPEN.hideSpine(reader);
     const back = upLink() || backLink();
     if (back) reader.prepend(back);
-    reader.scrollTop = keepScroll ? top : 0;
+    if (had) {
+      const same = key && reader.querySelector(key), to = same || reader.querySelector("h2") || reader;
+      if (!same) to.tabIndex = -1;
+      to.focus({ preventScroll: true });
+      if (same && caret) { same.setSelectionRange(caret[0], caret[1]); same.scrollTop = caret[2]; }
+    }
+    if (keepScroll) scrollBackTo(top);
+    else if (!small) reader.scrollTop = 0;
+    else if (top > start) window.scrollTo(0, start); // tapped far down a list: the new page is read from its top
   }
+  // Redrawing that the reader did not ask for (a country arrived, records came from the account) waits while they
+  // write a note: a new text box in the middle of a word breaks off what an input method is composing. It is done
+  // when they leave the box. Only when the note itself changed elsewhere is the box brought up to date at once.
+  let panelOwed = false;
+  const noteBox = () => { const a = document.activeElement; return a && a.dataset && a.dataset.note && reader.contains(a) ? a : null; };
+  function redrawPanel() {
+    const n = noteBox();
+    if (n && n.value === (me.notes[n.dataset.note] || "")) { panelOwed = true; return; }
+    refresh();
+  }
+  reader.addEventListener("focusout", (e) => {
+    if (panelOwed && e.target.dataset && e.target.dataset.note) setTimeout(() => { if (panelOwed && !noteBox()) refresh(); }, 300); // after the click that took the focus
+  });
   // the books of a set of places: the ones a place names, and the ones with a line at one of them
   function uniqueBookCount(ps) {
     return new Set(ps.flatMap((p) => [...(p.book_ids || []), ...(linesByPlace.get(p.id) || []).map((l) => l.book_id)]).filter(bookOn)).size;
@@ -2217,7 +2314,7 @@
           </dl>
         </section>`;
   }
-  function renderIntro() {
+  function renderIntro(keepScroll) {
     const t = T(), world = state.world;
     const shelf = Object.values(me.shelf);
     const read = shelf.filter((v) => v === "read").length, want = shelf.filter((v) => v === "want").length;
@@ -2248,7 +2345,7 @@
         ${world ? (colophon || sub) : cards}
         ${world ? cards : sub + introPortrait(t)}
         ${world ? introCountries(t) : introRegions(t)}
-      </div>`));
+      </div>`), keepScroll === true);
 
   }
   // The list under the intro follows the map. On the world page: the open countries, the ones with most books
@@ -2302,8 +2399,8 @@
   // a country picked from the list: as a click on its outline, loading it first if it is not on the map yet
   function openCountry(code, button) {
     if (mounted.has(code)) return goCountry(code, true);
-    button.disabled = true;
-    ensureCountry(code).then(() => goCountry(code, true), () => { button.disabled = false; });
+    if (button) button.disabled = true;
+    ensureCountry(code).then(() => goCountry(code, true), () => { if (button) button.disabled = false; loadFailed(code); });
   }
 
   function openRegion(rid, animate) {
@@ -2313,7 +2410,7 @@
     zoomRegion(rid, animate);
     if (state.tab !== "map") setTab("map"); else renderRegion(rid);
   }
-  function renderRegion(rid) {
+  function renderRegion(rid, keepScroll) {
     const t = T();
     const r = regions.get(rid);
     const ps = [...places.values()].filter((p) => p.region === rid && formShown(p));
@@ -2321,7 +2418,7 @@
     show(h(`
       <h2>${esc(regionName(r))}</h2>
       <p class="sub">${t.regionSub(esc(r.name), ps.length, uniqueLineCount(ps))}</p>
-      ${groups || `<p class="empty-note">${filtering() ? t.formsEmpty : t.regionEmpty}</p>`}`));
+      ${groups || `<p class="empty-note">${filtering() ? t.formsEmpty : t.regionEmpty}</p>`}`), keepScroll);
   }
   // a set of places as a region's page lists them: by kind, each kind under its heading
   function placeGroups(ps) {
@@ -2346,15 +2443,28 @@
   function openPlace(pid, animate) {
     leaveWorld();
     const p = places.get(pid);
+    loadBooksOf(p);
     select({ region: p.region, place: pid });
     zoomPlace(p, animate);
     if (state.tab !== "map") setTab("map"); else renderPlace(pid);
+  }
+  // A place may have excerpts from books that are in another country's files (London has some from American and French
+  // books). The first country is shown before the countries it needs (see ensureNeeds), so the books a place still
+  // lacks are fetched as it opens, and the page is drawn again when they arrive (refreshAfterMount).
+  const missingBooks = (p) => [...new Set([...(linesByPlace.get(p.id) || []).map((l) => l.book_id), ...(p.book_ids || [])])].filter((id) => !books.has(id));
+  function loadBooksOf(p) {
+    const ids = missingBooks(p);
+    if (!ids.length || !LOADER.index) return;
+    LOADER.index().then((idx) => {
+      const codes = new Set(ids.map((id) => ((idx && idx.book && idx.book.get(id)) || [])[0]).filter((c) => c && !mounted.has(c)));
+      for (const c of codes) ensureCountry(c, true).catch(() => { if (state.place === p.id) loadFailed(c); });
+    });
   }
   function renderPlace(pid, keepScroll) {
     const t = T();
     const p = places.get(pid);
     const r = regions.get(p.region);
-    const lines = linesByPlace.get(pid) || [];
+    const lines = (linesByPlace.get(pid) || []).filter((l) => books.has(l.book_id)), waiting = missingBooks(p).length;
     const linked = (p.book_ids || []).map((id) => books.get(id)).filter(Boolean);
     const placeTrips = me.itinerary.map((x, i) => ({ ...x, i })).filter((x) => x.place_id === pid).sort((a, b) => a.date.localeCompare(b.date));
     let context = "";
@@ -2371,7 +2481,7 @@
       : linked.length ? `<h3>${t.relatedBooks}</h3><ul class="place-list">${linked.map(bookRow).join("")}</ul>` : "";
     const quotes = lines.length
       ? `<h3>${t.linesHere}</h3>${lines.map((l) => quoteHTML(l, "book")).join("")}`
-      : (p.place_type === "film_location" || p.place_type === "pilgrimage") ? "" : `<p class="empty-note">${t.noLines}</p>`;
+      : (p.place_type === "film_location" || p.place_type === "pilgrimage" || waiting) ? "" : `<p class="empty-note">${t.noLines}</p>`;
     show(h(`
       <div class="type-badge">${typeIcon(p.place_type)}${typeLabel(p.place_type)}</div>
       <h2>${esc(placeName(p))}</h2>
@@ -2386,6 +2496,7 @@
       ${tripsHere(placeTrips)}
       ${journalSection(pid)}
       ${quotes}
+      ${waiting ? `<p class="empty-note">${t.linesComing}</p>` : ""}
       ${related}`), keepScroll);
     hydratePhotos(reader);
   }
@@ -2515,10 +2626,12 @@
   // after toggling a button, redraw the same view without jumping to the top
   function refresh() {
     if (state.tab === "travel") renderTravel(true);
-    else if (state.tab === "reading") renderReading();
+    else if (state.tab === "reading") renderReading(true);
     else if (state.book) renderBook(state.book, true);
     else if (state.author) renderAuthor(state.author, true);
     else if (state.place) renderPlace(state.place, true);
+    else if (state.region) renderRegion(state.region, true);
+    else renderIntro(true);
   }
   function toggleOriginal(btn) {
     const t = T();
@@ -3275,26 +3388,51 @@
   // ---------- search (matches both languages whichever is showing) ----------
   const input = document.getElementById("search-input");
   const results = document.getElementById("search-results");
+  // Letters are compared without accents, in simplified characters, and without dots and quotation marks, so that
+  // "marquez", "pere lachaise" and 托爾斯泰 find what they mean (js/hant.js: traditional -> simplified).
+  const HANT = new Map((window.RA_HANT || ["", ""])[0] ? [...window.RA_HANT[0]].map((c, i) => [c, [...window.RA_HANT[1]][i]]) : []);
+  const LETTERS = { "ø": "o", "ł": "l", "đ": "d", "ð": "d", "þ": "th", "ı": "i", "æ": "ae", "œ": "oe", "ß": "ss" };
+  const fold = (x) => String(x || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+    .replace(/[øłđðþıæœß]/g, (c) => LETTERS[c]).replace(/[\u4e00-\u9fff]/g, (c) => HANT.get(c) || c)
+    .replace(/['’‘ʼʻʿʾ`´.·・‧•《》“”"()（）]/g, "").replace(/[-‐‑–—,:;!?/，、：；！？\s]+/g, " ").trim();
+  // other names people type for a country
+  const COUNTRY_ALSO = { uk: ["Great Britain", "Britain", "England", "GB", "英格兰"], us: ["USA", "America", "United States of America"], nl: ["Holland"], cz: ["Czech Republic"], mm: ["Burma"], ci: ["Ivory Coast"], tr: ["Türkiye", "Turkey"], sz: ["Swaziland"], tl: ["East Timor"], ae: ["UAE", "阿联酋"], cd: ["DRC", "Congo"], mk: ["Macedonia"] };
   let index = [], indexStale = true; // stale after a country arrives: rebuilt at the next search, not once per country
+  // names: what the entry is called; also: what it can be found by besides (a book's author)
   function buildSearchIndex() {
     indexStale = false;
+    const entry = (x, names, also, n) => Object.assign(x, { names: [...new Set(names.map(fold))].filter(Boolean), also: [...new Set((also || []).map(fold))].filter(Boolean), n });
     index = [
-      ...[...authors.values()].map((a) => ({ kind: T().kindAuthor, id: a.id, author: true, label: authorName(a), hay: [a.name, a.name_zh, a.orig].join(" ").toLowerCase() })),
-      ...[...books.values()].map((b) => ({ kind: T().kindBook, id: b.id, label: bookLabel(b), hay: [b.title, b.title_zh, b.title_orig, b.author, b.author_zh, b.author_orig, ...(b.aliases || [])].join(" ").toLowerCase() })),
-      ...[...places.values()].map((p) => ({ kind: typeLabel(p.place_type), id: p.id, place: true, label: placeName(p), hay: [p.name, p.name_zh].join(" ").toLowerCase() })),
+      ...OPEN.map((c) => entry({ kind: T().kindCountry, rank: 0, id: c.code, country: true, label: countryLabel(c) }, [c.name, c.name_zh, c.short, c.short_zh, ...(COUNTRY_ALSO[c.code] || [])], null, 0)),
+      ...[...authors.values()].map((a) => entry({ kind: T().kindAuthor, rank: 1, id: a.id, author: true, label: authorName(a) }, [a.name, a.name_zh, a.orig], null, a.books.length)),
+      ...[...books.values()].map((b) => entry({ kind: T().kindBook, rank: 2, id: b.id, label: bookLabel(b) }, [b.title, b.title_zh, b.title_orig, ...(b.aliases || [])], [b.author, b.author_zh, b.author_orig], (linesByBook.get(b.id) || []).length)),
+      ...[...places.values()].map((p) => entry({ kind: typeLabel(p.place_type), rank: 3, id: p.id, place: true, label: placeName(p) }, [p.name, p.name_zh], null, (linesByPlace.get(p.id) || []).length)),
     ];
   }
+  // how well an entry answers the search, 0 best: the whole name; its first words, or an author's last name; the start
+  // of the name; the start of a word in it; anywhere in it; the same for a book's author; all the words, in any order
+  function nearness(x, q, words) {
+    const one = (f) => f === q ? 0 : f.startsWith(q + " ") || (x.author && f.endsWith(q) && (f.endsWith(" " + q) || q > "\u2fff")) ? 1 : f.startsWith(q) ? 2 : f.includes(" " + q) ? 3 : f.includes(q) ? 4 : 99;
+    const best = Math.min(99, ...x.names.map(one), ...x.also.map((f) => one(f) + 5));
+    if (best < 99) return best;
+    if (words.length < 2) return 99;
+    const all = " " + [...x.names, ...x.also].join(" ");
+    return words.every((w) => all.includes(w)) ? 10 : 99;
+  }
   let hits = [], cursor = -1;
-  function runSearch() {
-    const q = input.value.trim().toLowerCase();
+  function runSearch(again) {
+    const q = fold(input.value);
     if (!q) return hideResults();
     if (indexStale) buildSearchIndex();
-    hits = index.filter((x) => x.hay.includes(q)).slice(0, 12);
-    cursor = hits.length ? 0 : -1;
-    drawHits(q);
+    const words = q.split(" "), at = again === true && hits[cursor];
+    hits = index.map((x) => [nearness(x, q, words), x]).filter((h) => h[0] < 99)
+      .sort((a, b) => a[0] - b[0] || a[1].rank - b[1].rank || b[1].n - a[1].n || a[1].label.length - b[1].label.length)
+      .slice(0, 12).map((h) => h[1]);
+    cursor = hits.length ? Math.max(0, at ? hits.findIndex((x) => x.id === at.id && x.kind === at.kind) : 0) : -1;
+    drawHits(input.value.trim());
     setSearchHighlight(hits, hits[cursor]);
   }
-  input.addEventListener("input", runSearch);
+  input.addEventListener("input", () => runSearch());
   input.addEventListener("focus", () => { if (input.value.trim()) runSearch(); });
   function hideResults() {
     input.setAttribute("aria-expanded", "false"); input.removeAttribute("aria-activedescendant");
@@ -3302,9 +3440,9 @@
     setSearchHighlight(null);
   }
   // the map follows the list: every result's places are ringed, the one under the cursor pulses and is named
-  function placesOf(x) { return x.place ? [x.id] : (x.author ? authorPlaces(x.id) : bookPlaces(x.id)).map((p) => p.id); }
+  function placesOf(x) { return x.country ? [] : x.place ? [x.id] : (x.author ? authorPlaces(x.id) : bookPlaces(x.id)).map((p) => p.id); }
   function setSearchHighlight(list, focus) {
-    const next = list && list.length ? new Set(list.flatMap(placesOf)) : null;
+    const found = new Set((list || []).flatMap(placesOf)), next = found.size ? found : null; // countries alone mark no places
     const nextFocus = next && focus ? new Set(placesOf(focus)) : null;
     const key = (s) => (s ? [...s].sort().join() : "");
     if (key(next) === key(searchHitIds) && key(nextFocus) === key(searchFocusIds)) return;
@@ -3325,7 +3463,7 @@
     input.setAttribute("aria-expanded", "true");
     results.innerHTML = hits.length
       ? hits.map((x, i) => `<li role="option" id="search-opt-${i}" aria-selected="${i === cursor}" data-i="${i}"><span>${esc(x.label)}</span><span class="kind">${esc(x.kind)}</span></li>`).join("")
-      : `<li class="empty" role="option" aria-selected="false">${esc(T().searchEmpty(q))}</li>`;
+      : `<li class="empty" role="option" aria-selected="false">${esc(OPEN.some((c) => !mounted.has(c.code)) ? T().searchEmptyYet(q) : T().searchEmpty(q))}</li>`;
     if (cursor >= 0 && hits.length) input.setAttribute("aria-activedescendant", `search-opt-${cursor}`); else input.removeAttribute("aria-activedescendant");
   }
   input.addEventListener("keydown", (e) => {
@@ -3350,16 +3488,31 @@
   function choose(x) {
     hideResults();
     input.value = "";
+    if (x.country) { forget(); return openCountry(x.id); }
     remember();
     if (x.place) openPlace(x.id, true); else if (x.author) openAuthor(x.id); else openBook(x.id);
   }
 
   // ---------- start ----------
+  let fittedFor = "";
+  requestAnimationFrame(() => { fittedFor = size().join(); });
   window.addEventListener("resize", () => {
     if (document.body.classList.contains("intro-running")) return;
+    // a phone's address bar sliding away also counts as a resize: the map has not changed, so it stays where it is
+    const was = fittedFor, now = size().join();
+    fittedFor = now;
+    if (was === now) return;
     if (state.world) tween(worldView(), false);
-    else if (!state.region && !state.place && !state.book) zoomCountry(cur(), false);
+    else if (!state.region && !state.place && !state.book && !state.author) zoomCountry(cur(), false);
   });
+  // the whole view set again, for a map that had no size when it was first set
+  function refitView() {
+    if (state.world) tween(worldView(), false);
+    else if (state.place) zoomPlace(places.get(state.place), false);
+    else if (state.region) zoomRegion(state.region, false);
+    else if (state.book || state.author) { const ps = state.book ? bookPlaces(state.book) : authorPlaces(state.author); if (ps.length) fitPlaces(ps); }
+    else zoomCountry(cur(), false);
+  }
   // panel controls: the tab on the right edge, the close button, and a two-finger sideways swipe
   document.getElementById("panel-open").addEventListener("click", () => setPanel(true));
   document.getElementById("panel-close").addEventListener("click", () => setPanel(false));
@@ -3382,12 +3535,16 @@
   // work is done a few times instead of once per country.
   const REFRESH_WAIT = 200, REFRESH_MAX = 700;
   let refreshTimer = null, refreshSince = 0;
+  const arrived = new Set(); // the countries mounted since the last update
   function refreshAfterMount() {
+    const needs = cur().needs || [], mine = needs.some((n) => arrived.has(n)); // the country in view uses their books
+    arrived.clear();
     clearTimeout(refreshTimer); refreshTimer = null; refreshSince = 0;
     updateMarkers(); applyView(); // the intro needs no redrawing: its list of countries is counted at build time
-    if (state.tab === "travel") renderTravel(true); // its places and counts now include this country
-    else if (state.tab === "map" && state.book) { renderBook(state.book, true); refitIfMore(); } // a shared book list: this country may hold more of its places
-    else if (state.tab === "map" && state.author) { renderAuthor(state.author, true); refitIfMore(); }
+    if (state.tab === "travel") redrawPanel(); // its places and counts now include this country
+    else if (state.tab === "map" && (state.book || state.author)) { redrawPanel(); refitIfMore(); } // this country may hold more of its places
+    else if (state.tab === "map" && !state.world && mine) redrawPanel(); // a place, a region or the country itself: books it uses have come
+    if (!results.hidden) runSearch(true); // a search in progress looks through the new country too
   }
   function refreshSoon() {
     const now = performance.now();
@@ -3403,7 +3560,7 @@
     registerCountry(cfg, geo);
     addMarkers(data.places);
     farCountries.delete(cfg.code); farNameCountries.delete(cfg.code); // the next applyView decides for the new markers and names
-    mounted.set(cfg.code, { cfg, geo, data });
+    mounted.set(cfg.code, { cfg, geo, data }); arrived.add(cfg.code);
     syncFlags();
     indexStale = true;
     regionLayoutDone = false;

@@ -36,6 +36,12 @@ for (const c of open) {
 // a region id belongs to one country: the app finds a region's country by its id alone (js/app.js regionCountry)
 const shared = [...region].filter(([, codes]) => codes.length > 1).map(([id, codes]) => `${id} (${codes.join(", ")})`);
 if (shared.length) { console.error("region id used by more than one country: " + shared.join("; ")); process.exit(1); }
+// an excerpt id belongs to one excerpt: the app finds an excerpt by its id alone (js/app.js toggleOriginal), and two
+// countries that shared one had their counts and "Show original" mixed up (12-15: bh-1 was in both ru and uk)
+const lineOnce = new Map();
+for (const l of lines) lineOnce.set(l.id, (lineOnce.get(l.id) || []).concat(l.book_id));
+const twice = [...lineOnce].filter(([, bs]) => bs.length > 1).map(([id, bs]) => `${id} (${bs.join(", ")})`);
+if (twice.length) { console.error("excerpt id used more than once: " + twice.join("; ")); process.exit(1); }
 // a book: the first country whose files hold its record, then every country with a place or a line of it
 const book = new Map(), author = new Map();
 for (const [id, home] of bookHome) {
