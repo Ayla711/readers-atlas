@@ -71,5 +71,8 @@ window.RA_DATA.books = [
   // —— 12-07: missing work types, section 2 of docs/genre-audit-1207.md (tools/content/batches/add_genre_batch_1207.py) ——
   { id: "the-last-temptation", title: "The Last Temptation of Christ", title_zh: "基督的最后诱惑", title_orig: "Ο τελευταίος πειρασμός", author: "Nikos Kazantzakis", author_zh: "卡赞扎基斯", author_orig: "Νίκος Καζαντζάκης", year: "1955", orig_lang: "el", form: "Fiction", public_domain: false, source_url: null },
   // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
-  { id: "odyssey-modern-sequel", title: "The Odyssey: A Modern Sequel", title_zh: "奥德修记现代续篇", title_orig: "Οδύσσεια", author: "Nikos Kazantzakis", author_zh: "卡赞扎基斯", author_orig: "Νίκος Καζαντζάκης", year: "1938", orig_lang: "el", form: "Poetry", public_domain: false, source_url: null }
+  { id: "odyssey-modern-sequel", title: "The Odyssey: A Modern Sequel", title_zh: "奥德修记现代续篇", title_orig: "Οδύσσεια", author: "Nikos Kazantzakis", author_zh: "卡赞扎基斯", author_orig: "Νίκος Καζαντζάκης", year: "1938", orig_lang: "el", form: "Poetry", public_domain: false, source_url: null },
+  // —— 12-15: fifty authors found missing by the audit (tools/content/batches/add_authors_1215.py) ——
+  { id: "aesops-fables", title: "Aesop's Fables", title_zh: "伊索寓言", title_orig: "Αἰσώπου Μῦθοι", author: "Aesop", author_zh: "伊索", author_orig: "Αἴσωπος", year: "6th century BC", orig_lang: "grc", form: "Fiction", public_domain: true, source_url: "https://el.wikisource.org/wiki/Αισώπου_Μύθοι" },
+  { id: "olympian-odes", title: "Olympian Odes", title_zh: "奥林匹亚颂", title_orig: "Ὀλυμπιόνικοι", author: "Pindar", author_zh: "品达", author_orig: "Πίνδαρος", year: "5th century BC", orig_lang: "grc", form: "Poetry", public_domain: true, source_url: "https://el.wikisource.org/wiki/Ολυμπιόνικοι" }
 ];

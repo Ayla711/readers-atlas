@@ -32,5 +32,7 @@ window.RA_DATA.books = [
   // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
   { id: "bastard-of-istanbul", title: "The Bastard of Istanbul", title_zh: "伊斯坦布尔孤儿", author: "Elif Shafak", author_zh: "艾丽芙·沙法克", year: "2006", orig_lang: "en", form: "Fiction", public_domain: false, source_url: null },
   // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
-  { id: "cyropaedia", title: "Cyropaedia", title_zh: "居鲁士的教育", title_orig: "Κύρου παιδεία", author: "Xenophon", author_zh: "色诺芬", author_orig: "Ξενοφῶν", year: "c. 370 BC", orig_lang: "grc", form: "Fiction", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/2085" }
+  { id: "cyropaedia", title: "Cyropaedia", title_zh: "居鲁士的教育", title_orig: "Κύρου παιδεία", author: "Xenophon", author_zh: "色诺芬", author_orig: "Ξενοφῶν", year: "c. 370 BC", orig_lang: "grc", form: "Fiction", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/2085" },
+  // —— 12-15: fifty authors found missing by the audit (tools/content/batches/add_authors_1215.py) ——
+  { id: "human-landscapes", title: "Human Landscapes from My Country", title_zh: "我的同胞们的人间风景", title_orig: "Memleketimden İnsan Manzaraları", author: "Nâzım Hikmet", author_zh: "纳齐姆·希克梅特", author_orig: "Nâzım Hikmet", year: "1966–1967", orig_lang: "tr", form: "Poetry", public_domain: false, source_url: null }
 ];

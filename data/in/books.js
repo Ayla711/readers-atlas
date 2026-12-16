@@ -28,5 +28,10 @@ window.RA_DATA.books = [
   // —— 12-08: memoirs and letters (tools/content/batches/add_batch8_1208.py) ——
   { id: "autobiography-of-a-yogi", title: "Autobiography of a Yogi", title_zh: "一个瑜伽行者的自传", author: "Paramahansa Yogananda", author_zh: "帕拉宏撒·尤迦南达", year: "1946", orig_lang: "en", form: "Life Writing", public_domain: false, source_url: null },
   // —— 12-15: a comic for each of ten countries that had none (tools/content/batches/add_comics_1213.py, comics5_1215.json) ——
-  { id: "corridor-banerjee", title: "Corridor", title_zh: "走廊", author: "Sarnath Banerjee", author_zh: "萨尔纳特·班纳吉", year: "2004", orig_lang: "en", form: "Comics", public_domain: false, source_url: null }
+  { id: "corridor-banerjee", title: "Corridor", title_zh: "走廊", author: "Sarnath Banerjee", author_zh: "萨尔纳特·班纳吉", year: "2004", orig_lang: "en", form: "Comics", public_domain: false, source_url: null },
+  // —— 12-15: fifty authors found missing by the audit (tools/content/batches/add_authors_1215.py) ——
+  { id: "meghaduta", title: "The Cloud Messenger", title_zh: "云使", title_orig: "मेघदूतम्", author: "Kalidasa", author_zh: "迦梨陀娑", author_orig: "कालिदास", year: "c. 4th–5th century", orig_lang: "sa", form: "Poetry", public_domain: true, source_url: "https://sa.wikisource.org/wiki/मेघदूतम्", aliases: ["Meghaduta"] },
+  { id: "shakuntala", title: "Shakuntala", title_zh: "沙恭达罗", title_orig: "अभिज्ञानशाकुन्तलम्", author: "Kalidasa", author_zh: "迦梨陀娑", author_orig: "कालिदास", year: "c. 4th–5th century", orig_lang: "sa", form: "Drama", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/16659", aliases: ["Abhijnanashakuntalam"] },
+  { id: "ramayana", title: "The Ramayana", title_zh: "罗摩衍那", title_orig: "रामायणम्", author: "Valmiki", author_zh: "蚁垤", author_orig: "वाल्मीकि", year: "c. 8th century BC – 3rd century AD", orig_lang: "sa", form: "Poetry", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/24869" },
+  { id: "diwan-e-ghalib", title: "Diwan-e-Ghalib", title_zh: "迦利布诗集", title_orig: "دیوان غالب", author: "Ghalib", author_zh: "迦利布", author_orig: "غالب", year: "19th century", orig_lang: "ur", form: "Poetry", public_domain: true, source_url: "https://ur.wikisource.org/wiki/دیوان_غالب", aliases: ["Mirza Ghalib", "加利布"] }
 ];

@@ -136,5 +136,7 @@ window.RA_DATA.books = [
   { id: "tolstoy-confession", title: "A Confession", title_zh: "忏悔录", title_orig: "Исповедь", author: "Leo Tolstoy", author_zh: "列夫·托尔斯泰", author_orig: "Лев Толстой", year: "1879–1880 (written); 1884 (Geneva)", orig_lang: "ru", form: "Life Writing", public_domain: true, source_url: null },
   { id: "frigate-pallada", title: "The Frigate Pallada", title_zh: "巴拉达号三桅战舰", title_orig: "Фрегат «Паллада»", author: "Ivan Goncharov", author_zh: "伊万·冈察洛夫", author_orig: "Иван Гончаров", year: "1858 (serialised from 1855)", orig_lang: "ru", form: "Life Writing", public_domain: true, source_url: null },
   // —— 12-11: books named in place notes; excerpts for batch-8 books ——
-  { id: "piskaryovskoye-epitaph", title: "Epitaph at the Piskaryovskoye Memorial Cemetery", title_zh: "皮斯卡廖夫公墓碑文", author: "Olga Berggolts", author_zh: "奥尔加·别尔戈利茨", year: "1960", orig_lang: "ru", form: "Poetry", public_domain: false, source_url: null }
+  { id: "piskaryovskoye-epitaph", title: "Epitaph at the Piskaryovskoye Memorial Cemetery", title_zh: "皮斯卡廖夫公墓碑文", author: "Olga Berggolts", author_zh: "奥尔加·别尔戈利茨", year: "1960", orig_lang: "ru", form: "Poetry", public_domain: false, source_url: null },
+  // —— 12-15: fifty authors found missing by the audit (tools/content/batches/add_authors_1215.py) ——
+  { id: "krylov-fables", title: "Fables", title_zh: "克雷洛夫寓言", title_orig: "Басни", author: "Ivan Krylov", author_zh: "伊万·克雷洛夫", author_orig: "Иван Крылов", year: "1809–1843", orig_lang: "ru", form: "Poetry", public_domain: true, source_url: "https://ru.wikisource.org/wiki/Квартет_(Крылов)" }
 ];

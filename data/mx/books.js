@@ -11,5 +11,7 @@ window.RA_DATA.books = [
   { id: "muerte-sin-fin", title: "Death without End", title_zh: "无尽的死亡", title_orig: "Muerte sin fin", author: "José Gorostiza", author_zh: "何塞·戈罗斯蒂萨", year: "1939", orig_lang: "es", form: "Poetry", public_domain: false, source_url: null, aliases: ["Muerte sin fin"] },
   { id: "the-power-and-the-glory", title: "The Power and the Glory", title_zh: "权力与荣耀", author: "Graham Greene", author_zh: "格雷厄姆·格林", year: "1940", orig_lang: "en", form: "Fiction", public_domain: false, source_url: null, aliases: ["The Labyrinthine Ways", "the whisky priest"] },
   // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
-  { id: "hurricane-season", title: "Hurricane Season", title_zh: "飓风时节", title_orig: "Temporada de huracanes", author: "Fernanda Melchor", author_zh: "费尔南达·梅尔乔", year: "2017", orig_lang: "es", form: "Fiction", public_domain: false, source_url: null }
+  { id: "hurricane-season", title: "Hurricane Season", title_zh: "飓风时节", title_orig: "Temporada de huracanes", author: "Fernanda Melchor", author_zh: "费尔南达·梅尔乔", year: "2017", orig_lang: "es", form: "Fiction", public_domain: false, source_url: null },
+  // —— 12-15: fifty authors found missing by the audit (tools/content/batches/add_authors_1215.py) ——
+  { id: "primero-sueno", title: "First Dream", title_zh: "初梦", title_orig: "Primero sueño", author: "Sor Juana Inés de la Cruz", author_zh: "胡安娜·伊内斯·德·拉·克鲁斯修女", author_orig: "Juana Inés de la Cruz", year: "1692", orig_lang: "es", form: "Poetry", public_domain: true, source_url: "https://es.wikisource.org/wiki/Primero_Sueño", aliases: ["胡安娜修女"] }
 ];

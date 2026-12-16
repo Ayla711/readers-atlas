@@ -12,5 +12,7 @@ window.RA_DATA.books = [
   // —— 12-03: second pack, The Tattoo Mark (tools/content/batches/add_iq2.py) ——
   { id: "tattoo-rubaie", title: "The Tattoo Mark", title_zh: "文身", title_orig: "الوشم", author: "Abdul Rahman Majeed al-Rubaie", author_zh: "阿卜杜勒-拉赫曼·马吉德·鲁拜伊", year: "1972", orig_lang: "ar", form: "Fiction", public_domain: false, source_url: null, aliases: ["Al-Washm", "Tattoo", "The Tattoo", "Karim al-Nasiri"] },
   // —— 12-07: missing authors from the coverage audit (tools/content/batches/add_missing_authors_1207.py) ——
-  { id: "stories-of-your-life", title: "Stories of Your Life and Others", title_zh: "你一生的故事", author: "Ted Chiang", author_zh: "特德·姜", year: "2002", orig_lang: "en", form: "Fiction", public_domain: false, source_url: null }
+  { id: "stories-of-your-life", title: "Stories of Your Life and Others", title_zh: "你一生的故事", author: "Ted Chiang", author_zh: "特德·姜", year: "2002", orig_lang: "en", form: "Fiction", public_domain: false, source_url: null },
+  // —— 12-15: fifty authors found missing by the audit (tools/content/batches/add_authors_1215.py) ——
+  { id: "diwan-abu-nuwas", title: "The Diwan of Abu Nuwas", title_zh: "艾布·努瓦斯诗集", title_orig: "ديوان أبي نواس", author: "Abu Nuwas", author_zh: "艾布·努瓦斯", author_orig: "أبو نواس", year: "8th–9th century", orig_lang: "ar", form: "Poetry", public_domain: true, source_url: "https://ar.wikisource.org/wiki/دع_عنك_لومي_فإن_اللوم_إغراء" }
 ];
