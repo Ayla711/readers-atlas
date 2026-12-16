@@ -21,5 +21,7 @@ window.RA_DATA.books = [
   { id: "revival-of-the-religious-sciences", title: "The Revival of the Religious Sciences", title_zh: "圣学复苏", title_orig: "Iḥyāʾ ʿUlūm al-Dīn", author: "Al-Ghazali", author_zh: "安萨里", author_orig: "أبو حامد الغزالي", year: "c. 1096–1106", orig_lang: "ar", form: "Essays & Ideas", public_domain: true, source_url: null },
   { id: "khayyam-treatise-on-algebra", title: "Treatise on Algebra", title_zh: "代数论", title_orig: "Risālah fi al-Jabr wa'l-Muqābala", author: "Omar Khayyam", author_zh: "欧玛尔·海亚姆", year: "c. 1070–1079", orig_lang: "ar", form: "Essays & Ideas", public_domain: true, source_url: null },
   // —— 12-08: gaps found in the check of 12-07 (tools/content/batches/add_batch4_1208.py) ——
-  { id: "bustan", title: "Bustan (The Orchard)", title_zh: "果园", title_orig: "بوستان", author: "Saadi", author_zh: "萨迪", year: "1257", orig_lang: "fa", form: "Poetry", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/60471" }
+  { id: "bustan", title: "Bustan (The Orchard)", title_zh: "果园", title_orig: "بوستان", author: "Saadi", author_zh: "萨迪", year: "1257", orig_lang: "fa", form: "Poetry", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/60471" },
+  // —— 12-15: the second list of authors found missing by the audit (tools/content/batches/add_authors_1215.py, authors3_1215.json) ——
+  { id: "another-birth", title: "Another Birth", title_zh: "重生", title_orig: "تولدی دیگر", author: "Forugh Farrokhzad", author_zh: "福露格·法罗赫扎德", author_orig: "فروغ فرخزاد", year: "1964", orig_lang: "fa", form: "Poetry", public_domain: false, source_url: null, aliases: ["Reborn", "Tavalodi Digar"] }
 ];

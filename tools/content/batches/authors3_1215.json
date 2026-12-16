@@ -1,0 +1,3015 @@
+{
+ "books": [
+  {
+   "country": "cn",
+   "id": "rhapsody-luo-goddess",
+   "title": "Rhapsody on the Goddess of the Luo",
+   "title_zh": "洛神赋",
+   "title_orig": "洛神賦",
+   "author": "Cao Zhi",
+   "author_zh": "曹植",
+   "author_orig": "曹植",
+   "year": "222",
+   "orig_lang": "zh",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/洛神賦",
+   "aliases": [
+    "Luoshen fu",
+    "宓妃",
+    "感甄赋"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "yu-meiren-li-yu",
+   "title": "Yu Meiren (Spring Flowers, Autumn Moon)",
+   "title_zh": "虞美人·春花秋月何时了",
+   "title_orig": "虞美人",
+   "author": "Li Yu",
+   "author_zh": "李煜",
+   "author_orig": "李煜",
+   "year": "10th century",
+   "orig_lang": "zh",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/虞美人_(春花秋月何時了)",
+   "aliases": [
+    "李后主",
+    "南唐后主",
+    "春花秋月何时了"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "dongting-lake-to-minister-zhang",
+   "title": "Gazing at Dongting Lake: for Minister Zhang",
+   "title_zh": "望洞庭湖赠张丞相",
+   "title_orig": "望洞庭湖贈張丞相",
+   "author": "Meng Haoran",
+   "author_zh": "孟浩然",
+   "author_orig": "孟浩然",
+   "year": "8th century",
+   "orig_lang": "zh",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/望洞庭湖贈張丞相",
+   "aliases": [
+    "临洞庭湖赠张丞相",
+    "气蒸云梦泽"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "moored-at-guazhou",
+   "title": "Moored at Guazhou",
+   "title_zh": "泊船瓜洲",
+   "title_orig": "泊船瓜洲",
+   "author": "Wang Anshi",
+   "author_zh": "王安石",
+   "author_orig": "王安石",
+   "year": "11th century",
+   "orig_lang": "zh",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/泊船瓜洲",
+   "aliases": [
+    "春风又绿江南岸",
+    "Wang Anshi"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "wuyi-lane-poem",
+   "title": "Wuyi Lane",
+   "title_zh": "乌衣巷",
+   "title_orig": "烏衣巷",
+   "author": "Liu Yuxi",
+   "author_zh": "刘禹锡",
+   "author_orig": "劉禹錫",
+   "year": "9th century",
+   "orig_lang": "zh",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/烏衣巷",
+   "aliases": [
+    "旧时王谢堂前燕"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "song-of-yanmen",
+   "title": "Song of the Governor of Yanmen",
+   "title_zh": "雁门太守行",
+   "title_orig": "雁門太守行",
+   "author": "Li He",
+   "author_zh": "李贺",
+   "author_orig": "李賀",
+   "year": "9th century",
+   "orig_lang": "zh",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/雁門太守行",
+   "aliases": [
+    "黑云压城城欲摧",
+    "诗鬼"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "fire-mountain-clouds",
+   "title": "Song of the Clouds on Fire Mountain: a Farewell",
+   "title_zh": "火山云歌送别",
+   "title_orig": "火山雲歌送別",
+   "author": "Cen Shen",
+   "author_zh": "岑参",
+   "author_orig": "岑參",
+   "year": "8th century",
+   "orig_lang": "zh",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/火山雲歌送別",
+   "aliases": [
+    "边塞诗",
+    "火山"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "watching-the-tide",
+   "title": "Watching the Tide",
+   "title_zh": "望海潮·东南形胜",
+   "title_orig": "望海潮",
+   "author": "Liu Yong",
+   "author_zh": "柳永",
+   "author_orig": "柳永",
+   "year": "11th century",
+   "orig_lang": "zh",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/望海潮_(柳永)",
+   "aliases": [
+    "东南形胜",
+    "钱塘自古繁华"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "autumn-in-the-han-palace",
+   "title": "Autumn in the Han Palace",
+   "title_zh": "汉宫秋",
+   "title_orig": "破幽夢孤雁漢宮秋",
+   "author": "Ma Zhiyuan",
+   "author_zh": "马致远",
+   "author_orig": "馬致遠",
+   "year": "13th century",
+   "orig_lang": "zh",
+   "form": "Drama",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/破幽夢孤雁漢宮秋",
+   "aliases": [
+    "王昭君",
+    "昭君出塞",
+    "破幽梦孤雁汉宫秋"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "palace-of-eternal-youth",
+   "title": "The Palace of Eternal Youth",
+   "title_zh": "长生殿",
+   "title_orig": "長生殿",
+   "author": "Hong Sheng",
+   "author_zh": "洪昇",
+   "author_orig": "洪昇",
+   "year": "1688",
+   "orig_lang": "zh",
+   "form": "Drama",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/長生殿",
+   "aliases": [
+    "杨贵妃",
+    "唐明皇",
+    "Changsheng dian"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "xian-qing-ou-ji",
+   "title": "Casual Expressions of Idle Feeling",
+   "title_zh": "闲情偶寄",
+   "title_orig": "閑情偶寄",
+   "author": "Li Yu (Liweng)",
+   "author_zh": "李渔",
+   "author_orig": "李漁",
+   "year": "17th century",
+   "orig_lang": "zh",
+   "form": "Essays & Ideas",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/閑情偶寄",
+   "aliases": [
+    "李笠翁",
+    "笠翁"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "jihai-poems",
+   "title": "Miscellaneous Poems of the Year Jihai",
+   "title_zh": "己亥杂诗",
+   "title_orig": "己亥雜詩",
+   "author": "Gong Zizhen",
+   "author_zh": "龚自珍",
+   "author_orig": "龔自珍",
+   "year": "1839",
+   "orig_lang": "zh",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/己亥雜詩",
+   "aliases": [
+    "落红不是无情物",
+    "龚定庵"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "records-of-the-three-kingdoms",
+   "title": "Records of the Three Kingdoms",
+   "title_zh": "三国志",
+   "title_orig": "三國志",
+   "author": "Chen Shou",
+   "author_zh": "陈寿",
+   "author_orig": "陳壽",
+   "year": "3rd century",
+   "orig_lang": "zh",
+   "form": "Essays & Ideas",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/三國志_(維基文庫點校本)",
+   "aliases": [
+    "Sanguozhi",
+    "诸葛亮传"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "white-deer-grotto-articles",
+   "title": "Articles of Learning of the White Deer Grotto Academy",
+   "title_zh": "白鹿洞书院学规",
+   "title_orig": "白鹿洞書院學規",
+   "author": "Zhu Xi",
+   "author_zh": "朱熹",
+   "author_orig": "朱熹",
+   "year": "12th century",
+   "orig_lang": "zh",
+   "form": "Essays & Ideas",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/白鹿洞書院學規",
+   "aliases": [
+    "白鹿洞书院揭示",
+    "朱子"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "commentary-on-the-water-classic",
+   "title": "Commentary on the Water Classic",
+   "title_zh": "水经注",
+   "title_orig": "水經注",
+   "author": "Li Daoyuan",
+   "author_zh": "郦道元",
+   "author_orig": "酈道元",
+   "year": "6th century",
+   "orig_lang": "zh",
+   "form": "Essays & Ideas",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/水經注",
+   "aliases": [
+    "Shui jing zhu",
+    "三峡"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "great-tang-records",
+   "title": "Great Tang Records on the Western Regions",
+   "title_zh": "大唐西域记",
+   "title_orig": "大唐西域記",
+   "author": "Xuanzang",
+   "author_zh": "玄奘",
+   "author_orig": "玄奘",
+   "year": "646",
+   "orig_lang": "zh",
+   "form": "Life Writing",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/大唐西域記",
+   "aliases": [
+    "唐三藏",
+    "辩机",
+    "Da Tang Xiyu ji"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "peanuts-xu-dishan",
+   "title": "Peanuts",
+   "title_zh": "落花生",
+   "title_orig": "落花生",
+   "author": "Xu Dishan",
+   "author_zh": "许地山",
+   "author_orig": "許地山",
+   "year": "1922",
+   "orig_lang": "zh",
+   "form": "Essays & Ideas",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/落花生_(許地山)",
+   "aliases": [
+    "落华生"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "bitter-rain",
+   "title": "Bitter Rain",
+   "title_zh": "苦雨",
+   "title_orig": "苦雨",
+   "author": "Zhou Zuoren",
+   "author_zh": "周作人",
+   "author_orig": "周作人",
+   "year": "1924",
+   "orig_lang": "zh",
+   "form": "Essays & Ideas",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/苦雨_(周作人)",
+   "aliases": [
+    "雨天的书",
+    "乌篷船",
+    "知堂"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "autobiography-at-forty",
+   "title": "Autobiography at Forty",
+   "title_zh": "四十自述",
+   "title_orig": "四十自述",
+   "author": "Hu Shi",
+   "author_zh": "胡适",
+   "author_orig": "胡適",
+   "year": "1933",
+   "orig_lang": "zh",
+   "form": "Life Writing",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/四十自述",
+   "aliases": [
+    "我的母亲的订婚",
+    "胡适之"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "with-my-maimed-hand",
+   "title": "With My Maimed Hand",
+   "title_zh": "我用残损的手掌",
+   "title_orig": "我用殘損的手掌",
+   "author": "Dai Wangshu",
+   "author_zh": "戴望舒",
+   "author_orig": "戴望舒",
+   "year": "1942",
+   "orig_lang": "zh",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/我用殘損的手掌",
+   "aliases": [
+    "狱中题壁",
+    "雨巷诗人"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "flower-in-a-sea-of-sin",
+   "title": "A Flower in a Sea of Sin",
+   "title_zh": "孽海花",
+   "title_orig": "孽海花",
+   "author": "Zeng Pu",
+   "author_zh": "曾朴",
+   "author_orig": "曾樸",
+   "year": "1904–1930",
+   "orig_lang": "zh",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/孽海花",
+   "aliases": [
+    "赛金花",
+    "东亚病夫"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "fate-in-tears-and-laughter",
+   "title": "Fate in Tears and Laughter",
+   "title_zh": "啼笑因缘",
+   "title_orig": "啼笑因緣",
+   "author": "Zhang Henshui",
+   "author_zh": "张恨水",
+   "author_orig": "張恨水",
+   "year": "1930",
+   "orig_lang": "zh",
+   "form": "Fiction",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": [
+    "啼笑姻缘",
+    "樊家树",
+    "沈凤喜"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "orphan-of-asia",
+   "title": "Orphan of Asia",
+   "title_zh": "亚细亚的孤儿",
+   "title_orig": "アジアの孤児",
+   "author": "Wu Zhuoliu",
+   "author_zh": "吴浊流",
+   "author_orig": "吳濁流",
+   "year": "1946",
+   "orig_lang": "ja",
+   "form": "Fiction",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": [
+    "胡太明",
+    "胡志明"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "my-city-xi-xi",
+   "title": "My City",
+   "title_zh": "我城",
+   "title_orig": "我城",
+   "author": "Xi Xi",
+   "author_zh": "西西",
+   "author_orig": "西西",
+   "year": "1975",
+   "orig_lang": "zh",
+   "form": "Fiction",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": [
+    "阿果"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "rouge-lilian-lee",
+   "title": "Rouge",
+   "title_zh": "胭脂扣",
+   "title_orig": "胭脂扣",
+   "author": "Lilian Lee (Li Bihua)",
+   "author_zh": "李碧华",
+   "author_orig": "李碧華",
+   "year": "1980s",
+   "orig_lang": "zh",
+   "form": "Fiction",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": [
+    "如花",
+    "十二少",
+    "倚红楼"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "day-she-watched-the-sea",
+   "title": "The Day She Watched the Sea",
+   "title_zh": "看海的日子",
+   "title_orig": "看海的日子",
+   "author": "Huang Chunming",
+   "author_zh": "黄春明",
+   "author_orig": "黃春明",
+   "year": "1960s",
+   "orig_lang": "zh",
+   "form": "Fiction",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": [
+    "白梅",
+    "Days of Watching the Sea"
+   ]
+  },
+  {
+   "country": "fr",
+   "id": "discourse-on-the-method",
+   "title": "Discourse on the Method",
+   "title_zh": "谈谈方法",
+   "title_orig": "Discours de la méthode",
+   "author": "René Descartes",
+   "author_zh": "笛卡尔",
+   "author_orig": "René Descartes",
+   "year": "1637",
+   "orig_lang": "fr",
+   "form": "Essays & Ideas",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/13846",
+   "aliases": [
+    "方法论",
+    "我思故我在",
+    "Cogito"
+   ]
+  },
+  {
+   "country": "fr",
+   "id": "justine-sade",
+   "title": "Justine",
+   "title_zh": "贾斯汀",
+   "title_orig": "Justine, ou les Malheurs de la vertu",
+   "author": "Marquis de Sade",
+   "author_zh": "萨德",
+   "author_orig": "Donatien Alphonse François de Sade",
+   "year": "1791",
+   "orig_lang": "fr",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": null,
+   "aliases": [
+    "美德的不幸",
+    "Sade"
+   ]
+  },
+  {
+   "country": "fr",
+   "id": "le-lac",
+   "title": "The Lake",
+   "title_zh": "湖",
+   "title_orig": "Le Lac",
+   "author": "Alphonse de Lamartine",
+   "author_zh": "拉马丁",
+   "author_orig": "Alphonse de Lamartine",
+   "year": "1820",
+   "orig_lang": "fr",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://fr.wikisource.org/wiki/Méditations_poétiques_(éd._originale_1820)/Le_Lac",
+   "aliases": [
+    "Méditations poétiques",
+    "沉思集",
+    "Ô temps, suspends ton vol"
+   ]
+  },
+  {
+   "country": "fr",
+   "id": "le-grand-meaulnes",
+   "title": "Le Grand Meaulnes",
+   "title_zh": "大莫纳",
+   "title_orig": "Le Grand Meaulnes",
+   "author": "Alain-Fournier",
+   "author_zh": "阿兰-傅尼耶",
+   "author_orig": "Alain-Fournier",
+   "year": "1913",
+   "orig_lang": "fr",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/5781",
+   "aliases": [
+    "The Wanderer",
+    "美丽的约定",
+    "约婚夫妇"
+   ]
+  },
+  {
+   "country": "fr",
+   "id": "les-enfants-terribles",
+   "title": "Les Enfants Terribles",
+   "title_zh": "可怕的孩子",
+   "title_orig": "Les Enfants terribles",
+   "author": "Jean Cocteau",
+   "author_zh": "科克托",
+   "author_orig": "Jean Cocteau",
+   "year": "1929",
+   "orig_lang": "fr",
+   "form": "Fiction",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": [
+    "The Holy Terrors",
+    "Paul et Élisabeth"
+   ]
+  },
+  {
+   "country": "it",
+   "id": "decline-and-fall",
+   "title": "The History of the Decline and Fall of the Roman Empire",
+   "title_zh": "罗马帝国衰亡史",
+   "title_orig": null,
+   "author": "Edward Gibbon",
+   "author_zh": "吉本",
+   "author_orig": "Edward Gibbon",
+   "year": "1776–1789",
+   "orig_lang": "en",
+   "form": "Essays & Ideas",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/6031",
+   "aliases": [
+    "Decline and Fall",
+    "Gibbon"
+   ]
+  },
+  {
+   "country": "it",
+   "id": "stones-of-venice",
+   "title": "The Stones of Venice",
+   "title_zh": "威尼斯的石头",
+   "title_orig": null,
+   "author": "John Ruskin",
+   "author_zh": "罗斯金",
+   "author_orig": "John Ruskin",
+   "year": "1851–1853",
+   "orig_lang": "en",
+   "form": "Essays & Ideas",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/30755",
+   "aliases": [
+    "Ruskin"
+   ]
+  },
+  {
+   "country": "it",
+   "id": "casa-guidi-windows",
+   "title": "Casa Guidi Windows",
+   "title_zh": "圭迪府的窗",
+   "title_orig": null,
+   "author": "Elizabeth Barrett Browning",
+   "author_zh": "伊丽莎白·巴雷特·勃朗宁",
+   "author_orig": "Elizabeth Barrett Browning",
+   "year": "1851",
+   "orig_lang": "en",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://en.wikisource.org/wiki/Prometheus_Bound,_and_other_poems/Casa_Guidi_Windows",
+   "aliases": [
+    "勃朗宁夫人",
+    "O bella libertà"
+   ]
+  },
+  {
+   "country": "uk",
+   "id": "news-from-nowhere",
+   "title": "News from Nowhere",
+   "title_zh": "乌有乡消息",
+   "title_orig": null,
+   "author": "William Morris",
+   "author_zh": "威廉·莫里斯",
+   "author_orig": "William Morris",
+   "year": "1890",
+   "orig_lang": "en",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/3261",
+   "aliases": [
+    "An Epoch of Rest",
+    "Kelmscott"
+   ]
+  },
+  {
+   "country": "us",
+   "id": "the-weary-blues",
+   "title": "The Weary Blues",
+   "title_zh": "疲倦的布鲁斯",
+   "title_orig": null,
+   "author": "Langston Hughes",
+   "author_zh": "兰斯顿·休斯",
+   "author_orig": "Langston Hughes",
+   "year": "1926",
+   "orig_lang": "en",
+   "form": "Poetry",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": [
+    "Lenox Avenue",
+    "Harlem Renaissance",
+    "哈莱姆文艺复兴"
+   ]
+  },
+  {
+   "country": "us",
+   "id": "the-edge-of-the-sea",
+   "title": "The Edge of the Sea",
+   "title_zh": "海之滨",
+   "title_orig": null,
+   "author": "Rachel Carson",
+   "author_zh": "蕾切尔·卡森",
+   "author_orig": "Rachel Carson",
+   "year": "1955",
+   "orig_lang": "en",
+   "form": "Essays & Ideas",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": [
+    "海洋的边缘",
+    "Silent Spring"
+   ]
+  },
+  {
+   "country": "us",
+   "id": "howl",
+   "title": "Howl",
+   "title_zh": "嚎叫",
+   "title_orig": null,
+   "author": "Allen Ginsberg",
+   "author_zh": "艾伦·金斯堡",
+   "author_orig": "Allen Ginsberg",
+   "year": "1956",
+   "orig_lang": "en",
+   "form": "Poetry",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": [
+    "Howl and Other Poems",
+    "Beat Generation",
+    "垮掉的一代"
+   ]
+  },
+  {
+   "country": "it",
+   "id": "pliny-letters",
+   "title": "Letters",
+   "title_zh": "书信集",
+   "title_orig": "Epistulae",
+   "author": "Pliny the Younger",
+   "author_zh": "小普林尼",
+   "author_orig": "Gaius Plinius Caecilius Secundus",
+   "year": "c. 100",
+   "orig_lang": "la",
+   "form": "Life Writing",
+   "public_domain": true,
+   "source_url": "https://la.wikisource.org/wiki/Epistularum_libri_decem_(Keil,_1870)/Liber_VI/Epistula_16",
+   "aliases": [
+    "Vesuvius",
+    "维苏威火山",
+    "Pliny"
+   ]
+  },
+  {
+   "country": "dz",
+   "id": "the-golden-ass",
+   "title": "The Golden Ass",
+   "title_zh": "金驴记",
+   "title_orig": "Metamorphoses",
+   "author": "Apuleius",
+   "author_zh": "阿普列尤斯",
+   "author_orig": "Lucius Apuleius Madaurensis",
+   "year": "2nd century",
+   "orig_lang": "la",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://la.wikisource.org/wiki/Metamorphoses_(Apuleius)",
+   "aliases": [
+    "变形记（阿普列尤斯）",
+    "Lucius",
+    "Cupid and Psyche"
+   ]
+  },
+  {
+   "country": "es",
+   "id": "martial-epigrams",
+   "title": "Epigrams",
+   "title_zh": "警句诗集",
+   "title_orig": "Epigrammata",
+   "author": "Martial",
+   "author_zh": "马提亚尔",
+   "author_orig": "Marcus Valerius Martialis",
+   "year": "86–103",
+   "orig_lang": "la",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://la.wikisource.org/wiki/Epigrammata_(Martialis)/Liber_XII",
+   "aliases": [
+    "Martialis",
+    "讽刺短诗"
+   ]
+  },
+  {
+   "country": "de",
+   "id": "professor-unrat",
+   "title": "Professor Unrat",
+   "title_zh": "垃圾教授",
+   "title_orig": "Professor Unrat oder Das Ende eines Tyrannen",
+   "author": "Heinrich Mann",
+   "author_zh": "亨利希·曼",
+   "author_orig": "Heinrich Mann",
+   "year": "1905",
+   "orig_lang": "de",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/35264",
+   "aliases": [
+    "The Blue Angel",
+    "蓝天使",
+    "Der blaue Engel"
+   ]
+  },
+  {
+   "country": "it",
+   "id": "wind-at-tindari",
+   "title": "Wind at Tindari",
+   "title_zh": "廷达里的风",
+   "title_orig": "Vento a Tindari",
+   "author": "Salvatore Quasimodo",
+   "author_zh": "夸西莫多",
+   "author_orig": "Salvatore Quasimodo",
+   "year": "1930",
+   "orig_lang": "it",
+   "form": "Poetry",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": [
+    "Acque e terre",
+    "水与土"
+   ]
+  },
+  {
+   "country": "ru",
+   "id": "tyutchev-poems",
+   "title": "Poems",
+   "title_zh": "丘特切夫诗选",
+   "title_orig": "Стихотворения",
+   "author": "Fyodor Tyutchev",
+   "author_zh": "丘特切夫",
+   "author_orig": "Фёдор Тютчев",
+   "year": "1846",
+   "orig_lang": "ru",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://ru.wikisource.org/wiki/Итак,_опять_увиделся_я_с_вами_(Тютчев)/ПСС_2002_(СО)",
+   "aliases": [
+    "Итак, опять увиделся я с вами",
+    "Silentium!"
+   ]
+  },
+  {
+   "country": "in",
+   "id": "the-golden-fortress",
+   "title": "The Golden Fortress",
+   "title_zh": "金堡",
+   "title_orig": "সোনার কেল্লা",
+   "author": "Satyajit Ray",
+   "author_zh": "萨蒂亚吉特·雷伊",
+   "author_orig": "সত্যজিৎ রায়",
+   "year": "1971",
+   "orig_lang": "bn",
+   "form": "Fiction",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": [
+    "Sonar Kella",
+    "Feluda",
+    "费鲁达"
+   ]
+  },
+  {
+   "country": "in",
+   "id": "ramcharitmanas",
+   "title": "Ramcharitmanas",
+   "title_zh": "罗摩功行录",
+   "title_orig": "रामचरितमानस",
+   "author": "Tulsidas",
+   "author_zh": "杜勒西达斯",
+   "author_orig": "तुलसीदास",
+   "year": "16th century",
+   "orig_lang": "hi",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://hi.wikisource.org/wiki/रामचरितमानस/बालकाण्ड",
+   "aliases": [
+    "罗摩功行之湖",
+    "Ramayana",
+    "罗摩衍那"
+   ]
+  },
+  {
+   "country": "ir",
+   "id": "another-birth",
+   "title": "Another Birth",
+   "title_zh": "重生",
+   "title_orig": "تولدی دیگر",
+   "author": "Forugh Farrokhzad",
+   "author_zh": "福露格·法罗赫扎德",
+   "author_orig": "فروغ فرخزاد",
+   "year": "1964",
+   "orig_lang": "fa",
+   "form": "Poetry",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": [
+    "Reborn",
+    "Tavalodi Digar"
+   ]
+  },
+  {
+   "country": "ke",
+   "id": "one-day-i-will-write",
+   "title": "One Day I Will Write About This Place",
+   "title_zh": "有一天我要写写这个地方",
+   "title_orig": null,
+   "author": "Binyavanga Wainaina",
+   "author_zh": "比尼亚万加·瓦奈纳",
+   "author_orig": "Binyavanga Wainaina",
+   "year": "2011",
+   "orig_lang": "en",
+   "form": "Life Writing",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": [
+    "How to Write About Africa"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "cn-luo-river",
+   "place_type": "original",
+   "name": "The Luo River, Luoyang",
+   "name_zh": "洛阳 · 洛河",
+   "lat": 34.6634,
+   "lon": 112.4488,
+   "coord_label": "洛浦公园",
+   "coord_source": "OpenStreetMap Nominatim (way 242844351)",
+   "note_en": "Cao Zhi, a son of Cao Cao, wrote in his preface that he was going home from court in the third year of Huangchu (222) when he crossed the Luo. The ancients said its goddess was called Fufei, and remembering the poet Song Yu's tale of a goddess, he wrote this rhapsody about meeting her on the bank. The pin is on the riverside park in Luoyang",
+   "note_zh": "曹植在序里写，黄初三年（222 年）他从京城回封地，渡过洛水。古人说洛水的女神叫宓妃，他想起宋玉讲给楚王的神女故事，就写了这篇赋，讲自己在岸边遇见洛神。图钉标在洛阳城里的洛河边",
+   "fact_source": "https://zh.wikipedia.org/wiki/洛神賦 ; https://zh.wikisource.org/wiki/洛神賦",
+   "book_ids": null,
+   "country": "cn",
+   "photo": {
+    "file": "cn-luo-river.jpg",
+    "author": "Potatohai",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Luo_River_Luoyang.jpg",
+    "alt_en": "The Luo River in Luoyang at dusk",
+    "alt_zh": "黄昏的洛阳洛河"
+   }
+  },
+  {
+   "id": "cn-southern-tang-tombs",
+   "place_type": "pilgrimage",
+   "name": "Two Mausoleums of the Southern Tang, Nanjing",
+   "name_zh": "南京 · 南唐二陵",
+   "lat": 31.8844,
+   "lon": 118.7338,
+   "coord_label": "南唐二陵",
+   "coord_source": "OpenStreetMap Nominatim (node 1776123017)",
+   "note_en": "Li Yu was the last ruler of the Southern Tang, whose capital was Jinling, today's Nanjing. These are the tombs of his grandfather Li Bian and his father Li Jing, at the foot of Zutang Mountain. After the Song took the city in 975 he was carried off to Bianjing as a captive, and there wrote the lyrics that look back on 'my old land'; he died in 978 and was buried at Beimang near Luoyang, so he has no tomb here",
+   "note_zh": "李煜是南唐的末代国主，南唐的都城就是今天的南京。这里是他祖父李昪和父亲李璟的陵墓，在祖堂山南麓。975 年宋军攻下金陵，他被押到汴京，在那里写下了怀念“故国”的词；978 年去世，葬在洛阳北邙山，所以故都没有他的墓",
+   "fact_source": "https://zh.wikipedia.org/wiki/南唐二陵 ('后主李煜死于洛陽，葬北邙山，因此在故都没有自己的陵墓') ; https://zh.wikipedia.org/wiki/李煜",
+   "book_ids": [
+    "yu-meiren-li-yu"
+   ],
+   "country": "cn",
+   "photo": {
+    "file": "cn-southern-tang-tombs.jpg",
+    "author": "Yumeto",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20240605_Middle_room_of_the_Qin_Ling.jpg",
+    "alt_en": "The middle chamber of the tomb of Li Bian",
+    "alt_zh": "李昪钦陵的中室"
+   }
+  },
+  {
+   "id": "cn-guazhou",
+   "place_type": "original",
+   "name": "Guazhou Ferry, Yangzhou",
+   "name_zh": "扬州 · 瓜洲古渡",
+   "lat": 32.2538,
+   "lon": 119.3794,
+   "coord_label": "瓜洲古渡",
+   "coord_source": "OpenStreetMap Nominatim (node 12299290434)",
+   "note_en": "An old crossing on the north bank of the Yangtze, where the Grand Canal meets the river. Wang Anshi moored here and looked across to Jingkou, today's Zhenjiang, and beyond it to Zhongshan at Nanjing, where he would later retire. A car ferry still crosses the river here",
+   "note_zh": "长江北岸的千年古渡，古运河就在这里入江。王安石停船在这里，隔江望见京口（今镇江），再往后几重山就是南京的钟山，他晚年就退居在那里。今天这里仍有汽车渡轮过江",
+   "fact_source": "https://zh.wikipedia.org/wiki/瓜洲镇 ('位于长江北岸、古运河入江口……著名的千年古渡') ; https://zh.wikipedia.org/wiki/王安石 ('王安石退居江宁')",
+   "book_ids": null,
+   "country": "cn",
+   "photo": {
+    "file": "cn-guazhou_alt1.jpg",
+    "author": "shawnmung",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E8%8B%8F%E6%89%AC%E5%B7%9E%E6%B1%BD%E6%B8%A1_-_panoramio_(2).jpg",
+    "alt_en": "The car ferry at Guazhou on the Yangtze",
+    "alt_zh": "瓜洲长江边的汽车渡轮",
+    "crop": [
+     0,
+     0,
+     1,
+     0.88
+    ]
+   }
+  },
+  {
+   "id": "cn-yanmen-pass",
+   "place_type": "original",
+   "name": "Yanmen Pass, Dai County",
+   "name_zh": "山西代县 · 雁门关",
+   "lat": 39.1869,
+   "lon": 112.8633,
+   "coord_label": "雁门关",
+   "coord_source": "https://zh.wikipedia.org/wiki/雁门关 (39°11′13″N 112°51′48″E)",
+   "note_en": "A pass on the Great Wall in northern Shanxi. 'Song of the Governor of Yanmen' is an old ballad title, and Li He's poem names no real battle: black clouds press on a besieged city, banners are half furled, the drums are muffled by frost, and the soldiers are ready to die for their lord",
+   "note_zh": "山西北部长城上的关口。《雁门太守行》是乐府旧题，李贺的诗并没有写哪一场真实的仗：黑云压着被围的城，红旗半卷，霜重鼓寒，将士准备为君而死",
+   "fact_source": "https://zh.wikipedia.org/wiki/雁门关 ; https://zh.wikisource.org/wiki/雁門太守行",
+   "book_ids": null,
+   "country": "cn",
+   "photo": {
+    "file": "cn-yanmen-pass.jpg",
+    "author": "N509FZ",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barbican_gate_of_Yanmen_Pass_(20250712165843).jpg",
+    "alt_en": "The barbican gate of Yanmen Pass",
+    "alt_zh": "雁门关的瓮城城门"
+   }
+  },
+  {
+   "id": "cn-flaming-mountains",
+   "place_type": "original",
+   "name": "Flaming Mountains, Turpan",
+   "name_zh": "吐鲁番 · 火焰山",
+   "lat": 42.9053,
+   "lon": 89.6439,
+   "coord_label": "火焰山",
+   "coord_source": "OpenStreetMap Nominatim (way 599257808)",
+   "note_en": "Red hills in the Turpan basin, so creased by gullies that they look like flames, in one of the hottest places in China. Cen Shen served twice with the Tang armies in the Western Regions and wrote of a 'fire mountain' whose clouds no bird dares cross. In Journey to the West, Sun Wukong has to borrow a magic fan to put out its fire",
+   "note_zh": "吐鲁番盆地里的红色山岭，沟壑纵横，远看像一团火焰，气候极其炎热。岑参两次随唐军出塞到西域，诗里写到一座“火山”，火云满山，飞鸟都不敢靠近。《西游记》里孙悟空要借芭蕉扇才能扑灭它的火",
+   "fact_source": "https://zh.wikipedia.org/wiki/火焰山 ; https://zh.wikipedia.org/wiki/岑参 ; https://zh.wikisource.org/wiki/火山雲歌送別",
+   "book_ids": null,
+   "country": "cn",
+   "photo": {
+    "file": "cn-flaming-mountains.jpg",
+    "author": "HaziiDozen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%81%AB%E7%84%B0%E5%B1%B1%E8%BF%91%E6%99%AF.jpg",
+    "alt_en": "The red slopes of the Flaming Mountains",
+    "alt_zh": "火焰山的红色山坡"
+   }
+  },
+  {
+   "id": "cn-jiezi-garden",
+   "place_type": "pilgrimage",
+   "name": "Jiezi (Mustard Seed) Garden, Nanjing",
+   "name_zh": "南京 · 芥子园",
+   "lat": 32.0139,
+   "lon": 118.7841,
+   "coord_label": "芥子园文化展馆",
+   "coord_source": "OpenStreetMap Nominatim (way 962884639)",
+   "note_en": "In 1668 Li Yu built himself a garden of under three mu in the south of Nanjing and called it the Mustard Seed Garden for its size. He lived here for about ten years, ran a bookshop and printed books. His Casual Expressions of Idle Feeling has a whole section on houses, down to their windows, balustrades and walls. The garden was rebuilt in the early 2000s; the photo shows the gateway of the old Laomendong quarter beside it",
+   "note_zh": "1668 年，李渔在南京城南造了一座不到三亩的小园，因为小，叫芥子园。他在这里住了十年左右，开书铺，刻书。他的《闲情偶寄》有专门讲房屋的一部，细到门窗、栏杆和墙壁。现在的芥子园是 21 世纪初复建的，照片是旁边老门东街区的牌坊",
+   "fact_source": "https://zh.wikipedia.org/wiki/芥子园 ; https://zh.wikipedia.org/wiki/李渔",
+   "book_ids": [
+    "xian-qing-ou-ji"
+   ],
+   "country": "cn",
+   "photo": {
+    "file": "cn-jiezi-garden.jpg",
+    "author": "东京村子",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E4%BA%AC%E5%A4%AB%E5%AD%90%E5%BA%99%E8%80%81%E9%97%A8%E4%B8%9C%E7%89%8C%E5%9D%8A_-_panoramio.jpg",
+    "alt_en": "The gateway of the Laomendong quarter, Nanjing",
+    "alt_zh": "南京老门东的牌坊"
+   }
+  },
+  {
+   "id": "cn-gong-zizhen-memorial",
+   "place_type": "pilgrimage",
+   "name": "Gong Zizhen Memorial Hall, Hangzhou",
+   "name_zh": "杭州 · 龚自珍纪念馆",
+   "lat": 30.2508,
+   "lon": 120.1794,
+   "coord_label": "马坡巷（小米园）",
+   "coord_source": "OpenStreetMap Nominatim (way 547282908)",
+   "note_en": "Gong Zizhen was born in 1792 in the Little Millet Garden on Mapo Lane, which is now his memorial hall. In 1839 he gave up his post in Beijing and went south, writing short poems all along the way, 315 in all. One of them is about coming home to Hangzhou, where his father, then seventy-three, had long been waiting at the door",
+   "note_zh": "龚自珍 1792 年生在马坡巷的小米园，这里现在是他的纪念馆。1839 年他辞官离京南归，一路写诗，共三百一十五首。其中一首写回到杭州，他七十三岁的父亲早已倚门等了很久",
+   "fact_source": "https://zh.wikipedia.org/wiki/龚自珍 ('生於杭州城東馬坡巷小采園（今有紀念館於此）') ; https://zh.wikisource.org/wiki/己亥雜詩",
+   "book_ids": [
+    "jihai-poems"
+   ],
+   "country": "cn",
+   "photo": {
+    "file": "cn-gong-zizhen-memorial.jpg",
+    "author": "猫猫的日记本",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Memorial_Hall_of_Gong_Zizhen_08_2015-01.JPG",
+    "alt_en": "Inside the Gong Zizhen Memorial Hall",
+    "alt_zh": "龚自珍纪念馆庭院"
+   }
+  },
+  {
+   "id": "cn-wuzhangyuan",
+   "place_type": "original",
+   "name": "Wuzhang Plains, Qishan",
+   "name_zh": "陕西岐山 · 五丈原",
+   "lat": 34.2619,
+   "lon": 107.6255,
+   "coord_label": "五丈原村",
+   "coord_source": "OpenStreetMap Nominatim (node 14051023480)",
+   "note_en": "A tableland above the Wei River. In 234 Zhuge Liang led the army of Shu out of the Xie valley for the last time and camped here, facing Sima Yi across the river for more than a hundred days; that autumn he fell ill and died in camp. Chen Shou's Records of the Three Kingdoms tells it in a few lines. The temple to Zhuge Liang on the plateau was first built in the Tang",
+   "note_zh": "渭河南岸的一块高原。234 年，诸葛亮最后一次北伐，出斜谷，驻扎在这里，和司马懿隔着渭河对峙了一百多天，这年秋天在军中病逝。陈寿的《三国志》只用几句话写这件事。原上的诸葛亮庙始建于唐朝",
+   "fact_source": "https://zh.wikipedia.org/wiki/五丈原 ; https://zh.wikisource.org/wiki/三國志_(維基文庫點校本)/卷35",
+   "book_ids": null,
+   "country": "cn",
+   "photo": {
+    "file": "cn-wuzhangyuan.jpg",
+    "author": "Morio",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Temple_of_Marquis_Wu_(Wuzhang_Plains)_entrance_stone2_2016_September.jpg",
+    "alt_en": "The entrance stone of the Temple of Marquis Wu on the Wuzhang Plains",
+    "alt_zh": "五丈原诸葛亮庙前的石碑"
+   }
+  },
+  {
+   "id": "cn-bailudong",
+   "place_type": "original",
+   "name": "White Deer Grotto Academy, Lushan",
+   "name_zh": "庐山 · 白鹿洞书院",
+   "lat": 29.5192,
+   "lon": 116.0364,
+   "coord_label": "白鹿洞书院",
+   "coord_source": "OpenStreetMap Nominatim (node 2751358256)",
+   "note_en": "An academy at the foot of the Five Old Men Peaks of Lushan, often called the first academy in the land. When Zhu Xi was prefect of Nankang he rebuilt it, taught here himself and set down its rules and aims, and for centuries afterwards it was one of the great centres of learning in China",
+   "note_zh": "庐山五老峰南麓的书院，有“海内第一书院”之称。朱熹任知南康军时重建书院，亲自讲学，定下办学的规条和宗旨，此后几百年间这里一直是重要的学术中心",
+   "fact_source": "https://zh.wikipedia.org/wiki/白鹿洞书院",
+   "book_ids": null,
+   "country": "cn",
+   "photo": {
+    "file": "cn-bailudong_b.jpg",
+    "author": "Gisling",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lushan_White_Lotus_Grotto_Academy.JPG",
+    "alt_en": "The gate of the White Deer Grotto Academy",
+    "alt_zh": "白鹿洞书院的门坊"
+   }
+  },
+  {
+   "id": "cn-big-wild-goose-pagoda",
+   "place_type": "pilgrimage",
+   "name": "Giant Wild Goose Pagoda, Xi'an",
+   "name_zh": "西安 · 大雁塔",
+   "lat": 34.2198,
+   "lon": 108.9594,
+   "coord_label": "大雁塔",
+   "coord_source": "OpenStreetMap Nominatim (way 92223044)",
+   "note_en": "Xuanzang came back to Chang'an in 645 with 657 Buddhist books from India, and spent the rest of his life translating them. In 652 he had this pagoda built at the Da Ci'en Temple to keep the books and images; it was later rebuilt with seven storeys. His Great Tang Records on the Western Regions, written down by his disciple Bianji, was finished in 646",
+   "note_zh": "645 年，玄奘带着 657 部佛经回到长安，此后一直在翻译。652 年他主持在大慈恩寺建了这座塔，存放带回的经像，后来重建成七层。由他口述、弟子辩机执笔的《大唐西域记》646 年完成",
+   "fact_source": "https://zh.wikipedia.org/wiki/大雁塔 ; https://zh.wikipedia.org/wiki/玄奘 ; https://zh.wikipedia.org/wiki/大唐西域记",
+   "book_ids": [
+    "great-tang-records"
+   ],
+   "country": "cn",
+   "photo": {
+    "file": "cn-big-wild-goose-pagoda.jpg",
+    "author": "Alex Kwok",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Giant_Wild_Goose_Pagoda.jpg",
+    "alt_en": "The Giant Wild Goose Pagoda",
+    "alt_zh": "大雁塔"
+   }
+  },
+  {
+   "id": "cn-pokfulam-cemetery",
+   "place_type": "pilgrimage",
+   "name": "Chinese Christian Cemetery, Pok Fu Lam",
+   "name_zh": "香港 · 薄扶林道华人基督教坟场",
+   "lat": 22.2729,
+   "lon": 114.1289,
+   "coord_label": "香港華人基督教聯會薄扶林道墳場",
+   "coord_source": "OpenStreetMap Nominatim (relation 11971936)",
+   "note_en": "Xu Dishan, born in Tainan in 1894, taught at Yanjing University and later headed the Chinese department of the University of Hong Kong. He died in Hong Kong in 1941 and is buried in this hillside cemetery. 'Peanuts', a short piece of 1922 signed Luo Huasheng, 'peanut', is about a harvest feast in the family's garden and his father's words at it",
+   "note_zh": "许地山 1894 年生在台南，在燕京大学任教，后来主持香港大学中文系。1941 年他在香港去世，葬在这片山坡上的坟场。《落花生》是 1922 年署名“落华生”发表的短文，写一家人在园里过收获节，和父亲在那晚说的话",
+   "fact_source": "https://zh.wikipedia.org/wiki/许地山 ('restingplace = 香港香港島薄扶林華人基督教墳場') ; https://zh.wikisource.org/wiki/落花生_(許地山)",
+   "book_ids": [
+    "peanuts-xu-dishan"
+   ],
+   "country": "cn",
+   "photo": {
+    "file": "cn-pokfulam-cemetery.jpg",
+    "author": "Ceeseven",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HKCCCU_Pokfulam_Road_Cemetery_at_the_North_side_Of_Victoria_Road.jpg",
+    "alt_en": "The Chinese Christian Cemetery on Pok Fu Lam Road",
+    "alt_zh": "薄扶林道华人基督教坟场"
+   }
+  },
+  {
+   "id": "cn-hu-shi-shangzhuang",
+   "place_type": "original",
+   "name": "Hu Shi's Former Residence, Shangzhuang",
+   "name_zh": "安徽绩溪 · 上庄胡适故居",
+   "lat": 30.1239,
+   "lon": 118.4347,
+   "coord_label": "胡适故居",
+   "coord_source": "https://zh.wikipedia.org/wiki/胡适故居 (30°07′26″N 118°26′05″E)",
+   "note_en": "Hu Shi's family came from this village in the hills of Jixi. His Autobiography at Forty opens here, at the autumn festival of the Prince, where a fourteen-year-old farm girl, Feng Shundi, watches the procession; the respected 'Third Master' would marry her, and she would become Hu Shi's mother. The house is protected with the other old buildings of the village",
+   "note_zh": "胡适的家在绩溪山里的这个村子。《四十自述》就从这里的秋天太子会开头：十四岁的农家姑娘冯顺弟站在路边看会，后来嫁给了受人敬重的“三先生”，她就是胡适的母亲。故居和村里其他老房子一起列为文物保护单位",
+   "fact_source": "https://zh.wikipedia.org/wiki/胡适故居 ; https://zh.wikisource.org/wiki/四十自述/序幕 ('馮順弟就是我的母親，三先生就是我的父親鐵花先生')",
+   "book_ids": null,
+   "country": "cn",
+   "photo": {
+    "file": "cn-hu-shi-shangzhuang.jpg",
+    "author": "Siyuwj",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shangzhuang_Village,_Jixi,_2021-09-27_03.jpg",
+    "alt_en": "Old houses in Shangzhuang, Jixi",
+    "alt_zh": "绩溪上庄的老房子"
+   }
+  },
+  {
+   "id": "cn-tai-kwun",
+   "place_type": "pilgrimage",
+   "name": "Victoria Prison (Tai Kwun), Central",
+   "name_zh": "香港中环 · 大馆（域多利监狱）",
+   "lat": 22.2819,
+   "lon": 114.1542,
+   "coord_label": "大館 Tai Kwun",
+   "coord_source": "OpenStreetMap Nominatim (node 1012752068)",
+   "note_en": "Dai Wangshu, the poet of 'Rain Alley', was editing a newspaper supplement in Hong Kong when the Japanese took the city. In 1942 he was held in Victoria Prison for about seven weeks and beaten; afterwards he wrote 'Written on a Prison Wall' and 'With My Maimed Hand'. The prison, the old Central Police Station and the magistracy are now the Tai Kwun heritage site, open to the public",
+   "note_zh": "写《雨巷》的诗人戴望舒当时在香港编报纸副刊。1942 年日军占领香港后，他被关进域多利监狱约七个星期，受尽拷打，出狱后写了《狱中题壁》和《我用残损的手掌》。监狱和旧中区警署、裁判司署现在合称大馆，是对公众开放的古迹",
+   "fact_source": "https://zh.wikipedia.org/wiki/域多利監獄 ; https://zh.wikipedia.org/wiki/大館",
+   "book_ids": [
+    "with-my-maimed-hand"
+   ],
+   "country": "cn",
+   "photo": {
+    "file": "cn-tai-kwun.jpg",
+    "author": "Tksteven",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Victoria_Prison_hall_E_201012.JPG",
+    "alt_en": "A hall of the old Victoria Prison",
+    "alt_zh": "域多利监狱旧址的一座监仓"
+   }
+  },
+  {
+   "id": "cn-zeng-garden",
+   "place_type": "pilgrimage",
+   "name": "Zeng Garden, Changshu",
+   "name_zh": "常熟 · 曾园",
+   "lat": 31.6438,
+   "lon": 120.7317,
+   "coord_label": "曾赵园",
+   "coord_source": "OpenStreetMap Nominatim (way 815689586)",
+   "note_en": "Zeng Pu's father built this garden, the Xukuo Ju, between 1883 and 1894 on part of a Ming estate, round a broad pond that borrows the view of Yushan hill. Zeng Pu's A Flower in a Sea of Sin, loosely based on the diplomat Hong Jun and the courtesan Sai Jinhua, is one of the four great novels of exposure of the late Qing. He came back to Changshu in 1931 to rest and died in 1935",
+   "note_zh": "曾朴的父亲曾之撰在明代“小辋川”的旧址上建了这座虚廓居，光绪九年动工，二十年落成，园子围着一池宽阔的水，借景虞山。曾朴的《孽海花》以外交官洪钧和名妓赛金花为原型，是晚清四大谴责小说之一。1931 年他回常熟养病，1935 年去世",
+   "fact_source": "https://zh.wikipedia.org/wiki/曾园 ; https://zh.wikipedia.org/wiki/孽海花 ; https://zh.wikipedia.org/wiki/曾朴",
+   "book_ids": [
+    "flower-in-a-sea-of-sin"
+   ],
+   "country": "cn",
+   "photo": {
+    "file": "cn-zeng-garden.jpg",
+    "author": "song songroov",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Changshu,_Suzhou,_Jiangsu,_China_-_panoramio_(500).jpg",
+    "alt_en": "The pond of the Zeng Garden",
+    "alt_zh": "曾园的水池"
+   }
+  },
+  {
+   "id": "cn-tianqiao",
+   "place_type": "original",
+   "name": "Tianqiao, Beijing",
+   "name_zh": "北京 · 天桥",
+   "lat": 39.8807,
+   "lon": 116.3925,
+   "coord_label": "天桥",
+   "coord_source": "OpenStreetMap Nominatim (node 6488102425)",
+   "note_en": "The old Tianqiao quarter of southern Beijing. In Fate in Tears and Laughter, Fan Jiashu, a student from Hangzhou newly come to Peking, falls in love with Shen Fengxi, a drum-ballad singer of Tianqiao; a warlord takes her from him. The photo shows the Tianqiao area today",
+   "note_zh": "北京城南的老天桥一带。《啼笑因缘》里，从杭州来北平求学的樊家树爱上了天桥唱大鼓书的沈凤喜，后来她被军阀霸占。照片是今天的天桥一带",
+   "fact_source": "https://zh.wikipedia.org/wiki/啼笑因缘",
+   "book_ids": null,
+   "country": "cn",
+   "photo": {
+    "file": "cn-tianqiao.jpg",
+    "author": "Bjoertvedt",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_-_Tianqiao_Theater_IMG_5127.jpg",
+    "alt_en": "The Tianqiao area of Beijing today",
+    "alt_zh": "今天的北京天桥一带"
+   }
+  },
+  {
+   "id": "cn-wu-zhuoliu-house",
+   "place_type": "pilgrimage",
+   "name": "Wu Zhuoliu's House, Xinpu",
+   "name_zh": "新竹 · 新埔吴浊流故居",
+   "lat": 24.8417,
+   "lon": 121.126,
+   "coord_label": "新龍路，新埔鎮（故居在新龍路 310 巷）",
+   "coord_source": "OpenStreetMap Nominatim (way 370438893)",
+   "note_en": "Wu Zhuoliu was born in 1900 in Xinpu, a Hakka town in the hills of Hsinchu; his family house is listed as a historic building. Between 1943 and 1945, under Japanese rule and at the risk of his life, he wrote Orphan of Asia in Japanese: the story of Hu Taiming, a Taiwanese intellectual who belongs neither to Japan nor to China",
+   "note_zh": "吴浊流 1900 年生在新竹山区的客家小镇新埔，老宅现在是历史建筑。1943 到 1945 年，他在日本统治下冒着生命危险用日文写了《亚细亚的孤儿》，写台湾知识分子胡太明在日本和中国之间无所归属",
+   "fact_source": "https://zh.wikipedia.org/wiki/吳濁流 ; https://zh.wikipedia.org/wiki/亞細亞的孤兒",
+   "book_ids": [
+    "orphan-of-asia"
+   ],
+   "country": "cn",
+   "photo": {
+    "file": "cn-wu-zhuoliu-house.jpg",
+    "author": "Nobutaka67",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%9F%94%E5%90%B3%E6%BF%81%E6%B5%81%E5%8F%A4%E5%AE%85.JPG",
+    "alt_en": "Wu Zhuoliu's family house in Xinpu",
+    "alt_zh": "新埔吴浊流老宅"
+   }
+  },
+  {
+   "id": "cn-to-kwa-wan",
+   "place_type": "original",
+   "name": "To Kwa Wan, Kowloon",
+   "name_zh": "香港 · 土瓜湾",
+   "lat": 22.3141,
+   "lon": 114.1917,
+   "coord_label": "海心公園 Hoi Sham Park",
+   "coord_source": "OpenStreetMap Nominatim (way 101733530)",
+   "note_en": "An old, crowded district of Kowloon by the harbour. Xi Xi came here with her family from Shanghai in 1950 and lived here most of her life. My City, which she serialised in 1975 under the name A Guo, is a novel of Hong Kong with scenes in To Kwa Wan. The photo is of Hoi Sham Park on the waterfront",
+   "note_zh": "九龙靠海的一个老区，楼房密集。西西 1950 年随家人从上海来到这里，大半生住在土瓜湾。1975 年她用“阿果”的笔名连载《我城》，写的是香港，书里有土瓜湾的场景。照片是海边的海心公园",
+   "fact_source": "https://zh.wikipedia.org/wiki/西西 ; https://www.hkpl.gov.hk/tc/common/attachments/extension-activities/literature/Appreciation-of-Literature/Xi-Xi_Transcript_EP2.pdf",
+   "book_ids": null,
+   "country": "cn",
+   "photo": {
+    "file": "cn-to-kwa-wan.jpg",
+    "author": "Wing1990hk",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hoi_Sham_Park_Hoi_Sham_Pavilion_2011.jpg",
+    "alt_en": "Hoi Sham Park, To Kwa Wan",
+    "alt_zh": "土瓜湾海心公园"
+   }
+  },
+  {
+   "id": "cn-shek-tong-tsui",
+   "place_type": "original",
+   "name": "Shek Tong Tsui, Hong Kong",
+   "name_zh": "香港 · 石塘咀",
+   "lat": 22.2859,
+   "lon": 114.1357,
+   "coord_label": "石塘咀",
+   "coord_source": "OpenStreetMap Nominatim (node 289340908)",
+   "note_en": "From 1904 the brothels of Hong Kong were moved to this reclaimed district, and 'Tong Sai' became the city's pleasure quarter, with hundreds of houses and some two thousand women, until licensed brothels were banned in 1935. In Lilian Lee's Rouge, Fleur, a famous courtesan of the 1930s who died in a suicide pact, comes back as a ghost to look for the young master she loved",
+   "note_zh": "1904 年起，香港的妓寨都迁到这片填海地，“塘西风月”盛极一时，妓院数百家，妓女近两千人，直到 1935 年禁娼。李碧华的《胭脂扣》里，三十年代的名妓如花和情人相约殉情，死后化作鬼魂回到人间，寻找她爱的十二少",
+   "fact_source": "https://zh.wikipedia.org/wiki/石塘咀 ; https://zh.wikipedia.org/wiki/胭脂扣 (film)",
+   "book_ids": null,
+   "country": "cn",
+   "photo": {
+    "file": "cn-shek-tong-tsui.jpg",
+    "author": "Exploringlife",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shek_Tong_Tsui.jpg",
+    "alt_en": "Shek Tong Tsui",
+    "alt_zh": "石塘咀"
+   }
+  },
+  {
+   "id": "cn-nanfangao",
+   "place_type": "original",
+   "name": "Nanfang'ao fishing port, Su'ao",
+   "name_zh": "宜兰 · 南方澳",
+   "lat": 24.5827,
+   "lon": 121.8655,
+   "coord_label": "南方澳",
+   "coord_source": "OpenStreetMap Nominatim (node 292780341)",
+   "note_en": "A fishing port on the north-east coast of Taiwan. In Huang Chunming's The Day She Watched the Sea, Bai Mei, sold into prostitution as a girl, works here in the fishing season; she decides to have a child by a kind young fisherman and to start a new life. Huang grew up in Luodong, not far away",
+   "note_zh": "台湾东北海岸的渔港。黄春明的《看海的日子》里，从小被卖进妓院的白梅在渔汛季节来这里谋生，她决定和一个善良的年轻渔民生个孩子，重新开始。黄春明是附近的罗东人",
+   "fact_source": "https://en.wikipedia.org/wiki/A_Flower_in_the_Raining_Night (film) ; https://zh.wikipedia.org/wiki/看海的日子_(電影) ; https://zh.wikipedia.org/wiki/黃春明",
+   "book_ids": null,
+   "country": "cn",
+   "photo": {
+    "file": "cn-nanfangao.jpg",
+    "author": "舟集 Toadboat",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20180806_%E5%8D%97%E6%96%B9%E6%BE%B3%E6%B8%AF_(19).jpg",
+    "alt_en": "Boats in Nanfang'ao harbour",
+    "alt_zh": "南方澳渔港里的渔船"
+   }
+  },
+  {
+   "id": "fr-descartes-town",
+   "place_type": "pilgrimage",
+   "name": "Descartes (formerly La Haye), Indre-et-Loire",
+   "name_zh": "法国 · 笛卡尔镇",
+   "lat": 46.9726,
+   "lon": 0.6999,
+   "coord_label": "Maison Musée René Descartes",
+   "coord_source": "OpenStreetMap Nominatim (way 65229447)",
+   "note_en": "Descartes was born in 1596 in La Haye, a small town on the Creuse in Touraine. It was renamed La Haye-Descartes in his honour and, since 1967, simply Descartes; the house where he was born is a museum. The Discourse on the Method was first published in Leiden in 1637. The photo shows the bridge over the Creuse",
+   "note_zh": "笛卡尔 1596 年生在都兰地区克勒兹河边的小镇拉艾。小镇后来为纪念他改名拉艾-笛卡尔，1967 年起就叫笛卡尔；他出生的房子是一座博物馆。《谈谈方法》1637 年在荷兰莱顿首次出版。照片是镇上克勒兹河的桥",
+   "fact_source": "https://en.wikipedia.org/wiki/Descartes,_Indre-et-Loire ; https://en.wikipedia.org/wiki/Discourse_on_the_Method",
+   "book_ids": [
+    "discourse-on-the-method"
+   ],
+   "country": "fr",
+   "photo": {
+    "file": "fr-descartes-town.jpg",
+    "author": "Jalbatros",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Descartes_pont.jpg",
+    "alt_en": "The bridge over the Creuse at Descartes",
+    "alt_zh": "笛卡尔镇克勒兹河上的桥"
+   }
+  },
+  {
+   "id": "fr-lacoste",
+   "place_type": "pilgrimage",
+   "name": "Château de Lacoste",
+   "name_zh": "吕贝隆 · 拉科斯特城堡",
+   "lat": 43.8324,
+   "lon": 5.272,
+   "coord_label": "Château du Marquis de Sade",
+   "coord_source": "OpenStreetMap Nominatim (way 80728445)",
+   "note_en": "The Marquis de Sade's favourite castle, above the village of Lacoste in the Luberon. He lived here in the eighteenth century; after a series of scandals he spent many years in prison, and died in 1814 in the asylum at Charenton. The ruin was bought and partly restored by Pierre Cardin and is used for theatre and music festivals",
+   "note_zh": "萨德侯爵最喜欢的城堡，在吕贝隆山区拉科斯特村的上方。十八世纪他住在这里；经过一连串丑闻，他在监狱里度过了很多年，1814 年死在沙朗通疯人院。城堡废墟后来被皮尔·卡丹买下，部分修复，用来办戏剧和音乐节",
+   "fact_source": "https://en.wikipedia.org/wiki/Marquis_de_Sade ('Sade's favorite castle at Lacoste was bought and partially restored by Pierre Cardin') ; https://en.wikipedia.org/wiki/Lacoste,_Vaucluse",
+   "book_ids": [
+    "justine-sade"
+   ],
+   "country": "fr",
+   "photo": {
+    "file": "fr-lacoste.jpg",
+    "author": "David Broad",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marquis_de_Sade_Castle_at_Lacoste_-_panoramio.jpg",
+    "alt_en": "The ruins of the Château de Lacoste",
+    "alt_zh": "拉科斯特城堡废墟"
+   }
+  },
+  {
+   "id": "fr-lac-du-bourget",
+   "place_type": "original",
+   "name": "Lac du Bourget, from Hautecombe Abbey",
+   "name_zh": "萨瓦 · 布尔歇湖（欧特孔布修道院）",
+   "lat": 45.7529,
+   "lon": 5.8392,
+   "coord_label": "File:Lac du Bourget et le Revard.jpg (Wikimedia Commons, photo location)",
+   "coord_source": "https://commons.wikimedia.org/wiki/File:Lac_du_Bourget_et_le_Revard.jpg",
+   "note_en": "Lamartine and Julie Charles met by this lake more than once. She was to see it with him again in August 1817 but was too ill with consumption to come, and died soon after; he came back alone and wrote 'Le Lac', the best-known poem of his Méditations poétiques (1820). The photo looks across the lake from Hautecombe Abbey on the western shore",
+   "note_zh": "拉马丁和朱莉·夏尔多次在这湖边相会。1817 年 8 月她本该和他一起重游，却因肺病没能来，不久就去世了；他独自回到湖边，写下了《湖》，这是他 1820 年出版的《沉思集》里最有名的一首。照片是从西岸的欧特孔布修道院望过湖面",
+   "fact_source": "https://fr.wikipedia.org/wiki/Le_Lac_(poème) ; https://en.wikipedia.org/wiki/Lac_du_Bourget",
+   "book_ids": null,
+   "country": "fr",
+   "photo": {
+    "file": "fr-lac-du-bourget.jpg",
+    "author": "Yann Forget",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lac_du_Bourget_et_le_Revard.jpg",
+    "alt_en": "Lac du Bourget and Mont Revard from Hautecombe Abbey",
+    "alt_zh": "从欧特孔布修道院看布尔歇湖和勒瓦尔山"
+   }
+  },
+  {
+   "id": "fr-epineuil-school",
+   "place_type": "prototype",
+   "name": "School-museum of Le Grand Meaulnes, Épineuil-le-Fleuriel",
+   "name_zh": "埃皮讷伊 · 《大莫纳》学校",
+   "lat": 46.558,
+   "lon": 2.5822,
+   "coord_label": "File:Ecole d'Epineuil-le-Fleuriel 1.jpg (Wikimedia Commons, photo location)",
+   "coord_source": "https://commons.wikimedia.org/wiki/File:Ecole_d'Epineuil-le-Fleuriel_1.jpg",
+   "note_en": "Alain-Fournier spent his childhood in this village, where his parents taught at the school. The school became the school of Sainte-Agathe in Le Grand Meaulnes (1913), 'a long red house' at the end of the village, where the narrator's father teaches and Augustin Meaulnes arrives one Sunday in November. It is now a museum",
+   "note_zh": "阿兰-傅尼耶童年住在这个村子，父母在村里的学校教书。这所学校就是《大莫纳》里圣阿加特的学校：“一座长长的红房子”，在镇子尽头，叙述者的父亲在这里教书，奥古斯丁·莫纳在 11 月的一个星期天来到这里。学校现在是一座博物馆",
+   "fact_source": "https://en.wikipedia.org/wiki/Épineuil-le-Fleuriel ('The setting of his novel, Le Grand Meaulnes, is based on'…) ; https://www.gutenberg.org/ebooks/5781",
+   "book_ids": null,
+   "country": "fr",
+   "photo": {
+    "file": "fr-epineuil-school.jpg",
+    "author": "Marie-Jo L.",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ecole_d%27Epineuil-le-Fleuriel_1.jpg",
+    "alt_en": "The school of Épineuil-le-Fleuriel",
+    "alt_zh": "埃皮讷伊的学校"
+   }
+  },
+  {
+   "id": "fr-milly-chapel",
+   "place_type": "pilgrimage",
+   "name": "Chapelle Saint-Blaise-des-Simples, Milly-la-Forêt",
+   "name_zh": "米利拉福雷 · 圣布莱斯小教堂",
+   "lat": 48.3993,
+   "lon": 2.4746,
+   "coord_label": "Chapelle Saint-Blaise-des-Simples",
+   "coord_source": "https://fr.wikipedia.org/wiki/Chapelle_Saint-Blaise-des-Simples",
+   "note_en": "Cocteau lived in Milly-la-Forêt from 1945. In 1959 he painted the walls and designed the windows of this little chapel, which stands in a garden of medicinal herbs; when he died in 1963 he asked to be buried here. Les Enfants terribles (1929), his novel of a brother and sister shut up in a world of their own, was written long before",
+   "note_zh": "科克托 1945 年起住在米利拉福雷。1959 年，他为这座立在药草园里的小教堂画了壁画，设计了彩窗；1963 年去世时，他要求葬在这里。他写一对姐弟关在自己世界里的小说《可怕的孩子》（1929）则早得多",
+   "fact_source": "https://fr.wikipedia.org/wiki/Chapelle_Saint-Blaise-des-Simples ('À sa mort en 1963, Cocteau voulut être enterré dans ce lieu')",
+   "book_ids": [
+    "les-enfants-terribles"
+   ],
+   "country": "fr",
+   "photo": {
+    "file": "fr-milly-chapel.jpg",
+    "author": "GO69",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Milly-la-For%C3%AAt_(91)_Chapelle_Saint-Blaise-des-Simples_02.JPG",
+    "alt_en": "The Chapelle Saint-Blaise-des-Simples",
+    "alt_zh": "圣布莱斯小教堂"
+   }
+  },
+  {
+   "id": "it-st-marks",
+   "place_type": "original",
+   "name": "St Mark's Basilica, Venice",
+   "name_zh": "威尼斯 · 圣马可教堂",
+   "lat": 45.4345,
+   "lon": 12.3398,
+   "coord_label": "Basilica di San Marco",
+   "coord_source": "OpenStreetMap Nominatim (way 138800932)",
+   "note_en": "Ruskin's three volumes on Venetian building (1851–1853) lead the reader through the narrow back streets and then out into the square, where St Mark's rises as 'a multitude of pillars and white domes'. His pages on the church are the best known in the book",
+   "note_zh": "罗斯金三卷本的《威尼斯的石头》（1851–1853）先领读者穿过狭窄的小巷，再走进广场，圣马可教堂就在眼前升起，“一大群柱子和白色的穹顶”。书里写这座教堂的几页是全书最有名的段落",
+   "fact_source": "https://en.wikipedia.org/wiki/The_Stones_of_Venice_(book) ; https://www.gutenberg.org/ebooks/30755",
+   "book_ids": null,
+   "country": "it",
+   "photo": {
+    "file": "it-st-marks.jpg",
+    "author": "Zairon",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Venezia_Basilica_di_San_Marco_Fassade_2.jpg",
+    "alt_en": "The west front of St Mark's",
+    "alt_zh": "圣马可教堂正面"
+   }
+  },
+  {
+   "id": "it-casa-guidi",
+   "place_type": "pilgrimage",
+   "name": "Casa Guidi, Florence",
+   "name_zh": "佛罗伦萨 · 圭迪府",
+   "lat": 43.7652,
+   "lon": 11.248,
+   "coord_label": "Casa Guidi",
+   "coord_source": "OpenStreetMap Nominatim (node 3112668431)",
+   "note_en": "Elizabeth Barrett and Robert Browning lived in this flat near the Pitti Palace from 1847 until her death in 1861, and their son Pen was born here. Casa Guidi Windows (1851), her poem on the Italian struggle for freedom as she saw it from these windows, begins with a child singing 'O bella libertà' in the street below. The flat is now a museum",
+   "note_zh": "伊丽莎白·巴雷特和罗伯特·勃朗宁 1847 年起住在皮蒂宫附近的这套公寓，直到她 1861 年去世，儿子佩恩就生在这里。她的长诗《圭迪府的窗》（1851）写她从这些窗口看到的意大利人争取自由的情景，开头就是楼下街上一个孩子唱着“啊，美丽的自由”。公寓现在是博物馆",
+   "fact_source": "https://en.wikipedia.org/wiki/Casa_Guidi ; https://en.wikisource.org/wiki/Prometheus_Bound,_and_other_poems/Casa_Guidi_Windows",
+   "book_ids": [
+    "casa-guidi-windows"
+   ],
+   "country": "it",
+   "photo": {
+    "file": "it-casa-guidi.jpg",
+    "author": "Sailko",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Casa_Guidi,_salotto.JPG",
+    "alt_en": "The drawing room at Casa Guidi",
+    "alt_zh": "圭迪府的客厅"
+   }
+  },
+  {
+   "id": "uk-kelmscott-manor",
+   "place_type": "original",
+   "name": "Kelmscott Manor",
+   "name_zh": "牛津郡 · 凯尔姆斯科特庄园",
+   "lat": 51.6882,
+   "lon": -1.6384,
+   "coord_label": "Kelmscott Manor",
+   "coord_source": "OpenStreetMap Nominatim (way 165054573)",
+   "note_en": "William Morris's country home on the upper Thames from 1871 until his death in 1896. At the end of News from Nowhere the narrator, who has woken in a future England without money or masters, rows up the river to this 'many-gabled old house', and the book's frontispiece is a picture of it",
+   "note_zh": "1871 年起，这里是威廉·莫里斯在泰晤士河上游的乡间住所，直到他 1896 年去世。《乌有乡消息》的叙述者一觉醒来，到了一个没有金钱也没有主人的未来英国；小说结尾他沿河划船来到这座“有许多山墙的老房子”，书的卷首插图画的就是它",
+   "fact_source": "https://en.wikipedia.org/wiki/Kelmscott_Manor ; https://en.wikipedia.org/wiki/News_from_Nowhere ; https://www.gutenberg.org/ebooks/3261",
+   "book_ids": null,
+   "country": "uk",
+   "photo": {
+    "file": "uk-kelmscott-manor.jpg",
+    "author": "No Swan So Fine",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kelmscott_Manor,_April_2022_11.jpg",
+    "alt_en": "Kelmscott Manor",
+    "alt_zh": "凯尔姆斯科特庄园"
+   }
+  },
+  {
+   "id": "us-southport-island",
+   "place_type": "pilgrimage",
+   "name": "Southport Island, Maine",
+   "name_zh": "缅因州 · 索斯波特岛",
+   "lat": 43.8182,
+   "lon": -69.6665,
+   "coord_label": "Southport Island",
+   "coord_source": "OpenStreetMap Nominatim (relation 4106709)",
+   "note_en": "Rachel Carson spent her summers on this island on the Maine coast from 1953, and here met her neighbour Dorothy Freeman, with whom she exchanged some nine hundred letters. Her book The Edge of the Sea (1955) explores life on the Atlantic shore, in tide pools and caves and at the waterline",
+   "note_zh": "1953 年起，蕾切尔·卡森每年夏天都在缅因海岸的这座岛上度过，并在这里认识了邻居多萝西·弗里曼，两人后来通信约九百封。她的《海之滨》（1955）写的就是大西洋海岸的生物，潮池、岩洞和潮线上的生命",
+   "fact_source": "https://en.wikipedia.org/wiki/Rachel_Carson ('Carson met Dorothy M. Freeman in the summer of 1953 on Southport Island, Maine') ; https://en.wikipedia.org/wiki/The_Edge_of_the_Sea",
+   "book_ids": [
+    "the-edge-of-the-sea"
+   ],
+   "country": "us",
+   "photo": {
+    "file": "us-southport-island.jpg",
+    "author": "Ted Kerwin",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hendricks_Head_Light_-_Southport_Maine.jpg",
+    "alt_en": "Hendricks Head Light on Southport Island",
+    "alt_zh": "索斯波特岛的亨德里克斯岬灯塔"
+   }
+  },
+  {
+   "id": "us-city-lights",
+   "place_type": "pilgrimage",
+   "name": "City Lights Booksellers, San Francisco",
+   "name_zh": "旧金山 · 城市之光书店",
+   "lat": 37.7977,
+   "lon": -122.4066,
+   "coord_label": "City Lights Booksellers",
+   "coord_source": "OpenStreetMap Nominatim (way 32858754)",
+   "note_en": "The bookshop the poet Lawrence Ferlinghetti co-founded in 1953 also publishes books. In 1956 it brought out Allen Ginsberg's Howl and Other Poems; Ferlinghetti and the shop manager, Shigeyoshi Murao, were arrested for selling obscene literature, and in October 1957 Judge Clayton Horn ruled that the poem was not obscene",
+   "note_zh": "诗人劳伦斯·费林盖蒂 1953 年参与创办这家书店，书店也出书。1956 年它出版了艾伦·金斯堡的《嚎叫及其他诗》；费林盖蒂和店经理村尾茂良因出售淫秽书刊被捕，1957 年 10 月，法官克莱顿·霍恩裁定这首诗并不淫秽",
+   "fact_source": "https://en.wikipedia.org/wiki/Howl_(poem) ; https://en.wikipedia.org/wiki/City_Lights_Bookstore",
+   "book_ids": [
+    "howl"
+   ],
+   "country": "us",
+   "photo": {
+    "file": "us-city-lights.jpg",
+    "author": "Coolcaesar",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:City_Lights_Booksellers.jpg",
+    "alt_en": "City Lights Booksellers & Publishers",
+    "alt_zh": "城市之光书店"
+   }
+  },
+  {
+   "id": "it-miseno",
+   "place_type": "original",
+   "name": "Misenum (Miseno), Bay of Naples",
+   "name_zh": "那不勒斯湾 · 米塞诺",
+   "lat": 40.7867,
+   "lon": 14.0841,
+   "coord_label": "Miseno",
+   "coord_source": "OpenStreetMap Nominatim (node 4210998162)",
+   "note_en": "The headland at the western end of the Bay of Naples was the base of the Roman fleet. In AD 79 its commander, Pliny the Elder, sailed from here towards the eruption of Vesuvius and died; his teenage nephew, who stayed behind with his mother, later told the story in two letters to the historian Tacitus",
+   "note_zh": "那不勒斯湾西端的海岬，古罗马舰队就驻在这里。公元 79 年，舰队司令老普林尼从这里出海驶向喷发的维苏威火山，死在那里；他十几岁的外甥小普林尼和母亲留在这里，后来在给历史学家塔西佗的两封信里讲了这件事",
+   "fact_source": "https://en.wikipedia.org/wiki/Misenum ; https://en.wikipedia.org/wiki/Pliny_the_Younger ; https://la.wikisource.org/wiki/Epistularum_libri_decem_(Keil,_1870)/Liber_VI/Epistula_16",
+   "book_ids": null,
+   "country": "it",
+   "photo": {
+    "file": "it-miseno.jpg",
+    "author": "Miguel Hermoso Cuesta",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cabo_Miseno_10.JPG",
+    "alt_en": "Cape Miseno from the sea",
+    "alt_zh": "从海上看米塞诺海岬"
+   }
+  },
+  {
+   "id": "dz-madauros",
+   "place_type": "pilgrimage",
+   "name": "Madauros, near M'Daourouch",
+   "name_zh": "阿尔及利亚 · 马道鲁斯遗址",
+   "lat": 36.0767,
+   "lon": 7.82,
+   "coord_label": "Madauros",
+   "coord_source": "https://en.wikipedia.org/wiki/Madauros",
+   "note_en": "Apuleius was born in this Roman town in Numidia around 124 and studied in Athens. His Metamorphoses, known as The Golden Ass, is the only Latin novel to survive whole; near its end its hero Lucius, turned back from a donkey into a man, is called 'a man of Madauros'. The ruins include a theatre, baths, a basilica and a Byzantine fort; Augustine of Hippo also studied here",
+   "note_zh": "阿普列尤斯约 124 年生在北非努米底亚的这座罗马城镇，后来到雅典求学。他的《变形记》又叫《金驴记》，是唯一完整流传下来的拉丁文小说；书快结尾时，从驴变回人的主人公卢基乌斯被称作“一个马道鲁斯人”。遗址里有剧场、浴场、会堂和拜占庭时期的堡垒；希波的奥古斯丁也在这里读过书",
+   "fact_source": "https://en.wikipedia.org/wiki/Apuleius ; https://en.wikipedia.org/wiki/M'Daourouch ; https://en.wikipedia.org/wiki/The_Golden_Ass",
+   "book_ids": [
+    "the-golden-ass"
+   ],
+   "country": "dz",
+   "photo": {
+    "file": "dz-madauros.jpg",
+    "author": "Dan Sloan",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Theatre_-_Madaure_(near_Souk_Ahras)_(15678551077).jpg",
+    "alt_en": "The theatre of Madauros",
+    "alt_zh": "马道鲁斯的剧场"
+   }
+  },
+  {
+   "id": "es-bilbilis",
+   "place_type": "pilgrimage",
+   "name": "Bilbilis, Calatayud",
+   "name_zh": "西班牙 · 比尔比利斯遗址",
+   "lat": 41.3827,
+   "lon": -1.6033,
+   "coord_label": "Bilbilis",
+   "coord_source": "OpenStreetMap Nominatim (way 34323121)",
+   "note_en": "Martial was born around AD 40 in this Celtiberian and Roman town on a hill, published his twelve books of epigrams in Rome, and came home to die here. In one late epigram he tells his friend Juvenal, still slogging round Rome, how Bilbilis has taken him back and made a countryman of him. Excavations have uncovered the forum, baths and theatre",
+   "note_zh": "马提亚尔约公元 40 年生在这座山顶上的凯尔特伊比利亚人和罗马人的城镇，在罗马出版了十二卷警句诗，晚年回到这里去世。他在晚年的一首诗里告诉还在罗马奔波的朋友尤维纳利斯：比尔比利斯把他收了回来，让他成了一个乡下人。考古发掘出了广场、浴场和剧场",
+   "fact_source": "https://en.wikipedia.org/wiki/Martial ; https://en.wikipedia.org/wiki/Augusta_Bilbilis ; https://la.wikisource.org/wiki/Epigrammata_(Martialis)/Liber_XII",
+   "book_ids": [
+    "martial-epigrams"
+   ],
+   "country": "es",
+   "photo": {
+    "file": "es-bilbilis.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ciudad_romana_de_Bilbilis,_Calatayud,_Espa%C3%B1a_2012-05-16,_DD_01.JPG",
+    "alt_en": "The ruins of Bilbilis above Calatayud",
+    "alt_zh": "卡拉塔尤德附近的比尔比利斯遗址"
+   }
+  },
+  {
+   "id": "de-katharineum",
+   "place_type": "prototype",
+   "name": "Katharineum, Lübeck",
+   "name_zh": "吕贝克 · 卡塔琳娜中学",
+   "lat": 53.8689,
+   "lon": 10.6895,
+   "coord_label": "Katharineum zu Lübeck",
+   "coord_source": "OpenStreetMap Nominatim (way 1318193426)",
+   "note_en": "The old grammar school of Lübeck, housed in a former Franciscan friary. Thomas Mann was a pupil here and drew on it for Buddenbrooks; his brother Heinrich described the school and one notorious teacher in Professor Unrat (1905), the classroom tyrant who falls for a dancer and ruins himself. The film The Blue Angel, with Marlene Dietrich, was made from it",
+   "note_zh": "吕贝克的老文理中学，设在从前的方济各会修道院里。托马斯·曼在这里上过学，《布登勃洛克一家》里写到了它；他的哥哥亨利希·曼在《垃圾教授》（1905）里写了这所学校和一个出了名的老师：课堂上的暴君迷上了一个舞女，从此身败名裂。玛琳·黛德丽主演的电影《蓝天使》就是根据它改编的",
+   "fact_source": "https://en.wikipedia.org/wiki/Katharineum ; https://en.wikipedia.org/wiki/Professor_Unrat",
+   "book_ids": null,
+   "country": "de",
+   "photo": {
+    "file": "de-katharineum.jpg",
+    "author": "Concord",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hl_Katharineum_07_2026_07.jpg",
+    "alt_en": "The cloister court of the Katharineum",
+    "alt_zh": "卡塔琳娜中学的回廊院"
+   }
+  },
+  {
+   "id": "it-tindari",
+   "place_type": "original",
+   "name": "Tindari",
+   "name_zh": "西西里 · 廷达里",
+   "lat": 38.1414,
+   "lon": 15.0464,
+   "coord_label": "Santuario della Madonna Nera di Tindari",
+   "coord_source": "OpenStreetMap Nominatim (way 156320182)",
+   "note_en": "A headland above the Tyrrhenian coast of Sicily, with a sanctuary of the Black Madonna and the ruins of the Greek city of Tyndaris. Quasimodo, born in Modica, spent his childhood in Sicily and left it; his poem 'Wind at Tindari' came out in 1930",
+   "note_zh": "西西里第勒尼安海岸上方的海岬，有黑面圣母朝圣所和古希腊城市廷达里斯的遗址。夸西莫多生在莫迪卡，童年在西西里度过，后来离开了；他的《廷达里的风》1930 年发表",
+   "fact_source": "https://en.wikipedia.org/wiki/Tindari ; https://en.wikipedia.org/wiki/Salvatore_Quasimodo",
+   "book_ids": null,
+   "country": "it",
+   "photo": {
+    "file": "it-tindari.jpg",
+    "author": "Bernard Gagnon",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_Tindari_02.jpg",
+    "alt_en": "The sanctuary of Tindari",
+    "alt_zh": "廷达里的圣母朝圣所"
+   }
+  },
+  {
+   "id": "ru-ovstug",
+   "place_type": "pilgrimage",
+   "name": "Ovstug, the Tyutchev estate",
+   "name_zh": "布良斯克 · 奥夫斯图格庄园",
+   "lat": 53.3769,
+   "lon": 33.8777,
+   "coord_label": "File:119.Дом-усадьба поэта Тютчева.Овстуг 2012.JPG (Wikimedia Commons, photo location)",
+   "coord_source": "https://commons.wikimedia.org/wiki/File:119.Дом-усадьба_поэта_Тютчева.Овстуг_2012.JPG",
+   "note_en": "Tyutchev was born on his family's estate here in 1803. He spent twenty-two years abroad as a diplomat, mostly in Munich, and came home only now and then. In a poem of 1846 he greets again the places of his childhood, 'places unloved, though my own'. The photo shows the manor house",
+   "note_zh": "丘特切夫 1803 年生在这里的家族庄园。他在国外当了二十二年外交官，大多在慕尼黑，只是偶尔回来。1846 年的一首诗里，他重见童年的地方，“不讨人喜欢、却是故乡的地方”。照片是庄园的主屋",
+   "fact_source": "https://en.wikipedia.org/wiki/Fyodor_Tyutchev ; https://ru.wikisource.org/wiki/Итак,_опять_увиделся_я_с_вами_(Тютчев)/ПСС_2002_(СО)",
+   "book_ids": [
+    "tyutchev-poems"
+   ],
+   "country": "ru",
+   "photo": {
+    "file": "ru-ovstug.jpg",
+    "author": "Vlad-Mier",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:119.%D0%94%D0%BE%D0%BC-%D1%83%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%A2%D1%8E%D1%82%D1%87%D0%B5%D0%B2%D0%B0.%D0%9E%D0%B2%D1%81%D1%82%D1%83%D0%B3_2012.JPG",
+    "alt_en": "The manor house at Ovstug",
+    "alt_zh": "奥夫斯图格庄园的主屋"
+   }
+  },
+  {
+   "id": "in-jaisalmer-fort",
+   "place_type": "original",
+   "name": "Jaisalmer Fort",
+   "name_zh": "拉贾斯坦 · 杰伊瑟尔梅尔堡",
+   "lat": 26.9128,
+   "lon": 70.9125,
+   "coord_label": "Jaisalmer Fort",
+   "coord_source": "OpenStreetMap Nominatim (way 31614017)",
+   "note_en": "A fort of yellow limestone on Trikuta Hill in the Thar desert, which glows gold in the sun. In Satyajit Ray's Feluda mystery The Golden Fortress (1971), a Calcutta boy, Mukul, remembers a golden fortress from a past life, and the detective Feluda follows him and the crooks after him across Rajasthan to this fort. Ray filmed the story here, and the fort is still called Sonar Kella",
+   "note_zh": "塔尔沙漠里特里库塔山上的黄色石灰岩城堡，在阳光下金光闪闪。萨蒂亚吉特·雷伊的费鲁达侦探小说《金堡》（1971）里，加尔各答男孩穆库尔记得前世的一座金色城堡，侦探费鲁达追着他和觊觎宝藏的坏人穿过拉贾斯坦，来到这座城堡。雷伊在这里拍了这部电影，城堡至今被叫作“金堡”",
+   "fact_source": "https://en.wikipedia.org/wiki/Jaisalmer_Fort ; https://en.wikipedia.org/wiki/Sonar_Kella",
+   "book_ids": null,
+   "country": "in",
+   "photo": {
+    "file": "in-jaisalmer-fort.jpg",
+    "author": "Shitha Valsan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Evening_view_of_Jaisalmer_Fort.jpg",
+    "alt_en": "Jaisalmer Fort in the evening",
+    "alt_zh": "黄昏的杰伊瑟尔梅尔堡"
+   }
+  },
+  {
+   "id": "in-tulsi-ghat",
+   "place_type": "pilgrimage",
+   "name": "Tulsi Ghat, Varanasi",
+   "name_zh": "瓦拉纳西 · 杜勒西河坛",
+   "lat": 25.2902,
+   "lon": 83.0063,
+   "coord_label": "Tulsi Ghat",
+   "coord_source": "OpenStreetMap Nominatim (node 988809665)",
+   "note_en": "One of the bathing steps on the Ganges in Varanasi, once Lolark Ghat and renamed after Tulsidas, who lived here while he wrote the Ramcharitmanas, the story of Rama in the everyday Awadhi language. He says himself that he began it in Ayodhya in 1574",
+   "note_zh": "瓦拉纳西恒河边的一处河坛，原叫洛拉克河坛，后来以杜勒西达斯的名字命名：他住在这里写《罗摩功行录》，用民间通行的阿瓦德语讲罗摩的故事。他在书里自己说，这部诗是 1574 年在阿约提亚开始写的",
+   "fact_source": "https://en.wikipedia.org/wiki/Tulsi_Ghat ; https://en.wikipedia.org/wiki/Ramcharitmanas",
+   "book_ids": [
+    "ramcharitmanas"
+   ],
+   "country": "in",
+   "photo": {
+    "file": "in-tulsi-ghat.jpg",
+    "author": "Nandanupadhyay",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tulsi_Ghat.jpg",
+    "alt_en": "Tulsi Ghat on the Ganges",
+    "alt_zh": "恒河边的杜勒西河坛"
+   }
+  },
+  {
+   "id": "ir-zahir-od-dowleh",
+   "place_type": "pilgrimage",
+   "name": "Zahir-od-Dowleh Cemetery, Tehran",
+   "name_zh": "德黑兰 · 扎希尔·道莱墓园",
+   "lat": 35.8119,
+   "lon": 51.4336,
+   "coord_label": "آرامستان ظهیرالدوله",
+   "coord_source": "OpenStreetMap Nominatim (way 791357902)",
+   "note_en": "A small cemetery in the north of Tehran. Forugh Farrokhzad, whose fourth book, Another Birth (1964), broke with the old ways of Persian poetry, died in a car accident in 1967 at thirty-two and lies here. Her poetry was banned for more than a decade after the revolution",
+   "note_zh": "德黑兰北部的一座小墓园。福露格·法罗赫扎德的第四本诗集《重生》（1964）打破了波斯诗歌的旧传统，1967 年她死于车祸，年仅三十二岁，就葬在这里。革命后她的诗被禁了十多年",
+   "fact_source": "https://en.wikipedia.org/wiki/Forugh_Farrokhzad",
+   "book_ids": [
+    "another-birth"
+   ],
+   "country": "ir",
+   "photo": {
+    "file": "ir-zahir-od-dowleh.jpg",
+    "author": "GTVM92",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zahir-od-Dowleh_Cemetery_2.jpg",
+    "alt_en": "Graves in the Zahir-od-Dowleh Cemetery",
+    "alt_zh": "扎希尔·道莱墓园里的墓"
+   }
+  },
+  {
+   "id": "ke-nakuru",
+   "place_type": "original",
+   "name": "Nakuru",
+   "name_zh": "肯尼亚 · 纳库鲁",
+   "lat": -0.2803,
+   "lon": 36.0712,
+   "coord_label": "Nakuru",
+   "coord_source": "OpenStreetMap Nominatim (way 660639213)",
+   "note_en": "A town in Kenya's Rift Valley. Binyavanga Wainaina was born here in 1971 and went to primary school here. His memoir One Day I Will Write About This Place (2011) begins with his middle-class childhood, told in the voice of the child he was",
+   "note_zh": "肯尼亚大裂谷里的一座城镇。比尼亚万加·瓦奈纳 1971 年生在这里，在这里读的小学。他的回忆录《有一天我要写写这个地方》（2011）从中产家庭的童年写起，用的是孩子的口吻",
+   "fact_source": "https://en.wikipedia.org/wiki/Binyavanga_Wainaina ; https://graywolfpress.org/books/one-day-i-will-write-about-place",
+   "book_ids": null,
+   "country": "ke",
+   "photo": {
+    "file": "ke-nakuru.jpg",
+    "author": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nakuru-Kenyatta-Avenue-2012.JPG",
+    "alt_en": "Kenyatta Avenue, Nakuru",
+    "alt_zh": "纳库鲁的肯雅塔大道"
+   }
+  }
+ ],
+ "quotes": [
+  {
+   "id": "cn-luoshen-1",
+   "book_id": "rhapsody-luo-goddess",
+   "place_ids": [
+    "cn-luo-river"
+   ],
+   "location": "Preface",
+   "location_zh": "序",
+   "text_orig": "黃初三年，余朝京師，還濟洛川。古人有言，斯水之神，名曰宓妃。感宋玉對楚王神女之事，遂作斯賦。",
+   "highlight_orig": [
+    "還濟洛川"
+   ],
+   "text_en": "In the third year of Huangchu I went to court at the capital, and on my way back I crossed the River Luo. The ancients said that the goddess of this river was called Fufei. Moved by the story Song Yu told the King of Chu about a goddess, I wrote this rhapsody.",
+   "highlight_en": [
+    "I crossed the River Luo"
+   ],
+   "text_zh": "黄初三年，余朝京师，还济洛川。古人有言，斯水之神，名曰宓妃。感宋玉对楚王神女之事，遂作斯赋。",
+   "highlight_zh": [
+    "还济洛川"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 洛神賦"
+  },
+  {
+   "id": "cn-liyu-1",
+   "book_id": "yu-meiren-li-yu",
+   "place_ids": [
+    "cn-southern-tang-tombs"
+   ],
+   "location": "The whole lyric",
+   "location_zh": "全词",
+   "text_orig": "春花秋月何時了，\n往事知多少？\n小樓昨夜又東風，\n故國不堪回首月明中！\n雕闌玉砌應猶在，\n只是朱顏改。\n問君能有幾多愁？\n恰似一江春水向東流！",
+   "highlight_orig": [
+    "故國不堪回首月明中"
+   ],
+   "text_en": "Spring flowers, autumn moon: when will they end?\nHow much of the past do I remember?\nLast night the east wind came again to my little tower;\nin the bright moon I cannot bear to look back towards my old land.\nThe carved railings and marble steps must still be there;\nonly the rosy faces have changed.\nYou ask how much sorrow I can hold?\nAs much as a river of spring water flowing east.",
+   "highlight_en": [
+    "I cannot bear to look back towards my old land"
+   ],
+   "text_zh": "春花秋月何时了，\n往事知多少？\n小楼昨夜又东风，\n故国不堪回首月明中！\n雕阑玉砌应犹在，\n只是朱颜改。\n问君能有几多愁？\n恰似一江春水向东流！",
+   "highlight_zh": [
+    "故国不堪回首月明中"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 虞美人 (春花秋月何時了)"
+  },
+  {
+   "id": "cn-mhr-1",
+   "book_id": "dongting-lake-to-minister-zhang",
+   "place_ids": [
+    "cn-yueyang-tower"
+   ],
+   "location": "The whole poem",
+   "location_zh": "全诗",
+   "text_orig": "八月湖水平，涵虛混太清。\n氣蒸雲夢澤，波撼岳陽城。\n欲濟無舟楫，端居恥聖明。\n坐觀垂釣者，徒有羨魚情。",
+   "highlight_orig": [
+    "波撼岳陽城"
+   ],
+   "text_en": "In the eighth month the lake lies level with its banks,\nholding the void, one with the clear sky.\nIts vapours steam over the Yunmeng marshes;\nits waves shake the walls of Yueyang.\nI would cross, but have no boat or oar;\nto sit idle shames me in so bright a reign.\nI sit and watch the men who fish,\nand have only the longing for fish.",
+   "highlight_en": [
+    "its waves shake the walls of Yueyang"
+   ],
+   "text_zh": "八月湖水平，涵虚混太清。\n气蒸云梦泽，波撼岳阳城。\n欲济无舟楫，端居耻圣明。\n坐观垂钓者，徒有羡鱼情。",
+   "highlight_zh": [
+    "波撼岳阳城"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 望洞庭湖贈張丞相"
+  },
+  {
+   "id": "cn-guazhou-1",
+   "book_id": "moored-at-guazhou",
+   "place_ids": [
+    "cn-guazhou"
+   ],
+   "location": "The whole poem",
+   "location_zh": "全诗",
+   "text_orig": "京口瓜洲一水間，鐘山只隔數重山。\n春風自綠江南岸，明月何時照我還。",
+   "highlight_orig": [
+    "京口瓜洲一水間"
+   ],
+   "text_en": "Jingkou and Guazhou, only a stretch of water between;\nZhongshan only a few hills beyond.\nThe spring wind greens the south bank of the river all on its own;\nwhen will the bright moon light my way home?",
+   "highlight_en": [
+    "Jingkou and Guazhou"
+   ],
+   "text_zh": "京口瓜洲一水间，钟山只隔数重山。\n春风自绿江南岸，明月何时照我还。",
+   "highlight_zh": [
+    "京口瓜洲一水间"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 泊船瓜洲"
+  },
+  {
+   "id": "cn-wuyi-1",
+   "book_id": "wuyi-lane-poem",
+   "place_ids": [
+    "cn-wuyi-lane"
+   ],
+   "location": "The whole poem",
+   "location_zh": "全诗",
+   "text_orig": "朱雀橋邊野草花，\n烏衣巷口夕陽斜。\n舊時王謝堂前燕，\n飛入尋常百姓家。",
+   "highlight_orig": [
+    "烏衣巷口夕陽斜"
+   ],
+   "text_en": "By Vermilion Bird Bridge the wild grasses flower;\nat the mouth of Wuyi Lane the evening sun slants.\nThe swallows that nested in the halls of the Wangs and the Xies\nnow fly into the houses of ordinary people.",
+   "highlight_en": [
+    "at the mouth of Wuyi Lane"
+   ],
+   "text_zh": "朱雀桥边野草花，\n乌衣巷口夕阳斜。\n旧时王谢堂前燕，\n飞入寻常百姓家。",
+   "highlight_zh": [
+    "乌衣巷口夕阳斜"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 烏衣巷"
+  },
+  {
+   "id": "cn-yanmen-1",
+   "book_id": "song-of-yanmen",
+   "place_ids": [
+    "cn-yanmen-pass"
+   ],
+   "location": "The whole poem",
+   "location_zh": "全诗",
+   "text_orig": "黑雲壓城城欲摧，甲光向日金鱗開。\n角聲滿天秋色裏，塞上燕脂凝夜紫。\n半卷紅旗臨易水，霜重鼓寒聲不起。\n報君黃金臺上意，提攜玉龍為君死！",
+   "highlight_orig": [
+    "黑雲壓城城欲摧"
+   ],
+   "text_en": "Black clouds press on the city; the city is about to break;\narmour flashes in the sun like opening golden scales.\nBugles fill the sky in the colours of autumn;\non the frontier, rouge-red earth congeals to purple in the night.\nRed banners half furled, they near the River Yi;\nthe frost is heavy, the drums are cold, their sound will not rise.\nTo repay the king's favour shown on the Golden Terrace,\nI take up my jade dragon sword and die for my lord.",
+   "highlight_en": [
+    "Black clouds press on the city"
+   ],
+   "text_zh": "黑云压城城欲摧，甲光向日金鳞开。\n角声满天秋色里，塞上燕脂凝夜紫。\n半卷红旗临易水，霜重鼓寒声不起。\n报君黄金台上意，提携玉龙为君死！",
+   "highlight_zh": [
+    "黑云压城城欲摧"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 雁門太守行"
+  },
+  {
+   "id": "cn-huoshan-1",
+   "book_id": "fire-mountain-clouds",
+   "place_ids": [
+    "cn-flaming-mountains"
+   ],
+   "location": "The opening lines",
+   "location_zh": "开头四句",
+   "text_orig": "火山突兀赤亭口，火山五月火雲厚。\n火雲滿山凝未開，飛鳥千里不敢來。",
+   "highlight_orig": [
+    "火山突兀赤亭口"
+   ],
+   "text_en": "The fire mountain looms up at the Chiting pass;\nin the fifth month the fire clouds lie thick on it.\nThe fire clouds fill the mountain and will not break;\nno bird for a thousand li dares come near.",
+   "highlight_en": [
+    "The fire mountain looms up"
+   ],
+   "text_zh": "火山突兀赤亭口，火山五月火云厚。\n火云满山凝未开，飞鸟千里不敢来。",
+   "highlight_zh": [
+    "火山突兀赤亭口"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 火山雲歌送別"
+  },
+  {
+   "id": "cn-whc-1",
+   "book_id": "watching-the-tide",
+   "place_ids": [
+    "cn-huxin-pavilion"
+   ],
+   "location": "The first stanza and the start of the second",
+   "location_zh": "上阕和下阕开头",
+   "text_orig": "東南形勝，三吳都會，錢塘自古繁華。\n煙柳畫橋，風簾翠幕，參差十萬人家。\n雲樹繞堤沙，怒濤卷霜雪，天塹無涯。\n市列珠璣，戶盈羅綺，競豪奢。\n重湖疊巘清嘉。\n有三秋桂子，十里荷花。",
+   "highlight_orig": [
+    "錢塘自古繁華",
+    "重湖疊巘清嘉"
+   ],
+   "text_en": "The finest land of the south-east, the capital of the three Wu:\nQiantang has been rich and splendid since ancient times.\nMisty willows and painted bridges, wind screens and kingfisher curtains,\nand a hundred thousand houses, high and low.\nClouds of trees circle the sandy dykes;\nangry waves roll up frost and snow; the river moat has no end.\nThe markets show pearls, the houses are full of silks; they vie in luxury.\nThe double lake and folded peaks are clear and lovely.\nThere are osmanthus in the three months of autumn, and ten li of lotus.",
+   "highlight_en": [
+    "Qiantang has been rich and splendid",
+    "The double lake"
+   ],
+   "text_zh": "东南形胜，三吴都会，钱塘自古繁华。\n烟柳画桥，风帘翠幕，参差十万人家。\n云树绕堤沙，怒涛卷霜雪，天堑无涯。\n市列珠玑，户盈罗绮，竞豪奢。\n重湖叠𪩘清嘉。\n有三秋桂子，十里荷花。",
+   "highlight_zh": [
+    "钱塘自古繁华",
+    "重湖叠𪩘清嘉"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 望海潮 (柳永)"
+  },
+  {
+   "id": "cn-hgq-1",
+   "book_id": "autumn-in-the-han-palace",
+   "place_ids": [
+    "cn-zhaojun-tomb"
+   ],
+   "location": "Act 3, at the frontier",
+   "location_zh": "第三折，边塞",
+   "text_orig": "漢朝皇帝，妾身今生已矣，尚待來生也。〔做跳江科〕〔番王驚救不及，歎科，云〕嗨，可惜可惜！昭君不肯入番，投江而死。罷罷罷，就葬在此江邊，號為青塚者。",
+   "highlight_orig": [
+    "號為青塚者"
+   ],
+   "text_en": "Emperor of Han, this life of mine is over; I will wait for the next. (She leaps into the river.) (The Khan, startled, is too late to save her; he sighs:) Alas, what a pity! Zhaojun would not enter our land, and threw herself into the river and died. Enough, enough: bury her here by the river, and call it the Green Tomb.",
+   "highlight_en": [
+    "the Green Tomb"
+   ],
+   "text_zh": "汉朝皇帝，妾身今生已矣，尚待来生也。〔做跳江科〕〔番王惊救不及，叹科，云〕嗨，可惜可惜！昭君不肯入番，投江而死。罢罢罢，就葬在此江边，号为青冢者。",
+   "highlight_zh": [
+    "号为青冢者"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 破幽夢孤雁漢宮秋"
+  },
+  {
+   "id": "cn-csd-1",
+   "book_id": "palace-of-eternal-youth",
+   "place_ids": [
+    "cn-huaqing-palace"
+   ],
+   "location": "Scene 22, 'The Secret Vow'",
+   "location_zh": "第二十二出《密誓》",
+   "text_orig": "雙星在上，我李隆基與楊玉環，〔旦合〕情重恩深，願世世生生，共為夫婦，永不相離。有渝此盟，雙星鑒之。\n…\n【尾聲】長生殿裏盟私訂。",
+   "highlight_orig": [
+    "長生殿裏盟私訂"
+   ],
+   "text_en": "With the twin stars above us, I, Li Longji, and Yang Yuhuan (Lady Yang joins in) deep in love and favour, vow to be husband and wife in every life to come and never to part. If we break this vow, let the twin stars bear witness.\n…\n(Coda) In the Hall of Long Life we have sworn our secret vow.",
+   "highlight_en": [
+    "In the Hall of Long Life"
+   ],
+   "text_zh": "双星在上，我李隆基与杨玉环，〔旦合〕情重恩深，愿世世生生，共为夫妇，永不相离。有渝此盟，双星鉴之。\n…\n【尾声】长生殿里盟私订。",
+   "highlight_zh": [
+    "长生殿里盟私订"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 長生殿/22"
+  },
+  {
+   "id": "cn-xqoj-1",
+   "book_id": "xian-qing-ou-ji",
+   "place_ids": [
+    "cn-jiezi-garden"
+   ],
+   "location": "Houses, 'Windows and Balustrades'",
+   "location_zh": "居室部·窗栏第二",
+   "text_orig": "窗棂以明透为先，栏杆以玲珑为主，然此皆属第二义；具首重者，止在一字之坚，坚而后论工拙。",
+   "highlight_orig": [
+    "一字之坚"
+   ],
+   "text_en": "For a window lattice, letting the light through comes first; for a balustrade, openwork comes first. Yet both are secondary. What matters most comes down to one word, strength: only when a thing is strong can one go on to ask whether it is finely made.",
+   "highlight_en": [
+    "one word, strength"
+   ],
+   "text_zh": "窗棂以明透为先，栏杆以玲珑为主，然此皆属第二义；具首重者，止在一字之坚，坚而后论工拙。",
+   "highlight_zh": [
+    "一字之坚"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 閑情偶寄/居室部/窗欄第二"
+  },
+  {
+   "id": "cn-jihai-1",
+   "book_id": "jihai-poems",
+   "place_ids": [
+    "cn-gong-zizhen-memorial"
+   ],
+   "location": "No. 5, leaving Beijing",
+   "location_zh": "其五，出京",
+   "text_orig": "浩蕩離愁白日斜，吟鞭東指即天涯。\n落紅不是無情物，化作春泥更護花。",
+   "highlight_orig": [
+    "落紅不是無情物"
+   ],
+   "text_en": "Boundless the sorrow of parting as the white sun sinks;\nI point my whip east, and there is the end of the world.\nFallen petals are not without feeling:\nthey turn to spring earth to shelter the flowers.",
+   "highlight_en": [
+    "Fallen petals are not without feeling"
+   ],
+   "text_zh": "浩荡离愁白日斜，吟鞭东指即天涯。\n落红不是无情物，化作春泥更护花。",
+   "highlight_zh": [
+    "落红不是无情物"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 己亥雜詩"
+  },
+  {
+   "id": "cn-jihai-2",
+   "book_id": "jihai-poems",
+   "place_ids": [
+    "cn-gong-zizhen-memorial"
+   ],
+   "location": "No. 149, home in Hangzhou, with his own note",
+   "location_zh": "其一百四十九，回到杭州，附自注",
+   "text_orig": "祇將媿汗溼萊衣\n悔極堂堂歲月違\n世事滄桑心事定\n此生一跌莫全非\n於七月初九日到杭州家大人時年七十有三倚門望久矣",
+   "highlight_orig": [
+    "到杭州"
+   ],
+   "text_en": "I bring only sweat of shame to wet the coat of a dutiful son;\nI deeply regret the fine years I let go by.\nThe world changes like sea and mulberry field, but my heart is settled;\none fall in this life does not make it all a failure.\nI reached Hangzhou on the ninth day of the seventh month; my father, then seventy-three, had long been watching at the door.",
+   "highlight_en": [
+    "I reached Hangzhou"
+   ],
+   "text_zh": "只将愧汗湿莱衣\n悔极堂堂岁月违\n世事沧桑心事定\n此生一跌莫全非\n于七月初九日到杭州家大人时年七十有三倚门望久矣",
+   "highlight_zh": [
+    "到杭州"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 己亥雜詩"
+  },
+  {
+   "id": "cn-sgz-1",
+   "book_id": "records-of-the-three-kingdoms",
+   "place_ids": [
+    "cn-wuzhangyuan"
+   ],
+   "location": "Biography of Zhuge Liang",
+   "location_zh": "《诸葛亮传》",
+   "text_orig": "十二年春，亮悉大眾由斜谷出，以流馬運，據武功五丈原，與司馬宣王對於渭南。\n…\n其年八月，亮疾病，卒于軍，時年五十四。",
+   "highlight_orig": [
+    "五丈原"
+   ],
+   "text_en": "In the spring of the twelfth year, Zhuge Liang led his whole army out through the Xie valley, carrying supplies on 'flowing horses', and took his stand on the Wuzhang Plain at Wugong, facing Sima Yi south of the Wei.\n…\nIn the eighth month of that year Liang fell ill and died in camp, aged fifty-four.",
+   "highlight_en": [
+    "the Wuzhang Plain"
+   ],
+   "text_zh": "十二年春，亮悉大众由斜谷出，以流马运，据武功五丈原，与司马宣王对于渭南。\n…\n其年八月，亮疾病，卒于军，时年五十四。",
+   "highlight_zh": [
+    "五丈原"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 三國志 (維基文庫點校本)/卷35"
+  },
+  {
+   "id": "cn-bld-1",
+   "book_id": "white-deer-grotto-articles",
+   "place_ids": [
+    "cn-bailudong"
+   ],
+   "location": "The opening",
+   "location_zh": "开头",
+   "text_orig": "父子有親。君臣有義。夫婦有别。長幼有序。朋友有信。右五教之目。堯舜使契為司徒。敬敷五教。即此是也。學者學此而已。而其所以學之之序。亦有五焉。其别如左。博學之。審問之。慎思之。明辨之。篤行之。",
+   "highlight_orig": [
+    "篤行之"
+   ],
+   "text_en": "Between father and son, affection. Between lord and minister, duty. Between husband and wife, distinction. Between old and young, order. Between friends, trust. These are the five teachings. Yao and Shun made Xie minister of instruction to spread these five teachings with reverence, and this is what they meant. This and nothing else is what the student learns. In learning there is also an order of five steps, set out on the left: study widely; question closely; think carefully; distinguish clearly; act earnestly.",
+   "highlight_en": [
+    "act earnestly"
+   ],
+   "text_zh": "父子有亲。君臣有义。夫妇有别。长幼有序。朋友有信。右五教之目。尧舜使契为司徒。敬敷五教。即此是也。学者学此而已。而其所以学之之序。亦有五焉。其别如左。博学之。审问之。慎思之。明辨之。笃行之。",
+   "highlight_zh": [
+    "笃行之"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 白鹿洞書院學規"
+  },
+  {
+   "id": "cn-sjz-1",
+   "book_id": "commentary-on-the-water-classic",
+   "place_ids": [
+    "cn-baidicheng"
+   ],
+   "location": "Book 34, the River, the Three Gorges",
+   "location_zh": "卷三十四《江水》，三峡",
+   "text_orig": "自三峽七百里中，兩岸連山，略無闕處。重巖疊嶂，隱天蔽日，自非停午夜分，不見曦月。至于夏水襄陵，沿溯阻絶，或王命急宣，有時朝發白帝，暮到江陵，其間千二百里，雖乘奔御風，不以疾也。",
+   "highlight_orig": [
+    "朝發白帝"
+   ],
+   "text_en": "Through the seven hundred li of the Three Gorges, mountains line both banks without a gap. Cliff upon cliff, peak upon peak, they hide the sky and shut out the sun; unless it is noon or midnight you see neither sun nor moon. When the summer floods rise over the hills, the way up and down the river is cut; but when a royal order must be sent in haste, a boat may leave Baidi at dawn and reach Jiangling by dusk, twelve hundred li, and not even a galloping horse or the wind itself could go faster.",
+   "highlight_en": [
+    "leave Baidi at dawn"
+   ],
+   "text_zh": "自三峡七百里中，两岸连山，略无阙处。重岩叠嶂，隐天蔽日，自非停午夜分，不见曦月。至于夏水襄陵，沿溯阻绝，或王命急宣，有时朝发白帝，暮到江陵，其间千二百里，虽乘奔御风，不以疾也。",
+   "highlight_zh": [
+    "朝发白帝"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 水經注/34"
+  },
+  {
+   "id": "cn-xyj-tang-1",
+   "book_id": "great-tang-records",
+   "place_ids": [
+    "cn-big-wild-goose-pagoda"
+   ],
+   "location": "Book 12, east of Khotan",
+   "location_zh": "卷十二，瞿萨旦那国以东",
+   "text_orig": "從此東行，入大流沙。沙則流漫，聚散隨風，人行無跡，遂多迷路。四遠茫茫，莫知所指，是以往來者聚遺骸以記之。",
+   "highlight_orig": [
+    "聚遺骸以記之"
+   ],
+   "text_en": "From here, going east, one enters the great moving sands. The sand drifts and flows, gathering and scattering with the wind; travellers leave no tracks and many lose their way. On every side it stretches without bound and no one knows which way to go, so those who pass gather up the bones of the dead to mark the way.",
+   "highlight_en": [
+    "gather up the bones of the dead"
+   ],
+   "text_zh": "从此东行，入大流沙。沙则流漫，聚散随风，人行无迹，遂多迷路。四远茫茫，莫知所指，是以往来者聚遗骸以记之。",
+   "highlight_zh": [
+    "聚遗骸以记之"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 大唐西域記/12"
+  },
+  {
+   "id": "cn-lhs-1",
+   "book_id": "peanuts-xu-dishan",
+   "place_ids": [
+    "cn-pokfulam-cemetery"
+   ],
+   "location": "The father speaks",
+   "location_zh": "父亲的话",
+   "text_orig": "爹爹說：「花生底用處固然很多；但有一樣是很可貴的。這小小的豆不像那好看的蘋果、桃子、石榴，把他們底果實懸在枝上，鮮紅嫩綠的顏色，令人一望而發生羨慕底心。他只把果子埋在地底，等到成熟，才容人把他挖出來，你們偶然看見一棵花生瑟縮地長在地上，不能立刻辨出他有沒有果實，非得等到你接觸他才能知道。」",
+   "highlight_orig": [
+    "他只把果子埋在地底"
+   ],
+   "text_en": "Father said: 'Peanuts have many uses, but one thing about them is especially precious. These small beans are not like the handsome apples, peaches and pomegranates, which hang their fruit on the branches in bright reds and tender greens, so that anyone who looks at them envies them. The peanut buries its fruit in the ground and only lets people dig it out when it is ripe. If you happen to see a peanut plant crouching on the ground, you cannot tell at once whether it has fruit; you have to touch it before you know.'",
+   "highlight_en": [
+    "buries its fruit in the ground"
+   ],
+   "text_zh": "爹爹说：“花生底用处固然很多；但有一样是很可贵的。这小小的豆不像那好看的苹果、桃子、石榴，把他们底果实悬在枝上，鲜红嫩绿的颜色，令人一望而发生羡慕底心。他只把果子埋在地底，等到成熟，才容人把他挖出来，你们偶然看见一棵花生瑟缩地长在地上，不能立刻辨出他有没有果实，非得等到你接触他才能知道。”",
+   "highlight_zh": [
+    "他只把果子埋在地底"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 落花生 (許地山)"
+  },
+  {
+   "id": "cn-kuyu-1",
+   "book_id": "bitter-rain",
+   "place_ids": [
+    "cn-lu-xun-native-place"
+   ],
+   "location": "A letter to Sun Fuyuan, July 1924",
+   "location_zh": "致孙伏园信，1924 年 7 月",
+   "text_orig": "但臥在烏篷船裡，靜聽打篷的雨聲，加上欸乃的櫓聲以及“靠塘來，靠下去”的呼聲，卻是一種夢似的詩境。",
+   "highlight_orig": [
+    "烏篷船"
+   ],
+   "text_en": "But lying in a black-awning boat, listening to the rain beat on the awning, with the creak of the oar and the boatmen's calls of 'Pull in to the bank! Keep her off!', is a dreamlike, poetic world.",
+   "highlight_en": [
+    "a black-awning boat"
+   ],
+   "text_zh": "但卧在乌篷船里，静听打篷的雨声，加上欸乃的橹声以及“靠塘来，靠下去”的呼声，却是一种梦似的诗境。",
+   "highlight_zh": [
+    "乌篷船"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 苦雨 (周作人)"
+  },
+  {
+   "id": "cn-40-1",
+   "book_id": "autobiography-at-forty",
+   "place_ids": [
+    "cn-hu-shi-shangzhuang"
+   ],
+   "location": "Prologue, 'My Mother's Betrothal'",
+   "location_zh": "序幕《我的母亲的订婚》",
+   "text_orig": "太子會是我們家鄉秋天最熱鬧的神會，但這一年的太子會卻使許多人失望。\n…\n馮順弟攙著她的兄弟，跟著她的姑媽，站在路邊石磴上看會。她今年十四歲了，家在十裡外的中屯，有個姑媽嫁在上莊，今年輪著上莊做會，故她的姑丈家接她姐弟來看會。",
+   "highlight_orig": [
+    "上莊"
+   ],
+   "text_en": "The festival of the Prince was the liveliest temple festival of autumn in our home country, but that year the festival disappointed many people.\n…\nFeng Shundi, holding her little brother by the hand, followed her aunt and stood on a stone step by the road to watch the procession. She was fourteen that year. Her home was at Zhongtun, ten li away, and she had an aunt married into Shangzhuang; this year it was Shangzhuang's turn to hold the festival, so her aunt's family had brought her and her brother to watch.",
+   "highlight_en": [
+    "Shangzhuang"
+   ],
+   "text_zh": "太子会是我们家乡秋天最热闹的神会，但这一年的太子会却使许多人失望。\n…\n冯顺弟搀着她的兄弟，跟着她的姑妈，站在路边石磴上看会。她今年十四岁了，家在十里外的中屯，有个姑妈嫁在上庄，今年轮着上庄做会，故她的姑丈家接她姐弟来看会。",
+   "highlight_zh": [
+    "上庄"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 四十自述/序幕"
+  },
+  {
+   "id": "cn-dai-1",
+   "book_id": "with-my-maimed-hand",
+   "place_ids": [
+    "cn-tai-kwun"
+   ],
+   "location": "The opening, written 3 July 1942",
+   "location_zh": "开头，1942 年 7 月 3 日",
+   "text_orig": "我用殘損的手掌\n摸索這廣大的土地：\n這一角已變成灰燼，\n那一角祇是血和泥；",
+   "highlight_orig": [
+    "殘損的手掌"
+   ],
+   "text_en": "With my maimed hand\nI feel my way across this vast land:\nthis corner has turned to ash,\nthat corner is only blood and mud;",
+   "highlight_en": [
+    "my maimed hand"
+   ],
+   "text_zh": "我用残损的手掌\n摸索这广大的土地：\n这一角已变成灰烬，\n那一角只是血和泥；",
+   "highlight_zh": [
+    "残损的手掌"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 我用殘損的手掌"
+  },
+  {
+   "id": "cn-nhh-1",
+   "book_id": "flower-in-a-sea-of-sin",
+   "place_ids": [
+    "cn-zeng-garden"
+   ],
+   "location": "Chapter 1",
+   "location_zh": "第一回",
+   "text_orig": "如今先說個極野蠻自由的奴隸國。在地球五大洋之外，哥倫布未闢，麥哲倫不到的地方，是一個大大的海，叫做「孽海」。那海裡頭有一個島，叫做「奴樂島」。",
+   "highlight_orig": [
+    "「奴樂島」"
+   ],
+   "text_en": "Let me first tell of a slave nation that was free in the most savage way. Beyond the five great oceans of the globe, where Columbus never opened a way and Magellan never came, there is a great sea called the Sea of Sin. In that sea there is an island called the Island of Happy Slaves.",
+   "highlight_en": [
+    "the Island of Happy Slaves"
+   ],
+   "text_zh": "如今先说个极野蛮自由的奴隶国。在地球五大洋之外，哥伦布未辟，麦哲伦不到的地方，是一个大大的海，叫做“孽海”。那海里头有一个岛，叫做“奴乐岛”。",
+   "highlight_zh": [
+    "“奴乐岛”"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 孽海花/01"
+  },
+  {
+   "id": "fr-desc-1",
+   "book_id": "discourse-on-the-method",
+   "place_ids": [
+    "fr-descartes-town"
+   ],
+   "location": "Part 1, the opening",
+   "location_zh": "第一部分开头",
+   "text_orig": "Le bon sens est la chose du monde la mieux partagée; car chacun pense en être si bien pourvu, que ceux même qui sont les plus difficiles à contenter en toute autre chose n'ont point coutume d'en désirer plus qu'ils en ont.",
+   "highlight_orig": [
+    "la chose du monde la mieux partagée"
+   ],
+   "text_en": "Good sense is the most fairly shared thing in the world; for everyone thinks himself so well provided with it that even those who are hardest to please in everything else do not usually want more of it than they have.",
+   "highlight_en": [
+    "the most fairly shared thing in the world"
+   ],
+   "text_zh": "良知是世上分配得最公平的东西；因为每个人都以为自己的良知很充足，连那些在别的事情上最难满足的人，通常也不想要比已有的更多。",
+   "highlight_zh": [
+    "世上分配得最公平的东西"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #13846"
+  },
+  {
+   "id": "fr-lac-1",
+   "book_id": "le-lac",
+   "place_ids": [
+    "fr-lac-du-bourget"
+   ],
+   "location": "Stanzas 2 and 6",
+   "location_zh": "第二节和第六节",
+   "text_orig": "Ô lac ! l’année à peine a fini sa carrière,\nEt près des flots chéris qu’elle devoit revoir,\nRegarde ! je viens seul m’asseoir sur cette pierre\nOù tu la vis s’asseoir !\n…\n« Ô temps ! suspends ton vol ; et vous, heures propices\n« Suspendez votre cours :\n« Laissez-nous savourer les rapides délices\n« Des plus beaux de nos jours !",
+   "highlight_orig": [
+    "je viens seul"
+   ],
+   "text_en": "O lake! the year has hardly run its course,\nand by the dear waters she was to see again,\nlook! I come alone to sit on this stone\nwhere you saw her sit!\n…\n'O time, suspend your flight; and you, kind hours,\nsuspend your course:\nlet us taste the swift delights\nof the loveliest of our days!'",
+   "highlight_en": [
+    "I come alone"
+   ],
+   "text_zh": "湖啊！一年还没有走完它的路程，\n在她本该重见的、亲爱的波浪旁，\n你看！我独自来坐在这块石头上，\n你曾看见她坐在这里！\n…\n“时间啊，停下你的飞翔；还有你们，美好的时辰，\n停下你们的脚步：\n让我们品尝这转瞬即逝的欢乐，\n这一生中最美的日子！”",
+   "highlight_zh": [
+    "我独自来"
+   ],
+   "translation": "own",
+   "checked": "French Wikisource, Méditations poétiques (éd. originale 1820)/Le Lac"
+  },
+  {
+   "id": "fr-gm-1",
+   "book_id": "le-grand-meaulnes",
+   "place_ids": [
+    "fr-epineuil-school"
+   ],
+   "location": "Part 1, chapter 1, 'The Boarder'",
+   "location_zh": "第一部第一章《寄宿生》",
+   "text_orig": "Il arriva chez nous un dimanche de novembre 189...\n…\nNous habitions les bâtiments du Cours Supérieur de Sainte-Agathe.\n…\nUne longue maison rouge, avec cinq portes vitrées, sous des vignes vierges, à l'extrémité du bourg;",
+   "highlight_orig": [
+    "Une longue maison rouge"
+   ],
+   "text_en": "He came to us one Sunday in November 189...\n…\nWe lived in the buildings of the Cours Supérieur at Sainte-Agathe.\n…\nA long red house, with five glazed doors, under Virginia creeper, at the far end of the village;",
+   "highlight_en": [
+    "A long red house"
+   ],
+   "text_zh": "他是 189… 年 11 月的一个星期天来到我们家的。\n…\n我们住在圣阿加特高级小学的校舍里。\n…\n一座长长的红房子，有五扇玻璃门，爬满了五叶地锦，在镇子的尽头；",
+   "highlight_zh": [
+    "一座长长的红房子"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #5781"
+  },
+  {
+   "id": "it-gibbon-1",
+   "book_id": "decline-and-fall",
+   "place_ids": [
+    "it-musei-capitolini"
+   ],
+   "location": "Gibbon's Memoirs, on how the book began",
+   "location_zh": "吉本《回忆录》，讲这部书的缘起",
+   "text_en": "It was at Rome, on the 15th of October 1764, as I sat musing amidst the ruins of the Capitol, while the bare-footed fryars were singing vespers in the temple of Jupiter, that the idea of writing the decline and fall of the city first started to my mind.",
+   "highlight_en": [
+    "amidst the ruins of the Capitol"
+   ],
+   "text_zh": "那是在罗马，1764 年 10 月 15 日，我坐在卡比托利欧的废墟中沉思，赤足的修士们正在朱庇特神庙里唱晚祷，就在这时，我心里第一次生出了写这座城市衰亡史的念头。",
+   "highlight_zh": [
+    "坐在卡比托利欧的废墟中"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #6031 (Memoirs of My Life and Writings)"
+  },
+  {
+   "id": "it-ruskin-1",
+   "book_id": "stones-of-venice",
+   "place_ids": [
+    "it-st-marks"
+   ],
+   "location": "Volume 2, 'St. Mark's'",
+   "location_zh": "第二卷《圣马可教堂》",
+   "text_en": "a multitude of pillars and white domes, clustered into a long low pyramid of colored light; a treasure-heap, it seems, partly of gold, and partly of opal and mother-of-pearl, hollowed beneath into five great vaulted porches, ceiled with fair mosaic, and beset with sculpture of alabaster, clear as amber and delicate as ivory",
+   "highlight_en": [
+    "a multitude of pillars and white domes"
+   ],
+   "text_zh": "一大群柱子和白色的穹顶，聚成一座长而低的、彩色光芒的金字塔；看上去像一堆珍宝，一半是黄金，一半是蛋白石和珍珠母，底下凿成五个巨大的拱顶门廊，顶上镶着精美的马赛克，四周满是雪花石膏的雕刻，像琥珀一样明净，像象牙一样细致",
+   "highlight_zh": [
+    "一大群柱子和白色的穹顶"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #30755"
+  },
+  {
+   "id": "it-cgw-1",
+   "book_id": "casa-guidi-windows",
+   "place_ids": [
+    "it-casa-guidi"
+   ],
+   "location": "Part 1, stanza 1",
+   "location_zh": "第一部第一节",
+   "text_en": "I HEARD last night a little child go singing\n'Neath Casa Guidi windows, by the church,\n\"O bella libertà, O bella!\" stringing\nThe same words still on notes he went in search\nSo high for, you concluded the upspringing\nOf such a nimble bird to sky from perch\nMust leave the whole bush in a tremble green;",
+   "highlight_en": [
+    "Casa Guidi windows"
+   ],
+   "text_zh": "昨夜我听见一个小孩唱着歌走过\n圭迪府的窗下，就在教堂旁边，\n“啊，美丽的自由，啊，美丽！”他把\n同样的词一遍遍串在音符上，往那么高的地方去找，\n高得叫人觉得，这样一只灵巧的鸟\n从枝头一跃飞上天空，\n定会让整丛灌木都在绿色中颤动；",
+   "highlight_zh": [
+    "圭迪府的窗下"
+   ],
+   "translation": "own",
+   "checked": "English Wikisource, Prometheus Bound, and other poems/Casa Guidi Windows (1851)"
+  },
+  {
+   "id": "uk-nfn-1",
+   "book_id": "news-from-nowhere",
+   "place_ids": [
+    "uk-kelmscott-manor"
+   ],
+   "location": "Chapter 31, Ellen at the old house",
+   "location_zh": "第三十一章，埃伦在老房子前",
+   "text_en": "\"Yes, friend, this is what I came out for to see; this many-gabled old house built by the simple country-folk of the long-past times, regardless of all the turmoil that was going on in cities and courts, is lovely still amidst all the beauty which these latter days have created; and I do not wonder at our friends tending it carefully and making much of it. It seems to me as if it had waited for these happy days, and held in it the gathered crumbs of happiness of the confused and turbulent past.\"",
+   "highlight_en": [
+    "this many-gabled old house"
+   ],
+   "text_zh": "“是的，朋友，我出来就是为了看这个；这座有许多山墙的老房子，是很久以前淳朴的乡下人造的，那时城里和宫廷里有什么纷乱，他们都不管；如今在这新时代创造的一切美好之中，它仍然可爱；我们的朋友们细心照料它、看重它，我一点也不奇怪。我觉得它好像一直在等着这些幸福的日子，把那个混乱动荡的过去里的点点幸福都收藏了起来。”",
+   "highlight_zh": [
+    "这座有许多山墙的老房子"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #3261"
+  },
+  {
+   "id": "it-pliny-1",
+   "book_id": "pliny-letters",
+   "place_ids": [
+    "it-miseno"
+   ],
+   "location": "Book 6, letter 16, to Tacitus",
+   "location_zh": "第六卷第十六封，致塔西佗",
+   "text_orig": "erat Miseni classemque imperio praesens regebat. nonum Kal. Septembres hora fere septima mater mea indicat ei apparere nubem inusitata et magnitudine et specie.",
+   "highlight_orig": [
+    "erat Miseni"
+   ],
+   "text_en": "He was at Misenum, in personal command of the fleet. On the ninth day before the Kalends of September, at about the seventh hour, my mother told him that a cloud of unusual size and shape had appeared.",
+   "highlight_en": [
+    "He was at Misenum"
+   ],
+   "text_zh": "他当时在米塞努姆，亲自指挥舰队。九月朔日前的第九天，大约第七个时辰，我母亲告诉他，天上出现了一片大小和形状都很不寻常的云。",
+   "highlight_zh": [
+    "他当时在米塞努姆"
+   ],
+   "translation": "own",
+   "checked": "Latin Wikisource, Epistularum libri decem (Keil, 1870)/Liber VI/Epistula 16"
+  },
+  {
+   "id": "dz-apul-1",
+   "book_id": "the-golden-ass",
+   "place_ids": [
+    "dz-madauros"
+   ],
+   "location": "Book 11, chapter 27",
+   "location_zh": "第十一卷第二十七章",
+   "text_orig": "et de eius ore, quo singulorum fata dictat, audisse mitti sibi Madaurensem, sed admodum pauperem",
+   "highlight_orig": [
+    "Madaurensem"
+   ],
+   "text_en": "and that from the mouth of the great god, who tells each man his fate, he had heard that a man of Madauros was being sent to him, a very poor one",
+   "highlight_en": [
+    "a man of Madauros"
+   ],
+   "text_zh": "并且从那位宣告每个人命运的大神口中听说，有一个马道鲁斯人要被派到他那里来，是个很穷的人",
+   "highlight_zh": [
+    "一个马道鲁斯人"
+   ],
+   "translation": "own",
+   "checked": "Latin Wikisource, Metamorphoses (Apuleius)/Liber XI"
+  },
+  {
+   "id": "es-mart-1",
+   "book_id": "martial-epigrams",
+   "place_ids": [
+    "es-bilbilis"
+   ],
+   "location": "Book 12, epigram 18, to Juvenal",
+   "location_zh": "第十二卷第十八首，致尤维纳利斯",
+   "text_orig": "Me multos repetita post Decembres\nAccepit mea rusticumque fecit\nAuro Bilbilis et superba ferro.",
+   "highlight_orig": [
+    "Bilbilis"
+   ],
+   "text_en": "Me, come back after many Decembers,\nmy own Bilbilis has taken in and made a countryman,\nBilbilis, proud of its gold and its iron.",
+   "highlight_en": [
+    "my own Bilbilis"
+   ],
+   "text_zh": "过了许多个十二月，我又回来了，\n我的比尔比利斯收留了我，让我成了乡下人，\n这座以黄金和钢铁自豪的比尔比利斯。",
+   "highlight_zh": [
+    "我的比尔比利斯"
+   ],
+   "translation": "own",
+   "checked": "Latin Wikisource, Epigrammata (Martialis)/Liber XII"
+  },
+  {
+   "id": "de-unrat-1",
+   "book_id": "professor-unrat",
+   "place_ids": [
+    "de-katharineum"
+   ],
+   "location": "Chapter 1, the opening",
+   "location_zh": "第一章开头",
+   "text_orig": "Da er Raat hieß, nannte die ganze Schule ihn Unrat. Nichts konnte einfacher und natürlicher sein.",
+   "highlight_orig": [
+    "Unrat"
+   ],
+   "text_en": "Since his name was Raat, the whole school called him Unrat, 'garbage'. Nothing could be simpler or more natural.",
+   "highlight_en": [
+    "Unrat"
+   ],
+   "text_zh": "因为他姓拉特，全校都叫他“翁拉特”，就是“垃圾”。没有什么比这更简单、更自然的了。",
+   "highlight_zh": [
+    "“翁拉特”"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #35264"
+  },
+  {
+   "id": "ru-tyut-1",
+   "book_id": "tyutchev-poems",
+   "place_ids": [
+    "ru-ovstug"
+   ],
+   "location": "'And so I have seen you again', 1846",
+   "location_zh": "《就这样，我又见到了你们》，1846 年",
+   "text_orig": "Итак, опять увиделся я с вами,\nМеста немилые, хоть и родные,\nГде мыслил я и чувствовал впервые\nИ где теперь туманными очами,\nПри свете вечереющего дня,\nМой детский возраст смотрит на меня…",
+   "highlight_orig": [
+    "хоть и родные"
+   ],
+   "text_en": "And so I have seen you again,\nplaces unloved, though my own,\nwhere I first thought and felt,\nand where now, with misty eyes,\nin the light of the dying day,\nmy childhood looks at me…",
+   "highlight_en": [
+    "though my own"
+   ],
+   "text_zh": "就这样，我又见到了你们，\n不讨人喜欢、却是故乡的地方，\n我在这里第一次思考、第一次感受，\n如今，在黄昏的光里，\n我的童年用一双迷蒙的眼睛\n望着我……",
+   "highlight_zh": [
+    "却是故乡的地方"
+   ],
+   "translation": "own",
+   "checked": "Russian Wikisource, Итак, опять увиделся я с вами (Тютчев)/ПСС 2002 (СО)"
+  },
+  {
+   "id": "in-tuls-1",
+   "book_id": "ramcharitmanas",
+   "place_ids": [
+    "in-ayodhya",
+    "in-tulsi-ghat"
+   ],
+   "location": "Bal Kand, on when and where the poem was begun",
+   "location_zh": "《童年篇》，讲这部诗开始的时间和地点",
+   "text_orig": "सम्बत सोरह सै इकतीसा। करउँ कथा हरि पद धरि सीसा॥२॥\n…\nनौमी भौमबार मधु मासा। अवधपुरी यह चरित प्रकासा॥",
+   "highlight_orig": [
+    "अवधपुरी"
+   ],
+   "text_en": "In the year Samvat sixteen hundred and thirty-one I begin the tale, my head at the feet of Hari. ||2||\n…\nOn the ninth, a Tuesday, in the month of Madhu, in the city of Avadh this story was brought to light.",
+   "highlight_en": [
+    "in the city of Avadh"
+   ],
+   "text_zh": "维克拉姆纪元一六三一年，我把头放在诃利的脚下，开始讲这个故事。‖二‖\n…\n在马杜月初九，一个星期二，这部传记在阿瓦德城问世。",
+   "highlight_zh": [
+    "在阿瓦德城"
+   ],
+   "translation": "own",
+   "checked": "Hindi Wikisource, रामचरितमानस/बालकाण्ड"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "cn-tx-s1",
+   "book_id": "fate-in-tears-and-laughter",
+   "place_ids": [
+    "cn-tianqiao"
+   ],
+   "location": "Fan Jiashu and Shen Fengxi",
+   "location_zh": "樊家树和沈凤喜",
+   "text_en": "Fan Jiashu, a well-read young man from Hangzhou, comes to Peking to study and falls in love with Shen Fengxi, who sings drum ballads at Tianqiao for her family's living. She is tempted by money, and a warlord, Liu Dezhu, takes her for himself; she is beaten until she loses her mind. Two other women, the rich He Lina and the swordswoman Guan Xiugu, also love Fan",
+   "text_zh": "杭州书香门第出身的樊家树来北平求学，爱上了在天桥唱大鼓书养家的沈凤喜。沈凤喜禁不住钱财的诱惑，被军阀刘德柱霸占，最后被打得发了疯。另外两个女子，富家小姐何丽娜和侠女关秀姑，也都爱着樊家树",
+   "highlight_en": [
+    "sings drum ballads at Tianqiao"
+   ],
+   "highlight_zh": [
+    "在天桥唱大鼓书"
+   ],
+   "fact_source": "https://zh.wikipedia.org/wiki/啼笑因缘"
+  },
+  {
+   "id": "cn-oa-s1",
+   "book_id": "orphan-of-asia",
+   "place_ids": [
+    "cn-wu-zhuoliu-house"
+   ],
+   "location": "Hu Taiming",
+   "location_zh": "胡太明",
+   "text_en": "Hu Taiming is a Taiwanese intellectual under Japanese rule, at home neither with the Japanese nor with China. Sent to Guangdong with the army, he faints after watching an execution and is sent back; when his younger half-brother dies after being forced into labour as a volunteer, Taiming loses his mind and disappears",
+   "text_zh": "日本统治下的台湾知识分子胡太明，在日本人和中国之间都找不到归属。他被征派到广东，目睹行刑后昏倒，被送回台湾；同父异母的弟弟被迫当志愿兵，劳累病死，太明受不了这个打击，终于发疯，不知去向",
+   "highlight_en": [
+    "a Taiwanese intellectual under Japanese rule"
+   ],
+   "highlight_zh": [
+    "日本统治下的台湾知识分子"
+   ],
+   "fact_source": "https://zh.wikipedia.org/wiki/亞細亞的孤兒"
+  },
+  {
+   "id": "cn-mc-s1",
+   "book_id": "my-city-xi-xi",
+   "place_ids": [
+    "cn-to-kwa-wan"
+   ],
+   "location": "Serialised in 1975",
+   "location_zh": "1975 年连载",
+   "text_en": "Xi Xi wrote My City for the Kuai Bao newspaper in 1975 and drew the pictures for it herself. A public library lecture on Hong Kong writers' places notes that My City, like her later books, has scenes of To Kwa Wan, where she lived. It was the first book of the Su Yeh series that she and her friends started publishing in 1979",
+   "text_zh": "西西 1975 年在《快报》连载《我城》，插图也是她自己画的。香港公共图书馆的文学讲座提到，《我城》和她后来的几本书一样，写到了她居住的土瓜湾。1979 年它成为她和朋友们创办的“素叶文学丛书”的第一部",
+   "highlight_en": [
+    "scenes of To Kwa Wan"
+   ],
+   "highlight_zh": [
+    "写到了她居住的土瓜湾"
+   ],
+   "fact_source": "https://zh.wikipedia.org/wiki/西西 ; https://www.hkpl.gov.hk/tc/common/attachments/extension-activities/literature/Appreciation-of-Literature/Xi-Xi_Transcript_EP2.pdf"
+  },
+  {
+   "id": "cn-rouge-s1",
+   "book_id": "rouge-lilian-lee",
+   "place_ids": [
+    "cn-shek-tong-tsui"
+   ],
+   "location": "Fleur and the twelfth young master",
+   "location_zh": "如花和十二少",
+   "text_en": "In 1930s Hong Kong, Chan Chen-pong, the twelfth young master of a rich dried-goods family, falls for Fleur, the star courtesan of a house in Shek Tong Tsui. His parents will not accept her, and the two agree to die together. Fleur dies; years later her ghost comes back to look for him, with the help of a young newspaper couple",
+   "text_zh": "三十年代的香港，南北行海味店的少东陈振邦，人称十二少，爱上了石塘咀倚红楼的红牌阿姑如花。十二少的父母不接受她，两人相约殉情。如花死了；多年后她的鬼魂回到人间寻找十二少，一对报社情侣帮她寻人",
+   "highlight_en": [
+    "a house in Shek Tong Tsui"
+   ],
+   "highlight_zh": [
+    "石塘咀倚红楼"
+   ],
+   "fact_source": "https://zh.wikipedia.org/wiki/胭脂扣 (film) ; https://www.thenewslens.com/article/92887"
+  },
+  {
+   "id": "cn-sea-s1",
+   "book_id": "day-she-watched-the-sea",
+   "place_ids": [
+    "cn-nanfangao"
+   ],
+   "location": "Bai Mei",
+   "location_zh": "白梅",
+   "text_en": "Bai Mei was given away as a child, and her adoptive father sold her into a brothel. Working at the fishing port of Nanfang'ao, she meets an old friend from the brothel, now married with a child, and decides that she too will become a mother. She has a child by a kind fisherman, goes home to her village, and at the end takes the train along the coast with her baby to see the sea",
+   "text_zh": "白梅小时候被送给人家，养父把她卖进了妓院。她在南方澳渔港谋生时，遇见了从良嫁人、已经有了孩子的旧日姐妹，于是决定自己也要做母亲。她和一个善良的渔民生了孩子，回到乡下；结尾她抱着孩子坐火车沿海岸去看海",
+   "highlight_en": [
+    "the fishing port of Nanfang'ao"
+   ],
+   "highlight_zh": [
+    "南方澳渔港"
+   ],
+   "fact_source": "https://zh.wikipedia.org/wiki/看海的日子_(電影) ; https://en.wikipedia.org/wiki/A_Flower_in_the_Raining_Night"
+  },
+  {
+   "id": "fr-sade-s1",
+   "book_id": "justine-sade",
+   "place_ids": [
+    "fr-lacoste"
+   ],
+   "location": "One of his major works",
+   "location_zh": "他的主要作品之一",
+   "text_en": "Justine, published in 1791, is one of the major works of the Marquis de Sade, with The 120 Days of Sodom and Philosophy in the Bedroom. Like them it mixes philosophical argument with graphic scenes of sex, rape and torture, and it is for books like these that his name gave the language the word sadism",
+   "text_zh": "《贾斯汀》1791 年出版，和《索多玛一百二十天》《闺房哲学》一样，是萨德侯爵的主要作品。这些书把哲学议论和露骨的性、强暴与酷刑场面混在一起，“施虐狂”（sadism）这个词就是从他的名字来的",
+   "highlight_en": [
+    "one of the major works"
+   ],
+   "highlight_zh": [
+    "主要作品"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Marquis_de_Sade"
+  },
+  {
+   "id": "fr-et-s1",
+   "book_id": "les-enfants-terribles",
+   "place_ids": [
+    "fr-milly-chapel"
+   ],
+   "location": "Paul and Élisabeth",
+   "location_zh": "保罗和伊丽莎白",
+   "text_en": "Paul and Elisabeth, a brother and sister with no father and a bedridden mother, shut themselves off from the world in a shared bedroom, 'the Room', where they play 'the Game', each trying to provoke the other and have the last word. When a schoolfellow, Dargelos, hits Paul with a snowball with a stone in it, Elisabeth nurses him; as they grow up, the stresses of adolescence break their isolation",
+   "text_zh": "保罗和伊丽莎白是一对姐弟，没有父亲，母亲卧病在床。他们把自己关在共用的卧室“那个房间”里，玩“那个游戏”：互相挑衅，看谁能说最后一句话。同学达热洛斯用裹着石头的雪球打伤了保罗，伊丽莎白照顾他；随着他们长大，青春期的种种压力打破了这个封闭的世界",
+   "highlight_en": [
+    "a shared bedroom"
+   ],
+   "highlight_zh": [
+    "共用的卧室"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Jean_Cocteau"
+  },
+  {
+   "id": "us-wb-s1",
+   "book_id": "the-weary-blues",
+   "place_ids": [
+    "us-harlem"
+   ],
+   "location": "A piano player on Lenox Avenue",
+   "location_zh": "莱诺克斯大道上的钢琴手",
+   "text_en": "The title poem takes place one night in an old Harlem bar on Lenox Avenue, under a gas light, where a Black pianist plays the blues. The speaker watches him sway and listens to his song until late in the night. The poem first came out in the magazine Opportunity",
+   "text_zh": "标题诗写的是一天夜里，哈莱姆莱诺克斯大道上的一间老酒吧，煤气灯下，一个黑人钢琴手在弹布鲁斯。叙述者看着他摇摆，听他唱到深夜。这首诗最早刊在《机会》杂志上",
+   "highlight_en": [
+    "an old Harlem bar on Lenox Avenue"
+   ],
+   "highlight_zh": [
+    "哈莱姆莱诺克斯大道上的一间老酒吧"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Weary_Blues"
+  },
+  {
+   "id": "us-es-s1",
+   "book_id": "the-edge-of-the-sea",
+   "place_ids": [
+    "us-southport-island"
+   ],
+   "location": "Tide pools and caves",
+   "location_zh": "潮池和岩洞",
+   "text_en": "Carson's book is a guide to the Atlantic shore of America and the creatures that live where land meets sea. She takes the reader to a tide pool, to a cave that can only be reached at the lowest tides, and to a lone crab on the sand at midnight, and explains how each life is fitted to its place",
+   "text_zh": "卡森的这本书写美国大西洋海岸、写生活在陆地和海洋交界处的生物。她带读者去看一个潮池，一个只有大退潮时才进得去的岩洞，还有午夜沙滩上一只孤零零的螃蟹，讲每一种生命怎样适应自己的地方",
+   "highlight_en": [
+    "the Atlantic shore of America"
+   ],
+   "highlight_zh": [
+    "美国大西洋海岸"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Edge_of_the_Sea"
+  },
+  {
+   "id": "us-howl-s1",
+   "book_id": "howl",
+   "place_ids": [
+    "us-city-lights"
+   ],
+   "location": "The poem and the trial",
+   "location_zh": "长诗与审判",
+   "text_en": "Howl is a long poem in three parts, dedicated to Ginsberg's friend Carl Solomon; in its second part the poet cries out against Moloch, the ancient god to whom children were sacrificed by fire. Ginsberg began it in 1954 and first read it at the Six Gallery in San Francisco in October 1955; City Lights published it in 1956",
+   "text_zh": "《嚎叫》是一首分三部分的长诗，献给金斯堡的朋友卡尔·所罗门；第二部分痛斥摩洛克，就是古代用孩子献祭的那个神。金斯堡 1954 年开始写这首诗，1955 年 10 月金斯堡在旧金山六画廊第一次朗读它，1956 年由城市之光出版",
+   "highlight_en": [
+    "City Lights published it in 1956"
+   ],
+   "highlight_zh": [
+    "1956 年由城市之光出版"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Howl_(poem)"
+  },
+  {
+   "id": "it-wt-s1",
+   "book_id": "wind-at-tindari",
+   "place_ids": [
+    "it-tindari"
+   ],
+   "location": "The wind on the headland",
+   "location_zh": "海岬上的风",
+   "text_en": "Quasimodo, born in Modica and raised in Sicily, published 'Wind at Tindari' in 1930. It takes its name from this headland over the sea, with its sanctuary of the Black Madonna and the ruins of Greek Tyndaris, and it is the poem the place is best known for",
+   "text_zh": "夸西莫多生在莫迪卡，在西西里长大。1930 年他发表了《廷达里的风》，诗名就取自这座海上的岬角：山上有黑面圣母朝圣所和古希腊城市廷达里斯的遗址。这首诗是廷达里最出名的文学作品",
+   "highlight_en": [
+    "this headland over the sea"
+   ],
+   "highlight_zh": [
+    "海上的岬角"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Tindari ; https://en.wikipedia.org/wiki/Salvatore_Quasimodo"
+  },
+  {
+   "id": "in-gf-s1",
+   "book_id": "the-golden-fortress",
+   "place_ids": [
+    "in-jaisalmer-fort"
+   ],
+   "location": "Mukul's golden fortress",
+   "location_zh": "穆库尔的金色城堡",
+   "text_en": "Mukul, a small boy in Calcutta, says he remembers a past life in a golden fortress full of gems. Two crooks hear of it and set out to use him to find the treasure; Feluda, with his cousin Topshe and the writer Jatayu, follows them by train and camel to Rajasthan. Feluda works out that the fortress is Jaisalmer, whose yellow stone glows gold, and gets there in time",
+   "text_zh": "加尔各答的小男孩穆库尔说，他记得前世住在一座满是宝石的金色城堡里。两个坏人听说后，想利用他去找宝藏；费鲁达带着表弟托普谢和作家贾塔尤，坐火车、骑骆驼追到拉贾斯坦。费鲁达推断出那座城堡就是黄色石头在阳光下发金光的杰伊瑟尔梅尔堡，及时赶到",
+   "highlight_en": [
+    "whose yellow stone glows gold"
+   ],
+   "highlight_zh": [
+    "黄色石头在阳光下发金光"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Sonar_Kella"
+  },
+  {
+   "id": "ir-ab-s1",
+   "book_id": "another-birth",
+   "place_ids": [
+    "ir-zahir-od-dowleh"
+   ],
+   "location": "Her fourth book",
+   "location_zh": "她的第四本诗集",
+   "text_en": "Another Birth (1964), Farrokhzad's fourth book of poems, broke with the old traditions of Persian verse. She died three years later, at thirty-two; after the revolution her work was banned for more than a decade",
+   "text_zh": "《重生》（1964）是法罗赫扎德的第四本诗集，打破了波斯诗歌的旧传统。三年后她去世，年仅三十二岁；革命后她的作品被禁了十多年",
+   "highlight_en": [
+    "fourth book of poems"
+   ],
+   "highlight_zh": [
+    "第四本诗集"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Forugh_Farrokhzad"
+  },
+  {
+   "id": "ke-od-s1",
+   "book_id": "one-day-i-will-write",
+   "place_ids": [
+    "ke-nakuru"
+   ],
+   "location": "A child in the Rift Valley",
+   "location_zh": "大裂谷里的孩子",
+   "text_en": "Wainaina's memoir follows him from a middle-class childhood in Kenya, out of step with the world around him, through school in Kenya and university in South Africa. The first chapters are told from inside the child's head: in one, he fakes a nosebleed so that he can go to work with his mother",
+   "text_zh": "瓦奈纳的回忆录从他在肯尼亚的中产家庭童年写起，那个孩子总觉得和周围的世界合不上拍；接着是在肯尼亚上学、去南非读大学。开头几章是从孩子的脑子里讲出来的：其中一章，他假装流鼻血，好跟着母亲去上班",
+   "highlight_en": [
+    "a middle-class childhood in Kenya"
+   ],
+   "highlight_zh": [
+    "中产家庭童年"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Binyavanga_Wainaina ; https://graywolfpress.org/books/one-day-i-will-write-about-place ; https://lithub.com/binyavanga-wainaina-on-his-childhood-in-the-infancy-of-the-kenyan-republic/"
+  }
+ ],
+ "notes": {
+  "cn-yueyang-tower": {
+   "en": "Meng Haoran's poem to a minister named Zhang looks out over Dongting Lake, whose waves 'shake the walls of Yueyang'",
+   "zh": "孟浩然写给张丞相的诗里，洞庭湖“波撼岳阳城”",
+   "source": "https://zh.wikisource.org/wiki/望洞庭湖贈張丞相"
+  },
+  "cn-wuyi-lane": {
+   "en": "Liu Yuxi's quatrain 'Wuyi Lane' remembers the great Wang and Xie families who once lived here: their swallows now nest in ordinary people's houses",
+   "zh": "刘禹锡的《乌衣巷》怀念当年住在这里的王、谢两大家族：他们堂前的燕子，如今飞进了寻常百姓家",
+   "source": "https://zh.wikisource.org/wiki/烏衣巷"
+  },
+  "cn-huxin-pavilion": {
+   "en": "Liu Yong's lyric 'Watching the Tide' praises Hangzhou and its double lake, its autumn osmanthus and its ten li of lotus",
+   "zh": "柳永的《望海潮》写杭州的繁华，写西湖的“重湖叠巘”、“三秋桂子，十里荷花”",
+   "source": "https://zh.wikisource.org/wiki/望海潮_(柳永)"
+  },
+  "cn-zhaojun-tomb": {
+   "en": "In Ma Zhiyuan's play Autumn in the Han Palace, Zhaojun throws herself into the river at the frontier rather than enter the Khan's land, and he buries her by the river and calls the tomb the Green Tomb",
+   "zh": "马致远的杂剧《汉宫秋》里，昭君走到边界不肯入番，投江而死，单于把她葬在江边，称为青冢",
+   "source": "https://zh.wikisource.org/wiki/破幽夢孤雁漢宮秋"
+  },
+  "cn-huaqing-palace": {
+   "en": "Hong Sheng's play The Palace of Eternal Youth (1688) is named for the Hall of Long Life here, where Xuanzong and Lady Yang swear their vow on the night of the Double Seventh",
+   "zh": "洪昇的《长生殿》（1688）就以这里的长生殿命名，剧中唐明皇和杨贵妃在七夕夜在殿里盟誓",
+   "source": "https://zh.wikisource.org/wiki/長生殿/22"
+  },
+  "cn-baidicheng": {
+   "en": "Li Daoyuan's Commentary on the Water Classic describes the Three Gorges below: 'leave Baidi at dawn, reach Jiangling by dusk'",
+   "zh": "郦道元的《水经注》写下游的三峡：“朝发白帝，暮到江陵”",
+   "source": "https://zh.wikisource.org/wiki/水經注/34"
+  },
+  "cn-lu-xun-native-place": {
+   "en": "Lu Xun's younger brother Zhou Zuoren was born in the same house in 1885; in 'Bitter Rain' (1924) he remembers lying in a black-awning boat of this water country, listening to the rain",
+   "zh": "鲁迅的弟弟周作人 1885 年也生在这座宅子里；他在《苦雨》（1924）里回忆躺在水乡的乌篷船里听雨",
+   "source": "https://zh.wikipedia.org/wiki/周作人 ; https://zh.wikisource.org/wiki/苦雨_(周作人)",
+   "book_ids": [
+    "bitter-rain"
+   ]
+  },
+  "it-musei-capitolini": {
+   "en": "Edward Gibbon wrote that the idea of his Decline and Fall came to him here on 15 October 1764, as he sat among the ruins of the Capitol while friars sang vespers",
+   "zh": "吉本写道，1764 年 10 月 15 日他坐在卡比托利欧的废墟中，修士们正唱晚祷，写《罗马帝国衰亡史》的念头就在这时产生",
+   "source": "https://www.gutenberg.org/ebooks/6031"
+  },
+  "us-harlem": {
+   "en": "Langston Hughes's poem 'The Weary Blues' (1926) is set one night in an old bar on Lenox Avenue, where a pianist plays the blues",
+   "zh": "兰斯顿·休斯的《疲倦的布鲁斯》（1926）写一天夜里，莱诺克斯大道上一间老酒吧里的钢琴手弹布鲁斯",
+   "source": "https://en.wikipedia.org/wiki/The_Weary_Blues"
+  },
+  "in-ayodhya": {
+   "en": "Tulsidas says in the Ramcharitmanas that he began the poem here, in 'the city of Avadh', in 1574",
+   "zh": "杜勒西达斯在《罗摩功行录》里说，他是 1574 年在“阿瓦德城”开始写这部诗的",
+   "source": "https://hi.wikisource.org/wiki/रामचरितमानस/बालकाण्ड"
+  }
+ }
+}

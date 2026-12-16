@@ -37,5 +37,8 @@ window.RA_DATA.books = [
   // —— 12-15: the other ten of the first sixty (tools/content/batches/add_authors_1215.py, authors2_1215.json) ——
   { id: "songs-of-kabir", title: "Songs of Kabir", title_zh: "迦比尔诗歌", title_orig: "कबीर", author: "Kabir", author_zh: "迦比尔", author_orig: "कबीर", year: "15th century", orig_lang: "hi", form: "Poetry", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/6519", aliases: ["Kabir Das"] },
   // —— 12-15: major works found missing by the audit (tools/content/batches/add_authors_1215.py, works_1215.json) ——
-  { id: "jataka-tales", title: "Jataka Tales", title_zh: "本生经", title_orig: "Jātaka", author: "Anonymous", author_zh: "佚名", author_orig: "Anonymous", year: "5th century BC and later", orig_lang: "pi", form: "Fiction", public_domain: true, source_url: null, aliases: ["佛本生故事", "Vessantara", "须大拏"] }
+  { id: "jataka-tales", title: "Jataka Tales", title_zh: "本生经", title_orig: "Jātaka", author: "Anonymous", author_zh: "佚名", author_orig: "Anonymous", year: "5th century BC and later", orig_lang: "pi", form: "Fiction", public_domain: true, source_url: null, aliases: ["佛本生故事", "Vessantara", "须大拏"] },
+  // —— 12-15: the second list of authors found missing by the audit (tools/content/batches/add_authors_1215.py, authors3_1215.json) ——
+  { id: "the-golden-fortress", title: "The Golden Fortress", title_zh: "金堡", title_orig: "সোনার কেল্লা", author: "Satyajit Ray", author_zh: "萨蒂亚吉特·雷伊", author_orig: "সত্যজিৎ রায়", year: "1971", orig_lang: "bn", form: "Fiction", public_domain: false, source_url: null, aliases: ["Sonar Kella", "Feluda", "费鲁达"] },
+  { id: "ramcharitmanas", title: "Ramcharitmanas", title_zh: "罗摩功行录", title_orig: "रामचरितमानस", author: "Tulsidas", author_zh: "杜勒西达斯", author_orig: "तुलसीदास", year: "16th century", orig_lang: "hi", form: "Poetry", public_domain: true, source_url: "https://hi.wikisource.org/wiki/रामचरितमानस/बालकाण्ड", aliases: ["罗摩功行之湖", "Ramayana", "罗摩衍那"] }
 ];
