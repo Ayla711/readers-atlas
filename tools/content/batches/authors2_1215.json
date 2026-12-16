@@ -1,0 +1,662 @@
+{
+ "books": [
+  {
+   "country": "cn",
+   "id": "wang-river-collection",
+   "title": "The Wang River Collection",
+   "title_zh": "辋川集",
+   "title_orig": "輞川集",
+   "author": "Wang Wei",
+   "author_zh": "王维",
+   "author_orig": "王維",
+   "year": "8th century",
+   "orig_lang": "zh",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/52323",
+   "aliases": [
+    "鹿柴",
+    "竹里馆",
+    "Deer Park"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "zizhi-tongjian",
+   "title": "Zizhi Tongjian (Comprehensive Mirror in Aid of Governance)",
+   "title_zh": "资治通鉴",
+   "title_orig": "資治通鑑",
+   "author": "Sima Guang",
+   "author_zh": "司马光",
+   "author_orig": "司馬光",
+   "year": "1084",
+   "orig_lang": "zh",
+   "form": "Essays & Ideas",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/資治通鑑",
+   "aliases": []
+  },
+  {
+   "country": "cn",
+   "id": "peony-pavilion",
+   "title": "The Peony Pavilion",
+   "title_zh": "牡丹亭",
+   "title_orig": "牡丹亭",
+   "author": "Tang Xianzu",
+   "author_zh": "汤显祖",
+   "author_orig": "湯顯祖",
+   "year": "1598",
+   "orig_lang": "zh",
+   "form": "Drama",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/牡丹亭",
+   "aliases": [
+    "还魂记",
+    "杜丽娘"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "dou-e-yuan",
+   "title": "The Injustice to Dou E",
+   "title_zh": "窦娥冤",
+   "title_orig": "竇娥冤",
+   "author": "Guan Hanqing",
+   "author_zh": "关汉卿",
+   "author_orig": "關漢卿",
+   "year": "13th century",
+   "orig_lang": "zh",
+   "form": "Drama",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/竇娥冤",
+   "aliases": [
+    "感天动地窦娥冤",
+    "Snow in Midsummer"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "we-three",
+   "title": "We Three",
+   "title_zh": "我们仨",
+   "title_orig": "我们仨",
+   "author": "Yang Jiang",
+   "author_zh": "杨绛",
+   "author_orig": "杨绛",
+   "year": "2003",
+   "orig_lang": "zh",
+   "form": "Life Writing",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": []
+  },
+  {
+   "country": "cn",
+   "id": "ruined-city",
+   "title": "Ruined City",
+   "title_zh": "废都",
+   "title_orig": "废都",
+   "author": "Jia Pingwa",
+   "author_zh": "贾平凹",
+   "author_orig": "贾平凹",
+   "year": "1993",
+   "orig_lang": "zh",
+   "form": "Fiction",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": []
+  },
+  {
+   "country": "in",
+   "id": "songs-of-kabir",
+   "title": "Songs of Kabir",
+   "title_zh": "迦比尔诗歌",
+   "title_orig": "कबीर",
+   "author": "Kabir",
+   "author_zh": "迦比尔",
+   "author_orig": "कबीर",
+   "year": "15th century",
+   "orig_lang": "hi",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/6519",
+   "aliases": [
+    "Kabir Das"
+   ]
+  },
+  {
+   "country": "tr",
+   "id": "yunus-emre-poems",
+   "title": "Poems",
+   "title_zh": "尤努斯·埃姆雷诗集",
+   "title_orig": "Yunus Emre Divanı",
+   "author": "Yunus Emre",
+   "author_zh": "尤努斯·埃姆雷",
+   "author_orig": "Yunus Emre",
+   "year": "13th–14th century",
+   "orig_lang": "tr",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://tr.wikisource.org/wiki/Aşkın_Aldı_Benden_Beni",
+   "aliases": []
+  },
+  {
+   "country": "it",
+   "id": "horace-odes",
+   "title": "Odes",
+   "title_zh": "贺拉斯颂诗集",
+   "title_orig": "Carmina",
+   "author": "Horace",
+   "author_zh": "贺拉斯",
+   "author_orig": "Quintus Horatius Flaccus",
+   "year": "23–13 BC",
+   "orig_lang": "la",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/9646",
+   "aliases": []
+  },
+  {
+   "country": "uk",
+   "id": "the-homecoming",
+   "title": "The Homecoming",
+   "title_zh": "归家",
+   "title_orig": null,
+   "author": "Harold Pinter",
+   "author_zh": "哈罗德·品特",
+   "author_orig": null,
+   "year": "1965",
+   "orig_lang": "en",
+   "form": "Drama",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": [
+    "回家"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "cn-wangchuan",
+   "place_type": "original",
+   "name": "Wangchuan, Lantian",
+   "name_zh": "蓝田 · 辋川",
+   "lat": 34.0552,
+   "lon": 109.3598,
+   "coord_label": "辋川镇",
+   "coord_source": "OpenStreetMap Nominatim (relation 23098766)",
+   "note_en": "Wang Wei bought the poet Song Zhiwen's old estate in this valley in the Zhongnan Mountains, south-east of Chang'an, and lived here between spells at court. The Wang River Collection takes twenty of its spots, one poem to each: Deer Park, Bamboo Lodge, the Pavilion by the Lake. He gave the house to a Buddhist temple in his mother's memory and was buried here. The photo shows the hills by the old Blue Pass road, about five kilometres away",
+   "note_zh": "长安东南、终南山里的一条山谷。王维买下诗人宋之问留在这里的旧别墅，半官半隐地住了多年。《辋川集》写了山庄的二十景，一景一诗：鹿柴、竹里馆、临湖亭……他为追念母亲把宅子捐作佛寺，死后也葬在这里。照片拍的是约五公里外蓝关古道旁的山坡",
+   "fact_source": "https://paper.people.com.cn/rmrbwap/html/2023-02/01/nw.D110000renmrb_20230201_1-11.htm ('王维曾在这里半官半隐，生活多年。'; '在《辋川集》中，王维以辋川山庄的文杏馆、鹿柴、临湖亭等二十景入诗。') ; https://zh.wikipedia.org/wiki/王维 ; https://en.wikipedia.org/wiki/Wang_Wei ('He was then buried at his Lantian estate.')",
+   "book_ids": null,
+   "country": "cn",
+   "photo": {
+    "file": "wangwei_a.jpg",
+    "author": "Nestory Me",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E8%93%9D%E5%85%B3%E5%8F%A4%E9%81%93%E7%BE%8E%E6%99%AF_-_panoramio.jpg",
+    "alt_en": "Hills of the Qinling by the old Blue Pass road, Lantian",
+    "alt_zh": "蓝田蓝关古道旁的秦岭山坡"
+   }
+  },
+  {
+   "id": "cn-sima-guang-tomb",
+   "place_type": "pilgrimage",
+   "name": "Tomb and Temple of Sima Guang, Xia County",
+   "name_zh": "山西夏县 · 司马光墓",
+   "lat": 35.1994,
+   "lon": 111.1178,
+   "coord_label": "司马光墓",
+   "coord_source": "OpenStreetMap Nominatim (way 255757619)",
+   "note_en": "Sima Guang came from Xia County and was brought back to be buried here on Mingtiao Ridge. The book he is known for was finished in Luoyang, where he spent fifteen years away from court; it took nineteen years in all and was presented to Emperor Shenzong in 1084. The photo shows the gate of the temple to him beside the tomb",
+   "note_zh": "司马光是夏县人，死后归葬在家乡的鸣条冈。他的《资治通鉴》是在洛阳编成的，他在那里远离朝廷住了十五年；全书前后用了十九年，1084 年进呈宋神宗。照片是墓旁司马温公祠的大门",
+   "fact_source": "https://zh.wikipedia.org/wiki/司马光墓 ; https://zh.wikipedia.org/wiki/资治通鉴 ('寫作時間據資料記載一共花了19年，從宋英宗治平二年（1065年）開始一直到宋神宗元豐七年（1084年）才完成。'; '退居洛陽十五年（1069年—1084年）')",
+   "book_ids": [
+    "zizhi-tongjian"
+   ],
+   "country": "cn",
+   "photo": {
+    "file": "sima_a.jpg",
+    "author": "Wishva de Silva",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sima_Wengong_Temple.jpg",
+    "alt_en": "The gate of the Sima Guang temple in Xia County, Shanxi",
+    "alt_zh": "山西夏县司马温公祠的大门"
+   }
+  },
+  {
+   "id": "cn-meiguan",
+   "place_type": "original",
+   "name": "Mei Pass, Dayu Ridge",
+   "name_zh": "江西大余 · 梅关",
+   "lat": 25.3368,
+   "lon": 114.3403,
+   "coord_label": "梅关古道",
+   "coord_source": "OpenStreetMap Nominatim (way 1340418446)",
+   "note_en": "The old road over the Dayu Ridge, also called Plum Ridge, opened by the Tang minister Zhang Jiuling in 716, was the way from Guangdong to the north. In The Peony Pavilion the young scholar Liu Mengmei crosses it at the end of winter on his way to the examinations, falls ill from the cold, and sees Nan'an below him in the snow. Nan'an is today's Dayu, where Du Liniang lies buried in the garden of the prefect's yamen",
+   "note_zh": "翻越大庾岭（又叫梅岭）的古道，唐朝宰相张九龄 716 年主持开凿，从前由广东北上都走这里。《牡丹亭》里，柳梦梅赴考途中在暮冬过岭，染了风寒，在风雪里望见山下的南安。南安就是今天的大余，杜丽娘就葬在那里的府衙后花园",
+   "fact_source": "https://zh.wikipedia.org/wiki/梅關古道 ('古稱大庾嶺路，位於中國江西省大余縣和廣東省南雄市交界處的梅岭上，是唐朝名相張九齡於716年所開凿。') ; https://www.chinawriter.com.cn/n1/2023/0412/c442005-32662013.html ; https://zh.wikisource.org/wiki/牡丹亭/旅寄",
+   "book_ids": null,
+   "country": "cn",
+   "photo": {
+    "file": "tang_b.jpg",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mei_Guan_2014.01.12_13-57-42.jpg",
+    "alt_en": "The gate of Mei Pass on the old road over the Dayu Ridge",
+    "alt_zh": "大庾岭古道上的梅关关楼"
+   }
+  },
+  {
+   "id": "cn-huaian-yamen",
+   "place_type": "original",
+   "name": "Prefectural yamen, Huai'an",
+   "name_zh": "江苏淮安 · 淮安府署",
+   "lat": 33.5126,
+   "lon": 119.1401,
+   "coord_label": "淮安府署",
+   "coord_source": "OpenStreetMap Nominatim (way 1228251040)",
+   "note_en": "The Injustice to Dou E takes place in Chuzhou, today's Huai'an, and its county town of Shanyang. Dou E is tortured in the prefect's court, confesses to spare her mother-in-law, and is beheaded; as she foretold, snow falls in midsummer and the land has three years of drought. The yamen in the photo is that of the Ming and Qing prefecture, later than the play. A lane just north of it is called Dou E Lane",
+   "note_zh": "《窦娥冤》的故事发生在楚州山阳县，就是今天的淮安。窦娥在州衙受刑，为了不让婆婆挨打而屈招，被判斩首；她临刑发的誓一一应验，六月下雪，大旱三年。照片里的府署属于明清时的淮安府，比剧本晚。它北边有一条巷子，就叫窦娥巷",
+   "fact_source": "https://zh.wikipedia.org/wiki/淮安区 ('元代剧作家关汉卿的名剧《窦娥冤》也是以淮安为背景创作的。'; '明清时……设淮安府，府治在山阳县。') ; http://zx.huaian.gov.cn/col/14067_717366/art/m/17144928/1714963025641W6djtTi4.html ('南边是淮安府署') ; https://zh.wikisource.org/wiki/竇娥冤",
+   "book_ids": null,
+   "country": "cn",
+   "photo": {
+    "file": "guan_a.jpg",
+    "author": "ScareCriterion12",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%B7%AE%E5%AE%89%E5%BA%9C%E8%A1%99%E5%A4%A7%E5%A0%822019.jpg",
+    "alt_en": "The main hall of the Huai'an prefectural yamen",
+    "alt_zh": "淮安府署的大堂"
+   }
+  },
+  {
+   "id": "cn-xian-city-wall",
+   "place_type": "prototype",
+   "name": "City wall of Xi'an",
+   "name_zh": "西安 · 城墙",
+   "lat": 34.2616,
+   "lon": 108.9419,
+   "coord_label": "File:City Wall (6149695429).jpg (Wikimedia Commons, photo location, by the South Gate)",
+   "coord_source": "https://commons.wikimedia.org/wiki/File:City_Wall_(6149695429).jpg",
+   "note_en": "The wall of 'Xijing', the western capital of Ruined City, which is Xi'an under a thin disguise. Zhou Min, who has run away to the city with another man's wife, goes up on the wall every morning and evening to play the xun, a clay flute, and its low notes are heard all through the book. The wall, nearly fourteen kilometres round, was built under the first Ming emperor",
+   "note_zh": "《废都》里“西京”的城墙；西京写的就是西安。周敏带着别人的妻子私奔到城里，每天早晚到城墙上吹埙，低沉的埙声贯穿了整部小说。城墙周长近十四公里，主体是明朝洪武年间修的",
+   "fact_source": "http://edu.sina.com.cn/l/2004-11-29/ba93032.shtml ('在书的第三页他就“出现在了城墙上吹动着他埙音”，使得这一埙声象丧钟的余音一样在整个西京的上空回荡不散。') ; https://zh.wikipedia.org/wiki/废都 ; https://zh.wikipedia.org/wiki/西安城墙",
+   "book_ids": null,
+   "country": "cn",
+   "photo": {
+    "file": "jia_b.jpg",
+    "author": "H2v5o68z",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:City_wall_of_Xi%27an.jpg",
+    "alt_en": "The city wall of Xi'an",
+    "alt_zh": "西安城墙"
+   }
+  },
+  {
+   "id": "in-maghar-kabir",
+   "place_type": "pilgrimage",
+   "name": "Kabir's tombs, Maghar",
+   "name_zh": "北方邦马加哈尔 · 迦比尔墓",
+   "lat": 26.76,
+   "lon": 83.13,
+   "coord_label": "Maghar",
+   "coord_source": "https://en.wikipedia.org/wiki/Maghar,_India",
+   "note_en": "People said that whoever dies in Kashi (Varanasi) is set free, and that whoever dies in Maghar is not. Kabir, a weaver of Varanasi, left for Maghar at the end of his life to show that he did not believe it. Hindus and Muslims both claimed his body, the story goes, and found only flowers; they built him two memorials, a samadhi and a mazar, which stand side by side",
+   "note_zh": "从前人们说，死在迦尸（瓦拉纳西）就能解脱，死在马加哈尔就不能。迦比尔是瓦拉纳西的织工，晚年特地去了马加哈尔，表示自己不信这个。相传他死后，印度教徒和穆斯林都来争遗体，却只找到一堆鲜花；双方各建了一座纪念墓，至今并排立着",
+   "fact_source": "https://en.wikipedia.org/wiki/Maghar,_India ('After his departure, his disciples found fragrant flowers only and made two memorials for Saint Kabir.') ; https://hi.wikisource.org/wiki/कविता-कौमुदी_१/३_कबीर_साहब (on why he went to Maghar to die) ; https://en.wikipedia.org/wiki/Kabir ('When he died, several Hindus and the Muslims he had inspired claimed him as theirs.')",
+   "book_ids": [
+    "songs-of-kabir"
+   ],
+   "country": "in",
+   "photo": {
+    "file": "kabir_b.jpg",
+    "author": "सत्यम् मिश्र",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kabir-Samadhi-and-Majar-at-Magahar-01.jpg",
+    "alt_en": "Kabir's samadhi and, behind it, his mazar, at Maghar",
+    "alt_zh": "马加哈尔的迦比尔纪念墓，后面是另一座"
+   }
+  },
+  {
+   "id": "tr-karaman-yunus-emre",
+   "place_type": "pilgrimage",
+   "name": "Yunus Emre Mosque, Karaman",
+   "name_zh": "卡拉曼 · 尤努斯·埃姆雷清真寺",
+   "lat": 37.1825,
+   "lon": 33.2203,
+   "coord_label": "Yunus Emre Camii",
+   "coord_source": "OpenStreetMap Nominatim (way 658653249)",
+   "note_en": "Several towns in Turkey say they have the grave of Yunus Emre. The seventeenth-century traveller Evliya Çelebi placed it here, in the courtyard of this mosque of 1349. Many Turkish scholars think the true grave is at Sarıköy, near Eskişehir. The park beside the mosque is set with lines from his poems",
+   "note_zh": "土耳其有好几个地方都说有尤努斯·埃姆雷的墓。十七世纪的旅行家爱维亚·切莱比说，墓就在这座 1349 年的清真寺的院子里；不少土耳其学者认为，真正的墓在埃斯基谢希尔附近的萨勒柯伊。清真寺旁的公园里刻着他的诗句",
+   "fact_source": "https://tr.wikipedia.org/wiki/Yunus_Emre ('Evliya Çelebi, Seyahatnamede Yunus Emre'nin mezarının Karaman'da Yunus Emre Cami'nin avlusunda bulunduğunu söyler.'; 'Abdülbaki Gölpınarlı, Yunus'un mezarının Sarıköy'de olduğunu … kabul eder.') ; https://commons.wikimedia.org/wiki/Category:Yunus_Emre_mosque_in_Karaman ('The Yunus Emre Camisi, 1349, the oldest building in town')",
+   "book_ids": [
+    "yunus-emre-poems"
+   ],
+   "country": "tr",
+   "photo": {
+    "file": "yunus_b.jpg",
+    "author": "Dosseman",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yunus_Emre_Camisi_in_Karaman_4759.jpg",
+    "alt_en": "The Yunus Emre Mosque in Karaman",
+    "alt_zh": "卡拉曼的尤努斯·埃姆雷清真寺"
+   }
+  },
+  {
+   "id": "it-horace-villa",
+   "place_type": "original",
+   "name": "Horace's Villa, Licenza",
+   "name_zh": "利琴扎 · 贺拉斯别墅",
+   "lat": 42.0658,
+   "lon": 12.9011,
+   "coord_label": "Villa di Orazio",
+   "coord_source": "OpenStreetMap Nominatim (way 159764391)",
+   "note_en": "The Sabine farm that Maecenas gave to Horace, and that he wrote about for the rest of his life. The ruins of a large villa in this valley were identified as his from the places he names. In Odes 1.17 he invites a girl called Tyndaris to come here from the city heat; the hills around are still called the Monti Lucretili, after the Lucretilis of the poem. The picture is an old photograph of the village of Licenza above the valley",
+   "note_zh": "梅塞纳斯送给贺拉斯的萨宾庄园，他后半生一再写到它。人们根据诗里提到的地名，认定山谷里的这处大别墅遗址就是他的。《颂诗集》第一卷第 17 首里，他请一位叫廷达里斯的姑娘离开城里的暑热到这里来；周围的山今天仍叫卢克雷蒂利山，就是诗里的名字。图片是一张老照片，拍的是山谷上方的利琴扎村",
+   "fact_source": "https://en.wikipedia.org/wiki/Horace%27s_Villa ('The identification is likely because Horace wrote several poems about the place'; 'the country villa which his patron, Maecenas, had given him') ; https://www.gutenberg.org/ebooks/9646",
+   "book_ids": null,
+   "country": "it",
+   "photo": {
+    "file": "horace_b.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Licenza12.jpg",
+    "alt_en": "An old photograph of the village of Licenza above Horace's valley",
+    "alt_zh": "利琴扎村和贺拉斯的山谷，老照片"
+   }
+  },
+  {
+   "id": "uk-pinter-worthing",
+   "place_type": "pilgrimage",
+   "name": "Harold Pinter's house, Ambrose Place, Worthing",
+   "name_zh": "沃辛 · 品特旧居",
+   "lat": 50.8134,
+   "lon": -0.3737,
+   "coord_label": "Ambrose Place, Worthing",
+   "coord_source": "OpenStreetMap Nominatim (way 29349219)",
+   "note_en": "Pinter lived here, by the sea in Sussex, from 1962 to 1964. He wrote The Homecoming in this house in six weeks, sitting at a desk above the gardens; its bare North London living room was imagined within earshot of the waves. A blue plaque marks the house, which is private",
+   "note_zh": "1962 到 1964 年，品特住在萨塞克斯海边的这座房子里。他坐在俯瞰花园的书桌前，用六个星期写完了《归家》；剧中那间空荡荡的北伦敦客厅，就是在听得见海浪的地方想象出来的。墙上有一块蓝牌。房子是私宅",
+   "fact_source": "https://en.wikipedia.org/wiki/The_Homecoming ('Pinter wrote The Homecoming in six weeks in 1964 from his home in the Sussex coastal town of Worthing') ; https://commons.wikimedia.org/wiki/Category:Harold_Pinter_lived_here_(blue_plaque),_Worthing",
+   "book_ids": [
+    "the-homecoming"
+   ],
+   "country": "uk",
+   "photo": {
+    "file": "pinter_a.jpg",
+    "author": "Ukance",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Harold_Pinter%27s_former_House_in_Ambrose_Place,_Worthing.jpg",
+    "alt_en": "Harold Pinter's former house in Ambrose Place, Worthing",
+    "alt_zh": "沃辛安布罗斯街的品特旧居"
+   }
+  }
+ ],
+ "quotes": [
+  {
+   "id": "cn-ww-1",
+   "book_id": "wang-river-collection",
+   "place_ids": [
+    "cn-wangchuan"
+   ],
+   "location": "Deer Park",
+   "location_zh": "《鹿柴》",
+   "text_orig": "空山不見人，\n但聞人語響；\n返景入深林，\n復照青苔上。",
+   "highlight_orig": [
+    "空山"
+   ],
+   "text_en": "On the empty hill there is no one to be seen,\nonly the sound of people talking is heard.\nReturning light enters the deep wood\nand shines once more upon the green moss.",
+   "highlight_en": [
+    "the empty hill"
+   ],
+   "text_zh": "空山不见人，\n但闻人语响；\n返景入深林，\n复照青苔上。",
+   "highlight_zh": [
+    "空山"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #52323 (Three Hundred Tang Poems, No. 224)"
+  },
+  {
+   "id": "cn-ww-2",
+   "book_id": "wang-river-collection",
+   "place_ids": [
+    "cn-wangchuan"
+   ],
+   "location": "Bamboo Lodge",
+   "location_zh": "《竹里馆》",
+   "text_orig": "獨坐幽篁裡，\n彈琴復長嘯；\n深林人不知，\n明月來相照。",
+   "highlight_orig": [
+    "獨坐幽篁裡"
+   ],
+   "text_en": "Alone I sit in the quiet of the bamboos,\nplucking the zither, then whistling long.\nIn the deep wood nobody knows I am here;\nthe bright moon comes to shine on me.",
+   "highlight_en": [
+    "the quiet of the bamboos"
+   ],
+   "text_zh": "独坐幽篁里，\n弹琴复长啸；\n深林人不知，\n明月来相照。",
+   "highlight_zh": [
+    "独坐幽篁里"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #52323 (Three Hundred Tang Poems, No. 225)"
+  },
+  {
+   "id": "cn-sg-1",
+   "book_id": "zizhi-tongjian",
+   "place_ids": [
+    "cn-sima-guang-tomb"
+   ],
+   "location": "Memorial on presenting the book to the throne, 1084",
+   "location_zh": "《进书表》，1084 年",
+   "text_orig": "臣今骸骨癯瘁，目視昏近，齒牙無幾，神識衰耗，目前所爲，旋踵遺忘，臣之精力，盡於此書。",
+   "highlight_orig": [
+    "盡於此書"
+   ],
+   "text_en": "Your servant is now worn to the bone. My eyes are dim and see only what is near; I have hardly a tooth left; my mind is wasted, and what I did a moment ago I have forgotten by the time I turn round. All the strength your servant had has gone into this book.",
+   "highlight_en": [
+    "gone into this book"
+   ],
+   "text_zh": "臣今骸骨癯瘁，目视昏近，齿牙无几，神识衰耗，目前所为，旋踵遗忘，臣之精力，尽于此书。",
+   "highlight_zh": [
+    "尽于此书"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 進書表"
+  },
+  {
+   "id": "cn-mdt-1",
+   "book_id": "peony-pavilion",
+   "place_ids": [
+    "cn-meiguan"
+   ],
+   "location": "Scene 22, 'The Traveller's Lodging', Liu Mengmei speaks",
+   "location_zh": "第二十二出《旅寄》，柳梦梅道白",
+   "text_orig": "我柳夢梅。秋風拜別中郎，因循親友辭餞。離船過嶺，早是暮冬。不隄防嶺北風嚴，感了寒疾，又無掃興而回之理。一天風雪，望見南安。好苦也！",
+   "highlight_orig": [
+    "離船過嶺",
+    "望見南安"
+   ],
+   "text_en": "I, Liu Mengmei, took leave of my patron in the autumn wind, and then put off my start while family and friends gave me farewell dinners. By the time I left the boat and crossed the range it was already the end of winter. I was not ready for the bitter wind on the north side; I have caught a chill, and yet I cannot lose heart now and turn back. A whole sky of wind and snow, and there is Nan'an in sight. What misery!",
+   "highlight_en": [
+    "crossed the range",
+    "Nan'an in sight"
+   ],
+   "text_zh": "我柳梦梅。秋风拜别中郎，因循亲友辞饯。离船过岭，早是暮冬。不堤防岭北风严，感了寒疾，又无扫兴而回之理。一天风雪，望见南安。好苦也！",
+   "highlight_zh": [
+    "离船过岭",
+    "望见南安"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 牡丹亭/旅寄"
+  },
+  {
+   "id": "cn-dey-1",
+   "book_id": "dou-e-yuan",
+   "place_ids": [
+    "cn-huaian-yamen"
+   ],
+   "location": "Act 3, Dou E's third vow",
+   "location_zh": "第三折，窦娥的第三桩誓愿",
+   "text_orig": "大人，我竇娥死的委實冤枉，從今以後，著這楚州亢旱三年。\n〔監斬官云〕打嘴！那有這等說話！\n〔正旦唱〕【一煞】你道是天公不可期，人心不可憐，不知皇天也肯從人願。做甚麼三年不見甘霖降？也只為東海曾經孝婦冤。如今輪到你山陽縣。這都是官吏每無心正法，使百姓有口難言。",
+   "highlight_orig": [
+    "楚州亢旱三年",
+    "山陽縣"
+   ],
+   "text_en": "Sir, I, Dou E, die truly wronged. From this day on, let Chuzhou have three years of drought.\n(Officer) Slap her mouth! Who ever heard such talk!\n(Dou E sings) You say that Heaven cannot be counted on, that the hearts of men deserve no pity; you do not know that Heaven too will grant what people ask. Why was there once no sweet rain for three years? Because a dutiful wife by the Eastern Sea had been wronged. Now it is the turn of your Shanyang County. And all because the officials have no mind to set the law right, and the common people have mouths and cannot speak.",
+   "highlight_en": [
+    "let Chuzhou have three years of drought",
+    "Shanyang County"
+   ],
+   "text_zh": "大人，我窦娥死的委实冤枉，从今以后，着这楚州亢旱三年。\n〔监斩官云〕打嘴！那有这等说话！\n〔正旦唱〕【一煞】你道是天公不可期，人心不可怜，不知皇天也肯从人愿。做甚么三年不见甘霖降？也只为东海曾经孝妇冤。如今轮到你山阳县。这都是官吏每无心正法，使百姓有口难言。",
+   "highlight_zh": [
+    "楚州亢旱三年",
+    "山阳县"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 竇娥冤"
+  },
+  {
+   "id": "in-kb-1",
+   "book_id": "songs-of-kabir",
+   "place_ids": [
+    "in-maghar-kabir"
+   ],
+   "location": "Two lines on dying in Maghar",
+   "location_zh": "谈死在马加哈尔的两行",
+   "text_orig": "जो कबीर काशी मरे तो रामहिं कौन निहोरा।\n…\nजस काशी तस मगहा ऊसर हृदय राम जो होई।",
+   "highlight_orig": [
+    "मगहा ऊसर"
+   ],
+   "text_en": "If Kabir dies in Kashi, what does he owe to Ram?\n…\nKashi and the wastes of Maghar are alike, if there is Ram in the heart.",
+   "highlight_en": [
+    "the wastes of Maghar"
+   ],
+   "text_zh": "要是迦比尔死在迦尸，那还有什么要感谢罗摩？\n…\n心里若有罗摩，迦尸和荒凉的马加哈尔都是一样。",
+   "highlight_zh": [
+    "荒凉的马加哈尔"
+   ],
+   "translation": "own",
+   "checked": "Hindi Wikisource, कविता-कौमुदी १/३ कबीर साहब"
+  },
+  {
+   "id": "tr-ye-1",
+   "book_id": "yunus-emre-poems",
+   "place_ids": [
+    "tr-karaman-yunus-emre"
+   ],
+   "location": "'Your love has taken me from myself'",
+   "location_zh": "《你的爱使我忘了自己》",
+   "text_orig": "Aşkın aldı benden beni bana seni gerek seni\nBen yanaram dün ü günü bana seni gerek seni\nNe varlığa sevinirem ne yokluğa yerinürem\nAşkın ile avunuram bana seni gerek seni\n…\nYunus dürür benim adım gün geldikçe artar odum\nİki cihanda maksudum bana seni gerek seni",
+   "highlight_orig": [
+    "bana seni gerek seni"
+   ],
+   "text_en": "Your love has taken me from myself: it is you I need, only you.\nI burn by night and by day: it is you I need, only you.\nI am not glad of what there is, nor sorry for what there is not;\nyour love is my comfort: it is you I need, only you.\n…\nYunus is my name; with each day that comes my fire grows;\nin both worlds you are all I seek: it is you I need, only you.",
+   "highlight_en": [
+    "it is you I need, only you"
+   ],
+   "text_zh": "你的爱使我忘了自己，我要的是你，只是你。\n我日日夜夜燃烧，我要的是你，只是你。\n有，我不因此欢喜；无，我也不因此忧愁；\n我以你的爱为安慰，我要的是你，只是你。\n…\n尤努斯是我的名字，日子一天天过，我的火越烧越旺；\n在两个世界里我只求一样，我要的是你，只是你。",
+   "highlight_zh": [
+    "我要的是你，只是你"
+   ],
+   "translation": "own",
+   "checked": "Turkish Wikisource, Aşkın Aldı Benden Beni"
+  },
+  {
+   "id": "it-ho-1",
+   "book_id": "horace-odes",
+   "place_ids": [
+    "it-horace-villa"
+   ],
+   "location": "Book 1, Ode 17",
+   "location_zh": "第一卷第 17 首",
+   "text_orig": "Velox amoenum saepe Lucretilem\nMutat Lycaeo Faunus et igneam\nDefendit aestatem capellis\nUsque meis pluviosque ventos.\n…\nDi me tuentur, dis pietas mea\nEt Musa cordist. Hic tibi copia\nManabit ad plenum benigno\nRuris honorum opulenta cornu.",
+   "highlight_orig": [
+    "Lucretilem"
+   ],
+   "text_en": "Often swift Faunus changes Lycaeus\nfor lovely Lucretilis, and keeps\nthe fiery summer from my goats,\nalways, and the rainy winds.\n…\nThe gods watch over me; my devotion\nand my Muse are dear to the gods. Here Plenty,\nrich in the glories of the countryside,\nwill flow for you to the full from her generous horn.",
+   "highlight_en": [
+    "lovely Lucretilis"
+   ],
+   "text_zh": "敏捷的牧神常常离开吕凯俄斯山，\n来到可爱的卢克雷蒂利斯，\n总是替我的山羊挡住\n火热的夏天和多雨的风。\n…\n众神护佑着我，我的虔诚\n和我的诗神都为众神所爱。在这里，\n丰饶会从她慷慨的号角里为你倾满\n乡间一切荣耀的财富。",
+   "highlight_zh": [
+    "可爱的卢克雷蒂利斯"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #9646"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "cn-wt-s1",
+   "book_id": "we-three",
+   "place_ids": [
+    "cn-qian-zhongshu"
+   ],
+   "location": "Part 2, 1935",
+   "location_zh": "第二部，1935 年",
+   "text_en": "In the summer of 1935 Yang Jiang and Qian Zhongshu were married, first at her parents' house in Suzhou and then in this house in Wuxi, so that they could go to England together on his scholarship. From that journey, and for sixty years after it, the book follows the couple and their daughter Qian Yuan. Yang Jiang wrote it at ninety-two, when the other two were dead",
+   "text_zh": "1935 年夏天，杨绛和钱锺书先在苏州娘家、又在无锡的这座房子里办了婚礼，好一起去英国，用他的公费名额留学。书就从那次远行写起，写夫妻俩和女儿钱瑗此后的六十年。杨绛九十二岁写这本书时，另外两个人都已经不在了",
+   "highlight_en": [
+    "this house in Wuxi"
+   ],
+   "highlight_zh": [
+    "无锡的这座房子"
+   ],
+   "fact_source": "https://zh.wikipedia.org/wiki/我们仨 ('该回忆录是杨绛92岁时所写，此时，钱锺书、钱瑗（杨绛女儿）均已经去世。') ; https://zh.wikipedia.org/wiki/杨绛 ('7月13日，杨绛和钱锺书分别在苏州庙堂巷和无锡七尺场举行婚礼。') ; https://zh.wikipedia.org/wiki/钱锺书故居 ('位于中国江苏省无锡市梁溪区新街巷30号、32号（原无锡城中七尺场）')"
+  },
+  {
+   "id": "cn-fd-s1",
+   "book_id": "ruined-city",
+   "place_ids": [
+    "cn-xian-city-wall"
+   ],
+   "location": "Zhou Min on the wall",
+   "location_zh": "城墙上的周敏",
+   "text_en": "Zhou Min has run off to Xijing with Tang Wan'er, who is another man's wife. Uneasy and out of his depth in the city, he goes up on the old wall morning and evening and plays the xun. The famous writer Zhuang Zhidie hears the sound from far off and is struck by it, without knowing who the player is",
+   "text_zh": "周敏带着有夫之妇唐宛儿私奔到西京。在这座城里他心神不宁，早晚都到老城墙上去吹埙。名作家庄之蝶远远听见，心里一动，却不知道吹的人是谁",
+   "highlight_en": [
+    "the old wall"
+   ],
+   "highlight_zh": [
+    "老城墙"
+   ],
+   "fact_source": "https://c.m.163.com/news/a/HN700CVK05560BAL.html ('周敏陷入了苦闷，每天去城墙上吹埙。') ; https://zh.wikipedia.org/wiki/废都 ('有夫之妇唐宛儿与周敏从潼关私奔到西京')"
+  },
+  {
+   "id": "uk-hc-s1",
+   "book_id": "the-homecoming",
+   "place_ids": [
+    "uk-pinter-worthing"
+   ],
+   "location": "Teddy brings Ruth home",
+   "location_zh": "泰迪带露丝回家",
+   "text_en": "Teddy, who teaches philosophy in America, turns up at night with his wife Ruth at the house in North London where his father, his uncle and his two brothers live without women. The family has never met her. Before long it is Ruth who holds the room",
+   "text_zh": "在美国教哲学的泰迪深夜带着妻子露丝回到北伦敦的家，那里住着他的父亲、叔叔和两个弟弟，没有一个女人。家里人从没见过她。没过多久，屋子里说了算的人就成了露丝",
+   "highlight_en": [
+    "the house in North London"
+   ],
+   "highlight_zh": [
+    "北伦敦的家"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Homecoming ('Teddy, a philosophy professor in the United States'; 'Set in North London'; 'The sixth character is a woman, Ruth, Teddy's wife.')"
+  }
+ ],
+ "notes": {
+  "cn-qian-zhongshu": {
+   "en": "He and Yang Jiang held the second of their two weddings here in 1935",
+   "zh": "1935 年，他和杨绛在这里办了第二场婚礼，第一场在苏州杨家",
+   "source": "https://zh.wikipedia.org/wiki/杨绛",
+   "book_ids": [
+    "we-three"
+   ]
+  }
+ }
+}

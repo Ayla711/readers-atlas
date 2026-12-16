@@ -346,5 +346,7 @@ window.RA_DATA.books = [
   { id: "doctor-faustus-marlowe", title: "The Tragical History of Doctor Faustus", title_zh: "浮士德博士的悲剧", author: "Christopher Marlowe", author_zh: "克里斯托弗·马洛", year: "1604", orig_lang: "en", form: "Drama", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/779" },
   { id: "donne-devotions", title: "Devotions upon Emergent Occasions", title_zh: "突变引起的诚念", author: "John Donne", author_zh: "约翰·多恩", year: "1624", orig_lang: "en", form: "Essays & Ideas", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/23772", aliases: ["No man is an island", "没有人是一座孤岛", "丧钟为谁而鸣"] },
   { id: "rape-of-the-lock", title: "The Rape of the Lock", title_zh: "夺发记", author: "Alexander Pope", author_zh: "亚历山大·蒲柏", year: "1714", orig_lang: "en", form: "Poetry", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/9800" },
-  { id: "something-fresh", title: "Something Fresh", title_zh: "新鲜事", author: "P. G. Wodehouse", author_zh: "P. G. 伍德豪斯", year: "1915", orig_lang: "en", form: "Fiction", public_domain: false, source_url: null, aliases: ["Something New", "Blandings Castle", "布兰丁斯城堡", "Jeeves"] }
+  { id: "something-fresh", title: "Something Fresh", title_zh: "新鲜事", author: "P. G. Wodehouse", author_zh: "P. G. 伍德豪斯", year: "1915", orig_lang: "en", form: "Fiction", public_domain: false, source_url: null, aliases: ["Something New", "Blandings Castle", "布兰丁斯城堡", "Jeeves"] },
+  // —— 12-15: the other ten of the first sixty (tools/content/batches/add_authors_1215.py, authors2_1215.json) ——
+  { id: "the-homecoming", title: "The Homecoming", title_zh: "归家", author: "Harold Pinter", author_zh: "哈罗德·品特", year: "1965", orig_lang: "en", form: "Drama", public_domain: false, source_url: null, aliases: ["回家"] }
 ];

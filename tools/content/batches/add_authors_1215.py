@@ -9,15 +9,22 @@ Case of the Murder on D. Hill" to scene notes, though they are free in the Unite
 Places: coordinates from the sources named in coord_checked; facts from the pages quoted in fact_source. Photographs are
 Wikimedia Commons files under a free licence, taken as 960 px thumbnails, each one looked at; two are cropped from
 taller pictures. Seven places already in the atlas get a sentence about the new work ("notes").
-Usage: python3 -I add_authors_1215.py <app_dir> <dir with the downloaded thumbnails>"""
+A second file, authors2_1215.json, holds the other ten, which the owner approved the same evening after a second search
+for photographs: Wang Wei, Sima Guang and Horace at the places first proposed; Tang Xianzu at Mei Pass, which his play
+crosses; Guan Hanqing at the Huai'an yamen; Kabir at Maghar, where he died; Yunus Emre at his mosque in Karaman; and, with
+another work than the one first proposed, Yang Jiang (We Three, on the Qian house in Wuxi, already in the atlas), Jia Pingwa
+(Ruined City, on the wall of Xi'an) and Pinter (The Homecoming, on his house in Worthing).
+Usage: python3 -I add_authors_1215.py <app_dir> <dir with the downloaded thumbnails> [json file name]"""
 import json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import batchlib as b
 
 APP, IMG = sys.argv[1], sys.argv[2]
-SRC = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "authors_1215.json"), encoding="utf-8"))
+NAME = sys.argv[3] if len(sys.argv) > 3 else "authors_1215.json"
+SRC = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), NAME), encoding="utf-8"))
 DATE = "2026-12-15"
-M = "12-15: fifty authors found missing by the audit (tools/content/batches/add_authors_1215.py)"
+M = ("12-15: fifty authors found missing by the audit (tools/content/batches/add_authors_1215.py)" if NAME == "authors_1215.json"
+     else f"12-15: the other ten of the first sixty (tools/content/batches/add_authors_1215.py, {NAME})")
 
 def ids(path):
     return set(re.findall(r'\{ id: "([^"]+)"', open(path, encoding="utf-8").read())) if os.path.exists(path) else set()
@@ -97,6 +104,10 @@ for pid, n in SRC["notes"].items():
         m = re.search(r'\b' + key + r': ("(?:[^"\\]|\\.)*")', r)
         assert m, (pid, key)
         r = r[:m.start(1)] + json.dumps(json.loads(m.group(1)) + sep + add, ensure_ascii=False) + r[m.end(1):]
+    if n.get("book_ids"):  # a pilgrimage place lists the books it stands for
+        m = re.search(r'(book_ids: \[)([^\]]*)(\])', r)
+        assert m, pid
+        r = r[:m.end(2)] + "".join(f', "{x}"' for x in n["book_ids"]) + r[m.end(2):]
     rows[k[0]] = r
     open(path, "w", encoding="utf-8").write("\n".join(rows))
 

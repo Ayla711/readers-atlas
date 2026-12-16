@@ -34,5 +34,7 @@ window.RA_DATA.books = [
   // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
   { id: "cyropaedia", title: "Cyropaedia", title_zh: "居鲁士的教育", title_orig: "Κύρου παιδεία", author: "Xenophon", author_zh: "色诺芬", author_orig: "Ξενοφῶν", year: "c. 370 BC", orig_lang: "grc", form: "Fiction", public_domain: true, source_url: "https://www.gutenberg.org/ebooks/2085" },
   // —— 12-15: fifty authors found missing by the audit (tools/content/batches/add_authors_1215.py) ——
-  { id: "human-landscapes", title: "Human Landscapes from My Country", title_zh: "我的同胞们的人间风景", title_orig: "Memleketimden İnsan Manzaraları", author: "Nâzım Hikmet", author_zh: "纳齐姆·希克梅特", author_orig: "Nâzım Hikmet", year: "1966–1967", orig_lang: "tr", form: "Poetry", public_domain: false, source_url: null }
+  { id: "human-landscapes", title: "Human Landscapes from My Country", title_zh: "我的同胞们的人间风景", title_orig: "Memleketimden İnsan Manzaraları", author: "Nâzım Hikmet", author_zh: "纳齐姆·希克梅特", author_orig: "Nâzım Hikmet", year: "1966–1967", orig_lang: "tr", form: "Poetry", public_domain: false, source_url: null },
+  // —— 12-15: the other ten of the first sixty (tools/content/batches/add_authors_1215.py, authors2_1215.json) ——
+  { id: "yunus-emre-poems", title: "Poems", title_zh: "尤努斯·埃姆雷诗集", title_orig: "Yunus Emre Divanı", author: "Yunus Emre", author_zh: "尤努斯·埃姆雷", author_orig: "Yunus Emre", year: "13th–14th century", orig_lang: "tr", form: "Poetry", public_domain: true, source_url: "https://tr.wikisource.org/wiki/Aşkın_Aldı_Benden_Beni" }
 ];
