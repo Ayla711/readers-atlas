@@ -3095,3 +3095,29 @@ Please do not upload an updated image here without consultation with the Author.
 | Horace's Villa, Licenza | Unknown author | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Licenza12.jpg) |
 | Yunus Emre Mosque, Karaman | Dosseman | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Yunus_Emre_Camisi_in_Karaman_4759.jpg) |
 | Harold Pinter's house, Ambrose Place, Worthing | Ukance | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Harold_Pinter%27s_former_House_in_Ambrose_Place,_Worthing.jpg) |
+| Mount Mian, Jiexiu | severin.stalder | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Mianshan.jpg) |
+| Zhaixin Terrace, Qi County | 山海风 (cropped) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:%E6%AF%94%E5%B9%B2%E6%91%98%E5%BF%83%E5%8F%B0_-_panoramio.jpg) |
+| Kurhaus, Wiesbaden | Pedelecs | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Kurhaus_Wiesbaden_451-Lh.jpg) |
+| Theater am Schiffbauerdamm, Berlin | Silke Sohler (own work, 2001), edited by Bonzo* | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5) | [Commons](https://commons.wikimedia.org/wiki/File:Brecht-Theater_Schiffbauerdamm2.JPG) |
+| H. C. Andersen's Childhood Home, Odense | Kåre Thor Olsen | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Denmark-odense-hans_christian_andersen-childhood_home.jpg) |
+| Augustenborg Palace | PodracerHH | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Augustenborg,_Hofansicht.JPG) |
+| Ibañeta Pass, Roncesvalles | Jialxv | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:Puerto_de_Iba%C3%B1eta_(Navarra).jpg) |
+| Church of Saint-Roch, Paris | Joe deSousa | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Roch_1,_Paris_June_2011.jpg) |
+| Mount Kazbek | Аліна Семенець | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%80%D0%B0_%D0%9A%D0%B0%D0%B7%D0%B1%D0%B5%D0%BA,_%D0%93%D1%80%D1%83%D0%B7%D0%B8%D1%8F.jpg) |
+| The Ilissos, Athens | Badseed | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Ilissos_leftovers.JPG) |
+| Pench National Park, near Seoni | Anantht84 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Pench_landscape_by_Ananth_T.jpg) |
+| The Great Stupa, Sanchi | Asitjain | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Sanchi1_N-MP-220.jpg) |
+| Skálholt | Qaswed | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Sk%C3%A1lholtskirkja_2015-07-19.jpg) |
+| The Rialto, Venice | kallerna | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Ponte_di_Rialto_Venice_1.jpg) |
+| The Roman Forum | Blackcat | [CC BY-SA 3.0 it](https://creativecommons.org/licenses/by-sa/3.0/it/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:2012-02-17_Foro_Romano_da_Palazzo_Senatorio_3.jpg) |
+| Cathedral square, Messina | Pinodario | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Foto_Duomo_Messina_september_09.jpg) |
+| Piazza delle Erbe, Padua | Didier Descouens | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Exterior_of_Palazzo_della_Ragione_(Padua).jpg) |
+| The Fontanka, St Petersburg | A.Savin | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Fontanka_from_Lomonosov_Bridge.jpg) |
+| Dubno Castle | SvartKat | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Dubno_castle_1.jpg) |
+| Kyiv Pechersk Lavra | Aleksandr Zykov from Russia | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Kiev_Pechersk_Lavra_(8750124202).jpg) |
+| Middle Temple Hall, London | usm photos | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Middle_Temple_Hall_in_2008.jpg) |
+| Mary Arden's Farm, Wilmcote | AJD | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Mary_Arden%27s_House_-_geograph.org.uk_-_5781811.jpg) |
+| Royal Garrison Church, Old Portsmouth | Cloudz679 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Domus_Dei_Oct_2007.jpg) |
+| Ponden Hall, Stanbury | John H Darch | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Ponden_Hall.jpg) |
+| Soledad, California | Z3lvs | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:Ploughed_farm_field_near_Mission_Nuestra_Se%C3%B1ora_de_la_Soledad,_Soledad,_California.jpg) |
+| Virginia State Capitol, Richmond | Varmin | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Va_Capitol.jpg) |

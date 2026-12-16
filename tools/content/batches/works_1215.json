@@ -1,0 +1,2458 @@
+{
+ "books": [
+  {
+   "country": "uk",
+   "id": "midsummer-nights-dream",
+   "title": "A Midsummer Night's Dream",
+   "title_zh": "仲夏夜之梦",
+   "title_orig": null,
+   "author": "William Shakespeare",
+   "author_zh": "莎士比亚",
+   "author_orig": null,
+   "year": "c. 1595",
+   "orig_lang": "en",
+   "form": "Drama",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/1514",
+   "aliases": [
+    "Hermia",
+    "Lysander",
+    "Puck",
+    "Titania",
+    "Bottom"
+   ]
+  },
+  {
+   "country": "uk",
+   "id": "merchant-of-venice",
+   "title": "The Merchant of Venice",
+   "title_zh": "威尼斯商人",
+   "title_orig": null,
+   "author": "William Shakespeare",
+   "author_zh": "莎士比亚",
+   "author_orig": null,
+   "year": "c. 1597",
+   "orig_lang": "en",
+   "form": "Drama",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/1515",
+   "aliases": [
+    "Shylock",
+    "夏洛克",
+    "Portia",
+    "鲍西娅"
+   ]
+  },
+  {
+   "country": "uk",
+   "id": "the-tempest",
+   "title": "The Tempest",
+   "title_zh": "暴风雨",
+   "title_orig": null,
+   "author": "William Shakespeare",
+   "author_zh": "莎士比亚",
+   "author_orig": null,
+   "year": "1611",
+   "orig_lang": "en",
+   "form": "Drama",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/23042",
+   "aliases": [
+    "Prospero",
+    "Ariel",
+    "Caliban",
+    "普洛斯彼罗"
+   ]
+  },
+  {
+   "country": "uk",
+   "id": "twelfth-night",
+   "title": "Twelfth Night",
+   "title_zh": "第十二夜",
+   "title_orig": null,
+   "author": "William Shakespeare",
+   "author_zh": "莎士比亚",
+   "author_orig": null,
+   "year": "c. 1601",
+   "orig_lang": "en",
+   "form": "Drama",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/1526",
+   "aliases": [
+    "What You Will",
+    "Viola",
+    "Malvolio",
+    "薇奥拉"
+   ]
+  },
+  {
+   "country": "uk",
+   "id": "julius-caesar",
+   "title": "Julius Caesar",
+   "title_zh": "裘力斯·凯撒",
+   "title_orig": null,
+   "author": "William Shakespeare",
+   "author_zh": "莎士比亚",
+   "author_orig": null,
+   "year": "1599",
+   "orig_lang": "en",
+   "form": "Drama",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/1522",
+   "aliases": [
+    "恺撒大帝",
+    "尤利乌斯·恺撒",
+    "Brutus",
+    "Mark Antony"
+   ]
+  },
+  {
+   "country": "uk",
+   "id": "as-you-like-it",
+   "title": "As You Like It",
+   "title_zh": "皆大欢喜",
+   "title_orig": null,
+   "author": "William Shakespeare",
+   "author_zh": "莎士比亚",
+   "author_orig": null,
+   "year": "c. 1599",
+   "orig_lang": "en",
+   "form": "Drama",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/1523",
+   "aliases": [
+    "Rosalind",
+    "罗瑟琳",
+    "All the world's a stage"
+   ]
+  },
+  {
+   "country": "uk",
+   "id": "much-ado-about-nothing",
+   "title": "Much Ado About Nothing",
+   "title_zh": "无事生非",
+   "title_orig": null,
+   "author": "William Shakespeare",
+   "author_zh": "莎士比亚",
+   "author_orig": null,
+   "year": "c. 1599",
+   "orig_lang": "en",
+   "form": "Drama",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/1519",
+   "aliases": [
+    "Beatrice",
+    "Benedick"
+   ]
+  },
+  {
+   "country": "uk",
+   "id": "taming-of-the-shrew",
+   "title": "The Taming of the Shrew",
+   "title_zh": "驯悍记",
+   "title_orig": null,
+   "author": "William Shakespeare",
+   "author_zh": "莎士比亚",
+   "author_orig": null,
+   "year": "c. 1592",
+   "orig_lang": "en",
+   "form": "Drama",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/1508",
+   "aliases": [
+    "Katherina",
+    "Petruchio"
+   ]
+  },
+  {
+   "country": "ru",
+   "id": "white-nights",
+   "title": "White Nights",
+   "title_zh": "白夜",
+   "title_orig": "Белые ночи",
+   "author": "Fyodor Dostoevsky",
+   "author_zh": "费奥多尔·陀思妥耶夫斯基",
+   "author_orig": "Фёдор Достоевский",
+   "year": "1848",
+   "orig_lang": "ru",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://ru.wikisource.org/wiki/Белые_ночи_(Достоевский)",
+   "aliases": [
+    "Nastenka",
+    "娜斯坚卡"
+   ]
+  },
+  {
+   "country": "ru",
+   "id": "poor-folk",
+   "title": "Poor Folk",
+   "title_zh": "穷人",
+   "title_orig": "Бедные люди",
+   "author": "Fyodor Dostoevsky",
+   "author_zh": "费奥多尔·陀思妥耶夫斯基",
+   "author_orig": "Фёдор Достоевский",
+   "year": "1846",
+   "orig_lang": "ru",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://ru.wikisource.org/wiki/Бедные_люди_(Достоевский)",
+   "aliases": [
+    "Makar Devushkin",
+    "杰武什金"
+   ]
+  },
+  {
+   "country": "ru",
+   "id": "the-gambler",
+   "title": "The Gambler",
+   "title_zh": "赌徒",
+   "title_orig": "Игрок",
+   "author": "Fyodor Dostoevsky",
+   "author_zh": "费奥多尔·陀思妥耶夫斯基",
+   "author_orig": "Фёдор Достоевский",
+   "year": "1866",
+   "orig_lang": "ru",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://ru.wikisource.org/wiki/Игрок_(Достоевский)",
+   "aliases": [
+    "Roulettenburg",
+    "轮盘赌城"
+   ]
+  },
+  {
+   "country": "ru",
+   "id": "uncle-vanya",
+   "title": "Uncle Vanya",
+   "title_zh": "万尼亚舅舅",
+   "title_orig": "Дядя Ваня",
+   "author": "Anton Chekhov",
+   "author_zh": "安东·契诃夫",
+   "author_orig": "Антон Чехов",
+   "year": "1897",
+   "orig_lang": "ru",
+   "form": "Drama",
+   "public_domain": true,
+   "source_url": "https://ru.wikisource.org/wiki/Дядя_Ваня_(Чехов)",
+   "aliases": [
+    "Sonya",
+    "Astrov"
+   ]
+  },
+  {
+   "country": "ru",
+   "id": "taras-bulba",
+   "title": "Taras Bulba",
+   "title_zh": "塔拉斯·布尔巴",
+   "title_orig": "Тарас Бульба",
+   "author": "Nikolai Gogol",
+   "author_zh": "尼古拉·果戈理",
+   "author_orig": "Николай Гоголь",
+   "year": "1835",
+   "orig_lang": "ru",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://ru.wikisource.org/wiki/Тарас_Бульба_(Гоголь)",
+   "aliases": [
+    "Andriy",
+    "Ostap"
+   ]
+  },
+  {
+   "country": "uk",
+   "id": "mansfield-park",
+   "title": "Mansfield Park",
+   "title_zh": "曼斯菲尔德庄园",
+   "title_orig": null,
+   "author": "Jane Austen",
+   "author_zh": "奥斯汀",
+   "author_orig": null,
+   "year": "1814",
+   "orig_lang": "en",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/141",
+   "aliases": [
+    "Fanny Price",
+    "范妮"
+   ]
+  },
+  {
+   "country": "uk",
+   "id": "tenant-of-wildfell-hall",
+   "title": "The Tenant of Wildfell Hall",
+   "title_zh": "威尔德菲尔庄园的房客",
+   "title_orig": null,
+   "author": "Anne Brontë",
+   "author_zh": "安妮·勃朗特",
+   "author_orig": null,
+   "year": "1848",
+   "orig_lang": "en",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/969",
+   "aliases": [
+    "怀尔德菲尔府的房客",
+    "Helen Graham"
+   ]
+  },
+  {
+   "country": "uk",
+   "id": "the-jungle-book",
+   "title": "The Jungle Book",
+   "title_zh": "丛林之书",
+   "title_orig": null,
+   "author": "Rudyard Kipling",
+   "author_zh": "吉卜林",
+   "author_orig": null,
+   "year": "1894",
+   "orig_lang": "en",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/236",
+   "aliases": [
+    "Mowgli",
+    "毛格利",
+    "森林王子",
+    "Shere Khan"
+   ]
+  },
+  {
+   "country": "uk",
+   "id": "lord-jim",
+   "title": "Lord Jim",
+   "title_zh": "吉姆爷",
+   "title_orig": null,
+   "author": "Joseph Conrad",
+   "author_zh": "约瑟夫·康拉德",
+   "author_orig": null,
+   "year": "1900",
+   "orig_lang": "en",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/5658",
+   "aliases": [
+    "Patna",
+    "Patusan",
+    "Marlow"
+   ]
+  },
+  {
+   "country": "us",
+   "id": "prince-and-the-pauper",
+   "title": "The Prince and the Pauper",
+   "title_zh": "王子与贫儿",
+   "title_orig": null,
+   "author": "Mark Twain",
+   "author_zh": "马克·吐温",
+   "author_orig": null,
+   "year": "1881",
+   "orig_lang": "en",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/1837",
+   "aliases": [
+    "Tom Canty",
+    "Miles Hendon"
+   ]
+  },
+  {
+   "country": "us",
+   "id": "tell-tale-heart",
+   "title": "The Tell-Tale Heart",
+   "title_zh": "泄密的心",
+   "title_orig": null,
+   "author": "Edgar Allan Poe",
+   "author_zh": "埃德加·爱伦·坡",
+   "author_orig": "Edgar Allan Poe",
+   "year": "1843",
+   "orig_lang": "en",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/2148",
+   "aliases": []
+  },
+  {
+   "country": "us",
+   "id": "murders-in-the-rue-morgue",
+   "title": "The Murders in the Rue Morgue",
+   "title_zh": "莫格街谋杀案",
+   "title_orig": null,
+   "author": "Edgar Allan Poe",
+   "author_zh": "埃德加·爱伦·坡",
+   "author_orig": "Edgar Allan Poe",
+   "year": "1841",
+   "orig_lang": "en",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/2147",
+   "aliases": [
+    "Dupin",
+    "杜宾"
+   ]
+  },
+  {
+   "country": "us",
+   "id": "of-mice-and-men",
+   "title": "Of Mice and Men",
+   "title_zh": "人鼠之间",
+   "title_orig": null,
+   "author": "John Steinbeck",
+   "author_zh": "约翰·斯坦贝克",
+   "author_orig": null,
+   "year": "1937",
+   "orig_lang": "en",
+   "form": "Fiction",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": [
+    "George",
+    "Lennie"
+   ]
+  },
+  {
+   "country": "de",
+   "id": "das-kapital",
+   "title": "Capital",
+   "title_zh": "资本论",
+   "title_orig": "Das Kapital",
+   "author": "Karl Marx",
+   "author_zh": "马克思",
+   "author_orig": "Karl Marx",
+   "year": "1867",
+   "orig_lang": "de",
+   "form": "Essays & Ideas",
+   "public_domain": true,
+   "source_url": null,
+   "aliases": [
+    "Das Kapital"
+   ]
+  },
+  {
+   "country": "dk",
+   "id": "the-snow-queen",
+   "title": "The Snow Queen",
+   "title_zh": "白雪皇后",
+   "title_orig": "Sneedronningen",
+   "author": "Hans Christian Andersen",
+   "author_zh": "安徒生",
+   "author_orig": "H.C. Andersen",
+   "year": "1844",
+   "orig_lang": "da",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://da.wikisource.org/wiki/Sneedronningen",
+   "aliases": [
+    "Gerda",
+    "Kay",
+    "冰雪女王"
+   ]
+  },
+  {
+   "country": "dk",
+   "id": "little-match-girl",
+   "title": "The Little Match Girl",
+   "title_zh": "卖火柴的小女孩",
+   "title_orig": "Den lille Pige med Svovlstikkerne",
+   "author": "Hans Christian Andersen",
+   "author_zh": "安徒生",
+   "author_orig": "H.C. Andersen",
+   "year": "1845",
+   "orig_lang": "da",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://da.wikisource.org/wiki/Den_lille_Pige_med_Svovlstikkerne",
+   "aliases": []
+  },
+  {
+   "country": "fr",
+   "id": "the-miser",
+   "title": "The Miser",
+   "title_zh": "吝啬鬼",
+   "title_orig": "L'Avare",
+   "author": "Molière",
+   "author_zh": "莫里哀",
+   "author_orig": "Molière",
+   "year": "1668",
+   "orig_lang": "fr",
+   "form": "Drama",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/6318",
+   "aliases": [
+    "悭吝人",
+    "Harpagon",
+    "阿巴贡"
+   ]
+  },
+  {
+   "country": "fr",
+   "id": "mysterious-island",
+   "title": "The Mysterious Island",
+   "title_zh": "神秘岛",
+   "title_orig": "L'Île mystérieuse",
+   "author": "Jules Verne",
+   "author_zh": "儒勒·凡尔纳",
+   "author_orig": "Jules Verne",
+   "year": "1874–1875",
+   "orig_lang": "fr",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/14287",
+   "aliases": [
+    "Cyrus Smith",
+    "Nemo"
+   ]
+  },
+  {
+   "country": "de",
+   "id": "demian",
+   "title": "Demian",
+   "title_zh": "德米安",
+   "title_orig": "Demian",
+   "author": "Hermann Hesse",
+   "author_zh": "赫尔曼·黑塞",
+   "author_orig": "Hermann Hesse",
+   "year": "1919",
+   "orig_lang": "de",
+   "form": "Fiction",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": [
+    "彷徨少年时",
+    "Emil Sinclair"
+   ]
+  },
+  {
+   "country": "de",
+   "id": "threepenny-opera",
+   "title": "The Threepenny Opera",
+   "title_zh": "三分钱歌剧",
+   "title_orig": "Die Dreigroschenoper",
+   "author": "Bertolt Brecht",
+   "author_zh": "贝托尔特·布莱希特",
+   "author_orig": "Bertolt Brecht",
+   "year": "1928",
+   "orig_lang": "de",
+   "form": "Drama",
+   "public_domain": false,
+   "source_url": null,
+   "aliases": [
+    "三毛钱歌剧",
+    "Mack the Knife",
+    "Macheath"
+   ]
+  },
+  {
+   "country": "de",
+   "id": "beyond-good-and-evil",
+   "title": "Beyond Good and Evil",
+   "title_zh": "善恶的彼岸",
+   "title_orig": "Jenseits von Gut und Böse",
+   "author": "Friedrich Nietzsche",
+   "author_zh": "尼采",
+   "author_orig": "Friedrich Nietzsche",
+   "year": "1886",
+   "orig_lang": "de",
+   "form": "Essays & Ideas",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/7204",
+   "aliases": []
+  },
+  {
+   "country": "gr",
+   "id": "prometheus-bound",
+   "title": "Prometheus Bound",
+   "title_zh": "被缚的普罗米修斯",
+   "title_orig": "Προμηθεὺς Δεσμώτης",
+   "author": "Aeschylus",
+   "author_zh": "埃斯库罗斯",
+   "author_orig": "Αἰσχύλος",
+   "year": "5th century BC",
+   "orig_lang": "grc",
+   "form": "Drama",
+   "public_domain": true,
+   "source_url": "https://el.wikisource.org/wiki/Προμηθεύς_Δεσμώτης",
+   "aliases": [
+    "Prometheus"
+   ]
+  },
+  {
+   "country": "gr",
+   "id": "theogony",
+   "title": "Theogony",
+   "title_zh": "神谱",
+   "title_orig": "Θεογονία",
+   "author": "Hesiod",
+   "author_zh": "赫西俄德",
+   "author_orig": "Ἡσίοδος",
+   "year": "c. 700 BC",
+   "orig_lang": "grc",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://el.wikisource.org/wiki/Θεογονία",
+   "aliases": []
+  },
+  {
+   "country": "it",
+   "id": "georgics",
+   "title": "Georgics",
+   "title_zh": "农事诗",
+   "title_orig": "Georgica",
+   "author": "Virgil",
+   "author_zh": "维吉尔",
+   "author_orig": "Virgil",
+   "year": "29 BC",
+   "orig_lang": "la",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/231",
+   "aliases": []
+  },
+  {
+   "country": "gr",
+   "id": "phaedrus",
+   "title": "Phaedrus",
+   "title_zh": "斐德罗篇",
+   "title_orig": "Φαῖδρος",
+   "author": "Plato",
+   "author_zh": "柏拉图",
+   "author_orig": "Πλάτων",
+   "year": "4th century BC",
+   "orig_lang": "grc",
+   "form": "Essays & Ideas",
+   "public_domain": true,
+   "source_url": "https://el.wikisource.org/wiki/Φαίδρος",
+   "aliases": [
+    "斐德若篇",
+    "Socrates"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "zuo-zhuan",
+   "title": "Zuo Zhuan (The Zuo Tradition)",
+   "title_zh": "左传",
+   "title_orig": "左傳",
+   "author": "Zuo Qiuming (attributed)",
+   "author_zh": "左丘明（传）",
+   "author_orig": "左丘明",
+   "year": "4th century BC",
+   "orig_lang": "zh",
+   "form": "Essays & Ideas",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/春秋左氏傳",
+   "aliases": [
+    "春秋左氏传",
+    "介之推",
+    "介子推"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "zhan-guo-ce",
+   "title": "Strategies of the Warring States",
+   "title_zh": "战国策",
+   "title_orig": "戰國策",
+   "author": "Compiled by Liu Xiang",
+   "author_zh": "刘向（编）",
+   "author_orig": "劉向",
+   "year": "1st century BC",
+   "orig_lang": "zh",
+   "form": "Essays & Ideas",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/戰國策_(士禮居叢書本)",
+   "aliases": [
+    "Zhan Guo Ce",
+    "苏秦"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "classic-of-mountains-and-seas",
+   "title": "The Classic of Mountains and Seas",
+   "title_zh": "山海经",
+   "title_orig": "山海經",
+   "author": "Anonymous",
+   "author_zh": "佚名",
+   "author_orig": "佚名",
+   "year": "4th–1st century BC",
+   "orig_lang": "zh",
+   "form": "Essays & Ideas",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/山海經",
+   "aliases": [
+    "Shan Hai Jing",
+    "精卫"
+   ]
+  },
+  {
+   "country": "cn",
+   "id": "investiture-of-the-gods",
+   "title": "Investiture of the Gods",
+   "title_zh": "封神演义",
+   "title_orig": "封神演義",
+   "author": "Xu Zhonglin (attributed)",
+   "author_zh": "许仲琳（传）",
+   "author_orig": "許仲琳",
+   "year": "16th century",
+   "orig_lang": "zh",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": "https://zh.wikisource.org/wiki/封神演義",
+   "aliases": [
+    "封神榜",
+    "Fengshen Yanyi",
+    "姜子牙",
+    "哪吒",
+    "妲己"
+   ]
+  },
+  {
+   "country": "fr",
+   "id": "song-of-roland",
+   "title": "The Song of Roland",
+   "title_zh": "罗兰之歌",
+   "title_orig": "La Chanson de Roland",
+   "author": "Anonymous",
+   "author_zh": "佚名",
+   "author_orig": "Anonymous",
+   "year": "11th century",
+   "orig_lang": "fr",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://fr.wikisource.org/wiki/La_Chanson_de_Roland",
+   "aliases": [
+    "Charlemagne",
+    "查理大帝",
+    "Roncevaux"
+   ]
+  },
+  {
+   "country": "fr",
+   "id": "romance-of-the-rose",
+   "title": "The Romance of the Rose",
+   "title_zh": "玫瑰传奇",
+   "title_orig": "Le Roman de la Rose",
+   "author": "Guillaume de Lorris and Jean de Meun",
+   "author_zh": "纪尧姆·德·洛里斯、让·德·默恩",
+   "author_orig": "Guillaume de Lorris et Jean de Meung",
+   "year": "13th century",
+   "orig_lang": "fr",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://www.gutenberg.org/ebooks/16816",
+   "aliases": [
+    "Roman de la Rose"
+   ]
+  },
+  {
+   "country": "is",
+   "id": "poetic-edda",
+   "title": "The Poetic Edda",
+   "title_zh": "诗体埃达",
+   "title_orig": "Sæmundar Edda",
+   "author": "Anonymous",
+   "author_zh": "佚名",
+   "author_orig": "Anonymous",
+   "year": "13th century",
+   "orig_lang": "non",
+   "form": "Poetry",
+   "public_domain": true,
+   "source_url": "https://is.wikisource.org/wiki/Völuspá",
+   "aliases": [
+    "Elder Edda",
+    "Völuspá",
+    "老埃达",
+    "女巫的预言"
+   ]
+  },
+  {
+   "country": "in",
+   "id": "jataka-tales",
+   "title": "Jataka Tales",
+   "title_zh": "本生经",
+   "title_orig": "Jātaka",
+   "author": "Anonymous",
+   "author_zh": "佚名",
+   "author_orig": "Anonymous",
+   "year": "5th century BC and later",
+   "orig_lang": "pi",
+   "form": "Fiction",
+   "public_domain": true,
+   "source_url": null,
+   "aliases": [
+    "佛本生故事",
+    "Vessantara",
+    "须大拏"
+   ]
+  },
+  {
+   "country": "ua",
+   "id": "primary-chronicle",
+   "title": "The Primary Chronicle",
+   "title_zh": "往年纪事",
+   "title_orig": "Повѣсть временныхъ лѣтъ",
+   "author": "Nestor the Chronicler (attributed)",
+   "author_zh": "涅斯托尔（传）",
+   "author_orig": "Нестор Летописец",
+   "year": "c. 1113",
+   "orig_lang": "orv",
+   "form": "Essays & Ideas",
+   "public_domain": true,
+   "source_url": "https://ru.wikisource.org/wiki/Повесть_временных_лет_(Нестор)/1997_(ДО)",
+   "aliases": [
+    "Tale of Bygone Years",
+    "Nestor",
+    "古史纪年"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "it-rialto",
+   "place_type": "original",
+   "name": "The Rialto, Venice",
+   "name_zh": "威尼斯 · 里亚托",
+   "lat": 45.438,
+   "lon": 12.336,
+   "coord_label": "Rialto Bridge",
+   "coord_source": "https://en.wikipedia.org/wiki/Rialto_Bridge",
+   "note_en": "The old market and money quarter of Venice. In The Merchant of Venice everyone comes here for news of Antonio's ships, and it is here, says Shylock, that Antonio has insulted him over his money-lending. The stone bridge was finished in 1591, a few years before the play",
+   "note_zh": "威尼斯从前的市场和钱业中心。《威尼斯商人》里，大家都到这里打听安东尼奥商船的消息；夏洛克也说，安东尼奥就是在这里为放债的事当众辱骂他的。石桥 1591 年建成，比剧本早几年",
+   "fact_source": "https://en.wikipedia.org/wiki/Rialto (\"What news on the Rialto?\") ; https://en.wikipedia.org/wiki/Rialto_Bridge ; https://www.gutenberg.org/ebooks/1515",
+   "book_ids": null,
+   "country": "it",
+   "photo": {
+    "file": "it-rialto.jpg",
+    "author": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ponte_di_Rialto_Venice_1.jpg",
+    "alt_en": "The Rialto Bridge over the Grand Canal",
+    "alt_zh": "大运河上的里亚托桥"
+   }
+  },
+  {
+   "id": "uk-middle-temple-hall",
+   "place_type": "pilgrimage",
+   "name": "Middle Temple Hall, London",
+   "name_zh": "伦敦 · 中殿律师学院大厅",
+   "lat": 51.51237,
+   "lon": -0.11151,
+   "coord_label": "Middle Temple Hall",
+   "coord_source": "OpenStreetMap Nominatim (way 372838180)",
+   "note_en": "The first performance of Twelfth Night that anyone recorded took place in this hall on 2 February 1602; a law student, John Manningham, wrote about it in his diary. The hall, begun in 1562, is still used by the lawyers of the Middle Temple. The play itself is set in Illyria, a country on the Adriatic that Shakespeare does not describe further",
+   "note_zh": "《第十二夜》有记录的第一次演出，就是 1602 年 2 月 2 日在这座大厅里，一位名叫约翰·曼宁厄姆的法律学生把它写进了日记。大厅 1562 年动工，今天中殿律师学院还在使用。剧中的故事发生在亚得里亚海边的伊利里亚，莎士比亚没有写明具体在哪里",
+   "fact_source": "https://en.wikipedia.org/wiki/Middle_Temple ('The first recorded performance of Shakespeare's play Twelfth Night occurred in the hall on 2 February 1602.') ; https://en.wikipedia.org/wiki/Twelfth_Night",
+   "book_ids": [
+    "twelfth-night"
+   ],
+   "country": "uk",
+   "photo": {
+    "file": "uk-middle-temple-hall.jpg",
+    "author": "usm photos",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Middle_Temple_Hall_in_2008.jpg",
+    "alt_en": "Middle Temple Hall, London",
+    "alt_zh": "伦敦中殿律师学院大厅"
+   }
+  },
+  {
+   "id": "it-roman-forum",
+   "place_type": "original",
+   "name": "The Roman Forum",
+   "name_zh": "罗马 · 古罗马广场",
+   "lat": 41.89164,
+   "lon": 12.48673,
+   "coord_label": "Foro Romano",
+   "coord_source": "OpenStreetMap Nominatim (relation 1841080)",
+   "note_en": "The scene of the two speeches after the murder in Julius Caesar. Brutus speaks first and wins the crowd; then Antony, over Caesar's body, turns it against him with 'Friends, Romans, countrymen'. The real Caesar was killed in the Curia of Pompey, about a kilometre away; Shakespeare moved the murder to the Capitol",
+   "note_zh": "《裘力斯·凯撒》里，凯撒遇刺后的两场演说都在这里。勃鲁托斯先说服了群众，接着安东尼对着凯撒的遗体开口：“各位朋友，各位罗马人，各位同胞”，把人心全扭转过来。历史上的凯撒死在约一公里外的庞培议事厅，莎士比亚把刺杀改到了卡比托利欧山",
+   "fact_source": "https://www.gutenberg.org/ebooks/1522 (Act III, Scene II, 'The same. The Forum') ; https://en.wikipedia.org/wiki/Julius_Caesar_(play) ('he makes Capitoline Hill the venue of Caesar's death rather than the Curia Pompeia')",
+   "book_ids": null,
+   "country": "it",
+   "photo": {
+    "file": "it-roman-forum.jpg",
+    "author": "Blackcat",
+    "license": "CC BY-SA 3.0 it",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/it/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:2012-02-17_Foro_Romano_da_Palazzo_Senatorio_3.jpg",
+    "alt_en": "The Roman Forum seen from the Capitol",
+    "alt_zh": "从卡比托利欧山看古罗马广场"
+   }
+  },
+  {
+   "id": "uk-mary-ardens-farm",
+   "place_type": "pilgrimage",
+   "name": "Mary Arden's Farm, Wilmcote",
+   "name_zh": "威姆科特 · 玛丽·阿登农庄",
+   "lat": 52.2219,
+   "lon": -1.76147,
+   "coord_label": "Mary Arden's Farm",
+   "coord_source": "OpenStreetMap Nominatim (way 155190742)",
+   "note_en": "The farm of the family of Shakespeare's mother, Mary Arden, about three miles from Stratford. The country round here was called the Forest of Arden, and As You Like It sends its exiles to a forest of that name. The play took the forest from an earlier story, so the Ardennes may be meant as well",
+   "note_zh": "莎士比亚的母亲玛丽·阿登娘家的农庄，离斯特拉特福约五公里。这一带古时就叫阿登森林，《皆大欢喜》里被放逐的人逃去的森林也叫阿登。不过这片森林取自更早的一篇故事，也可能指欧洲大陆的阿登",
+   "fact_source": "https://en.wikipedia.org/wiki/Mary_Arden%27s_Farm ('The house that belonged to the Arden family is Glebe Farm') ; https://en.wikipedia.org/wiki/Forest_of_Arden ; https://en.wikipedia.org/wiki/As_You_Like_It",
+   "book_ids": [
+    "as-you-like-it"
+   ],
+   "country": "uk",
+   "photo": {
+    "file": "uk-mary-ardens-farm.jpg",
+    "author": "AJD",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mary_Arden%27s_House_-_geograph.org.uk_-_5781811.jpg",
+    "alt_en": "Mary Arden's Farm, Wilmcote",
+    "alt_zh": "威姆科特的玛丽·阿登农庄"
+   }
+  },
+  {
+   "id": "it-messina-duomo",
+   "place_type": "original",
+   "name": "Cathedral square, Messina",
+   "name_zh": "墨西拿 · 主教座堂广场",
+   "lat": 38.1922,
+   "lon": 15.5554,
+   "coord_label": "Messina Cathedral",
+   "coord_source": "https://en.wikipedia.org/wiki/Messina_Cathedral",
+   "note_en": "Much Ado About Nothing takes place in Messina, where Don Pedro's soldiers stop on their way home from war. Beatrice and Benedick fight with words until their friends trick them into love; Hero is accused and left at the altar. The play names no street. The Norman cathedral had to be rebuilt after the earthquake of 1908 and the bombs of 1943",
+   "note_zh": "《无事生非》的故事全在墨西拿：唐·彼德罗的军队打完仗，路过这里歇脚。贝特丽丝和培尼狄克见面就斗嘴，最后被朋友们设计相爱；希罗则在婚礼上被人诬陷。剧本没有写明具体的街道。诺曼人建的主教座堂经历了 1908 年地震和 1943 年轰炸，现在的建筑是重修的",
+   "fact_source": "https://en.wikipedia.org/wiki/Much_Ado_About_Nothing ('The play is set in Messina') ; https://en.wikipedia.org/wiki/Messina_Cathedral",
+   "book_ids": null,
+   "country": "it",
+   "photo": {
+    "file": "it-messina-duomo.jpg",
+    "author": "Pinodario",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Foto_Duomo_Messina_september_09.jpg",
+    "alt_en": "The cathedral of Messina",
+    "alt_zh": "墨西拿主教座堂"
+   }
+  },
+  {
+   "id": "it-padua-piazza-erbe",
+   "place_type": "original",
+   "name": "Piazza delle Erbe, Padua",
+   "name_zh": "帕多瓦 · 百草广场",
+   "lat": 45.40693,
+   "lon": 11.87527,
+   "coord_label": "Piazza delle Erbe",
+   "coord_source": "OpenStreetMap Nominatim (relation 8262508)",
+   "note_en": "Lucentio comes to Padua to study at its university and forgets his books at the sight of Bianca; Petruchio comes looking for a rich wife and marries her sister Katherina. The Taming of the Shrew opens its story in 'a public place' in the city without naming it. This market square beside the medieval Palazzo della Ragione stands for it here",
+   "note_zh": "路森修来帕多瓦上大学，一见比恩卡就把书本忘了；彼特鲁乔来找一个有钱的妻子，娶了她的姐姐凯瑟丽娜。《驯悍记》的正戏从城里的“一处公共场所”开始，没有写明是哪里。这里选了中世纪理性宫旁边的集市广场来代表",
+   "fact_source": "https://www.gutenberg.org/ebooks/1508 ('Padua. A public place.') ; https://en.wikipedia.org/wiki/Padua ('Padua also plays host to the majority of The Taming of the Shrew')",
+   "book_ids": null,
+   "country": "it",
+   "photo": {
+    "file": "it-padua-piazza-erbe.jpg",
+    "author": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Palazzo_della_Ragione_(Padua).jpg",
+    "alt_en": "The Palazzo della Ragione in Padua",
+    "alt_zh": "帕多瓦的理性宫"
+   }
+  },
+  {
+   "id": "ru-fontanka",
+   "place_type": "original",
+   "name": "The Fontanka, St Petersburg",
+   "name_zh": "圣彼得堡 · 丰坦卡河",
+   "lat": 59.9286,
+   "lon": 30.3357,
+   "coord_label": "File:Fontanka from Lomonosov Bridge.jpg (Wikimedia Commons, photo location)",
+   "coord_source": "https://commons.wikimedia.org/wiki/File:Fontanka_from_Lomonosov_Bridge.jpg",
+   "note_en": "The river that Dostoevsky's first lonely clerks and dreamers walk along. Makar Devushkin in Poor Folk goes out on a foggy September evening and finds it crowded with barges and wretched people. The dreamer of White Nights passes the same old man here every day at the same hour. He meets Nastenka by a canal whose name the book does not give",
+   "note_zh": "陀思妥耶夫斯基早期那些孤独的小公务员和幻想者，都在这条河边走过。《穷人》里的杰武什金在九月一个有雾的傍晚出来散步，看见满河的驳船和一路的穷苦人。《白夜》的主人公每天在同一个钟点遇见同一位老人，也是在这里。他初遇娜斯坚卡的那条运河，书里没有写名字",
+   "fact_source": "https://ru.wikisource.org/wiki/Белые_ночи_(Достоевский) ; https://ru.wikisource.org/wiki/Бедные_люди_(Достоевский)/Сентябрь2",
+   "book_ids": null,
+   "country": "ru",
+   "photo": {
+    "file": "ru-fontanka.jpg",
+    "author": "A.Savin",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fontanka_from_Lomonosov_Bridge.jpg",
+    "alt_en": "The Fontanka seen from Lomonosov Bridge",
+    "alt_zh": "从罗蒙诺索夫桥看丰坦卡河"
+   }
+  },
+  {
+   "id": "de-wiesbaden-kurhaus",
+   "place_type": "prototype",
+   "name": "Kurhaus, Wiesbaden",
+   "name_zh": "威斯巴登 · 疗养宫",
+   "lat": 50.0847,
+   "lon": 8.2475,
+   "coord_label": "Kurhaus, Wiesbaden",
+   "coord_source": "https://en.wikipedia.org/wiki/Kurhaus,_Wiesbaden",
+   "note_en": "Dostoevsky first gambled in Wiesbaden in 1863 and is said to have lost his travelling money here in 1865. The next year he wrote The Gambler, set in a German spa he called Roulettenburg. Some historians think Bad Homburg was the real model. The present Kurhaus, which has a casino, replaced the one he knew in 1907",
+   "note_zh": "1863 年陀思妥耶夫斯基在威斯巴登第一次赌博，据说 1865 年又在这里输光了旅费。第二年他写出《赌徒》，故事发生在一座叫“轮盘赌城”的德国温泉小城。也有历史学家认为，真正的原型是巴特洪堡。他去过的旧疗养宫已经拆除，现在这座 1907 年落成，里面仍有赌场",
+   "fact_source": "https://en.wikipedia.org/wiki/Wiesbaden ('Some historians have disputed this account, saying that Bad Homburg was the location') ; https://en.wikipedia.org/wiki/The_Gambler_(novel) ; https://en.wikipedia.org/wiki/Kurhaus,_Wiesbaden",
+   "book_ids": null,
+   "country": "de",
+   "photo": {
+    "file": "de-wiesbaden-kurhaus.jpg",
+    "author": "Pedelecs",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kurhaus_Wiesbaden_451-Lh.jpg",
+    "alt_en": "The Kurhaus in Wiesbaden",
+    "alt_zh": "威斯巴登疗养宫"
+   }
+  },
+  {
+   "id": "ua-dubno-castle",
+   "place_type": "original",
+   "name": "Dubno Castle",
+   "name_zh": "杜布诺城堡",
+   "lat": 50.4194,
+   "lon": 25.7478,
+   "coord_label": "Dubno Castle",
+   "coord_source": "https://en.wikipedia.org/wiki/Dubno_Castle",
+   "note_en": "In Taras Bulba the Cossacks lay siege to Dubno until the townspeople starve. Taras's younger son Andriy is led into the city at night to the Polish girl he loves, and goes over to her side. The castle above the Ikva was founded by Prince Konstantin Ostrogski in 1492 and did see fighting between Poles and Cossacks",
+   "note_zh": "《塔拉斯·布尔巴》里，哥萨克把杜布诺城围到断粮。塔拉斯的小儿子安德烈夜里被人领进城，去见他爱的波兰姑娘，从此倒向了她那一边。伊克瓦河边的这座城堡由康斯坦丁·奥斯特罗日斯基公爵建于 1492 年，历史上波兰人和哥萨克也确实在这里打过仗",
+   "fact_source": "https://en.wikipedia.org/wiki/Dubno_Castle ('some of it described by Nikolai Gogol in the novella Taras Bulba') ; https://en.wikipedia.org/wiki/Taras_Bulba",
+   "book_ids": null,
+   "country": "ua",
+   "photo": {
+    "file": "ua-dubno-castle.jpg",
+    "author": "SvartKat",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dubno_castle_1.jpg",
+    "alt_en": "Dubno Castle",
+    "alt_zh": "杜布诺城堡"
+   }
+  },
+  {
+   "id": "uk-portsmouth-garrison-church",
+   "place_type": "original",
+   "name": "Royal Garrison Church, Old Portsmouth",
+   "name_zh": "老朴茨茅斯 · 皇家驻军教堂",
+   "lat": 50.78902,
+   "lon": -1.10389,
+   "coord_label": "Royal Garrison Church",
+   "coord_source": "OpenStreetMap Nominatim (way 32394661)",
+   "note_en": "Fanny Price is sent home from Mansfield Park to her noisy family in Portsmouth. On Sunday Henry Crawford goes with them to the Garrison chapel and then joins their walk on the ramparts, with the sea below; it is the one hour in which she almost likes him",
+   "note_zh": "范妮·普莱斯从曼斯菲尔德庄园被送回朴茨茅斯吵闹的家里。星期天，亨利·克劳福德陪他们一家去驻军教堂，然后一起在海边的城墙上散步；只有那一阵子，她差一点喜欢上他",
+   "fact_source": "https://www.gutenberg.org/ebooks/141 (chapter 42: 'he was asked to go with them to the Garrison chapel')",
+   "book_ids": null,
+   "country": "uk",
+   "photo": {
+    "file": "uk-portsmouth-garrison-church.jpg",
+    "author": "Cloudz679",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Domus_Dei_Oct_2007.jpg",
+    "alt_en": "The Royal Garrison Church in Old Portsmouth",
+    "alt_zh": "老朴茨茅斯的皇家驻军教堂"
+   }
+  },
+  {
+   "id": "uk-ponden-hall",
+   "place_type": "prototype",
+   "name": "Ponden Hall, Stanbury",
+   "name_zh": "斯坦伯里 · 庞登庄园",
+   "lat": 53.8301,
+   "lon": -2.0155,
+   "coord_label": "Ponden Hall",
+   "coord_source": "https://en.wikipedia.org/wiki/Ponden_Hall",
+   "note_en": "The biographer Winifred Gérin believed that this old farmhouse on the moor was the model for Wildfell Hall, where Helen Graham hides from her husband: it has the same latticed windows and a porch with a date above it. It is also often named as a model for Thrushcross Grange in Wuthering Heights",
+   "note_zh": "传记作者威妮弗雷德·热兰认为，荒原上的这座老农舍就是威尔德菲尔庄园的原型，海伦·格雷厄姆为了躲避丈夫藏身在那里：两处都有格子窗，门廊上方都有刻着年份的石牌。人们也常说它是《呼啸山庄》里画眉田庄的原型",
+   "fact_source": "https://en.wikipedia.org/wiki/Ponden_Hall ('The Brontë biographer Winifred Gerin believed that Ponden Hall was the original of Wildfell Hall')",
+   "book_ids": null,
+   "country": "uk",
+   "photo": {
+    "file": "uk-ponden-hall.jpg",
+    "author": "John H Darch",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ponden_Hall.jpg",
+    "alt_en": "Ponden Hall near Stanbury, West Yorkshire",
+    "alt_zh": "西约克郡斯坦伯里附近的庞登庄园"
+   }
+  },
+  {
+   "id": "in-pench",
+   "place_type": "original",
+   "name": "Pench National Park, near Seoni",
+   "name_zh": "中央邦 · 彭奇国家公园",
+   "lat": 21.6716,
+   "lon": 79.3033,
+   "coord_label": "Pench National Park",
+   "coord_source": "https://en.wikipedia.org/wiki/Pench_National_Park",
+   "note_en": "Mowgli's wolf pack lives in the 'Seeonee hills', the country around the town of Seoni. Kipling never went there; he wrote The Jungle Book in Vermont. This park, partly in Seoni district, is one of several places that claim to be Mowgli's jungle",
+   "note_zh": "毛格利的狼群住在“西奥尼山”，就是塞奥尼城周围的山地。吉卜林没有去过那里，《丛林之书》是他住在美国佛蒙特州时写的。这座国家公园有一部分在塞奥尼县，好几处地方都说自己是毛格利的丛林，它是其中之一",
+   "fact_source": "https://en.wikipedia.org/wiki/The_Jungle_Book ('one place mentioned repeatedly is \"Seeonee\" (Seoni)'; 'but Kipling never visited the area') ; https://en.wikipedia.org/wiki/Pench_National_Park",
+   "book_ids": null,
+   "country": "in",
+   "photo": {
+    "file": "in-pench.jpg",
+    "author": "Anantht84",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pench_landscape_by_Ananth_T.jpg",
+    "alt_en": "Forest in the Pench Tiger Reserve",
+    "alt_zh": "彭奇老虎保护区的森林"
+   }
+  },
+  {
+   "id": "fr-saint-roch",
+   "place_type": "original",
+   "name": "Church of Saint-Roch, Paris",
+   "name_zh": "巴黎 · 圣罗克教堂",
+   "lat": 48.86486,
+   "lon": 2.3325,
+   "coord_label": "Saint-Roch, Paris",
+   "coord_source": "https://en.wikipedia.org/wiki/Saint-Roch,_Paris",
+   "note_en": "The Rue Morgue is invented, but Poe says where it lies: in the Quartier St. Roch, between the Rue Richelieu and the Rue St. Roch. Dupin walks there to look at the room where Madame L'Espanaye and her daughter were killed. The quarter takes its name from this church, built between 1653 and 1740",
+   "note_zh": "莫格街是虚构的，不过坡写明了它的位置：在圣罗克区，黎塞留街和圣罗克街之间。杜宾就走到那里，去看莱斯帕奈夫人和女儿遇害的房间。这一区因这座教堂得名，教堂建于 1653 到 1740 年",
+   "fact_source": "https://www.gutenberg.org/ebooks/2147 ('one of those miserable thoroughfares which intervene between the Rue Richelieu and the Rue St. Roch') ; https://en.wikipedia.org/wiki/Saint-Roch,_Paris",
+   "book_ids": null,
+   "country": "fr",
+   "photo": {
+    "file": "fr-saint-roch.jpg",
+    "author": "Joe deSousa",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Roch_1,_Paris_June_2011.jpg",
+    "alt_en": "Inside the church of Saint-Roch, Paris",
+    "alt_zh": "巴黎圣罗克教堂内景"
+   }
+  },
+  {
+   "id": "us-soledad",
+   "place_type": "original",
+   "name": "Soledad, California",
+   "name_zh": "加州 · 索莱达",
+   "lat": 36.4247,
+   "lon": -121.3264,
+   "coord_label": "Soledad, California",
+   "coord_source": "https://en.wikipedia.org/wiki/Soledad,_California",
+   "note_en": "The farm town in the Salinas Valley near which Of Mice and Men is set. The name is Spanish for 'solitude'. Steinbeck, who grew up in Salinas, had worked beside migrant farmhands as a teenager",
+   "note_zh": "萨利纳斯谷里的农业小镇，《人鼠之间》的故事就发生在附近。镇名在西班牙语里是“孤独”的意思。斯坦贝克在萨利纳斯长大，十几岁时和流动的农场工人一起干过活",
+   "fact_source": "https://en.wikipedia.org/wiki/Of_Mice_and_Men ('situating the story near the town of Soledad, which means \"solitude\" in Spanish') ; https://en.wikipedia.org/wiki/Soledad,_California",
+   "book_ids": null,
+   "country": "us",
+   "photo": {
+    "file": "us-soledad.jpg",
+    "author": "Z3lvs",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Ploughed_farm_field_near_Mission_Nuestra_Se%C3%B1ora_de_la_Soledad,_Soledad,_California.jpg",
+    "alt_en": "Farmland by the old mission at Soledad",
+    "alt_zh": "索莱达老传教站旁的农田"
+   }
+  },
+  {
+   "id": "dk-andersen-childhood-home",
+   "place_type": "prototype",
+   "name": "H. C. Andersen's Childhood Home, Odense",
+   "name_zh": "欧登塞 · 安徒生童年故居",
+   "lat": 55.39452,
+   "lon": 10.38727,
+   "coord_label": "H. C. Andersens Barndomshjem",
+   "coord_source": "OpenStreetMap Nominatim (way 161173752)",
+   "note_en": "Andersen lived in one room of this little house from 1807, when he was two, until 1819. In the gutter between the roofs stood a box of soil where his mother grew vegetables. 'In my story of the Snow Queen that garden still blooms,' he wrote: it is the roof garden where Kay and Gerda play",
+   "note_zh": "安徒生两岁时搬进这座小房子，从 1807 年住到 1819 年，一家人只有一间屋。两家屋顶之间的檐槽上放着一箱土，是他母亲种菜的地方。他在自传里说，那个小园子“在《白雪皇后》里还开着花”，就是加伊和格尔达一起玩耍的屋顶花园",
+   "fact_source": "https://www.gutenberg.org/ebooks/7007 ('In my story of the Snow Queen that garden still blooms.') ; https://da.wikipedia.org/wiki/H.C._Andersens_Barndomshjem",
+   "book_ids": null,
+   "country": "dk",
+   "photo": {
+    "file": "dk-andersen-childhood-home.jpg",
+    "author": "Kåre Thor Olsen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Denmark-odense-hans_christian_andersen-childhood_home.jpg",
+    "alt_en": "Andersen's childhood home in Munkemøllestræde, Odense",
+    "alt_zh": "欧登塞修士磨坊街的安徒生童年故居"
+   }
+  },
+  {
+   "id": "dk-augustenborg",
+   "place_type": "pilgrimage",
+   "name": "Augustenborg Palace",
+   "name_zh": "奥古斯滕堡宫",
+   "lat": 54.9444,
+   "lon": 9.8664,
+   "coord_label": "Augustenborg Palace",
+   "coord_source": "https://en.wikipedia.org/wiki/Augustenborg_Palace",
+   "note_en": "Andersen was the duke's guest here and is said to have written The Little Match Girl during his stay. Another account has him finish it at the duke's other house, Gråsten, in November 1845. The story only says that it happens in a street on the last evening of the year",
+   "note_zh": "安徒生在这里做过公爵的客人，据说《卖火柴的小女孩》就是那时写的。也有一种说法是，1845 年 11 月他在公爵的另一处府第格罗斯滕宫把它写完。故事里只说事情发生在一年最后一个晚上的街上",
+   "fact_source": "https://en.wikipedia.org/wiki/Augustenborg_Palace ('wrote The Little Match Girl when he visited the castle') ; https://da.wikipedia.org/wiki/Gråsten_Slot ('Under sit ophold på slottet skrev han \"Den lille pige med svovlstikkerne\" færdig')",
+   "book_ids": [
+    "little-match-girl"
+   ],
+   "country": "dk",
+   "photo": {
+    "file": "dk-augustenborg.jpg",
+    "author": "PodracerHH",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Augustenborg,_Hofansicht.JPG",
+    "alt_en": "The courtyard of Augustenborg Palace",
+    "alt_zh": "奥古斯滕堡宫的庭院"
+   }
+  },
+  {
+   "id": "us-richmond-capitol",
+   "place_type": "original",
+   "name": "Virginia State Capitol, Richmond",
+   "name_zh": "弗吉尼亚州里士满 · 州议会大厦",
+   "lat": 37.53881,
+   "lon": -77.43355,
+   "coord_label": "Virginia State Capitol",
+   "coord_source": "OpenStreetMap Nominatim (way 45088494)",
+   "note_en": "The Mysterious Island begins with an escape from Richmond, the Confederate capital, under siege in March 1865. Five Northern prisoners steal the balloon tethered in the main square during a storm, and come down in the Pacific. The Capitol, designed by Thomas Jefferson, housed the Confederate government in those years",
+   "note_zh": "《神秘岛》从逃离里士满开始。1865 年 3 月，这座南方邦联的首都正被围困，五个北方俘虏趁着暴风雨，偷走了系在大广场上的气球，最后落在太平洋上。议会大厦由托马斯·杰斐逊设计，南北战争时是邦联的国会所在地",
+   "fact_source": "https://www.gutenberg.org/ebooks/14287 ('Le ballon, gonflé sur la grande place de Richmond') ; https://en.wikipedia.org/wiki/Virginia_State_Capitol ('The building also served as the capitol of the Confederate States of America')",
+   "book_ids": null,
+   "country": "us",
+   "photo": {
+    "file": "us-richmond-capitol.jpg",
+    "author": "Varmin",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Va_Capitol.jpg",
+    "alt_en": "The Virginia State Capitol, Richmond",
+    "alt_zh": "里士满的弗吉尼亚州议会大厦"
+   }
+  },
+  {
+   "id": "de-schiffbauerdamm",
+   "place_type": "pilgrimage",
+   "name": "Theater am Schiffbauerdamm, Berlin",
+   "name_zh": "柏林 · 船坞街剧院",
+   "lat": 52.5217,
+   "lon": 13.3861,
+   "coord_label": "Theater am Schiffbauerdamm",
+   "coord_source": "https://en.wikipedia.org/wiki/Theater_am_Schiffbauerdamm",
+   "note_en": "The Threepenny Opera opened here on 31 August 1928, with words by Brecht and music by Kurt Weill. The story is set in London among thieves and beggars. Since 1954 the theatre has been the home of the Berliner Ensemble, the company Brecht founded with Helene Weigel",
+   "note_zh": "1928 年 8 月 31 日，《三分钱歌剧》在这里首演，布莱希特作词，库尔特·魏尔作曲。故事写的是伦敦的强盗和乞丐。1954 年起，这里是柏林剧团的剧场，剧团由布莱希特和海伦娜·魏格尔创办",
+   "fact_source": "https://en.wikipedia.org/wiki/Theater_am_Schiffbauerdamm ; https://en.wikipedia.org/wiki/The_Threepenny_Opera ('It opened on 31 August 1928 at Berlin's Theater am Schiffbauerdamm')",
+   "book_ids": [
+    "threepenny-opera"
+   ],
+   "country": "de",
+   "photo": {
+    "file": "de-schiffbauerdamm.jpg",
+    "author": "Silke Sohler (own work, 2001), edited by Bonzo*",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Brecht-Theater_Schiffbauerdamm2.JPG",
+    "alt_en": "The Theater am Schiffbauerdamm, Berlin",
+    "alt_zh": "柏林船坞街剧院"
+   }
+  },
+  {
+   "id": "ge-kazbek",
+   "place_type": "prototype",
+   "name": "Mount Kazbek",
+   "name_zh": "格鲁吉亚 · 卡兹别克山",
+   "lat": 42.6992,
+   "lon": 44.5183,
+   "coord_label": "Mount Kazbek",
+   "coord_source": "https://en.wikipedia.org/wiki/Mount_Kazbek",
+   "note_en": "Georgian legend says that Amirani, who stole fire from the gods, is chained on this mountain: the same story as that of Prometheus. The Greek play only puts its rock somewhere in the empty land of the Scythians, at the edge of the world",
+   "note_zh": "格鲁吉亚传说里，从神那里盗火的阿米拉尼就锁在这座山上，和普罗米修斯的故事很像。希腊悲剧本身只说那块岩石在世界尽头，斯基泰人的荒野里",
+   "fact_source": "https://en.wikipedia.org/wiki/Mount_Kazbek ('Amirani, the Georgian version of Prometheus, who was chained on the mountain in punishment for having stolen fire') ; https://en.wikipedia.org/wiki/Prometheus_Bound",
+   "book_ids": null,
+   "country": "ge",
+   "photo": {
+    "file": "ge-kazbek.jpg",
+    "author": "Аліна Семенець",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%80%D0%B0_%D0%9A%D0%B0%D0%B7%D0%B1%D0%B5%D0%BA,_%D0%93%D1%80%D1%83%D0%B7%D0%B8%D1%8F.jpg",
+    "alt_en": "Mount Kazbek",
+    "alt_zh": "卡兹别克山"
+   }
+  },
+  {
+   "id": "gr-ilissos",
+   "place_type": "original",
+   "name": "The Ilissos, Athens",
+   "name_zh": "雅典 · 伊利索斯河",
+   "lat": 37.96943,
+   "lon": 23.7331,
+   "coord_label": "Temple of Olympian Zeus",
+   "coord_source": "OpenStreetMap Nominatim (way 63765671)",
+   "note_en": "Socrates seldom left the city, but in the Phaedrus he walks out along this stream with a friend, their feet in the water, and they sit under a plane tree to talk about love and speaking well. Most of the Ilissos now runs under the streets. A piece of its bed can still be seen just south-east of the Temple of Olympian Zeus, where the pin is",
+   "note_zh": "苏格拉底很少出城，但在《斐德罗篇》里，他和朋友光着脚沿这条小河走出去，坐在一棵梧桐树下谈爱情，也谈怎样说话写文章。伊利索斯河今天大部分盖在街道下面，只有奥林匹亚宙斯神庙东南边还看得见一段河床，图钉就标在神庙",
+   "fact_source": "https://el.wikisource.org/wiki/Φαίδρος (229a–230b) ; https://en.wikipedia.org/wiki/Ilisos ('southeastern flank of the ruined Columns of Olympian Zeus, where it is still visible')",
+   "book_ids": null,
+   "country": "gr",
+   "photo": {
+    "file": "gr-ilissos.jpg",
+    "author": "Badseed",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ilissos_leftovers.JPG",
+    "alt_en": "The last open stretch of the bed of the Ilissos in Athens",
+    "alt_zh": "雅典伊利索斯河仅存的一段露天河床"
+   }
+  },
+  {
+   "id": "cn-mianshan",
+   "place_type": "original",
+   "name": "Mount Mian, Jiexiu",
+   "name_zh": "山西介休 · 绵山",
+   "lat": 36.90499,
+   "lon": 111.95566,
+   "coord_label": "绵山风景区",
+   "coord_source": "OpenStreetMap Nominatim (node 3446059949)",
+   "note_en": "Jie Zhitui followed the exiled prince of Jin for years and asked for no reward when he became duke. The Zuo Zhuan says that he went into hiding with his mother and died, and that the duke set aside the fields of Mianshang in his memory. The fire on the mountain, from which the Cold Food Festival is said to come, belongs to later versions. Other mountains also claim the story",
+   "note_zh": "介之推跟随流亡的晋公子多年，公子当上国君后，他不求封赏。《左传》说他和母亲一起隐居，直到去世，晋侯把绵上的田封给他作纪念。放火烧山、从此有了寒食节，是后来才加上的故事。也有别的山自称是他隐居的地方",
+   "fact_source": "https://en.wikipedia.org/wiki/Jie_Zhitui ('contains the earliest surviving record of Jie's story') ; https://en.wikipedia.org/wiki/Mount_Mian ; https://zh.wikisource.org/wiki/春秋左氏傳/僖公",
+   "book_ids": null,
+   "country": "cn",
+   "photo": {
+    "file": "cn-mianshan.jpg",
+    "author": "severin.stalder",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mianshan.jpg",
+    "alt_en": "A temple on Mount Mian near Jiexiu",
+    "alt_zh": "介休绵山上的庙宇"
+   }
+  },
+  {
+   "id": "cn-zhaixintai",
+   "place_type": "prototype",
+   "name": "Zhaixin Terrace, Qi County",
+   "name_zh": "河南淇县 · 摘心台",
+   "lat": 35.60725,
+   "lon": 114.18933,
+   "coord_label": "摘星台公园",
+   "coord_source": "OpenStreetMap Nominatim (way 701735644)",
+   "note_en": "Qi County is held to be Zhaoge, the last capital of the Shang. Tradition says that King Zhou burned himself to death on this mound, once called the Star-Plucking Terrace, as he does at the end of Investiture of the Gods; it is called the Heart-Plucking Terrace now because his minister Bi Gan is said to have had his heart cut out here. Archaeologists have found no proof that the mound goes back to the Shang",
+   "note_zh": "淇县一般认为就是商朝末年的都城朝歌。这座土台原叫摘星台，相传纣王就在这里自焚，《封神演义》写到最后也是这样。又传比干在这里被挖去心脏，所以改称摘心台。考古调查没有证实它是商代的遗址",
+   "fact_source": "https://zh.wikipedia.org/wiki/淇县 ('现有摘心台，原称“摘星台”，相传比干于此被挖去心脏') ; https://zh.wikipedia.org/wiki/朝歌 ; https://zh.wikisource.org/wiki/封神演義/卷097",
+   "book_ids": null,
+   "country": "cn",
+   "photo": {
+    "file": "cn-zhaixintai.jpg",
+    "author": "山海风",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%AF%94%E5%B9%B2%E6%91%98%E5%BF%83%E5%8F%B0_-_panoramio.jpg",
+    "alt_en": "The Zhaixin Terrace in Qi County",
+    "alt_zh": "淇县摘心台",
+    "crop": [
+     0,
+     0,
+     1,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "es-ibaneta",
+   "place_type": "original",
+   "name": "Ibañeta Pass, Roncesvalles",
+   "name_zh": "龙塞斯瓦列斯 · 伊瓦涅塔山口",
+   "lat": 43.0197,
+   "lon": -1.324,
+   "coord_label": "Puerto de Ibañeta",
+   "coord_source": "OpenStreetMap Nominatim (node 783422615)",
+   "note_en": "In 778 the rearguard of Charlemagne's army was destroyed as it crossed the Pyrenees. The Song of Roland makes it a last stand against the Saracens: Roland will not blow his horn for help until it is too late. Tradition puts his death at this pass, where a stone monument stands; the village of Valcarlos claims the battle too",
+   "note_zh": "778 年，查理大帝的军队翻越比利牛斯山时，殿后的部队全军覆没。《罗兰之歌》把它写成对萨拉森人的最后一战：罗兰不肯吹号求援，等到吹响已经太迟。传说他就死在这座山口，这里立着一块石碑；附近的瓦尔卡洛斯村也说战场在自己那里",
+   "fact_source": "https://en.wikipedia.org/wiki/Roncevaux_Pass ('There is a stone monument near the pass commemorating the area where it is traditionally held that Roland died.') ; https://en.wikipedia.org/wiki/The_Song_of_Roland",
+   "book_ids": null,
+   "country": "es",
+   "photo": {
+    "file": "es-ibaneta.jpg",
+    "author": "Jialxv",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Puerto_de_Iba%C3%B1eta_(Navarra).jpg",
+    "alt_en": "The Ibañeta Pass in Navarre",
+    "alt_zh": "纳瓦拉的伊瓦涅塔山口"
+   }
+  },
+  {
+   "id": "is-skalholt",
+   "place_type": "pilgrimage",
+   "name": "Skálholt",
+   "name_zh": "冰岛 · 斯卡尔霍特",
+   "lat": 64.1256,
+   "lon": -20.5242,
+   "coord_label": "Skálholt",
+   "coord_source": "https://en.wikipedia.org/wiki/Skálholt",
+   "note_en": "The seat of Iceland's bishops for seven centuries. In 1643 Bishop Brynjólfur Sveinsson came into possession of a small thirteenth-century manuscript of old poems about gods and heroes. He sent it to the king of Denmark, so it is called the Codex Regius; without it most of the Poetic Edda would be lost. It has been back in Reykjavík since 1971",
+   "note_zh": "冰岛主教的驻地，前后七百多年。1643 年，主教布林约尔夫·斯文松得到一册十三世纪的小抄本，里面是讲诸神和英雄的古诗。他后来把它献给丹麦国王，因此叫《王室抄本》；没有它，《诗体埃达》的大部分就失传了。抄本 1971 年回到了雷克雅未克",
+   "fact_source": "https://en.wikipedia.org/wiki/Codex_Regius ; https://en.wikipedia.org/wiki/Skálholt ('A bishopric was established in Skálholt in 1056. Until 1785, it was one of Iceland's two episcopal sees')",
+   "book_ids": [
+    "poetic-edda"
+   ],
+   "country": "is",
+   "photo": {
+    "file": "is-skalholt.jpg",
+    "author": "Qaswed",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sk%C3%A1lholtskirkja_2015-07-19.jpg",
+    "alt_en": "Skálholt Cathedral",
+    "alt_zh": "斯卡尔霍特大教堂"
+   }
+  },
+  {
+   "id": "in-sanchi",
+   "place_type": "pilgrimage",
+   "name": "The Great Stupa, Sanchi",
+   "name_zh": "中央邦 · 桑奇大塔",
+   "lat": 23.47922,
+   "lon": 77.73968,
+   "coord_label": "Sanchi Stupa",
+   "coord_source": "https://en.wikipedia.org/wiki/Sanchi_Stupa",
+   "note_en": "The Jatakas tell of the Buddha's earlier lives as a king, a monkey, a hermit's son. Some of the earliest pictures of them are here, carved on the stone gateways added to Ashoka's stupa in the first century BC: the prince Vessantara, who gave everything away; the monkey king; the boy Syama",
+   "note_zh": "《本生经》讲的是佛陀前世的故事，他做过国王、猴子和隐士的儿子。桑奇保存着最早的一批本生图：公元前一世纪，人们给阿育王始建的佛塔加了石门，门上刻着把一切都施舍出去的须大拏太子、猴王，还有少年睒摩",
+   "fact_source": "https://en.wikipedia.org/wiki/Jataka_tales ('Some of the earliest such illustrations can be found at Sanchi and Bharhut.') ; https://en.wikipedia.org/wiki/Sanchi_Stupa",
+   "book_ids": [
+    "jataka-tales"
+   ],
+   "country": "in",
+   "photo": {
+    "file": "in-sanchi.jpg",
+    "author": "Asitjain",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sanchi1_N-MP-220.jpg",
+    "alt_en": "The Great Stupa at Sanchi",
+    "alt_zh": "桑奇大塔"
+   }
+  },
+  {
+   "id": "ua-kyiv-pechersk-lavra",
+   "place_type": "original",
+   "name": "Kyiv Pechersk Lavra",
+   "name_zh": "基辅 · 洞窟修道院",
+   "lat": 50.4342,
+   "lon": 30.5592,
+   "coord_label": "Kyiv Pechersk Lavra",
+   "coord_source": "https://en.wikipedia.org/wiki/Kyiv_Pechersk_Lavra",
+   "note_en": "The Monastery of the Caves, where the history of Kyivan Rus' called the Primary Chronicle is said to have been written by the monk Nestor. Scholars now see several hands in it. The chronicle itself tells how the monastery began, with one small cave dug in the woods above the Dnipro",
+   "note_zh": "洞窟修道院。讲述基辅罗斯历史的《往年纪事》，相传就是这里的修士涅斯托尔写的，今天的学者多认为出自好几个人的手。书里也讲了修道院的来历：有人在第聂伯河边的树林里挖了一个小小的洞",
+   "fact_source": "https://en.wikipedia.org/wiki/Primary_Chronicle ('modern scholars consider it an anonymous compilation edited by several authors') ; https://en.wikipedia.org/wiki/Kyiv_Pechersk_Lavra ('Its monks produced important works of literature, including the Primary Chronicle')",
+   "book_ids": null,
+   "country": "ua",
+   "photo": {
+    "file": "ua-kyiv-pechersk-lavra.jpg",
+    "author": "Aleksandr Zykov from Russia",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kiev_Pechersk_Lavra_(8750124202).jpg",
+    "alt_en": "The Kyiv Pechersk Lavra",
+    "alt_zh": "基辅洞窟修道院"
+   }
+  }
+ ],
+ "quotes": [
+  {
+   "id": "uk-mnd-1",
+   "book_id": "midsummer-nights-dream",
+   "place_ids": [
+    "gr-athens"
+   ],
+   "location": "Act 1, Scene 1, Lysander",
+   "location_zh": "第一幕第一场，拉山德",
+   "text_en": "If thou lovest me then,\nSteal forth thy father’s house tomorrow night;\nAnd in the wood, a league without the town\n(Where I did meet thee once with Helena\nTo do observance to a morn of May),\nThere will I stay for thee.",
+   "highlight_en": [
+    "a league without the town"
+   ],
+   "text_zh": "你要是爱我，\n明天夜里就从你父亲家里溜出来；\n在城外一里格的那片树林里，\n（有一次五月的清晨，我遇见你和海丽娜\n在那里过五朔节，）\n我会在那里等你。",
+   "highlight_zh": [
+    "城外一里格的那片树林"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #1514"
+  },
+  {
+   "id": "it-mov-1",
+   "book_id": "merchant-of-venice",
+   "place_ids": [
+    "it-rialto"
+   ],
+   "location": "Act 1, Scene 3, Shylock",
+   "location_zh": "第一幕第三场，夏洛克",
+   "text_en": "Signior Antonio, many a time and oft\nIn the Rialto you have rated me\nAbout my moneys and my usances.\nStill have I borne it with a patient shrug,\n(For suff’rance is the badge of all our tribe.)\nYou call me misbeliever, cut-throat dog,\nAnd spet upon my Jewish gaberdine,\nAnd all for use of that which is mine own.",
+   "highlight_en": [
+    "In the Rialto"
+   ],
+   "text_zh": "安东尼奥先生，多少次了，\n您在里亚托当众骂我，\n骂我放债，骂我取利。\n我总是耸耸肩，忍了下来，\n（因为忍耐是我们全族的标记。）\n您骂我异教徒，杀人的狗，\n朝我这件犹太长袍上吐唾沫，\n就因为我用我自己的钱。",
+   "highlight_zh": [
+    "在里亚托"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #1515"
+  },
+  {
+   "id": "uk-tmp-1",
+   "book_id": "the-tempest",
+   "place_ids": [
+    "shakespeares-globe"
+   ],
+   "location": "Act 4, Scene 1, Prospero",
+   "location_zh": "第四幕第一场，普洛斯彼罗",
+   "text_en": "Our revels now are ended. These our actors,\nAs I foretold you, were all spirits, and\nAre melted into air, into thin air:\nAnd, like the baseless fabric of this vision,\nThe cloud-capp’d towers, the gorgeous palaces,\nThe solemn temples, the great globe itself,\nYea, all which it inherit, shall dissolve,\nAnd, like this insubstantial pageant faded,\nLeave not a rack behind. We are such stuff\nAs dreams are made on; and our little life\nIs rounded with a sleep.",
+   "highlight_en": [
+    "the great globe itself"
+   ],
+   "text_zh": "我们的狂欢到此结束。这些演员，\n我对你说过，原都是精灵，\n他们化成了气，化成了稀薄的空气。\n就像这场没有根基的幻景，\n那高耸入云的楼台，那华丽的宫殿，\n那庄严的庙宇，连同这伟大的地球本身，\n是的，还有地上的一切，都将消散，\n像这场虚幻的表演一样隐去，\n不留一丝云烟。我们都是\n梦的材料做成的，我们短短的一生\n前后都裹在睡眠里。",
+   "highlight_zh": [
+    "这伟大的地球本身"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #23042"
+  },
+  {
+   "id": "uk-tn-1",
+   "book_id": "twelfth-night",
+   "place_ids": [
+    "uk-middle-temple-hall"
+   ],
+   "location": "Act 1, Scene 2",
+   "location_zh": "第一幕第二场",
+   "text_en": "VIOLA. What country, friends, is this?\nCAPTAIN. This is Illyria, lady.",
+   "highlight_en": [
+    "Illyria"
+   ],
+   "text_zh": "薇奥拉：朋友们，这是什么国家？\n船长：小姐，这是伊利里亚。",
+   "highlight_zh": [
+    "伊利里亚"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #1526"
+  },
+  {
+   "id": "it-jc-1",
+   "book_id": "julius-caesar",
+   "place_ids": [
+    "it-roman-forum"
+   ],
+   "location": "Act 3, Scene 2, Antony",
+   "location_zh": "第三幕第二场，安东尼",
+   "text_en": "Friends, Romans, countrymen, lend me your ears;\nI come to bury Caesar, not to praise him.\nThe evil that men do lives after them,\nThe good is oft interred with their bones;\nSo let it be with Caesar. The noble Brutus\nHath told you Caesar was ambitious.",
+   "highlight_en": [
+    "Friends, Romans, countrymen"
+   ],
+   "text_zh": "各位朋友，各位罗马人，各位同胞，请听我说；\n我是来埋葬凯撒的，不是来赞美他。\n人做的恶，死后还留在世上；\n做的善，却常常跟着尸骨一起入土。\n凯撒也就这样吧。高贵的勃鲁托斯\n对你们说，凯撒有野心。",
+   "highlight_zh": [
+    "各位朋友，各位罗马人，各位同胞"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #1522"
+  },
+  {
+   "id": "uk-ayl-1",
+   "book_id": "as-you-like-it",
+   "place_ids": [
+    "uk-mary-ardens-farm"
+   ],
+   "location": "Act 1, Scene 1, Charles",
+   "location_zh": "第一幕第一场，查尔斯",
+   "text_en": "They say he is already in the Forest of Arden, and a many merry men with him; and there they live like the old Robin Hood of England. They say many young gentlemen flock to him every day and fleet the time carelessly, as they did in the golden world.",
+   "highlight_en": [
+    "the Forest of Arden"
+   ],
+   "text_zh": "他们说，他已经到了阿登森林，有许多快活的人跟着他；他们在那里过日子，就像从前英格兰的罗宾汉。他们说，每天都有许多年轻的绅士去投奔他，无忧无虑地打发时光，就像在黄金时代一样。",
+   "highlight_zh": [
+    "阿登森林"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #1523"
+  },
+  {
+   "id": "it-mua-1",
+   "book_id": "much-ado-about-nothing",
+   "place_ids": [
+    "it-messina-duomo"
+   ],
+   "location": "Act 1, Scene 1",
+   "location_zh": "第一幕第一场",
+   "text_en": "LEONATO. I learn in this letter that Don Pedro of Arragon comes this night to Messina.\nMESSENGER. He is very near by this: he was not three leagues off when I left him.",
+   "highlight_en": [
+    "comes this night to Messina"
+   ],
+   "text_zh": "里奥那托：信上说，阿拉贡的唐·彼德罗今天晚上就到墨西拿。\n使者：他这会儿已经很近了；我离开的时候，他离这里还不到三里格。",
+   "highlight_zh": [
+    "今天晚上就到墨西拿"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #1519"
+  },
+  {
+   "id": "it-tsh-1",
+   "book_id": "taming-of-the-shrew",
+   "place_ids": [
+    "it-padua-piazza-erbe"
+   ],
+   "location": "Act 1, Scene 1, Lucentio",
+   "location_zh": "第一幕第一场，路森修",
+   "text_en": "Tranio, since for the great desire I had\nTo see fair Padua, nursery of arts,\nI am arriv’d for fruitful Lombardy,\nThe pleasant garden of great Italy,\nAnd by my father’s love and leave am arm’d\nWith his good will and thy good company,\nMy trusty servant well approv’d in all,\nHere let us breathe, and haply institute\nA course of learning and ingenious studies.",
+   "highlight_en": [
+    "fair Padua, nursery of arts"
+   ],
+   "text_zh": "特拉尼奥，我一直极想看看\n美丽的帕多瓦，学艺的摇篮，\n如今我到了富饶的伦巴第，\n伟大的意大利的快乐花园；\n我父亲疼我，准我出门，\n带着他的祝福，又有你作伴，\n我忠心的、样样可靠的仆人，\n我们就在这里歇下来，也好开始\n一段求学问、做研究的日子。",
+   "highlight_zh": [
+    "美丽的帕多瓦，学艺的摇篮"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #1508"
+  },
+  {
+   "id": "ru-wn-1",
+   "book_id": "white-nights",
+   "place_ids": [
+    "ru-fontanka"
+   ],
+   "location": "The First Night",
+   "location_zh": "第一夜",
+   "text_orig": "Я почти свел дружбу с одним старичком, которого встречаю каждый божий день, в известный час, на Фонтанке. Физиономия такая важная, задумчивая; все шепчет под нос и махает левой рукой, а в правой у него длинная сучковатая трость с золотым набалдашником.",
+   "highlight_orig": [
+    "на Фонтанке"
+   ],
+   "text_en": "I have almost made friends with a little old man whom I meet every day, at a certain hour, on the Fontanka. His face is so grave, so thoughtful; he is always whispering under his breath and waving his left arm, and in his right hand he has a long knotty cane with a gold knob.",
+   "highlight_en": [
+    "on the Fontanka"
+   ],
+   "text_zh": "我和一位小老头差不多成了朋友，我每天在固定的钟点都会在丰坦卡河边遇见他。他的神情那么庄重，那么若有所思；嘴里总是低声念叨着什么，左手一挥一挥的，右手拿着一根长长的、多节的金头手杖。",
+   "highlight_zh": [
+    "在丰坦卡河边"
+   ],
+   "translation": "own",
+   "checked": "Russian Wikisource, Белые ночи (Достоевский)"
+  },
+  {
+   "id": "ru-pf-1",
+   "book_id": "poor-folk",
+   "place_ids": [
+    "ru-fontanka"
+   ],
+   "location": "Makar Devushkin's letter of 5 September",
+   "location_zh": "杰武什金 9 月 5 日的信",
+   "text_orig": "Судоходный канал Фонтанка! Барок такая бездна, что не понимаешь, где всё это могло поместиться. На мостах сидят бабы с мокрыми пряниками да с гнилыми яблоками, и всё такие грязные, мокрые бабы. Скучно по Фонтанке гулять! Мокрый гранит под ногами, по бокам дома высокие, черные, закоптелые; под ногами туман, над головой тоже туман. Такой грустный, такой темный был вечер сегодня.",
+   "highlight_orig": [
+    "канал Фонтанка"
+   ],
+   "text_en": "A ship canal, the Fontanka! There are such masses of barges that you cannot understand how there was room for them all. On the bridges sit women with wet gingerbread and rotten apples, and all of them such dirty, wet women. It is dreary walking along the Fontanka! Wet granite under your feet, and on either side tall houses, black with soot; mist under your feet, and mist over your head too. So sad, so dark an evening it was today.",
+   "highlight_en": [
+    "the Fontanka"
+   ],
+   "text_zh": "丰坦卡是条行船的运河！驳船多得数不清，真不明白这么些船怎么挤得下。桥上坐着些婆娘，卖受潮的蜜糖饼和烂苹果，一个个又脏又湿。在丰坦卡河边散步真没意思！脚下是湿漉漉的花岗石，两旁是又高又黑、熏满煤烟的房子；脚下是雾，头顶上也是雾。今天的傍晚就是这样忧郁，这样昏暗。",
+   "highlight_zh": [
+    "丰坦卡是条行船的运河"
+   ],
+   "translation": "own",
+   "checked": "Russian Wikisource, Бедные люди (Достоевский)/Сентябрь2"
+  },
+  {
+   "id": "de-gam-1",
+   "book_id": "the-gambler",
+   "place_ids": [
+    "de-wiesbaden-kurhaus"
+   ],
+   "location": "Chapter 2",
+   "location_zh": "第二章",
+   "text_orig": "Признаюсь, у меня стукало сердце, и я был не хладнокровен; я наверное знал и давно уже решил, что из Рулетенбурга так не выеду; что-нибудь непременно произойдет в моей судьбе радикальное и окончательное.",
+   "highlight_orig": [
+    "из Рулетенбурга"
+   ],
+   "text_en": "I confess that my heart was pounding and I was not cool; I knew for certain, and had made up my mind long ago, that I should not leave Roulettenburg just as I had come; something radical and final was bound to happen in my fate.",
+   "highlight_en": [
+    "Roulettenburg"
+   ],
+   "text_zh": "我承认，我的心怦怦直跳，我并不冷静；我确确实实知道，而且早就认定，我不会就这样离开轮盘赌城；我的命运里一定会发生一件彻底的、决定性的事。",
+   "highlight_zh": [
+    "轮盘赌城"
+   ],
+   "translation": "own",
+   "checked": "Russian Wikisource, Игрок (Достоевский)/Глава II"
+  },
+  {
+   "id": "ru-uv-1",
+   "book_id": "uncle-vanya",
+   "place_ids": [
+    "ru-melikhovo"
+   ],
+   "location": "Act 4, Sonya's last speech",
+   "location_zh": "第四幕，索尼娅最后的话",
+   "text_orig": "Мы отдохнем! Мы услышим ангелов, мы увидим все небо в алмазах, мы увидим, как все зло земное, все наши страдания потонут в милосердии, которое наполнит собою весь мир, и наша жизнь станет тихою, нежною, сладкою, как ласка.",
+   "highlight_orig": [
+    "все небо в алмазах"
+   ],
+   "text_en": "We shall rest! We shall hear the angels, we shall see the whole sky in diamonds, we shall see all earthly evil, all our sufferings, drown in the mercy that will fill the whole world, and our life will become quiet, tender and sweet as a caress.",
+   "highlight_en": [
+    "the whole sky in diamonds"
+   ],
+   "text_zh": "我们会休息的！我们会听见天使的声音，会看见缀满钻石的天空，会看见人间一切的恶、我们所有的苦，都淹没在充满全世界的慈悲里，我们的生活会变得安静、温柔、甜美，像爱抚一样。",
+   "highlight_zh": [
+    "缀满钻石的天空"
+   ],
+   "translation": "own",
+   "checked": "Russian Wikisource, Дядя Ваня (Чехов)/Действие четвёртое"
+  },
+  {
+   "id": "ua-tb-1",
+   "book_id": "taras-bulba",
+   "place_ids": [
+    "ua-dubno-castle"
+   ],
+   "location": "Chapter 5",
+   "location_zh": "第五章",
+   "text_orig": "Войско решилось идти прямо на город Дубно, где, носились слухи, было много казны и богатых обывателей. В полтора дня поход был сделан, и запорожцы показались перед городом. Жители решились защищаться до последних сил и крайности и лучше хотели умереть на площадях и улицах перед своими порогами, чем пустить неприятеля в домы.",
+   "highlight_orig": [
+    "на город Дубно"
+   ],
+   "text_en": "The army decided to march straight on the city of Dubno, where, rumour had it, there was much money and many rich townsfolk. The march was done in a day and a half, and the Zaporozhians appeared before the city. The inhabitants resolved to defend themselves to the last of their strength, and chose rather to die in the squares and streets before their own thresholds than to let the enemy into their houses.",
+   "highlight_en": [
+    "the city of Dubno"
+   ],
+   "text_zh": "军队决定直取杜布诺城，听说那里有许多钱财，也有许多富裕的居民。走了一天半，扎波罗热人就出现在城下。居民们决心抵抗到最后一口气，宁可死在广场上、街道上、自家的门槛前，也不放敌人进屋。",
+   "highlight_zh": [
+    "杜布诺城"
+   ],
+   "translation": "own",
+   "checked": "Russian Wikisource, Тарас Бульба (Гоголь)/Глава V"
+  },
+  {
+   "id": "uk-mp-1",
+   "book_id": "mansfield-park",
+   "place_ids": [
+    "uk-portsmouth-garrison-church"
+   ],
+   "location": "Chapter 42",
+   "location_zh": "第四十二章",
+   "text_en": "Mrs. Price took her weekly walk on the ramparts every fine Sunday throughout the year, always going directly after morning service and staying till dinner-time. It was her public place: there she met her acquaintance, heard a little news, talked over the badness of the Portsmouth servants, and wound up her spirits for the six days ensuing.",
+   "highlight_en": [
+    "walk on the ramparts"
+   ],
+   "text_zh": "一年到头，只要星期天天气好，普莱斯太太每周都要到城墙上散一次步，总是做完早礼拜就直接去，一直待到吃正餐的时候。那是她的社交场所：她在那里见熟人，听一点新闻，议论朴茨茅斯的仆人有多糟，打起精神来应付接下来的六天。",
+   "highlight_zh": [
+    "到城墙上散一次步"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #141"
+  },
+  {
+   "id": "uk-twh-1",
+   "book_id": "tenant-of-wildfell-hall",
+   "place_ids": [
+    "uk-ponden-hall"
+   ],
+   "location": "Chapter 2",
+   "location_zh": "第二章",
+   "text_en": "Near the top of this hill, about two miles from Linden-Car, stood Wildfell Hall, a superannuated mansion of the Elizabethan era, built of dark grey stone, venerable and picturesque to look at, but doubtless, cold and gloomy enough to inhabit, with its thick stone mullions and little latticed panes, its time-eaten air-holes, and its too lonely, too unsheltered situation",
+   "highlight_en": [
+    "Wildfell Hall"
+   ],
+   "text_zh": "离林登卡两英里左右，靠近这座山的山顶，就是威尔德菲尔庄园，一座伊丽莎白时代的老宅，深灰色的石头砌成，看上去古老而入画，可住在里面想必又冷又阴沉：厚厚的石窗棂，小小的格子窗，被岁月侵蚀的通风孔，还有那太孤单、太没有遮挡的位置",
+   "highlight_zh": [
+    "威尔德菲尔庄园"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #969"
+  },
+  {
+   "id": "in-jb-1",
+   "book_id": "the-jungle-book",
+   "place_ids": [
+    "in-pench"
+   ],
+   "location": "Mowgli's Brothers, the opening",
+   "location_zh": "《毛格利的兄弟们》开头",
+   "text_en": "It was seven o’clock of a very warm evening in the Seeonee hills when Father Wolf woke up from his day’s rest, scratched himself, yawned, and spread out his paws one after the other to get rid of the sleepy feeling in their tips. Mother Wolf lay with her big gray nose dropped across her four tumbling, squealing cubs, and the moon shone into the mouth of the cave where they all lived.",
+   "highlight_en": [
+    "the Seeonee hills"
+   ],
+   "text_zh": "西奥尼山里一个很暖和的晚上，七点钟，狼爸爸白天睡够了，醒过来，抓抓痒，打了个哈欠，把爪子一只一只伸开，好赶走爪尖上的困意。狼妈妈躺着，灰色的大鼻子搭在四只翻滚尖叫的小狼身上，月光照进他们一家住的山洞口。",
+   "highlight_zh": [
+    "西奥尼山"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #236"
+  },
+  {
+   "id": "ye-lord-jim-1",
+   "book_id": "lord-jim",
+   "place_ids": [
+    "ye-aden"
+   ],
+   "location": "Chapter 12, Jim tells Marlow how he heard",
+   "location_zh": "第十二章，吉姆对马洛讲他怎样得知消息",
+   "text_en": "Then that little half-caste chap here came up and spoke to me. ‘The Patna . . . French gunboat . . . towed successfully to Aden . . . Investigation . . . Marine Office . . . Sailors’ Home . . . arrangements made for your board and lodging!’",
+   "highlight_en": [
+    "towed successfully to Aden"
+   ],
+   "text_zh": "后来，这里那个混血的小个子走过来跟我说话。“‘帕特纳号’……法国炮艇……顺利拖到亚丁……调查……海事处……水手之家……给你们安排好了食宿！”",
+   "highlight_zh": [
+    "顺利拖到亚丁"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #5658"
+  },
+  {
+   "id": "uk-pp-1",
+   "book_id": "prince-and-the-pauper",
+   "place_ids": [
+    "london-bridge"
+   ],
+   "location": "Chapter 12",
+   "location_zh": "第十二章",
+   "text_en": "The Bridge was a sort of town to itself; it had its inn, its beer-houses, its bakeries, its haberdasheries, its food markets, its manufacturing industries, and even its church.\n…\nHendon’s lodgings were in the little inn on the Bridge.",
+   "highlight_en": [
+    "inn on the Bridge"
+   ],
+   "text_zh": "这座桥自己就像一个镇子；它有客栈、啤酒馆、面包房、杂货铺、食品市场和各种作坊，连教堂都有。\n…\n亨顿就住在桥上的小客栈里。",
+   "highlight_zh": [
+    "桥上的小客栈"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #1837"
+  },
+  {
+   "id": "us-tth-1",
+   "book_id": "tell-tale-heart",
+   "place_ids": [
+    "us-philadelphia-poe-house"
+   ],
+   "location": "The narrator explains himself",
+   "location_zh": "叙述者为自己辩解",
+   "text_en": "It is impossible to say how first the idea entered my brain; but once conceived, it haunted me day and night. Object there was none. Passion there was none. I loved the old man. He had never wronged me. He had never given me insult. For his gold I had no desire. I think it was his eye! yes, it was this! He had the eye of a vulture—a pale blue eye, with a film over it. Whenever it fell upon me, my blood ran cold; and so by degrees—very gradually—I made up my mind to take the life of the old man, and thus rid myself of the eye forever.",
+   "highlight_en": [
+    "the eye of a vulture"
+   ],
+   "text_zh": "这个念头最初是怎么钻进我脑子里的，说不清；可是一旦有了，它就日日夜夜缠着我。目的是没有的，怒气也没有。我爱那老人。他从没亏待过我，从没侮辱过我。他的金子我也不想要。我想是因为他的眼睛！对，就是这个！他有一只秃鹫的眼睛，淡蓝色的，上面蒙着一层薄膜。它一落到我身上，我的血就凉了；于是一步一步，慢慢地，我下定决心要取那老人的性命，好永远摆脱那只眼睛。",
+   "highlight_zh": [
+    "秃鹫的眼睛"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #2148"
+  },
+  {
+   "id": "fr-rm-1",
+   "book_id": "murders-in-the-rue-morgue",
+   "place_ids": [
+    "fr-saint-roch"
+   ],
+   "location": "Dupin goes to see the house",
+   "location_zh": "杜宾去看现场",
+   "text_en": "The permission was obtained, and we proceeded at once to the Rue Morgue. This is one of those miserable thoroughfares which intervene between the Rue Richelieu and the Rue St. Roch.",
+   "highlight_en": [
+    "the Rue St. Roch"
+   ],
+   "text_zh": "许可拿到了，我们立刻动身去莫格街。那是黎塞留街和圣罗克街之间的一条破烂街道。",
+   "highlight_zh": [
+    "圣罗克街"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #2147"
+  },
+  {
+   "id": "dk-sq-1",
+   "book_id": "the-snow-queen",
+   "place_ids": [
+    "dk-andersen-childhood-home"
+   ],
+   "location": "Second Story",
+   "location_zh": "第二个故事",
+   "text_orig": "Forældrene havde udenfor hver en stor Trækasse, og i den voxte Kjøkkenurter, som de brugte, og et lille Rosentræ; der var eet i hver Kasse, det voxte saa velsignet. Nu fandt Forældrene paa at stille Kasserne saaledes tvers over Renden, at de næsten naaede fra det ene Vindue til det andet og saae ganske livagtig ud som to Blomster-Volde.",
+   "highlight_orig": [
+    "tvers over Renden"
+   ],
+   "text_en": "Outside, the parents each had a big wooden box, and in it grew the kitchen herbs they used, and a little rose tree; there was one in each box, and it grew so beautifully. Now the parents had the idea of setting the boxes across the gutter, so that they reached almost from one window to the other and looked just like two banks of flowers.",
+   "highlight_en": [
+    "across the gutter"
+   ],
+   "text_zh": "两家的父母在窗外各放了一只大木箱，里面种着他们要用的菜，还有一棵小玫瑰；每只箱子里一棵，长得好极了。后来父母想到，把箱子横架在檐槽上，这样差不多从一扇窗接到另一扇窗，看上去就像两道花墙。",
+   "highlight_zh": [
+    "横架在檐槽上"
+   ],
+   "translation": "own",
+   "checked": "Danish Wikisource, Sneedronningen"
+  },
+  {
+   "id": "dk-lmg-1",
+   "book_id": "little-match-girl",
+   "place_ids": [
+    "dk-augustenborg"
+   ],
+   "location": "The opening",
+   "location_zh": "开头",
+   "text_orig": "Det var saa grueligt koldt; det sneede og det begyndte at blive mørk Aften; det var ogsaa den sidste Aften i Aaret, Nytaarsaften. I denne Kulde og i dette Mørke gik paa Gaden en lille, fattig Pige med bart Hoved og nøgne Fødder",
+   "highlight_orig": [
+    "Nytaarsaften"
+   ],
+   "text_en": "It was so dreadfully cold; it was snowing, and evening was beginning to grow dark; and it was the last evening of the year, New Year's Eve. In this cold and in this darkness a poor little girl was walking along the street, bareheaded and with naked feet",
+   "highlight_en": [
+    "New Year's Eve"
+   ],
+   "text_zh": "天冷得可怕；下着雪，天色也渐渐黑了；这又是一年里最后一个晚上，除夕夜。在这样的寒冷和黑暗里，街上走着一个穷苦的小女孩，光着头，赤着脚",
+   "highlight_zh": [
+    "除夕夜"
+   ],
+   "translation": "own",
+   "checked": "Danish Wikisource, Den lille Pige med Svovlstikkerne"
+  },
+  {
+   "id": "fr-av-1",
+   "book_id": "the-miser",
+   "place_ids": [
+    "fr-comedie-francaise"
+   ],
+   "location": "Act 4, Scene 7, Harpagon",
+   "location_zh": "第四幕第七场，阿巴贡",
+   "text_orig": "Au voleur ! au voleur ! à l'assassin ! au meurtrier ! Justice, juste ciel ! Je suis perdu, je suis assassiné ; on m'a coupé la gorge : on m'a dérobé mon argent. Qui peut-ce être ? Qu'est-il devenu ? Où est-il ? Où se cache-t-il ? Que ferai-je pour le trouver ? Où courir ? Où ne pas courir ? N'est-il point là ? n'est-il point ici ?",
+   "highlight_orig": [
+    "on m'a dérobé mon argent"
+   ],
+   "text_en": "Stop thief! Stop thief! Murder! Killers! Justice, just heaven! I am lost, I am murdered; they have cut my throat: they have stolen my money. Who can it be? What has become of him? Where is he? Where is he hiding? What shall I do to find him? Where shall I run? Where shall I not run? Is he not there? Is he not here?",
+   "highlight_en": [
+    "they have stolen my money"
+   ],
+   "text_zh": "捉贼！捉贼！有人行凶！有人杀人！公道啊，公正的老天！我完了，我被人杀了；有人割了我的喉咙：有人偷了我的钱。会是谁呢？他怎么了？他在哪儿？他躲在哪儿？我怎么才能找到他？往哪儿跑？不往哪儿跑？他不在那边吗？他不在这边吗？",
+   "highlight_zh": [
+    "有人偷了我的钱"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #6318"
+  },
+  {
+   "id": "us-mi-1",
+   "book_id": "mysterious-island",
+   "place_ids": [
+    "us-richmond-capitol"
+   ],
+   "location": "Part 1, chapter 2",
+   "location_zh": "第一部第二章",
+   "text_orig": "Le ballon, gonflé sur la grande place de Richmond, était donc là, prêt à partir à la première accalmie du vent, et, dans la ville, l'impatience était grande à voir que l'état de l'atmosphère ne se modifiait pas.",
+   "highlight_orig": [
+    "la grande place de Richmond"
+   ],
+   "text_en": "The balloon, inflated on the great square of Richmond, was there, then, ready to leave at the first lull in the wind, and in the city there was great impatience at seeing that the state of the weather did not change.",
+   "highlight_en": [
+    "the great square of Richmond"
+   ],
+   "text_zh": "气球已经在里士满的大广场上充好了气，只等风势一缓就出发；城里的人看着天气一点没有变化，都很焦急。",
+   "highlight_zh": [
+    "里士满的大广场"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #14287"
+  },
+  {
+   "id": "ch-bge-1",
+   "book_id": "beyond-good-and-evil",
+   "place_ids": [
+    "ch-sils"
+   ],
+   "location": "End of the preface",
+   "location_zh": "序言结尾",
+   "text_orig": "Aber wir, die wir weder Jesuiten, noch Demokraten, noch selbst Deutsche genug sind, wir guten Europäer und freien, sehr freien Geister - wir haben sie noch, die ganze Noth des Geistes und die ganze Spannung seines Bogens! Und vielleicht auch den Pfeil, die Aufgabe, wer weiss? das Ziel..... Sils-Maria, Oberengadin im Juni 1885.",
+   "highlight_orig": [
+    "Sils-Maria"
+   ],
+   "text_en": "But we, who are neither Jesuits, nor democrats, nor even German enough, we good Europeans and free, very free spirits, we have it still, the whole need of the spirit and the whole tension of its bow! And perhaps the arrow too, the task, who knows? the goal..... Sils-Maria, Upper Engadine, in June 1885.",
+   "highlight_en": [
+    "Sils-Maria"
+   ],
+   "text_zh": "可是我们，我们既不是耶稣会士，也不是民主派，连德国人都不太够格，我们这些好欧洲人，自由的、非常自由的精神，我们还有它，有精神的全部困迫，有它那张弓的全部张力！也许还有箭，有任务，谁知道呢？有目标……锡尔斯-玛利亚，上恩加丁，1885 年 6 月。",
+   "highlight_zh": [
+    "锡尔斯-玛利亚"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #7204"
+  },
+  {
+   "id": "ge-pb-1",
+   "book_id": "prometheus-bound",
+   "place_ids": [
+    "ge-kazbek"
+   ],
+   "location": "The opening, Power speaks",
+   "location_zh": "开场，威力神说",
+   "text_orig": "Χθονὸς μὲν ἐς τηλουρὸν ἥκομεν πέδον,\nΣκύθην ἐς οἷμον, ἄβατον εἰς ἐρημίαν.\nἭφαιστε, σοὶ δὲ χρὴ μέλειν ἐπιστολὰς\nἅς σοι πατὴρ ἐφεῖτο, τόνδε πρὸς πέτραις\nὑψηλοκρήμνοις τὸν λεωργὸν ὀχμάσαι\nἀδαμαντίνων δεσμῶν ἐν ἀρρήκτοις πέδαις.\nτὸ σὸν γὰρ ἄνθος, παντέχνου πυρὸς σέλας,\nθνητοῖσι κλέψας ὤπασεν",
+   "highlight_orig": [
+    "Σκύθην ἐς οἷμον"
+   ],
+   "text_en": "We have come to a far boundary of the earth,\nto the Scythian track, a wilderness without a soul.\nHephaestus, the orders that the Father gave you\nare now your care: to fasten this wrongdoer\nto the high-cragged rocks\nin unbreakable fetters of adamant bonds.\nFor your flower, the blaze of fire that makes all crafts,\nhe stole and gave to mortals",
+   "highlight_en": [
+    "the Scythian track"
+   ],
+   "text_zh": "我们到了大地遥远的边界，\n到了斯基泰的荒径，没有人迹的旷野。\n赫菲斯托斯，父亲交代的命令，\n现在该由你照办：把这个作恶的\n钉在高崖的岩石上，\n用砸不断的坚硬镣铐锁住。\n因为他偷了你的花朵，那造就百艺的火光，\n把它给了凡人",
+   "highlight_zh": [
+    "斯基泰的荒径"
+   ],
+   "translation": "own",
+   "checked": "Greek Wikisource, Προμηθεύς Δεσμώτης (ed. Smyth)"
+  },
+  {
+   "id": "gr-th-1",
+   "book_id": "theogony",
+   "place_ids": [
+    "gr-ascra"
+   ],
+   "location": "The opening, lines 1–4",
+   "location_zh": "开头，第 1–4 行",
+   "text_orig": "Μουσάων Ἑλικωνιάδων ἀρχώμεθ᾽ ἀείδειν,\nαἵ θ᾽ Ἑλικῶνος ἔχουσιν ὄρος μέγα τε ζάθεόν τε\nκαί τε περὶ κρήνην ἰοειδέα πόσσ᾽ ἁπαλοῖσιν\nὀρχεῦνται καὶ βωμὸν ἐρισθενέος Κρονίωνος.",
+   "highlight_orig": [
+    "Ἑλικῶνος"
+   ],
+   "text_en": "From the Muses of Helicon let us begin to sing,\nwho hold the great and holy mountain of Helicon\nand dance on soft feet round the violet-dark spring\nand the altar of the mighty son of Cronus.",
+   "highlight_en": [
+    "Helicon"
+   ],
+   "text_zh": "让我们从赫利孔山的缪斯开始歌唱，\n她们住在高大神圣的赫利孔山，\n用柔软的脚围着紫罗兰色的泉水，\n围着强大的克洛诺斯之子的祭坛跳舞。",
+   "highlight_zh": [
+    "高大神圣的赫利孔山"
+   ],
+   "translation": "own",
+   "checked": "Greek Wikisource, Θεογονία (ed. Rzach)"
+  },
+  {
+   "id": "it-ge-1",
+   "book_id": "georgics",
+   "place_ids": [
+    "it-virgil-mantua"
+   ],
+   "location": "Book 3, lines 10–15",
+   "location_zh": "第三卷，第 10–15 行",
+   "text_orig": "Primus ego in patriam mecum, modo vita supersit,\nAonio rediens deducam vertice Musas;\nprimus Idumaeas referam tibi, Mantua, palmas,\net viridi in campo templum de marmore ponam\npropter aquam. Tardis ingens ubi flexibus errat\nMincius et tenera praetexit arundine ripas.",
+   "highlight_orig": [
+    "Mantua"
+   ],
+   "text_en": "I shall be the first, if only life is left me, to come home\nand bring the Muses with me from the Aonian peak;\nthe first, Mantua, to carry back to you the palms of Idumaea,\nand on the green plain I shall set a temple of marble\nbeside the water, where the great Mincius wanders\nin slow windings and fringes its banks with tender reeds.",
+   "highlight_en": [
+    "Mantua"
+   ],
+   "text_zh": "只要我活得够长，我要头一个\n从阿奥尼亚的山顶把缪斯带回我的家乡；\n我要头一个，曼托瓦，为你带回以东的棕榈枝，\n在青青的原野上建一座大理石的神庙，\n就在水边，那里宽阔的明乔河\n缓缓地弯来绕去，给两岸镶上柔嫩的芦苇。",
+   "highlight_zh": [
+    "曼托瓦"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #231"
+  },
+  {
+   "id": "gr-ph-1",
+   "book_id": "phaedrus",
+   "place_ids": [
+    "gr-ilissos"
+   ],
+   "location": "230b, Socrates",
+   "location_zh": "230b，苏格拉底",
+   "text_orig": "Νὴ τὴν Ἥραν, καλή γε ἡ καταγωγή. ἥ τε γὰρ πλάτανος αὕτη μάλ᾽ ἀμφιλαφής τε καὶ ὑψηλή, τοῦ τε ἄγνου τὸ ὕψος καὶ τὸ σύσκιον πάγκαλον, καὶ ὡς ἀκμὴν ἔχει τῆς ἄνθης, ὡς ἂν εὐωδέστατον παρέχοι τὸν τόπον· ἥ τε αὖ πηγὴ χαριεστάτη ὑπὸ τῆς πλατάνου ῥεῖ μάλα ψυχροῦ ὕδατος",
+   "highlight_orig": [
+    "πλάτανος"
+   ],
+   "text_en": "By Hera, a lovely resting place! This plane tree is spreading and tall, and the height and shade of the chaste tree are beautiful, and as it is in full flower it must make the place as fragrant as can be; and then the most charming spring flows under the plane tree, of very cold water",
+   "highlight_en": [
+    "plane tree"
+   ],
+   "text_zh": "赫拉在上，真是个歇脚的好地方！这棵梧桐枝叶铺展，又高大；那棵荆树的高度和浓荫也美极了，正开着花，把这里熏得满是香气；梧桐树下还流着一道最可爱的泉水，水凉得很",
+   "highlight_zh": [
+    "这棵梧桐"
+   ],
+   "translation": "own",
+   "checked": "Greek Wikisource, Φαίδρος"
+  },
+  {
+   "id": "cn-zuozhuan-1",
+   "book_id": "zuo-zhuan",
+   "place_ids": [
+    "cn-mianshan"
+   ],
+   "location": "Duke Xi, year 24",
+   "location_zh": "僖公二十四年",
+   "text_orig": "其母曰：「能如是乎？與女偕隱。」遂隱而死。晉侯求之不獲，以綿上為之田，曰：「以志吾過，且旌善人。」",
+   "highlight_orig": [
+    "以綿上為之田"
+   ],
+   "text_en": "His mother said: 'Can you do so? Then I will go into hiding with you.' So they hid themselves and died. The Marquis of Jin looked for them and did not find them, and he set aside for him the fields of Mianshang, saying: 'Let this record my fault, and honour a good man.'",
+   "highlight_en": [
+    "the fields of Mianshang"
+   ],
+   "text_zh": "其母曰：“能如是乎？与女偕隐。”遂隐而死。晋侯求之不获，以绵上为之田，曰：“以志吾过，且旌善人。”",
+   "highlight_zh": [
+    "以绵上为之田"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 春秋左氏傳/僖公"
+  },
+  {
+   "id": "cn-zgc-1",
+   "book_id": "zhan-guo-ce",
+   "place_ids": [
+    "cn-ancient-linzi"
+   ],
+   "location": "Strategies of Qi, Su Qin to King Xuan",
+   "location_zh": "《齐策》，苏秦对齐宣王说",
+   "text_orig": "臨淄之中七萬戶\n…\n臨淄甚富而實，其民無不吹竽、鼓瑟、擊筑、彈琴、鬥雞、走犬、六博、蹹踘者；臨淄之途，車䡰擊，人肩摩，連衽成帷，舉袂成幕，揮汗成雨；家敦而富，志高而揚。",
+   "highlight_orig": [
+    "臨淄之中七萬戶",
+    "揮汗成雨"
+   ],
+   "text_en": "Within Linzi there are seventy thousand households\n…\nLinzi is very rich and solid. There is no one among its people who does not blow the pipes, strum the great zither, strike the dulcimer, play the lute, fight cocks, race dogs, play at liubo or kick a ball. On the roads of Linzi the carriage hubs knock together and people rub shoulders; their lapels joined would make a curtain, their sleeves raised would make a tent, and their shaken sweat falls like rain. The households are thriving and rich, their spirits high and proud.",
+   "highlight_en": [
+    "Within Linzi there are seventy thousand households",
+    "sweat falls like rain"
+   ],
+   "text_zh": "临淄之中七万户\n…\n临淄甚富而实，其民无不吹竽、鼓瑟、击筑、弹琴、斗鸡、走犬、六博、蹹踘者；临淄之途，车毂击，人肩摩，连衽成帷，举袂成幕，挥汗成雨；家敦而富，志高而扬。",
+   "highlight_zh": [
+    "临淄之中七万户",
+    "挥汗成雨"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 戰國策 (士禮居叢書本)/齊/一"
+  },
+  {
+   "id": "cn-shj-1",
+   "book_id": "classic-of-mountains-and-seas",
+   "place_ids": [
+    "cn-mount-hua"
+   ],
+   "location": "Classic of the Western Mountains",
+   "location_zh": "《西山经》",
+   "text_orig": "太華之山，削成而四方，其高五千仞，其廣十里，鳥獸莫居。",
+   "highlight_orig": [
+    "太華之山"
+   ],
+   "text_en": "Then comes the mountain of Great Hua. It is cut sheer and has four sides; it is five thousand ren high and ten li across, and no bird or beast lives on it.",
+   "highlight_en": [
+    "the mountain of Great Hua"
+   ],
+   "text_zh": "太华之山，削成而四方，其高五千仞，其广十里，鸟兽莫居。",
+   "highlight_zh": [
+    "太华之山"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 山海經/西山經"
+  },
+  {
+   "id": "cn-investiture-1",
+   "book_id": "investiture-of-the-gods",
+   "place_ids": [
+    "cn-zhaixintai"
+   ],
+   "location": "Chapter 97, King Zhou burns himself to death",
+   "location_zh": "第九十七回，纣王自焚",
+   "text_orig": "只見那火越盛，看看捲上樓頂，那樓下的柱腳燒倒，只聽得一聲響，摘星樓塌倒，如天崩地裂之狀，將紂王埋在火中，一霎時化為灰燼。",
+   "highlight_orig": [
+    "摘星樓塌倒"
+   ],
+   "text_en": "The fire was seen to grow stronger and roll up to the top of the tower. The feet of the pillars below burned through, and with one crash the Star-Plucking Tower fell, as if heaven had collapsed and the earth split open. King Zhou was buried in the fire, and in a moment he was ashes.",
+   "highlight_en": [
+    "the Star-Plucking Tower fell"
+   ],
+   "text_zh": "只见那火越盛，看看卷上楼顶，那楼下的柱脚烧倒，只听得一声响，摘星楼塌倒，如天崩地裂之状，将纣王埋在火中，一霎时化为灰烬。",
+   "highlight_zh": [
+    "摘星楼塌倒"
+   ],
+   "translation": "own",
+   "checked": "Chinese Wikisource, 封神演義/卷097"
+  },
+  {
+   "id": "es-rol-1",
+   "book_id": "song-of-roland",
+   "place_ids": [
+    "es-ibaneta"
+   ],
+   "location": "Laisse 66",
+   "location_zh": "第 66 节",
+   "text_orig": "Halt sunt li pui e li val tenebrus,\nLes roches bises, li destreit merveillus.\nLe jur passerent Franceis à grant dulur :\n…\nSur tuz les altres est Carles anguissus :\nAs porz d’Espaigne ad lesset sun nevuld.",
+   "highlight_orig": [
+    "As porz d’Espaigne"
+   ],
+   "text_en": "High are the peaks and the valleys are dark,\nthe rocks grey, the narrow ways dreadful.\nThat day the French passed through in great grief:\n…\nMore than all the others Charles is in anguish:\nat the passes of Spain he has left his nephew.",
+   "highlight_en": [
+    "the passes of Spain"
+   ],
+   "text_zh": "高高的是山峰，幽暗的是山谷，\n岩石灰黑，隘口险恶得惊人。\n那一天，法兰西人走过时满怀悲痛：\n…\n比谁都痛苦的是查理，\n他把侄儿留在了西班牙的山口。",
+   "highlight_zh": [
+    "西班牙的山口"
+   ],
+   "translation": "own",
+   "checked": "French Wikisource, La Chanson de Roland, ed. Léon Gautier (1872), laisse 66"
+  },
+  {
+   "id": "fr-rr-1",
+   "book_id": "romance-of-the-rose",
+   "place_ids": [
+    "fr-meung-sur-loire"
+   ],
+   "location": "The opening, by Guillaume de Lorris",
+   "location_zh": "开头，纪尧姆·德·洛里斯作",
+   "text_orig": "Maintes gens dient que en songes\nN'a se fables non et mençonges;\nMais l'en puet tiex songes songier\nQui ne sunt mie mençongier;\n…\nCe est li Rommanz de la Rose,\nOù l'art d'Amors est tote enclose.",
+   "highlight_orig": [
+    "li Rommanz de la Rose"
+   ],
+   "text_en": "Many people say that in dreams\nthere is nothing but fables and lies;\nbut one can dream such dreams\nas are not lying at all;\n…\nThis is the Romance of the Rose,\nin which the art of Love is all enclosed.",
+   "highlight_en": [
+    "the Romance of the Rose"
+   ],
+   "text_zh": "许多人说，梦里\n只有虚构和谎言；\n但人也能做这样的梦，\n它一点也不骗人；\n…\n这就是玫瑰传奇，\n爱的艺术全在其中。",
+   "highlight_zh": [
+    "玫瑰传奇"
+   ],
+   "translation": "own",
+   "checked": "Project Gutenberg #16816"
+  },
+  {
+   "id": "is-pe-1",
+   "book_id": "poetic-edda",
+   "place_ids": [
+    "is-skalholt"
+   ],
+   "location": "Völuspá, stanzas 57 and 59",
+   "location_zh": "《女巫的预言》第 57、59 节",
+   "text_orig": "Sól tér sortna,\nsígr fold í mar,\nhverfa af himni\nheiðar stjörnur;\ngeisar eimi\nok aldrnari,\nleikr hár hiti\nvið himin sjálfan.\n…\nSér hon upp koma\nöðru sinni\njörð ór œgi\niðjagrœna;",
+   "highlight_orig": [
+    "Sól tér sortna"
+   ],
+   "text_en": "The sun turns black,\nearth sinks in the sea,\nthe bright stars\nvanish from the sky;\nsteam rages\nand the fire that feeds life,\nhigh heat plays\nagainst heaven itself.\n…\nShe sees coming up\na second time\nearth from the ocean,\ngreen once again;",
+   "highlight_en": [
+    "The sun turns black"
+   ],
+   "text_zh": "太阳变黑，\n大地沉入海中，\n明亮的星星\n从天上坠落；\n蒸汽翻涌，\n还有养育生命的火，\n烈焰高高地\n舔着苍天。\n…\n她看见大地\n再一次升起，\n从海水里出来，\n重新碧绿；",
+   "highlight_zh": [
+    "太阳变黑"
+   ],
+   "translation": "own",
+   "checked": "Icelandic Wikisource, Völuspá (text of Sophus Bugge)"
+  },
+  {
+   "id": "ua-pc-1",
+   "book_id": "primary-chronicle",
+   "place_ids": [
+    "ua-kyiv-pechersk-lavra"
+   ],
+   "location": "The year 6559 (1051)",
+   "location_zh": "6559 年（1051 年）",
+   "text_orig": "И се да скажемъ, чего ради прозвася Печерьскый манастырь.\n…\nбѣ бо лѣсъ ту великъ. Иськопа ту печеръку малу, 2-саженю, и приходя с Берестового, отпеваше часы и моляшеся ту Богу втайнѣ.",
+   "highlight_orig": [
+    "Печерьскый манастырь"
+   ],
+   "text_en": "And now let us tell why the Monastery of the Caves was so named.\n…\nfor there was a great forest there. He dug a little cave of two sazhens, and coming over from Berestovo he sang the hours there and prayed to God in secret.",
+   "highlight_en": [
+    "the Monastery of the Caves"
+   ],
+   "text_zh": "现在来说说，洞窟修道院为什么叫这个名字。\n…\n因为那里有一大片树林。他挖了一个两俄丈的小洞，从别列斯托沃过来，在那里唱诵时辰经，暗暗地向上帝祈祷。",
+   "highlight_zh": [
+    "洞窟修道院"
+   ],
+   "translation": "own",
+   "checked": "Russian Wikisource, Повесть временных лет (Нестор)/1997 (ДО), Hypatian text"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "uk-cap-s1",
+   "book_id": "das-kapital",
+   "place_ids": [
+    "bm-reading-room"
+   ],
+   "location": "Marx at work on Volume 1",
+   "location_zh": "马克思写作第一卷",
+   "text_en": "Exiled in London after the revolutions of 1848, Marx took up his study of economics again in 1850. Much of the research for Capital was done in the Reading Room. The first volume was published in Hamburg in 1867; Engels brought out the other two after Marx's death",
+   "text_zh": "1848 年革命失败后，马克思流亡伦敦，1850 年重新开始研究经济学。《资本论》的许多研究工作，就是在这间阅览室里做的。第一卷 1867 年在汉堡出版，另外两卷在他去世后由恩格斯整理出版",
+   "highlight_en": [
+    "the Reading Room"
+   ],
+   "highlight_zh": [
+    "这间阅览室"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Das_Kapital ('where Marx conducted much of the research for Capital') ; https://de.wikipedia.org/wiki/Das_Kapital"
+  },
+  {
+   "id": "us-mm-s1",
+   "book_id": "of-mice-and-men",
+   "place_ids": [
+    "us-soledad"
+   ],
+   "location": "George and Lennie on the road",
+   "location_zh": "路上的乔治和莱尼",
+   "text_en": "George and Lennie are migrant farmhands in the Depression, on the move from Soledad to the next job. George is quick and Lennie is huge, strong and slow. They share a dream of a small place of their own, where Lennie will look after the rabbits",
+   "text_zh": "乔治和莱尼是大萧条时期的流动农工，正从索莱达赶往下一份活计。乔治机灵，莱尼高大有力，脑子却迟钝。两人有一个共同的梦：买一小块自己的地，让莱尼在那里养兔子",
+   "highlight_en": [
+    "from Soledad"
+   ],
+   "highlight_zh": [
+    "从索莱达"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Of_Mice_and_Men ('are on their way from Soledad to another part of the state')"
+  },
+  {
+   "id": "de-dm-s1",
+   "book_id": "demian",
+   "place_ids": [
+    "de-hesse-calw"
+   ],
+   "location": "Sinclair and the two worlds",
+   "location_zh": "辛克莱和两个世界",
+   "text_en": "Emil Sinclair grows up in a good middle-class home and learns early that there is another, darker world outside it. An older boy, Max Demian, teaches him to trust what he finds in himself. Sinclair's first years can be compared with Hesse's own childhood in Calw",
+   "text_zh": "埃米尔·辛克莱在体面的中产家庭长大，很早就发现家门外还有另一个黑暗的世界。比他大的少年马克斯·德米安教他相信自己内心找到的东西。书里辛克莱的童年，可以和黑塞自己在卡尔夫的童年对照着读",
+   "highlight_en": [
+    "childhood in Calw"
+   ],
+   "highlight_zh": [
+    "在卡尔夫的童年"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Demian ; https://de.wikipedia.org/wiki/Demian ('Die Anfangsjahre des Romans können mit Hesses Aufwachsen in Calw verglichen werden')"
+  },
+  {
+   "id": "de-to-s1",
+   "book_id": "threepenny-opera",
+   "place_ids": [
+    "de-schiffbauerdamm"
+   ],
+   "location": "The opening night, 31 August 1928",
+   "location_zh": "1928 年 8 月 31 日首演",
+   "text_en": "Brecht, with Elisabeth Hauptmann's translation of The Beggar's Opera to work from and Kurt Weill's music, turned an English play two hundred years old into a story about business among thieves. Its hero is Macheath, Mack the Knife, the most notorious criminal in London. The title was fixed only a week before the opening in this theatre",
+   "text_zh": "布莱希特拿伊丽莎白·豪普特曼翻译的《乞丐歌剧》作底本，配上库尔特·魏尔的音乐，把一部两百年前的英国戏改成了强盗做生意的故事。主角是伦敦最出名的罪犯麦基思，外号“尖刀麦基”。直到在这座剧院开演前一周，剧名才定下来",
+   "highlight_en": [
+    "this theatre"
+   ],
+   "highlight_zh": [
+    "这座剧院"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/The_Threepenny_Opera ('The title Die Dreigroschenoper was determined only a week before the opening')"
+  },
+  {
+   "id": "in-jt-s1",
+   "book_id": "jataka-tales",
+   "place_ids": [
+    "in-sanchi"
+   ],
+   "location": "The monkey king",
+   "location_zh": "猴王本生",
+   "text_en": "The future Buddha is born as a monkey and rules over eighty thousand others. They live by the Ganges and eat the fruit of a great mango tree, until the king of Benares wants the mangoes for himself. The story is carved on one of the pillars of the gateways here",
+   "text_zh": "佛陀的前世有一次生为猴子，统领八万只猴。它们住在恒河边，吃一棵大芒果树的果子，直到波罗奈的国王也想要这些芒果。这个故事就刻在这里石门的一根柱子上",
+   "highlight_en": [
+    "one of the pillars of the gateways"
+   ],
+   "highlight_zh": [
+    "石门的一根柱子"
+   ],
+   "fact_source": "https://en.wikipedia.org/wiki/Sanchi_Stupa ('the Bodhisattva was born as a monkey, ruler over 80,000 monkeys. They lived at a spot near the Ganges and ate of the fruit of a great mango tree.')"
+  }
+ ],
+ "notes": {
+  "gr-athens": {
+   "en": "A Midsummer Night's Dream begins at the court of Theseus in Athens, and the lovers run away to a wood outside the city",
+   "zh": "《仲夏夜之梦》从雅典忒修斯的宫廷开始，几对恋人逃进了城外的树林",
+   "source": "https://www.gutenberg.org/ebooks/1514"
+  },
+  "shakespeares-globe": {
+   "en": "The King's Men played The Tempest at court on 1 November 1611, the first performance on record; its line about 'the great globe itself' may be a glance at this theatre",
+   "zh": "《暴风雨》有记录的首次演出，是 1611 年 11 月 1 日国王剧团在宫廷里演的；剧中“这伟大的地球本身”一句，可能也暗指这座剧场（Globe）",
+   "source": "https://en.wikipedia.org/wiki/The_Tempest",
+   "book_ids": [
+    "the-tempest"
+   ]
+  },
+  "ru-melikhovo": {
+   "en": "He finished Uncle Vanya here in 1896",
+   "zh": "1896 年，他在这里写完了《万尼亚舅舅》",
+   "source": "https://en.wikipedia.org/wiki/Melikhovo",
+   "book_ids": [
+    "uncle-vanya"
+   ]
+  },
+  "ye-aden": {
+   "en": "In 1880 the pilgrim ship Jeddah, abandoned by her officers, was towed into Aden with her passengers alive. Conrad built Lord Jim on the case: his Patna is brought to Aden too",
+   "zh": "1880 年，朝圣船“吉达号”被船长和船员抛弃，后来连同活着的乘客一起被拖进亚丁。康拉德据此写了《吉姆爷》，书里的“帕特纳号”也被拖到了亚丁",
+   "source": "https://en.wikipedia.org/wiki/SS_Jeddah"
+  },
+  "london-bridge": {
+   "en": "In The Prince and the Pauper the bridge is still covered with houses and shops, and Miles Hendon lodges at an inn on it",
+   "zh": "《王子与贫儿》里，桥上还盖满了房子和店铺，迈尔斯·亨顿就住在桥上的客栈里",
+   "source": "https://www.gutenberg.org/ebooks/1837"
+  },
+  "us-philadelphia-poe-house": {
+   "en": "The Tell-Tale Heart also belongs to his Philadelphia years; it came out in January 1843, perhaps before he moved to this house",
+   "zh": "《泄密的心》也是他在费城那几年的作品，1843 年 1 月发表，可能比他搬进这座房子还早",
+   "source": "https://en.wikipedia.org/wiki/The_Tell-Tale_Heart",
+   "book_ids": [
+    "tell-tale-heart"
+   ]
+  },
+  "fr-comedie-francaise": {
+   "en": "The Miser was first played in 1668 in Molière's own theatre in the Palais-Royal next door, which no longer exists",
+   "zh": "《吝啬鬼》1668 年首演于莫里哀自己的剧场，就在隔壁的王宫里，如今已经不在了",
+   "source": "https://en.wikipedia.org/wiki/The_Miser",
+   "book_ids": [
+    "the-miser"
+   ]
+  },
+  "de-hesse-calw": {
+   "en": "The childhood in Demian has also been compared with Hesse's years here",
+   "zh": "《德米安》里的童年，也常被拿来和黑塞在这里的童年对照",
+   "source": "https://de.wikipedia.org/wiki/Demian",
+   "book_ids": [
+    "demian"
+   ]
+  },
+  "ch-sils": {
+   "en": "The preface to Beyond Good and Evil is signed 'Sils-Maria, Upper Engadine, June 1885'",
+   "zh": "《善恶的彼岸》的序言末尾署着“锡尔斯-玛利亚，上恩加丁，1885 年 6 月”",
+   "source": "https://www.gutenberg.org/ebooks/7204",
+   "book_ids": [
+    "beyond-good-and-evil"
+   ]
+  },
+  "gr-ascra": {
+   "en": "The Theogony begins with the Muses dancing on this mountain",
+   "zh": "《神谱》开篇，缪斯们就在这座山上跳舞",
+   "source": "https://el.wikisource.org/wiki/Θεογονία",
+   "book_ids": [
+    "theogony"
+   ]
+  },
+  "it-virgil-mantua": {
+   "en": "In the third book of the Georgics he promises to build a temple for his home town beside the Mincio",
+   "zh": "《农事诗》第三卷里，他许诺要在明乔河边为家乡建一座神庙",
+   "source": "https://www.gutenberg.org/ebooks/231",
+   "book_ids": [
+    "georgics"
+   ]
+  },
+  "cn-ancient-linzi": {
+   "en": "In the Strategies of the Warring States, Su Qin describes the crowds of Linzi: seventy thousand households, and so many people that their sweat falls like rain",
+   "zh": "《战国策》里，苏秦形容临淄有七万户人家，街上挤得“挥汗成雨”",
+   "source": "https://zh.wikisource.org/wiki/戰國策_(士禮居叢書本)/齊/一",
+   "book_ids": [
+    "zhan-guo-ce"
+   ]
+  },
+  "cn-mount-hua": {
+   "en": "The Classic of Mountains and Seas already calls it 'cut sheer, with four sides'",
+   "zh": "《山海经》里就说它“削成而四方”",
+   "source": "https://zh.wikisource.org/wiki/山海經/西山經",
+   "book_ids": [
+    "classic-of-mountains-and-seas"
+   ]
+  },
+  "fr-meung-sur-loire": {
+   "en": "Jean de Meun, who came from here, added some 17,700 lines to the Romance of the Rose about forty-five years after Guillaume de Lorris began it",
+   "zh": "让·德·默恩就是这里人。纪尧姆·德·洛里斯写下《玫瑰传奇》的开头，大约四十五年后，他续写了一万七千多行",
+   "source": "https://en.wikipedia.org/wiki/Roman_de_la_Rose",
+   "book_ids": [
+    "romance-of-the-rose"
+   ]
+  }
+ },
+ "aliases": {
+  "grimms-fairy-tales": [
+   "Snow White",
+   "白雪公主",
+   "Hansel and Gretel",
+   "汉塞尔与格莱特",
+   "Town Musicians of Bremen",
+   "不来梅的音乐家"
+  ]
+ }
+}

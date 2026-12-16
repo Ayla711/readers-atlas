@@ -14,6 +14,10 @@ for photographs: Wang Wei, Sima Guang and Horace at the places first proposed; T
 crosses; Guan Hanqing at the Huai'an yamen; Kabir at Maghar, where he died; Yunus Emre at his mosque in Karaman; and, with
 another work than the one first proposed, Yang Jiang (We Three, on the Qian house in Wuxi, already in the atlas), Jia Pingwa
 (Ruined City, on the wall of Xi'an) and Pinter (The Homecoming, on his house in Worthing).
+A third file, works_1215.json, holds 42 works the same audit missed although most of their authors were in the atlas, and
+ancient works without a known author (Ayla, 12-15: take the 42). Left out: the Panchatantra (nobody knows where its city
+was) and the Story of Sinuhe (no usable photograph of Lisht). The Tempest is on Shakespeare's Globe, because Bermuda has no
+country file. Capital is a scene note: no German text could be fetched to check an excerpt against.
 Usage: python3 -I add_authors_1215.py <app_dir> <dir with the downloaded thumbnails> [json file name]"""
 import json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -23,7 +27,8 @@ APP, IMG = sys.argv[1], sys.argv[2]
 NAME = sys.argv[3] if len(sys.argv) > 3 else "authors_1215.json"
 SRC = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), NAME), encoding="utf-8"))
 DATE = "2026-12-15"
-M = ("12-15: fifty authors found missing by the audit (tools/content/batches/add_authors_1215.py)" if NAME == "authors_1215.json"
+M = ("12-15: major works found missing by the audit (tools/content/batches/add_authors_1215.py, works_1215.json)" if NAME == "works_1215.json"
+     else "12-15: fifty authors found missing by the audit (tools/content/batches/add_authors_1215.py)" if NAME == "authors_1215.json"
      else f"12-15: the other ten of the first sixty (tools/content/batches/add_authors_1215.py, {NAME})")
 
 def ids(path):
@@ -110,6 +115,17 @@ for pid, n in SRC["notes"].items():
         r = r[:m.end(2)] + "".join(f', "{x}"' for x in n["book_ids"]) + r[m.end(2):]
     rows[k[0]] = r
     open(path, "w", encoding="utf-8").write("\n".join(rows))
+
+# further search names for books the atlas already had
+for bid, more in SRC.get("aliases", {}).items():
+    hits = [f"{APP}/data/{cc}/books.js" for cc in os.listdir(f"{APP}/data") if bid in ids(f"{APP}/data/{cc}/books.js")]
+    assert len(hits) == 1, bid
+    rows = open(hits[0], encoding="utf-8").read().split("\n")
+    k = [i for i, r in enumerate(rows) if r.startswith(f'  {{ id: "{bid}"')]
+    m = re.search(r'(aliases: \[)([^\]]*)(\])', rows[k[0]])
+    assert len(k) == 1 and m, bid
+    rows[k[0]] = rows[k[0]][:m.end(2)] + "".join(", " + json.dumps(x, ensure_ascii=False) for x in more) + rows[k[0]][m.end(2):]
+    open(hits[0], "w", encoding="utf-8").write("\n".join(rows))
 
 with open(f"{APP}/docs/photo-credits.md", "a", encoding="utf-8") as f:
     f.writelines(credits)

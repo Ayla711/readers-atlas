@@ -33,5 +33,7 @@ window.RA_DATA.books = [
   // —— 12-07: remaining type gaps and science fiction (tools/content/batches/add_batch3_1207.py) ——
   { id: "on-the-wings-of-songs", title: "On the Wings of Songs", title_zh: "在歌声的翅膀上", title_orig: "На крилах пісень", author: "Lesya Ukrainka", author_zh: "莱霞·乌克兰卡", author_orig: "Леся Українка", year: "1893", orig_lang: "uk", form: "Poetry", public_domain: true, source_url: null },
   { id: "stolen-happiness", title: "Stolen Happiness", title_zh: "被偷走的幸福", title_orig: "Украдене щастя", author: "Ivan Franko", author_zh: "伊万·弗兰科", author_orig: "Іван Франко", year: "1893", orig_lang: "uk", form: "Drama", public_domain: true, source_url: null },
-  { id: "franko-moses", title: "Moses", title_zh: "摩西", title_orig: "Мойсей", author: "Ivan Franko", author_zh: "伊万·弗兰科", author_orig: "Іван Франко", year: "1905", orig_lang: "uk", form: "Poetry", public_domain: true, source_url: null }
+  { id: "franko-moses", title: "Moses", title_zh: "摩西", title_orig: "Мойсей", author: "Ivan Franko", author_zh: "伊万·弗兰科", author_orig: "Іван Франко", year: "1905", orig_lang: "uk", form: "Poetry", public_domain: true, source_url: null },
+  // —— 12-15: major works found missing by the audit (tools/content/batches/add_authors_1215.py, works_1215.json) ——
+  { id: "primary-chronicle", title: "The Primary Chronicle", title_zh: "往年纪事", title_orig: "Повѣсть временныхъ лѣтъ", author: "Nestor the Chronicler (attributed)", author_zh: "涅斯托尔（传）", author_orig: "Нестор Летописец", year: "c. 1113", orig_lang: "orv", form: "Essays & Ideas", public_domain: true, source_url: "https://ru.wikisource.org/wiki/Повесть_временных_лет_(Нестор)/1997_(ДО)", aliases: ["Tale of Bygone Years", "Nestor", "古史纪年"] }
 ];
