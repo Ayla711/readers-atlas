@@ -2434,6 +2434,14 @@
     const right = n ? T().excerpts(n) : p.place_type === "film_location" ? esc(p.adaptation.title) : "";
     return `<li><button data-place="${p.id}">${typeIcon(p.place_type)}<span>${esc(placeName(p))}</span><span class="count">${right}</span></button></li>`;
   }
+  // a row of the wish list (a notebook leaf, 12-23): the place's name alone on the first line, and under it the kind's mark with
+  // what the place has: its excerpts, the film shot there, or failing both the kind's name, so every row is two lines high
+  function wishRow(p) {
+    const n = (linesByPlace.get(p.id) || []).length;
+    const film = !n && p.place_type === "film_location";
+    const why = n ? T().excerpts(n) : film ? esc(p.adaptation.title) : typeLabel(p.place_type);
+    return `<li><button data-place="${p.id}"><span class="wl-name">${esc(placeName(p))}</span><span class="wl-why${film ? " is-title" : ""}">${typeIcon(p.place_type)}${why}</span></button></li>`;
+  }
   function typeIcon(type) {
     const tmp = el("svg", { width: 16, height: 16, viewBox: "-9 -9 18 18", class: "marker t-" + type, "aria-hidden": "true" });
     tmp.append(shape(type));
@@ -2866,9 +2874,11 @@
         const p = places.get(x.place_id);
         return `<li><time datetime="${esc(x.date)}">${esc(x.date)}</time><span><button class="link-btn" data-place="${p.id}">${esc(placeName(p))}</button>${x.note ? `<br><span class="empty-note">${esc(x.note)}</span>` : ""}</span><button class="remove" data-remove-trip="${x.i}">${t.remove}</button></li>`;
       }).join("")}</ul>` : `<p class="empty-note">${t.tripEmpty}</p>`}
-      <h3>${t.wish}</h3>
-      <p class="list-sub">${t.wishSub}</p>
-      ${wish.length ? `<ul class="place-list">${wish.map(placeRow).join("")}</ul>` : `<p class="empty-note">${t.wishEmpty}</p>`}
+      <section class="wish-leaf"><i class="wish-ribbon" aria-hidden="true"></i>
+        <h3>${t.wish}</h3>
+        <p class="list-sub">${t.wishSub}</p>
+        ${wish.length ? `<ol>${wish.map(wishRow).join("")}</ol>` : `<p class="empty-note">${t.wishEmpty}</p>`}
+      </section>
       <h3>${t.been}</h3>
       ${visited.length ? `<ul class="place-list">${visited.map(beenRow).join("")}</ul>` : `<p class="empty-note">${t.beenEmpty}</p>`}
       ${diarySection()}`), keepScroll);
