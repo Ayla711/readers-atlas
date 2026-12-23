@@ -2,6 +2,10 @@
    Design system: "The Reader's Atlas" (claude.ai design system artifact).
    地图：MapTiler Vintage 风格——泛黄纸面、灰绿海面、赭红国界、衬线地名。
    右侧栏：参照 cartogram.earth——固定 340px、平铺纸色、细线分隔、Bona Nova + Josefin Sans + IBM Plex Mono。 */
+/* the reader's notes in Chinese: Dongpo Xingkai Text (gradetwo/sushi v9.1.0, Arphic Public License), one 7 MB file, unmodified,
+   which the browser fetches only when a note is on the page; until it is in, the note shows in the system's Kaiti */
+@font-face { font-family: "Dongpo Xingkai Text"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("https://cdn.jsdelivr.net/gh/gradetwo/sushi@v9.1.0/fonts/woff2/DongpoXingkai-Text.woff2") format("woff2"); unicode-range: U+2000-FFFF; }
 :root {
   /* paper & ink */
   --paper: #f7f2e8;
@@ -83,7 +87,7 @@
   --font-display: "Bona Nova", "Huiwen-mincho", "Songti SC", Georgia, serif;
   --font-ui: "Josefin Sans", "LXGW WenKai Screen", "PingFang SC", "Hiragino Sans GB", system-ui, -apple-system, sans-serif;
   --font-mono: "IBM Plex Mono", Menlo, monospace;
-  --font-hand: "Cedarville Cursive", "Bradley Hand", "Kaiti SC", "STKaiti", "KaiTi", cursive;
+  --font-hand: "Cedarville Cursive", "Dongpo Xingkai Text", "Bradley Hand", "Kaiti SC", "STKaiti", "KaiTi", cursive;
   /* layout */
   --sidebar-width: 340px;
   --control-size: 34px;
