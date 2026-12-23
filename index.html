@@ -13,10 +13,15 @@
   <script>
     window.RA_FONTS = new Promise((done) => { window.RA_FONTS_IN = (link) => { if (link) link.media = "all"; setTimeout(() => (document.fonts && document.fonts.ready ? document.fonts.ready.then(done) : done()), 50); }; });
   </script>
-  <link href="https://fonts.googleapis.com/css2?family=Bona+Nova:ital,wght@0,400;0,700;1,400&family=Cedarville+Cursive&family=IBM+Plex+Mono:wght@400;500&family=Josefin+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.onload = null; RA_FONTS_IN(this)" onerror="RA_FONTS_IN()">
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Bona+Nova:ital,wght@0,400;0,700;1,400&family=Cedarville+Cursive&family=IBM+Plex+Mono:wght@400;500&family=Josefin+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet"></noscript>
+  <link href="https://fonts.googleapis.com/css2?family=Bona+Nova:ital,wght@0,400;0,700;1,400&family=Cedarville+Cursive&family=IBM+Plex+Mono:wght@400;500&family=Josefin+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.onload = null; RA_FONTS_IN(this)" onerror="RA_FONTS_IN()">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Bona+Nova:ital,wght@0,400;0,700;1,400&family=Cedarville+Cursive&family=IBM+Plex+Mono:wght@400;500&family=Josefin+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+  <!-- the Chinese fonts (12-23): Huiwen Mincho for titles and excerpts, LXGW WenKai Screen for the interface; both come in
+       slices by the characters a page uses, and are fetched the same way, never holding the page up -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://cdn.jsdelivr.net/npm/@chinese-fonts/hwmct@3.0.0/dist/汇文明朝体/result.css" rel="stylesheet" media="print" onload="this.onload = null; this.media = 'all'">
+  <link href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.7.0/lxgwwenkaiscreen.css" rel="stylesheet" media="print" onload="this.onload = null; this.media = 'all'">
   <link rel="stylesheet" href="js/vendor/maplibre-gl.css">
-  <link rel="stylesheet" href="css/style.css?v=97">
+  <link rel="stylesheet" href="css/style.css?v=99">
 </head>
 <body class="is-loading panel-closed">
   <!-- a sheet of parchment (css: .portrait-sheet). Its outline is the box drawn in 7px, pushed out of true by a slow

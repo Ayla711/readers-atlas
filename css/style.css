@@ -80,8 +80,8 @@
   --wash-aqua: #dfe2c0;
   --wash-peach: #fbe6b8;
   /* type */
-  --font-display: "Bona Nova", "Noto Serif SC", "Songti SC", Georgia, serif;
-  --font-ui: "Josefin Sans", "PingFang SC", "Hiragino Sans GB", system-ui, -apple-system, sans-serif;
+  --font-display: "Bona Nova", "Huiwen-mincho", "Songti SC", Georgia, serif;
+  --font-ui: "Josefin Sans", "LXGW WenKai Screen", "PingFang SC", "Hiragino Sans GB", system-ui, -apple-system, sans-serif;
   --font-mono: "IBM Plex Mono", Menlo, monospace;
   --font-hand: "Cedarville Cursive", "Bradley Hand", "Kaiti SC", "STKaiti", "KaiTi", cursive;
   /* layout */
