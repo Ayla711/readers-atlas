@@ -2328,17 +2328,8 @@
     const colophon = world && w0 ? `<p class="colophon">${t.introColophon(num(w0.books), num(w0.lines), num(w0.places), num(w0.countries))}</p>` : "";
     const sub = `<p class="sub">${(() => { const w = w0; if (state.world && w) return t.introWorld(w.countries, w.books, w.lines, w.places); const m = mounted.get(cur().code); if (!m) return ""; const f = filtering(), ls = f ? m.data.lines.filter((l) => bookOn(l.book_id)) : m.data.lines, ps = m.data.places.filter(formShown), ids = new Set([...ls.map((l) => l.book_id), ...ps.flatMap((p) => p.book_ids || [])]); return t.introSub(countryShort(), f ? [...ids].filter(bookOn).length : ids.size, ls.length, ps.length); })()}</p>`;
     // the world page (12-23): the reader's two ways in are a pair of bookplates (bookplates(), below); on a country's page they
-    // stay the two small cards side by side, title and counts only
-    const cards = world ? bookplates(t, read, want) : `<div class="play-cards is-compact">
-          <button class="feature-card" data-tab="travel">
-            <span class="fc-title">${t.tabTravel}</span>
-            <span class="fc-sub">${t.cardTravelShort(me.visited.size, me.itinerary.length)}</span>
-          </button>
-          <button class="feature-card is-blue" data-tab="reading">
-            <span class="fc-title">${t.tabReading}</span>
-            <span class="fc-sub">${t.cardBooksShort(read, want)}</span>
-          </button>
-        </div>`;
+    // are the same tickets made small and plain, side by side (miniPlates(), 12-24)
+    const cards = world ? bookplates(t, read, want) : miniPlates(t);
     show(h(`
       <div class="intro">
         ${world ? `<h2>${t.introTitle}</h2>` : ""}
@@ -2389,7 +2380,7 @@
       const rid = m.geo.regions[0].id;
       return placeGroups([...places.values()].filter((p) => p.region === rid && formShown(p))) || `<p class="empty-note">${filtering() ? t.formsEmpty : t.regionEmpty}</p>`;
     }
-    return `<h3>${t.introRegions(countryShort(m.cfg), zh() ? m.cfg.region_term.zh : m.cfg.region_term.en, m.geo.regions.length)}</h3>
+    return `<h3 data-regions-head>${t.introRegions(countryShort(m.cfg), zh() ? m.cfg.region_term.zh : m.cfg.region_term.en, m.geo.regions.length)}</h3>
         <ul class="story-list">${m.geo.regions.map((r) => {
           const ps = [...places.values()].filter((p) => p.region === r.id && formShown(p));
           return { r, n: [uniqueBookCount(ps), ps.length, uniqueLineCount(ps)] };
@@ -2509,6 +2500,24 @@
     const fans = (mark) => [1, 2, 3, 4].map((k) => `<svg class="bp-fan f${k}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=".8" stroke-linecap="round" aria-hidden="true"><path d="M8.6,0 A8.6,8.6 0 0 1 0,8.6 M11.6,0 A11.6,11.6 0 0 1 0,11.6"/>${[9, 27, 63, 81].map((d, i) => { const a = d * Math.PI / 180, r0 = 13.6, r1 = i === 0 || i === 3 ? 21 : 17.6; return `<path d="M${(r0 * Math.cos(a)).toFixed(1)},${(r0 * Math.sin(a)).toFixed(1)} L${(r1 * Math.cos(a)).toFixed(1)},${(r1 * Math.sin(a)).toFixed(1)}"/>`; }).join("")}<path transform="translate(11.9,11.9) scale(.86)" d="${PATH[mark]}" fill="currentColor" stroke="none"/></svg>`).join("");
     const plate = (cls, tab, latin, art, mark, title, line) => `<button class="bookplate ${cls}" data-tab="${tab}"><i class="bp-frame is-stub"></i><i class="bp-frame is-face"></i>${PLATE_ART.mids}${fans(mark)}<span class="bp-face"><span class="bp-stub" aria-hidden="true">${art}<span class="bp-no">${no()}</span></span><span class="bp-latin"><span aria-hidden="true">${latin}</span><span class="bp-owner">${owner}</span></span><span class="bp-title">${title}</span><span class="bp-line">${line}</span></span></button>`;
     return `<div class="play-cards is-plates">${plate("is-warm", "travel", "EX ITINERIBUS", PLATE_ART.compass, "diamond", t.tabTravel, t.plateTravel(me.visited.size, me.itinerary.length))}${plate("is-cool", "reading", "EX LIBRIS", PLATE_ART.shelf, "star", t.tabReading, t.plateBooks(read, want, me.faves.size))}</div>`;
+  }
+  // The two tickets on a country's page (12-24): the same paper, scooped corners, stub and perforation as on the world page, but
+  // small and plain, side by side: on the stub the badge reduced to a solid oval with its one mark (a compass star, an open
+  // book), on the face a title and a figure, centred. Each part keeps its printed border, drawn finer; no corner ornaments, Latin, name or number.
+  // What they say is this country's, not the reader's whole record: how many of its places the reader has been to and how many
+  // of its books they have read, out of what the page counts just below (same forms switched on). The tabs above already lead
+  // to My travels and My books, so these do not: a click moves down the page to the country's regions.
+  function miniPlates(t) {
+    const m = mounted.get(cur().code), f = filtering();
+    const ls = m ? (f ? m.data.lines.filter((l) => bookOn(l.book_id)) : m.data.lines) : [], ps = m ? m.data.places.filter(formShown) : [];
+    let ids = [...new Set([...ls.map((l) => l.book_id), ...ps.flatMap((p) => p.book_ids || [])])]; if (f) ids = ids.filter(bookOn);
+    const been = ps.filter((p) => me.visited.has(p.id)).length, read = ids.filter((id) => me.shelf[id] === "read").length;
+    const P = "var(--plate-paper)", STAR = "M0,-3 Q.5,-.5 3,0 Q.5,.5 0,3 Q-.5,.5 -3,0 Q-.5,-.5 0,-3 Z";
+    const seal = (inner) => `<svg class="bp-seal" viewBox="-13 -9 26 18" fill="none" aria-hidden="true"><ellipse rx="12.5" ry="8.5" fill="currentColor"/><ellipse rx="10.7" ry="6.7" stroke="${P}" stroke-width=".45"/>${inner}</svg>`;
+    const compass = seal(`<path transform="rotate(45) scale(.95)" d="${STAR}" fill="${P}" opacity=".75"/><path transform="scale(1.75)" d="${STAR}" fill="${P}"/>`);
+    const book = seal(`<path d="M0,-2.5 C-1.5,-3.5 -3.8,-3.5 -5.4,-2.7 V2.7 C-3.8,1.9 -1.5,1.9 0,2.9 C1.5,1.9 3.8,1.9 5.4,2.7 V-2.7 C3.8,-3.5 1.5,-3.5 0,-2.5 Z M0,-2.5 V2.9" stroke="${P}" stroke-width=".75" stroke-linejoin="round"/>`);
+    const plate = (cls, art, title, line) => `<button class="bookplate is-mini ${cls}" data-jump="regions"><i class="bp-frame is-stub"></i><i class="bp-frame is-face"></i><span class="bp-face"><span class="bp-stub" aria-hidden="true">${art}</span><span class="bp-title">${title}</span><span class="bp-line">${line}</span></span></button>`;
+    return `<div class="play-cards is-compact">${plate("is-warm", compass, t.herePlaces, t.hereOf(been, ps.length))}${plate("is-cool", book, t.hereBooks, t.hereOf(read, ids.length))}</div>`;
   }
   // a row of the wish list (a notebook leaf, 12-23): the place's name alone on the first line, and under it the kind's mark with
   // what the place has: its excerpts, the film shot there, or failing both the kind's name, so every row is two lines high
@@ -2648,6 +2657,7 @@
     const t = e.target.closest("button");
     if (!t) return;
     if (t.dataset.shelfPage) { shelfPage += Number(t.dataset.shelfPage); return refresh(); }
+    if (t.dataset.jump) { const to = reader.querySelector("[data-regions-head]"); if (to) to.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); return; } // a country's small tickets: down to its regions
     if (t.dataset.back) return goBack();
     if (t.dataset.up) { forget(); goWorld(true); return setPanel(true); } // back among the countries: the list stays open
     if (t.dataset.tab || t.dataset.region || t.dataset.place || t.dataset.book || t.dataset.author) remember();
