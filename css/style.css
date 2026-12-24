@@ -599,28 +599,30 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 .bookplate:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .bp-mid { position: absolute; left: calc((100% + var(--stub)) / 2); width: 30px; height: 5.3px; margin-left: -15px; } .bp-mid.m1 { top: 3.6px; } .bp-mid.m2 { bottom: 3.6px; }
 .bp-mid { background: var(--plate-paper); box-shadow: 0 0 0 3px var(--plate-paper); } /* the ornament sits on the border and breaks it */
-.bp-face { display: grid; grid-template-columns: 84px minmax(0, 1fr); column-gap: 32px; align-content: center; align-items: center; padding: 12px 18px 12px 13px; text-align: center; }
-.bp-stub { grid-column: 1; grid-row: 1 / span 3; display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.bp-face { display: grid; grid-template-columns: 84px minmax(0, 1fr); column-gap: 32px; align-content: center; align-items: center; padding: 6px 18px 6px 13px; text-align: center; }
+.bp-stub { grid-column: 1; grid-row: 1 / span 3; display: flex; flex-direction: column; align-items: center; gap: 2px; }
 /* a small ornament in each corner of the stub's border, drawn from the corner inward */
-.bp-fan { position: absolute; width: 21px; height: 21px; opacity: 0.8; }
-.bp-fan.f1 { left: 8px; top: 7px; } .bp-fan.f2 { left: calc(var(--stub) - 28px); top: 7px; transform: scaleX(-1); }
-.bp-fan.f3 { left: 8px; bottom: 7px; transform: scaleY(-1); } .bp-fan.f4 { left: calc(var(--stub) - 28px); bottom: 7px; transform: scale(-1); }
-.bp-seal { color: var(--plate-ink); display: block; width: 66px; height: auto; }
-.bp-latin { display: flex; align-items: baseline; justify-content: center; gap: 5px; grid-column: 2; font: 700 9px/1.2 var(--font-display); letter-spacing: 0.16em; white-space: nowrap; }
-/* the owner's name after the Latin; with no name, a rule to sign on */
-.bp-owner { min-width: 0; overflow: hidden; text-overflow: ellipsis; font: italic 400 12px/1.2 var(--font-display); letter-spacing: 0.02em; }
-.bp-owner:empty { flex: none; width: 30px; height: 9px; border-bottom: 1px solid currentColor; opacity: 0.7; }
+.bp-fan { position: absolute; width: 18px; height: 18px; opacity: 0.8; }
+.bp-fan.f1 { left: 8px; top: 7px; } .bp-fan.f2 { left: calc(var(--stub) - 25px); top: 7px; transform: scaleX(-1); }
+.bp-fan.f3 { left: 8px; bottom: 7px; transform: scaleY(-1); } .bp-fan.f4 { left: calc(var(--stub) - 25px); bottom: 7px; transform: scale(-1); }
+.bp-seal { color: var(--plate-ink); display: block; width: 58px; height: auto; }
+.bp-latin { display: flex; align-items: baseline; justify-content: center; gap: 5px; grid-column: 2; min-height: 14px; font: 700 9px/1.2 var(--font-display); letter-spacing: 0.16em; white-space: nowrap; }
+/* the owner's name after the Latin, signed by hand (12-24): La Belle Aurore, a pen script whose capitals read as capitals (SIL OFL
+   1.1), and for a Chinese name the notes' Dongpo Xingkai, fetched only when a name needs it. The tall line and the negative margin
+   keep the strokes' tails from being cut without making the row taller. With no name, a rule to sign on. */
+.bp-owner { min-width: 0; overflow: hidden; text-overflow: ellipsis; font: 400 14px/1.6 "La Belle Aurore", "Dongpo Xingkai Text", var(--font-hand); letter-spacing: 0.01em; padding: 0 3px; margin: -4px 0; }
+.bp-owner:empty { flex: none; width: 30px; height: 9px; padding: 0; margin: 0; border-bottom: 1px solid currentColor; opacity: 0.7; }
 /* a printed border inside each part of the ticket, its corners scooped like the paper's: one round the stub, one round the face */
 .bp-frame { position: absolute; top: 6px; bottom: 6px; border: 7px solid transparent; border-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2244%22 height=%2244%22 viewBox=%220 0 44 44%22 fill=%22none%22 stroke=%22%237c5747%22 stroke-width=%221.5%22%3E%3Cpath d=%22M10%2C1 H34 A9%2C9 0 0 0 43%2C10 V34 A9%2C9 0 0 0 34%2C43 H10 A9%2C9 0 0 0 1%2C34 V10 A9%2C9 0 0 0 10%2C1 Z%22/%3E%3C/svg%3E') 14 / 7px stretch; opacity: 0.6; pointer-events: none; }
 .bookplate.is-cool .bp-frame { border-image-source: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2244%22 height=%2244%22 viewBox=%220 0 44 44%22 fill=%22none%22 stroke=%22%234d646a%22 stroke-width=%221.5%22%3E%3Cpath d=%22M10%2C1 H34 A9%2C9 0 0 0 43%2C10 V34 A9%2C9 0 0 0 34%2C43 H10 A9%2C9 0 0 0 1%2C34 V10 A9%2C9 0 0 0 10%2C1 Z%22/%3E%3C/svg%3E'); }
 .bp-frame.is-stub { left: 7px; width: calc(var(--stub) - 13px); box-sizing: border-box; }
 .bp-frame.is-face { left: calc(var(--stub) + 6px); right: 7px; }
 /* the number, under the block and centred with it */
-.bp-no { display: flex; align-items: baseline; gap: 4px; font: 700 9.5px/1 var(--font-display); font-variant-numeric: lining-nums; letter-spacing: 0.14em; white-space: nowrap; color: var(--plate-ink-deep); }
-.bp-no i { font-style: normal; font-size: 7.5px; letter-spacing: 0.1em; text-transform: uppercase; }
+.bp-no { display: flex; align-items: baseline; gap: 4px; font: 700 8.5px/1 var(--font-display); font-variant-numeric: lining-nums; letter-spacing: 0.14em; white-space: nowrap; color: var(--plate-ink-deep); }
+.bp-no i { font-style: normal; font-size: 7px; letter-spacing: 0.1em; text-transform: uppercase; }
 .bp-no .is-blank { display: inline-block; width: 22px; height: 7px; border-bottom: 1px solid currentColor; opacity: 0.7; } /* no number yet: a rule */
-.bp-title { display: block; grid-column: 2; margin-top: 7px; font: 600 20px/1.1 var(--font-display); letter-spacing: 0.04em; color: var(--ink-title); }
-.bp-line { display: block; grid-column: 2; margin-top: 5px; font: italic 400 11.5px/1.4 var(--font-display); color: var(--ink-body); text-wrap: balance; }
+.bp-title { display: block; grid-column: 2; margin-top: 2px; font: 600 17px/1.1 var(--font-display); letter-spacing: 0.04em; color: var(--ink-title); }
+.bp-line { display: block; grid-column: 2; margin-top: 2px; font: italic 400 11px/1.4 var(--font-display); color: var(--ink-body); text-wrap: balance; }
 .bp-line b { margin: 0 1px; font: 700 12px/1 var(--font-display); font-style: normal; font-variant-numeric: lining-nums; color: var(--plate-ink-deep); }
 .bp-line span { white-space: nowrap; } /* a line too long for the plate breaks between its parts, never inside one */
 .bookplate:hover .bp-title { color: currentColor; }
