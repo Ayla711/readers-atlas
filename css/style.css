@@ -619,6 +619,7 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 .bp-frame.is-face { left: calc(var(--stub) + 6px); right: 7px; }
 /* the number, under the block and centred with it */
 .bp-no { display: flex; align-items: baseline; gap: 4px; font: 700 8.5px/1 var(--font-display); font-variant-numeric: lining-nums; letter-spacing: 0.14em; white-space: nowrap; color: var(--plate-ink-deep); }
+.bp-no [data-plate-no] { font-weight: 400; font-size: 8px; } /* the figures lighter and a little smaller than the "No." */
 .bp-no i { font-style: normal; font-size: 7px; letter-spacing: 0.1em; text-transform: uppercase; }
 .bp-no .is-blank { display: inline-block; width: 22px; height: 7px; border-bottom: 1px solid currentColor; opacity: 0.7; } /* no number yet: a rule */
 .bp-title { display: block; grid-column: 2; margin-top: 2px; font: 600 17px/1.1 var(--font-display); letter-spacing: 0.04em; color: var(--ink-title); }
