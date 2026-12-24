@@ -2559,15 +2559,18 @@
   // been to carries a small red "been here". Only the first five of a kind show, the ones the reader has been to first and then
   // the ones with most excerpts; the rest wait behind "n more", which opens them in place and then stands under them as "show fewer".
   function placeGroups(ps) {
-    const t = T(), SHOW = 5, count = (p) => shownLines(p).length;
+    const count = (p) => shownLines(p).length;
+    return TYPE_KEYS.map((type) => gazList(typeLabel(type), ps.filter((p) => p.place_type === type).sort((a, b) => me.visited.has(b.id) - me.visited.has(a.id) || count(b) - count(a)), count)).join("");
+  }
+  // one such list: a heading and its places, the first five showing. The places come in the order given; count says how many
+  // excerpts a place is credited with here. A book's page and an author's page list their places this way too (12-24).
+  function gazList(label, items, count) {
+    if (!items.length) return "";
+    const t = T(), SHOW = 5;
     const row = (p) => { const n = count(p), film = !n && p.place_type === "film_location", been = me.visited.has(p.id);
       return `<li><button data-place="${p.id}">${typeIcon(p.place_type)}<span class="gz-name">${esc(placeName(p))}</span>${been ? `<span class="gz-been">${t.rmapBeen}</span>` : ""}${n ? `<span class="gz-n" aria-label="${esc(t.excerpts(n))}">${n}</span>` : ""}${film ? `<span class="gz-film">${esc(p.adaptation.title)}</span>` : ""}</button></li>`; };
-    return TYPE_KEYS.map((type) => {
-      const items = ps.filter((p) => p.place_type === type).sort((a, b) => me.visited.has(b.id) - me.visited.has(a.id) || count(b) - count(a));
-      if (!items.length) return "";
-      const first = items.length > SHOW + 1 ? items.slice(0, SHOW) : items, rest = items.slice(first.length);
-      return `<h3 class="gz-head"><span>${typeLabel(type)}<b>${items.length}</b></span>${items.some(count) ? `<i>${t.gzExcerpts}</i>` : ""}</h3><ul class="gazetteer">${first.map(row).join("")}</ul>${rest.length ? `<ul class="gazetteer gz-rest" hidden>${rest.map(row).join("")}</ul><button class="gz-toggle" data-gz-toggle aria-expanded="false" data-more="${esc(t.gzMore(rest.length))}" data-less="${esc(t.gzLess)}">${t.gzMore(rest.length)}</button>` : ""}`;
-    }).join("");
+    const first = items.length > SHOW + 1 ? items.slice(0, SHOW) : items, rest = items.slice(first.length);
+    return `<h3 class="gz-head"><span>${label}<b>${items.length}</b></span>${items.some(count) ? `<i>${t.gzExcerpts}</i>` : ""}</h3><ul class="gazetteer">${first.map(row).join("")}</ul>${rest.length ? `<ul class="gazetteer gz-rest" hidden>${rest.map(row).join("")}</ul><button class="gz-toggle" data-gz-toggle aria-expanded="false" data-more="${esc(t.gzMore(rest.length))}" data-less="${esc(t.gzLess)}">${t.gzMore(rest.length)}</button>` : ""}`;
   }
   // filtered: in a list that follows the kind-of-writing filter, the excerpts counted are those of the forms switched on
   function placeRow(p, filtered) {
@@ -2945,7 +2948,7 @@
       <p class="sub">${zh() ? `${esc(a.name)}，` : ""}${t.authorSub(a.books.length, ps.length)}</p>
       <h3>${t.authorBooks}</h3>
       <ul class="place-list">${a.books.map(bookRow).join("")}</ul>
-      ${ps.length ? `<h3>${t.placesOnMap}</h3><ul class="place-list">${ps.map(placeRow).join("")}</ul>` : ""}`), keepScroll);
+      ${gazList(t.placesOnMap, ps, (p) => (linesByPlace.get(p.id) || []).length)}`), keepScroll);
   }
   function openBook(bid) {
     leaveWorld();
@@ -2999,7 +3002,7 @@
         <button class="btn ${me.faves.has(bid) ? "is-on" : ""}" data-fave="${bid}">${me.faves.has(bid) ? t.faved : t.fave}</button>
       </div>
       ${b.image ? figureHTML(b.image) : ""}
-      ${uniq.length ? `<h3>${t.placesOnMap}</h3><ul class="place-list">${uniq.map(placeRow).join("")}</ul>` : ""}
+      ${gazList(t.placesOnMap, uniq, (p) => (linesByPlace.get(p.id) || []).length)}
       ${lines.length ? `<h3>${t.bookExcerpts}</h3>${lines.map((l) => quoteHTML(l, "place")).join("")}` : `<p class="empty-note">${t.bookEmpty}</p>`}
       <h3>${t.myNotes}</h3>
       <label class="visually-hidden" for="note-${bid}">${t.notesLabel}</label>
