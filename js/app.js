@@ -2557,7 +2557,7 @@
   // right, once, the word "excerpts" for the column of figures) one ruled line to a place: the kind's mark, the name, and at
   // the end a bare figure, its excerpts; a film location has the film's title under its name instead. A place the reader has
   // been to carries a small red "been here". Only the first five of a kind show, the ones the reader has been to first and then
-  // the ones with most excerpts; the rest wait behind "n more", which opens in place.
+  // the ones with most excerpts; the rest wait behind "n more", which opens them in place and then stands under them as "show fewer".
   function placeGroups(ps) {
     const t = T(), SHOW = 5, count = (p) => shownLines(p).length;
     const row = (p) => { const n = count(p), film = !n && p.place_type === "film_location", been = me.visited.has(p.id);
@@ -2566,7 +2566,7 @@
       const items = ps.filter((p) => p.place_type === type).sort((a, b) => me.visited.has(b.id) - me.visited.has(a.id) || count(b) - count(a));
       if (!items.length) return "";
       const first = items.length > SHOW + 1 ? items.slice(0, SHOW) : items, rest = items.slice(first.length);
-      return `<h3 class="gz-head"><span>${typeLabel(type)}<b>${items.length}</b></span>${items.some(count) ? `<i>${t.gzExcerpts}</i>` : ""}</h3><ul class="gazetteer">${first.map(row).join("")}</ul>${rest.length ? `<details class="gz-more"><summary>${t.gzMore(rest.length)}</summary><ul class="gazetteer">${rest.map(row).join("")}</ul></details>` : ""}`;
+      return `<h3 class="gz-head"><span>${typeLabel(type)}<b>${items.length}</b></span>${items.some(count) ? `<i>${t.gzExcerpts}</i>` : ""}</h3><ul class="gazetteer">${first.map(row).join("")}</ul>${rest.length ? `<ul class="gazetteer gz-rest" hidden>${rest.map(row).join("")}</ul><button class="gz-toggle" data-gz-toggle aria-expanded="false" data-more="${esc(t.gzMore(rest.length))}" data-less="${esc(t.gzLess)}">${t.gzMore(rest.length)}</button>` : ""}`;
     }).join("");
   }
   // filtered: in a list that follows the kind-of-writing filter, the excerpts counted are those of the forms switched on
@@ -2809,6 +2809,11 @@
     if (onMapPlace) { remember(); return openPlace(onMapPlace.dataset.place, true); }
     const t = e.target.closest("button");
     if (!t) return;
+    if (t.dataset.gzToggle !== undefined) { // the rest of a kind in a region's gazetteer: open or shut, the button always under the list
+      const rest = t.previousElementSibling, open = rest.hidden; rest.hidden = !open; t.setAttribute("aria-expanded", String(open)); t.textContent = open ? t.dataset.less : t.dataset.more;
+      if (!open) t.scrollIntoView({ block: "nearest" }); // shut again: the button has moved up the page, keep it in sight
+      return;
+    }
     if (t.dataset.shelfPage) { shelfPage += Number(t.dataset.shelfPage); return refresh(); }
     if (t.dataset.jump) { const to = reader.querySelector(`[data-jump-to="${t.dataset.jump}"]`); if (to) to.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); return; } // a country's small tickets: down the page
     if (t.dataset.back) return goBack();

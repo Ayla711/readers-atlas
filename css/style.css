@@ -692,13 +692,11 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 .gazetteer .gz-n { min-width: 14px; text-align: right; font-size: 11px; }
 .gazetteer .gz-film { flex: 0 0 100%; padding-left: 20px; font: italic 400 11.5px/1.4 var(--font-display); color: var(--ink-soft); }
 .gazetteer button:hover .gz-name, .gazetteer button:focus-visible .gz-name { color: var(--accent, #b5412f); text-decoration: underline; text-underline-offset: 2px; }
-/* the rest of a kind, behind "n more" */
-.gz-more > summary { display: inline-flex; align-items: center; gap: 6px; margin: 0; padding: 7px 0 6px; list-style: none; cursor: pointer; font: 500 10.5px/1 var(--font-mono); letter-spacing: 0.04em; color: var(--ink-soft); }
-.gz-more > summary::-webkit-details-marker { display: none; }
-.gz-more > summary::before { content: ""; width: 5px; height: 5px; border-right: 1.2px solid currentColor; border-bottom: 1.2px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform 0.15s; }
-.gz-more[open] > summary::before { transform: translateY(1px) rotate(-135deg); }
-.gz-more > summary:hover, .gz-more > summary:focus-visible { color: var(--accent, #b5412f); }
-.gz-more[open] > summary { width: 100%; border-bottom: 1px solid var(--paper-line); }
+/* the rest of a kind, behind "n more": the button always stands under the list, and reads "show fewer" once it is open */
+.gz-toggle { all: unset; display: inline-flex; align-items: center; gap: 6px; padding: 7px 0 6px; cursor: pointer; font: 500 10.5px/1 var(--font-mono); letter-spacing: 0.04em; color: var(--ink-soft); }
+.gz-toggle::before { content: ""; width: 5px; height: 5px; border-right: 1.2px solid currentColor; border-bottom: 1.2px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform 0.15s; }
+.gz-toggle[aria-expanded="true"]::before { transform: translateY(1px) rotate(-135deg); }
+.gz-toggle:hover, .gz-toggle:focus-visible { color: var(--accent, #b5412f); }
 /* ---- the books read in this country, as a library card ---- */
 .rlist { position: relative; margin: 22px 0 4px; padding: 12px 14px 14px; background: #fbf6ea; border: 1px solid #d9ccb2; box-shadow: 2px 3px 0 rgba(141, 128, 100, 0.18); }
 .reader .rlist h3 { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin: 0 0 10px; padding: 0 0 8px; border: 0; border-bottom: 1.5px solid rgba(140, 59, 46, 0.7); font: 700 10px/1.2 var(--font-display); letter-spacing: 0.2em; text-transform: uppercase; color: #8c3b2e; }
