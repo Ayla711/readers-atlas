@@ -116,3 +116,30 @@ $$;
 
 revoke all on function public.reader_board() from public, anon;
 grant execute on function public.reader_board() to authenticated;
+
+
+-- ---------------------------------------------------------------------------------------------------------------
+-- A reader's number (12-24): which reader they were to join, printed on the two tickets of the world page as
+-- "No. 0007". Run this part in the SQL Editor too; safe to run again.
+-- reader_number() takes nothing from the page and returns one whole number: 1 + the accounts with a confirmed
+-- e-mail that were made before the caller's (two made at the same instant are told apart by id). Accounts whose
+-- e-mail was never confirmed are not counted. It returns no id, e-mail or date of anyone, the caller included.
+-- The number is counted afresh each time, so if an earlier account is deleted, later readers move up by one.
+-- It runs with the owner's rights, because a reader cannot read auth.users; the search path is fixed and only
+-- signed-in readers may call it.
+create or replace function public.reader_number()
+returns integer
+language sql
+stable
+security definer
+set search_path = ''
+as $$
+  select count(*)::integer
+    from auth.users u, auth.users me
+   where me.id = (select auth.uid())
+     and u.email_confirmed_at is not null
+     and (u.created_at, u.id) <= (me.created_at, me.id);
+$$;
+
+revoke all on function public.reader_number() from public, anon;
+grant execute on function public.reader_number() to authenticated;

@@ -571,6 +571,59 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
   transition: box-shadow 0.12s, transform 0.08s;
 }
 .feature-card:hover { box-shadow: 0 4px 14px rgba(192, 57, 43, 0.12); transform: translateY(-1px); }
+/* the world page (12-23, 12-24): the reader's two ways in are a pair of tickets, half ticket and half bookplate, one above the
+   other, each the width of the panel. A paper label lying on its side with scooped corners; a stub at the left behind a line
+   of perforation, holding a block printed solid in a middle tone of the paper with the drawing cut out of it, a corner-piece
+   in each corner and the reader's number; then the face: a line of Latin with the reader's name, the title, and the reader's
+   figures as one line of inscription, a small ornament on the border above and below */
+.play-cards.is-plates { grid-template-columns: 1fr; grid-auto-rows: 1fr; gap: 11px; margin: 4px 0 16px; } /* the two are always the same height */
+.bookplate { all: unset; box-sizing: border-box; position: relative; isolation: isolate; display: grid; padding: 6px; cursor: pointer; color: var(--plate-ink-deep);
+  /* each plate has its own paper, tinted toward its ink: a greyed rose for travel, a greyed slate for books, both kept low in colour.
+     Both are darker than the panel so the label stands off it, and neither is the buff of the country sheets below */
+  --plate-paper: #e5d8cd; --plate-edge: #cbb9ab; --plate-ink: #a67b68; --plate-ink-deep: #7c5747;
+  /* the block is printed in a middle tone of the plate's own colour, not a dark ink: it belongs to its paper; the small marks
+     and lettering take a deeper tone of the same so they stay readable */
+  --stub: 121px; /* where the stub ends: a bite out of the top and bottom edges there, and a line of perforation between them */
+  filter: drop-shadow(2px 3px 0 rgba(141, 128, 100, 0.26)); transition: transform 0.15s, filter 0.15s; }
+.bookplate::before, .bookplate::after { content: ""; position: absolute; z-index: -1; -webkit-mask-composite: source-in; mask-composite: intersect; }
+/* the paper's outline: a bite at each end of the stub line, and the four corners scooped out */
+.bookplate::before { inset: 0; background: var(--plate-edge);
+  -webkit-mask-image: radial-gradient(circle 5px at var(--stub) 0, #0000 97%, #000), radial-gradient(circle 5px at var(--stub) 100%, #0000 97%, #000), radial-gradient(circle 7px at 0 0, #0000 97%, #000), radial-gradient(circle 7px at 0 100%, #0000 97%, #000), radial-gradient(circle 7px at 100% 0, #0000 97%, #000), radial-gradient(circle 7px at 100% 100%, #0000 97%, #000);
+  mask-image: radial-gradient(circle 5px at var(--stub) 0, #0000 97%, #000), radial-gradient(circle 5px at var(--stub) 100%, #0000 97%, #000), radial-gradient(circle 7px at 0 0, #0000 97%, #000), radial-gradient(circle 7px at 0 100%, #0000 97%, #000), radial-gradient(circle 7px at 100% 0, #0000 97%, #000), radial-gradient(circle 7px at 100% 100%, #0000 97%, #000); }
+.bookplate::after { inset: 1px; background: var(--plate-paper);
+  -webkit-mask-image: radial-gradient(circle 6px at calc(var(--stub) - 1px) -1px, #0000 97%, #000), radial-gradient(circle 6px at calc(var(--stub) - 1px) calc(100% + 1px), #0000 97%, #000), radial-gradient(circle 8px at -1px -1px, #0000 97%, #000), radial-gradient(circle 8px at -1px calc(100% + 1px), #0000 97%, #000), radial-gradient(circle 8px at calc(100% + 1px) -1px, #0000 97%, #000), radial-gradient(circle 8px at calc(100% + 1px) calc(100% + 1px), #0000 97%, #000);
+  mask-image: radial-gradient(circle 6px at calc(var(--stub) - 1px) -1px, #0000 97%, #000), radial-gradient(circle 6px at calc(var(--stub) - 1px) calc(100% + 1px), #0000 97%, #000), radial-gradient(circle 8px at -1px -1px, #0000 97%, #000), radial-gradient(circle 8px at -1px calc(100% + 1px), #0000 97%, #000), radial-gradient(circle 8px at calc(100% + 1px) -1px, #0000 97%, #000), radial-gradient(circle 8px at calc(100% + 1px) calc(100% + 1px), #0000 97%, #000); }
+.bp-face::before { content: ""; position: absolute; left: var(--stub); top: 7px; bottom: 7px; border-left: 1.5px dotted var(--plate-edge); filter: brightness(0.86); }
+.bookplate.is-cool { --plate-paper: #d8dcd9; --plate-edge: #b7bfbd; --plate-ink: #73888c; --plate-ink-deep: #4d646a; }
+.bookplate:hover { transform: translate(-1px, -1px); filter: drop-shadow(3px 4px 0 rgba(141, 128, 100, 0.32)); }
+.bookplate:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.bp-mid { position: absolute; left: calc((100% + var(--stub)) / 2); width: 30px; height: 5.3px; margin-left: -15px; } .bp-mid.m1 { top: 3.6px; } .bp-mid.m2 { bottom: 3.6px; }
+.bp-mid { background: var(--plate-paper); box-shadow: 0 0 0 3px var(--plate-paper); } /* the ornament sits on the border and breaks it */
+.bp-face { display: grid; grid-template-columns: 84px minmax(0, 1fr); column-gap: 32px; align-content: center; align-items: center; padding: 12px 18px 12px 13px; text-align: center; }
+.bp-stub { grid-column: 1; grid-row: 1 / span 3; display: flex; flex-direction: column; align-items: center; gap: 3px; }
+/* a plain engraved corner-piece in each corner of the stub's border, pointing toward the block */
+.bp-fan { position: absolute; width: 42px; height: 34px; opacity: 0.88; }
+.bp-fan.f1 { left: 8px; top: 7px; } .bp-fan.f2 { left: calc(var(--stub) - 49px); top: 7px; transform: scaleX(-1); }
+.bp-fan.f3 { left: 8px; bottom: 7px; transform: scaleY(-1); } .bp-fan.f4 { left: calc(var(--stub) - 49px); bottom: 7px; transform: scale(-1); }
+.bp-seal { color: var(--plate-ink); display: block; width: 66px; height: auto; }
+.bp-latin { display: flex; align-items: baseline; justify-content: center; gap: 5px; grid-column: 2; font: 700 9px/1.2 var(--font-display); letter-spacing: 0.16em; white-space: nowrap; }
+/* the owner's name after the Latin; with no name, a rule to sign on */
+.bp-owner { min-width: 0; overflow: hidden; text-overflow: ellipsis; font: italic 400 12px/1.2 var(--font-display); letter-spacing: 0.02em; }
+.bp-owner:empty { flex: none; width: 30px; height: 9px; border-bottom: 1px solid currentColor; opacity: 0.7; }
+/* a printed border inside each part of the ticket, its corners scooped like the paper's: one round the stub, one round the face */
+.bp-frame { position: absolute; top: 6px; bottom: 6px; border: 7px solid transparent; border-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2244%22 height=%2244%22 viewBox=%220 0 44 44%22 fill=%22none%22 stroke=%22%237c5747%22 stroke-width=%221.5%22%3E%3Cpath d=%22M10%2C1 H34 A9%2C9 0 0 0 43%2C10 V34 A9%2C9 0 0 0 34%2C43 H10 A9%2C9 0 0 0 1%2C34 V10 A9%2C9 0 0 0 10%2C1 Z%22/%3E%3C/svg%3E') 14 / 7px stretch; opacity: 0.6; pointer-events: none; }
+.bookplate.is-cool .bp-frame { border-image-source: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2244%22 height=%2244%22 viewBox=%220 0 44 44%22 fill=%22none%22 stroke=%22%234d646a%22 stroke-width=%221.5%22%3E%3Cpath d=%22M10%2C1 H34 A9%2C9 0 0 0 43%2C10 V34 A9%2C9 0 0 0 34%2C43 H10 A9%2C9 0 0 0 1%2C34 V10 A9%2C9 0 0 0 10%2C1 Z%22/%3E%3C/svg%3E'); }
+.bp-frame.is-stub { left: 7px; width: calc(var(--stub) - 13px); box-sizing: border-box; }
+.bp-frame.is-face { left: calc(var(--stub) + 6px); right: 7px; }
+/* the number, under the block and centred with it */
+.bp-no { font: 500 6.6px/1 var(--font-mono); letter-spacing: 0.12em; text-indent: 0.12em; white-space: nowrap; opacity: 0.9; }
+.bp-no .is-blank { display: inline-block; width: 15px; height: 5px; border-bottom: 1px solid currentColor; opacity: 0.7; } /* no number yet: a rule */
+.bp-title { display: block; grid-column: 2; margin-top: 7px; font: 600 20px/1.1 var(--font-display); letter-spacing: 0.04em; color: var(--ink-title); }
+.bp-line { display: block; grid-column: 2; margin-top: 5px; font: italic 400 11.5px/1.4 var(--font-display); color: var(--ink-body); text-wrap: balance; }
+.bp-line b { margin: 0 1px; font: 700 12px/1 var(--font-display); font-style: normal; font-variant-numeric: lining-nums; color: var(--plate-ink-deep); }
+.bp-line span { white-space: nowrap; } /* a line too long for the plate breaks between its parts, never inside one */
+.bookplate:hover .bp-title { color: currentColor; }
+@media (prefers-reduced-motion: reduce) { .bookplate { transition: none; } .bookplate:hover { transform: none; } }
 /* on a country's page the two sit side by side, title and counts only: the page is the country's */
 .play-cards.is-compact { grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 12px; }
 .play-cards.is-compact .feature-card { padding: 5px 10px 6px; border-left-width: 2px; border-radius: var(--radius-md); }

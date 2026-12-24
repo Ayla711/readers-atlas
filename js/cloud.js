@@ -20,7 +20,7 @@
    { fresh, then }: fresh is true when they have just signed in through the dialog or the emailed link (false for a
    session carried over a reload); then is the action of the control they had pressed, if any. app.js decides from
    that whether to stay on the page or return to the view the account had open last.
-   Exposed as window.RA_CLOUD = { gated, user(), client, onChange(fn), onArrive(fn), require(what, then), promptHTML(text), sync(), rank() }. */
+   Exposed as window.RA_CLOUD = { gated, user(), client, onChange(fn), onArrive(fn), require(what, then), promptHTML(text), sync(), rank(), number() }. */
 (function () {
   "use strict";
   const URL_ = "https://silmbyjeyotyngdnwcdf.supabase.co";
@@ -346,6 +346,20 @@
     if (error || !Array.isArray(data) || !user || user.id !== uid) return null;
     return data;
   }
+  // Which reader this one was to join (docs/cloud-sync.sql, reader_number): one whole number, asked once for an account and
+  // kept while the page is open. Resolves to null when there is no answer (signed out, offline, or the function has not
+  // been added to the database yet).
+  let numberOf = null; // { uid, n }
+  async function number() {
+    if (!user) return null;
+    const uid = user.id;
+    if (numberOf && numberOf.uid === uid) return numberOf.n;
+    let data = null, error = null;
+    try { ({ data, error } = await client.rpc("reader_number")); } catch (err) { error = err; }
+    if (error || !Number.isInteger(data) || data < 1 || !user || user.id !== uid) return null;
+    numberOf = { uid, n: data };
+    return data;
+  }
   // back on this tab: another browser may have changed the records meanwhile
   const refresh = () => { if (user && !document.hidden && Date.now() - lastPull > 4000) pull(); };
   document.addEventListener("visibilitychange", refresh);
@@ -377,6 +391,7 @@
     sync: () => status,
     rank,
     board,
+    number,
     name: myName,
     onArrive(fn) { arrivals.add(fn); return () => arrivals.delete(fn); },
     promptHTML: (text) => `<div class="card acct-card"><p>${esc(text)}</p><div class="actions"><button class="btn" data-acct-open>${T().acctSignIn}</button></div></div>`,

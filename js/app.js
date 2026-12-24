@@ -2327,16 +2327,16 @@
     const num = (n) => `<b>${Number(n).toLocaleString("en-US")}</b>`;
     const colophon = world && w0 ? `<p class="colophon">${t.introColophon(num(w0.books), num(w0.lines), num(w0.places), num(w0.countries))}</p>` : "";
     const sub = `<p class="sub">${(() => { const w = w0; if (state.world && w) return t.introWorld(w.countries, w.books, w.lines, w.places); const m = mounted.get(cur().code); if (!m) return ""; const f = filtering(), ls = f ? m.data.lines.filter((l) => bookOn(l.book_id)) : m.data.lines, ps = m.data.places.filter(formShown), ids = new Set([...ls.map((l) => l.book_id), ...ps.flatMap((p) => p.book_ids || [])]); return t.introSub(countryShort(), f ? [...ids].filter(bookOn).length : ids.size, ls.length, ps.length); })()}</p>`;
-    const cards = `<div class="play-cards${world ? "" : " is-compact"}">
+    // the world page (12-23): the reader's two ways in are a pair of bookplates (bookplates(), below); on a country's page they
+    // stay the two small cards side by side, title and counts only
+    const cards = world ? bookplates(t, read, want) : `<div class="play-cards is-compact">
           <button class="feature-card" data-tab="travel">
-            ${world ? `<span class="fc-eyebrow">${t.cardTravelEyebrow}</span>` : ""}
             <span class="fc-title">${t.tabTravel}</span>
-            <span class="fc-sub">${world ? t.cardTravelSub(me.visited.size, me.itinerary.length) : t.cardTravelShort(me.visited.size, me.itinerary.length)}</span>
+            <span class="fc-sub">${t.cardTravelShort(me.visited.size, me.itinerary.length)}</span>
           </button>
           <button class="feature-card is-blue" data-tab="reading">
-            ${world ? `<span class="fc-eyebrow">${t.cardBooksEyebrow}</span>` : ""}
             <span class="fc-title">${t.tabReading}</span>
-            <span class="fc-sub">${world ? t.cardBooksSub(read, want, me.faves.size) : t.cardBooksShort(read, want)}</span>
+            <span class="fc-sub">${t.cardBooksShort(read, want)}</span>
           </button>
         </div>`;
     show(h(`
@@ -2433,6 +2433,92 @@
     const n = (filtered === true ? shownLines(p) : linesByPlace.get(p.id) || []).length;
     const right = n ? T().excerpts(n) : p.place_type === "film_location" ? esc(p.adaptation.title) : "";
     return `<li><button data-place="${p.id}">${typeIcon(p.place_type)}<span>${esc(placeName(p))}</span><span class="count">${right}</span></button></li>`;
+  }
+  // The reader's two tickets on the world page (12-23 and 12-24, after many previews with Ayla): half ticket, half bookplate. Each
+  // is a paper label lying on its side, the width of the panel, one above the other, its corners scooped out, with a stub at
+  // the left torn off by a line of perforation. On the stub: a block printed solid in a middle tone of the paper's own colour
+  // (an oval on its side with a bite at each end) with the drawing cut out of it in the paper's colour. Travel is a compass
+  // rose (a long north-south axis, sixteen points in three lengths, a graduated rim); books are an open book in a ring of
+  // beads, lines fanning out from the ring on either side and a few small stars between them. On the face: a line of Latin
+  // with the reader's name after it, the title, and the reader's figures as one line of inscription.
+  const PLATE_ART = (() => {
+    const P = "var(--plate-paper)";
+    const dash = (r, n, on) => `${on} ${(2 * Math.PI * r / n - on).toFixed(3)}`;
+    // the block: an oval lying on its side with a small bite taken out of each end and a bead set in the bite; a hairline oval
+    // outside it and a white one inside
+    const SHAPE = "M-61.5,-5 A62,40 0 0 1 61.5,-5 A5,5 0 0 0 61.5,5 A62,40 0 0 1 -61.5,5 A5,5 0 0 0 -61.5,-5 Z";
+    const seal = (inner) => `<svg class="bp-seal" viewBox="-67 -45 134 90" fill="none" aria-hidden="true"><ellipse rx="65.6" ry="43.6" stroke="currentColor" stroke-width=".85"/><path d="${SHAPE}" fill="currentColor"/><circle cx="-62.6" r="1.7" fill="currentColor"/><circle cx="62.6" r="1.7" fill="currentColor"/><g stroke="${P}" stroke-linejoin="round" stroke-linecap="round"><ellipse rx="57" ry="35.6" stroke-width=".65"/>${inner}</g></svg>`;
+    const flank = [-1, 1].map((x) => `<path d="M${x * 37.5},0 H${x * 41.5} M${x * 48.5},0 H${x * 52.5}" stroke-width=".7"/><path d="M${x * 45},-2.6 l2.6,2.6 l-2.6,2.6 l-2.6,-2.6 Z" fill="${P}" stroke="none"/>`).join("");
+    const pt = (len, w, a) => `<g transform="rotate(${a})"><polygon points="0,${-len} ${w},${-w} 0,0" fill="${P}"/><polygon points="0,${-len} ${-w},${-w} 0,0" fill="currentColor"/></g>`;
+    const compass = seal(`${flank}<g transform="scale(.74)"><circle r="44.4" stroke-width=".6"/>
+      <circle r="41.4" stroke-width="3.4" stroke-dasharray="${dash(41.4, 72, .5)}" stroke-linecap="butt"/>
+      <circle r="41.4" stroke-width="5" stroke-dasharray="${dash(41.4, 8, 1)}" stroke-linecap="butt" transform="rotate(-.7)"/>
+      <circle r="38" stroke-width=".6"/><circle r="22" stroke-width=".5"/><circle r="19.6" stroke-width=".5" stroke-dasharray=".1 2.2"/>
+      <g stroke-width=".7">${[22.5, 67.5, 112.5, 157.5, 202.5, 247.5, 292.5, 337.5].map((a) => pt(21, 1.6, a)).join("")}${[45, 135, 225, 315].map((a) => pt(27, 3.6, a)).join("")}${[90, 270].map((a) => pt(31, 5, a)).join("")}${[0, 180].map((a) => pt(36.5, 5, a)).join("")}</g>
+      <circle r="2.4" fill="currentColor" stroke-width="1"/><circle r=".7" fill="${P}" stroke="none"/></g>`);
+    // books: an open book, seen a little from
+    // above: two curling leaves, the thickness of the pages under them, the boards under those, a short ribbon out of the right-hand pages
+    const leafEdge = (d) => `M-32,${7 + d} C-22,${3.4 + d} -9,${4.6 + d} 0,${11.6 + d} C9,${4.6 + d} 22,${3.4 + d} 32,${7 + d}`;
+    const pageLines = [0, 4.2, 8.4, 12.6].map((d) => `<path d="M-26.5,${-13 + d} C-20,${-15.6 + d} -11,${-14.6 + d} -5.6,${-9.6 + d}"/>`).join("");
+    const openBook = `<path d="M-35.5,-17 V13.4 C-23,9.6 -9,11 0,18.8 C9,11 23,9.6 35.5,13.4 V-17" fill="currentColor" stroke-width="1.2"/>
+      <path d="M20.5,6 V20.4 L22.1,18.6 L23.7,20.4 V6 Z" fill="${P}" stroke="none"/>
+      <path d="${leafEdge(4.4)}" stroke-width=".8"/><path d="${leafEdge(2.2)}" stroke-width=".8"/>
+      <path d="M0,-12.4 C-8,-20.6 -22,-21.6 -32,-18 V7 C-22,3.4 -9,4.6 0,11.6 C9,4.6 22,3.4 32,7 V-18 C22,-21.6 8,-20.6 0,-12.4 Z" fill="${P}" stroke="none"/>
+      <g stroke="currentColor"><path d="M0,-12.4 V11.6" stroke-width="1.1"/><g stroke-width=".75">${pageLines}<g transform="scale(-1,1)">${pageLines}</g></g></g>`;
+    // the book sits inside a ring of beads, as the compass sits in its rings; what differs is outside the ring: where the compass
+    // has a diamond on a rule, lines fan out from the ring to the rim of the oval on either side, long and short by turns
+    const fan = [1, -1].map((k) => Array.from({ length: 11 }, (_, i) => { const a = (-45 + i * 9) * Math.PI / 180, c = Math.cos(a), n = Math.sin(a), lim = .93 / Math.sqrt((c / 57) ** 2 + (n / 35.6) ** 2), r0 = 35.6, r1 = i % 2 ? r0 + (lim - r0) * .58 : lim;
+      return `<path d="M${(k * r0 * c).toFixed(1)},${(r0 * n).toFixed(1)} L${(k * r1 * c).toFixed(1)},${(r1 * n).toFixed(1)}"/>`; }).join("")).join("");
+    // a few small four-pointed stars in the gaps between the lines, not on them: four of different sizes on the left, two on the
+    // right, so the two sides do not mirror each other. Each is [side, degrees from the horizontal, distance from the centre, size]
+    const star = (x, y, r) => `<path d="M${x},${y - r} Q${x + r * .17},${y - r * .17} ${x + r},${y} Q${x + r * .17},${y + r * .17} ${x},${y + r} Q${x - r * .17},${y + r * .17} ${x - r},${y} Q${x - r * .17},${y - r * .17} ${x},${y - r} Z"/>`;
+    const stars = [[-1, -13.5, 47, 2.8], [-1, 4.5, 42.4, 1.6], [-1, 22.5, 42, 2.2], [-1, -31.5, 39.6, 1.3], [1, 13.5, 47.6, 2.6], [1, -22.5, 41.2, 1.5]]
+      .map(([k, d, r, z]) => star(+(k * r * Math.cos(d * Math.PI / 180)).toFixed(1), +(r * Math.sin(d * Math.PI / 180)).toFixed(1), z)).join("");
+    const shelf = seal(`<g stroke-width=".7" stroke-linecap="butt">${fan}</g><g fill="${P}" stroke="none">${stars}</g><g transform="scale(.74)"><circle r="44.4" stroke-width=".6"/><circle r="41.3" stroke-width="1.5" stroke-dasharray="${dash(41.3, 48, .01)}"/><circle r="38" stroke-width=".6"/>
+      <g transform="translate(0,1.5) scale(.88)">${openBook}</g></g>`);
+    // and one in the middle of each long side: a diamond between two short rules
+    const mids = [1, 2].map((k) => `<svg class="bp-mid m${k}" viewBox="0 0 34 6" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0,3 H11 M23,3 H34" stroke-width="1"/><path d="M17,.4 L19.6,3 L17,5.6 L14.4,3 Z" fill="currentColor" stroke="none"/><circle cx="12.6" cy="3" r=".8" fill="currentColor" stroke="none"/><circle cx="21.4" cy="3" r=".8" fill="currentColor" stroke="none"/></svg>`).join("");
+    return { compass, shelf, mids };
+  })();
+  // What makes them tickets and bookplates (12-24): the reader's own name after the Latin, as a bookplate carries its owner's
+  // (a blank rule to sign on when nobody is signed in or no name is set); a number on the stub, which is the reader's own:
+  // which reader they were to join (CLOUD.number, the same on both tickets), and a blank rule until the account answers or
+  // when there is no answer; and the four corners of the paper scooped out, as on an old ticket.
+  let plateNo = null; // { uid, n }: the number once the account has answered, for the redraws that follow
+  const plateNoText = (n) => String(n).padStart(4, "0");
+  function askPlateNo() {
+    const u = CLOUD && CLOUD.number && CLOUD.user && CLOUD.user();
+    if (!u || (plateNo && plateNo.uid === u.id)) return;
+    CLOUD.number().then((n) => {
+      const now = CLOUD.user();
+      if (!n || !now || now.id !== u.id) return;
+      plateNo = { uid: u.id, n };
+      reader.querySelectorAll("[data-plate-no]").forEach((el) => { el.textContent = plateNoText(n); el.classList.remove("is-blank"); });
+    });
+  }
+  function bookplates(t, read, want) {
+    const owner = esc(CLOUD && CLOUD.name ? CLOUD.name() || "" : "");
+    const u = CLOUD && CLOUD.user && CLOUD.user(), known = u && plateNo && plateNo.uid === u.id ? plateNo.n : 0;
+    const no = () => `№ <span data-plate-no${known ? "" : ' class="is-blank"'}>${known ? plateNoText(known) : ""}</span>`;
+    askPlateNo();
+    // the stub is a small page of its own, dressed with ornament and no more words: the number under the block, and a large
+    // ornament in each corner
+    const PATH = { diamond: "M0,-2.8 L2.8,0 L0,2.8 L-2.8,0 Z", star: "M0,-3 Q.5,-.5 3,0 Q.5,.5 0,3 Q-.5,.5 -3,0 Q-.5,-.5 0,-3 Z" };
+    // Each corner of the stub's border carries a plain engraved corner-piece, in the blocks' own vocabulary and to the same fineness:
+    //   a heavy rule along each edge, ending in a small diamond; inside it a hairline with a scooped elbow, like the ticket's corners;
+    //   and in the elbow, on the diagonal toward the block, the block's own mark drawn large in outline with a small solid one
+    //   inside it (the compass's diamond, the book's four-pointed star), a small solid one either side, and beads between.
+    // The rules along the top and bottom edges are longer than those down the sides. The number sits under the block, centred.
+    const bead = (x, y, r) => `<circle cx="${x}" cy="${y}" r="${r}" fill="currentColor" stroke="none"/>`;
+    const at = (x, y, k, fill) => `<path transform="translate(${x},${y}) scale(${k})" d="__D__" ${fill ? 'fill="currentColor" stroke="none"' : `stroke-width="${(.7 / k).toFixed(3)}"`}/>`;
+    const fans = (mark) => { const T = 31, S = 17, t2 = 25, big = mark === "star" ? 2.9 : 2.6;
+      const body = `<path d="M${T},2.6 H2.6 V${S}" stroke-width="1.3"/><path transform="translate(${T + 3.4},2.6) scale(.78)" d="${PATH.diamond}" fill="currentColor" stroke="none"/><path transform="translate(2.6,${S + 3.4}) scale(.78)" d="${PATH.diamond}" fill="currentColor" stroke="none"/>
+      <path d="M${t2},5.9 H10.2 A4.3,4.3 0 0 0 5.9,10.2 V${S - 5}" stroke-width=".55"/>${bead(t2 + 2.2, 5.9, .7)}${bead(5.9, S - 2.8, .7)}
+      ${(at(16.2, 16.2, big, false) + at(16.2, 16.2, 1.15, true) + at(25.8, 11, .8, true) + at(11, 25.8, .8, true)).split("__D__").join(PATH[mark])}
+      ${bead(21.6, 12, .7)}${bead(12, 21.6, .7)}${bead(24.6, 24.6, .8)}`;
+      return [1, 2, 3, 4].map((k) => `<svg class="bp-fan f${k}" viewBox="0 0 42 34" fill="none" stroke="currentColor" stroke-linejoin="miter" aria-hidden="true">${body}</svg>`).join(""); };
+    const plate = (cls, tab, latin, art, mark, title, line) => `<button class="bookplate ${cls}" data-tab="${tab}"><i class="bp-frame is-stub"></i><i class="bp-frame is-face"></i>${PLATE_ART.mids}${fans(mark)}<span class="bp-face"><span class="bp-stub" aria-hidden="true">${art}<span class="bp-no">${no()}</span></span><span class="bp-latin"><span aria-hidden="true">${latin}</span><span class="bp-owner">${owner}</span></span><span class="bp-title">${title}</span><span class="bp-line">${line}</span></span></button>`;
+    return `<div class="play-cards is-plates">${plate("is-warm", "travel", "EX ITINERIBUS", PLATE_ART.compass, "diamond", t.tabTravel, t.plateTravel(me.visited.size, me.itinerary.length))}${plate("is-cool", "reading", "EX LIBRIS", PLATE_ART.shelf, "star", t.tabReading, t.plateBooks(read, want, me.faves.size))}</div>`;
   }
   // a row of the wish list (a notebook leaf, 12-23): the place's name alone on the first line, and under it the kind's mark with
   // what the place has: its excerpts, the film shot there, or failing both the kind's name, so every row is two lines high
