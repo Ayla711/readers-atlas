@@ -601,10 +601,10 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 .bp-mid { background: var(--plate-paper); box-shadow: 0 0 0 3px var(--plate-paper); } /* the ornament sits on the border and breaks it */
 .bp-face { display: grid; grid-template-columns: 84px minmax(0, 1fr); column-gap: 32px; align-content: center; align-items: center; padding: 12px 18px 12px 13px; text-align: center; }
 .bp-stub { grid-column: 1; grid-row: 1 / span 3; display: flex; flex-direction: column; align-items: center; gap: 3px; }
-/* a plain engraved corner-piece in each corner of the stub's border, pointing toward the block */
-.bp-fan { position: absolute; width: 42px; height: 34px; opacity: 0.88; }
-.bp-fan.f1 { left: 8px; top: 7px; } .bp-fan.f2 { left: calc(var(--stub) - 49px); top: 7px; transform: scaleX(-1); }
-.bp-fan.f3 { left: 8px; bottom: 7px; transform: scaleY(-1); } .bp-fan.f4 { left: calc(var(--stub) - 49px); bottom: 7px; transform: scale(-1); }
+/* a small ornament in each corner of the stub's border, drawn from the corner inward */
+.bp-fan { position: absolute; width: 21px; height: 21px; opacity: 0.8; }
+.bp-fan.f1 { left: 8px; top: 7px; } .bp-fan.f2 { left: calc(var(--stub) - 28px); top: 7px; transform: scaleX(-1); }
+.bp-fan.f3 { left: 8px; bottom: 7px; transform: scaleY(-1); } .bp-fan.f4 { left: calc(var(--stub) - 28px); bottom: 7px; transform: scale(-1); }
 .bp-seal { color: var(--plate-ink); display: block; width: 66px; height: auto; }
 .bp-latin { display: flex; align-items: baseline; justify-content: center; gap: 5px; grid-column: 2; font: 700 9px/1.2 var(--font-display); letter-spacing: 0.16em; white-space: nowrap; }
 /* the owner's name after the Latin; with no name, a rule to sign on */
@@ -616,8 +616,9 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 .bp-frame.is-stub { left: 7px; width: calc(var(--stub) - 13px); box-sizing: border-box; }
 .bp-frame.is-face { left: calc(var(--stub) + 6px); right: 7px; }
 /* the number, under the block and centred with it */
-.bp-no { font: 500 6.6px/1 var(--font-mono); letter-spacing: 0.12em; text-indent: 0.12em; white-space: nowrap; opacity: 0.9; }
-.bp-no .is-blank { display: inline-block; width: 15px; height: 5px; border-bottom: 1px solid currentColor; opacity: 0.7; } /* no number yet: a rule */
+.bp-no { display: flex; align-items: baseline; gap: 4px; font: 700 9.5px/1 var(--font-display); font-variant-numeric: lining-nums; letter-spacing: 0.14em; white-space: nowrap; color: var(--plate-ink-deep); }
+.bp-no i { font-style: normal; font-size: 7.5px; letter-spacing: 0.1em; text-transform: uppercase; }
+.bp-no .is-blank { display: inline-block; width: 22px; height: 7px; border-bottom: 1px solid currentColor; opacity: 0.7; } /* no number yet: a rule */
 .bp-title { display: block; grid-column: 2; margin-top: 7px; font: 600 20px/1.1 var(--font-display); letter-spacing: 0.04em; color: var(--ink-title); }
 .bp-line { display: block; grid-column: 2; margin-top: 5px; font: italic 400 11.5px/1.4 var(--font-display); color: var(--ink-body); text-wrap: balance; }
 .bp-line b { margin: 0 1px; font: 700 12px/1 var(--font-display); font-style: normal; font-variant-numeric: lining-nums; color: var(--plate-ink-deep); }

@@ -2499,24 +2499,14 @@
   function bookplates(t, read, want) {
     const owner = esc(CLOUD && CLOUD.name ? CLOUD.name() || "" : "");
     const u = CLOUD && CLOUD.user && CLOUD.user(), known = u && plateNo && plateNo.uid === u.id ? plateNo.n : 0;
-    const no = () => `№ <span data-plate-no${known ? "" : ' class="is-blank"'}>${known ? plateNoText(known) : ""}</span>`;
+    const no = () => `<i>No.</i><span data-plate-no${known ? "" : ' class="is-blank"'}>${known ? plateNoText(known) : ""}</span>`;
     askPlateNo();
-    // the stub is a small page of its own, dressed with ornament and no more words: the number under the block, and a large
-    // ornament in each corner
+    // the stub is a small page of its own, dressed with ornament and no more words: the number under the block, centred, and a
+    // small ornament in each corner (12-24: the larger corner-pieces took the eye from the block)
     const PATH = { diamond: "M0,-2.8 L2.8,0 L0,2.8 L-2.8,0 Z", star: "M0,-3 Q.5,-.5 3,0 Q.5,.5 0,3 Q-.5,.5 -3,0 Q-.5,-.5 0,-3 Z" };
-    // Each corner of the stub's border carries a plain engraved corner-piece, in the blocks' own vocabulary and to the same fineness:
-    //   a heavy rule along each edge, ending in a small diamond; inside it a hairline with a scooped elbow, like the ticket's corners;
-    //   and in the elbow, on the diagonal toward the block, the block's own mark drawn large in outline with a small solid one
-    //   inside it (the compass's diamond, the book's four-pointed star), a small solid one either side, and beads between.
-    // The rules along the top and bottom edges are longer than those down the sides. The number sits under the block, centred.
-    const bead = (x, y, r) => `<circle cx="${x}" cy="${y}" r="${r}" fill="currentColor" stroke="none"/>`;
-    const at = (x, y, k, fill) => `<path transform="translate(${x},${y}) scale(${k})" d="__D__" ${fill ? 'fill="currentColor" stroke="none"' : `stroke-width="${(.7 / k).toFixed(3)}"`}/>`;
-    const fans = (mark) => { const T = 31, S = 17, t2 = 25, big = mark === "star" ? 2.9 : 2.6;
-      const body = `<path d="M${T},2.6 H2.6 V${S}" stroke-width="1.3"/><path transform="translate(${T + 3.4},2.6) scale(.78)" d="${PATH.diamond}" fill="currentColor" stroke="none"/><path transform="translate(2.6,${S + 3.4}) scale(.78)" d="${PATH.diamond}" fill="currentColor" stroke="none"/>
-      <path d="M${t2},5.9 H10.2 A4.3,4.3 0 0 0 5.9,10.2 V${S - 5}" stroke-width=".55"/>${bead(t2 + 2.2, 5.9, .7)}${bead(5.9, S - 2.8, .7)}
-      ${(at(16.2, 16.2, big, false) + at(16.2, 16.2, 1.15, true) + at(25.8, 11, .8, true) + at(11, 25.8, .8, true)).split("__D__").join(PATH[mark])}
-      ${bead(21.6, 12, .7)}${bead(12, 21.6, .7)}${bead(24.6, 24.6, .8)}`;
-      return [1, 2, 3, 4].map((k) => `<svg class="bp-fan f${k}" viewBox="0 0 42 34" fill="none" stroke="currentColor" stroke-linejoin="miter" aria-hidden="true">${body}</svg>`).join(""); };
+    // each corner of the stub's border: two quarter rings round the corner, four short rays beyond them, and on the diagonal
+    // the block's own small mark (the compass's diamond, the book's four-pointed star)
+    const fans = (mark) => [1, 2, 3, 4].map((k) => `<svg class="bp-fan f${k}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=".8" stroke-linecap="round" aria-hidden="true"><path d="M8.6,0 A8.6,8.6 0 0 1 0,8.6 M11.6,0 A11.6,11.6 0 0 1 0,11.6"/>${[9, 27, 63, 81].map((d, i) => { const a = d * Math.PI / 180, r0 = 13.6, r1 = i === 0 || i === 3 ? 21 : 17.6; return `<path d="M${(r0 * Math.cos(a)).toFixed(1)},${(r0 * Math.sin(a)).toFixed(1)} L${(r1 * Math.cos(a)).toFixed(1)},${(r1 * Math.sin(a)).toFixed(1)}"/>`; }).join("")}<path transform="translate(11.9,11.9) scale(.86)" d="${PATH[mark]}" fill="currentColor" stroke="none"/></svg>`).join("");
     const plate = (cls, tab, latin, art, mark, title, line) => `<button class="bookplate ${cls}" data-tab="${tab}"><i class="bp-frame is-stub"></i><i class="bp-frame is-face"></i>${PLATE_ART.mids}${fans(mark)}<span class="bp-face"><span class="bp-stub" aria-hidden="true">${art}<span class="bp-no">${no()}</span></span><span class="bp-latin"><span aria-hidden="true">${latin}</span><span class="bp-owner">${owner}</span></span><span class="bp-title">${title}</span><span class="bp-line">${line}</span></span></button>`;
     return `<div class="play-cards is-plates">${plate("is-warm", "travel", "EX ITINERIBUS", PLATE_ART.compass, "diamond", t.tabTravel, t.plateTravel(me.visited.size, me.itinerary.length))}${plate("is-cool", "reading", "EX LIBRIS", PLATE_ART.shelf, "star", t.tabReading, t.plateBooks(read, want, me.faves.size))}</div>`;
   }
