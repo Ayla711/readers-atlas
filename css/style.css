@@ -583,7 +583,7 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
   --plate-paper: #e5d8cd; --plate-edge: #cbb9ab; --plate-ink: #a67b68; --plate-ink-deep: #7c5747;
   /* the block is printed in a middle tone of the plate's own colour, not a dark ink: it belongs to its paper; the small marks
      and lettering take a deeper tone of the same so they stay readable */
-  --stub: 121px; /* where the stub ends: a bite out of the top and bottom edges there, and a line of perforation between them */
+  --stub: 98px; /* where the stub ends: a bite out of the top and bottom edges there, and a line of perforation between them */
   filter: drop-shadow(2px 3px 0 rgba(141, 128, 100, 0.26)); transition: transform 0.15s, filter 0.15s; }
 .bookplate::before, .bookplate::after { content: ""; position: absolute; z-index: -1; -webkit-mask-composite: source-in; mask-composite: intersect; }
 /* the paper's outline: a bite at each end of the stub line, and the four corners scooped out */
@@ -599,13 +599,13 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 .bookplate:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .bp-mid { position: absolute; left: calc((100% + var(--stub)) / 2); width: 30px; height: 5.3px; margin-left: -15px; } .bp-mid.m1 { top: 3.6px; } .bp-mid.m2 { bottom: 3.6px; }
 .bp-mid { background: var(--plate-paper); box-shadow: 0 0 0 3px var(--plate-paper); } /* the ornament sits on the border and breaks it */
-.bp-face { display: grid; grid-template-columns: 84px minmax(0, 1fr); column-gap: 32px; align-content: center; align-items: center; padding: 6px 18px 6px 13px; text-align: center; }
+.bp-face { display: grid; grid-template-columns: calc(var(--stub) - 37px) minmax(0, 1fr); column-gap: 26px; align-content: center; align-items: center; padding: 6px 12px 6px 13px; text-align: center; }
 .bp-stub { grid-column: 1; grid-row: 1 / span 3; display: flex; flex-direction: column; align-items: center; gap: 2px; }
 /* a small ornament in each corner of the stub's border, drawn from the corner inward */
 .bp-fan { position: absolute; width: 18px; height: 18px; opacity: 0.8; }
 .bp-fan.f1 { left: 8px; top: 7px; } .bp-fan.f2 { left: calc(var(--stub) - 25px); top: 7px; transform: scaleX(-1); }
 .bp-fan.f3 { left: 8px; bottom: 7px; transform: scaleY(-1); } .bp-fan.f4 { left: calc(var(--stub) - 25px); bottom: 7px; transform: scale(-1); }
-.bp-seal { color: var(--plate-ink); display: block; width: 58px; height: auto; }
+.bp-seal { color: var(--plate-ink); display: block; width: 54px; height: auto; }
 .bp-latin { display: flex; align-items: baseline; justify-content: center; gap: 5px; grid-column: 2; min-height: 14px; font: 700 9px/1.2 var(--font-display); letter-spacing: 0.16em; white-space: nowrap; }
 /* the owner's name after the Latin, signed by hand (12-24): La Belle Aurore, a pen script whose capitals read as capitals (SIL OFL
    1.1), and for a Chinese name the notes' Dongpo Xingkai, fetched only when a name needs it. The tall line and the negative margin
