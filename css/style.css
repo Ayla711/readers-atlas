@@ -643,7 +643,53 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 .bookplate.is-mini .bp-title { margin-top: 0; font-size: 12.5px; line-height: 1.3; letter-spacing: 0; white-space: nowrap; }
 .bookplate.is-mini .bp-line { margin-top: 0; font-size: 10.5px; line-height: 1.3; font-variant-numeric: lining-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .bookplate.is-mini .bp-line b { font-style: normal; font-size: 12px; color: var(--plate-ink-deep); }
-[data-regions-head] { scroll-margin-top: 44px; } /* clear of the sticky back link when a ticket jumps here */
+[data-jump-to] { scroll-margin-top: 48px; } /* clear of the sticky back link when a ticket jumps here */
+/* ---- a country's regions as a small map (12-24): see regionsMap() in app.js ---- */
+.reader h3.rmap-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.rmap-head b { font: 500 11px/1 var(--font-mono); letter-spacing: 0.04em; color: var(--ink-soft); }
+.rmap { display: block; width: 100%; height: auto; margin: 4px 0 0; overflow: visible; --rm-land: #efe6d2; --rm-been: #e9cdb6; --rm-hot: #e0bfa0; --rm-line: #b8a98c; --rm-lead: #7c6a55; --rm-red: var(--accent, #b5412f); }
+.rmap [data-region] { cursor: pointer; }
+.rmap .rm-land { fill: var(--rm-land); stroke: var(--rm-line); stroke-width: 0.6; stroke-linejoin: round; transition: fill 0.15s; }
+.rmap .rm-land.is-been { fill: var(--rm-been); }
+.rmap .rm-land.is-hot, .rmap .rm-land:hover { fill: var(--rm-hot); }
+.rmap .rm-box { fill: none; stroke: var(--rm-line); stroke-width: 0.7; }
+.rmap .rm-pt { fill: #8a7a62; opacity: 0.34; }
+.rmap .rm-been { fill: var(--rm-red); stroke: var(--paper-raised); stroke-width: 0.7; }
+.rmap .rm-lead { fill: none; stroke: var(--rm-lead); stroke-width: 0.55; }
+.rmap .rm-end { fill: var(--rm-lead); }
+.rmap .rm-name { font: 600 10.5px/1 var(--font-display); fill: var(--ink-title); }
+.rmap .rm-n { font: 500 8.5px/1 var(--font-mono); fill: var(--ink-soft); letter-spacing: 0.02em; }
+.rmap .rm-n .is-on { fill: var(--rm-red); }
+.rmap .rm-label.is-hot .rm-name { fill: var(--rm-red); }
+.rmap .rm-label:focus { outline: none; }
+.rmap .rm-label:focus-visible .rm-name { fill: var(--rm-red); text-decoration: underline; }
+.reader .rmap-key { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; margin: 8px 0 0; padding-top: 7px; border-top: 1px solid var(--paper-line); font: italic 400 11px/1.3 var(--font-display); color: var(--ink-soft); }
+.rmap-key i { display: inline-block; vertical-align: middle; margin-right: 5px; }
+.rmap-key .k-been { width: 7px; height: 7px; border-radius: 50%; background: var(--accent, #b5412f); }
+.rmap-key .k-pt { width: 4px; height: 4px; border-radius: 50%; background: #8a7a62; opacity: 0.5; }
+.rmap-key .k-land { width: 12px; height: 8px; background: #e9cdb6; border: 1px solid #b8a98c; }
+/* the regions that have no name on the map, as an index in two columns */
+.rmap-index { margin: 10px 0 0; padding: 0; list-style: none; columns: 2; column-gap: 16px; }
+.rmap-index li { break-inside: avoid; }
+.rmap-index button { all: unset; box-sizing: border-box; display: flex; align-items: baseline; gap: 5px; width: 100%; cursor: pointer; font: 400 11.5px/1.75 var(--font-display); color: var(--ink-title); }
+.rmap-index button span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rmap-index button::after { content: ""; order: 1; flex: 1 1 8px; min-width: 8px; border-bottom: 1px dotted var(--rm-lead, #a99); opacity: 0.6; transform: translateY(-3px); }
+.rmap-index button b { order: 2; font: 500 9px/1 var(--font-mono); color: var(--ink-soft); }
+.rmap-index button b.is-on { color: var(--accent, #b5412f); }
+.rmap-index button:hover span, .rmap-index button:focus-visible span { color: var(--accent, #b5412f); text-decoration: underline; text-underline-offset: 2px; }
+/* ---- the books read in this country, as a library card ---- */
+.rlist { position: relative; margin: 22px 0 4px; padding: 12px 14px 14px; background: #fbf6ea; border: 1px solid #d9ccb2; box-shadow: 2px 3px 0 rgba(141, 128, 100, 0.18); }
+.reader .rlist h3 { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin: 0 0 10px; padding: 0 0 8px; border: 0; border-bottom: 1.5px solid rgba(140, 59, 46, 0.7); font: 700 10px/1.2 var(--font-display); letter-spacing: 0.2em; text-transform: uppercase; color: #8c3b2e; }
+.rlist h3 b { font: 500 10px/1 var(--font-mono); letter-spacing: 0.06em; color: var(--ink-soft); }
+.rlist ol { margin: 0; padding: 0; list-style: none; counter-reset: n; }
+.rlist li { counter-increment: n; border-bottom: 1px solid #d6cbb4; }
+.rlist li button { all: unset; box-sizing: border-box; display: grid; grid-template-columns: 20px minmax(0, 1fr); column-gap: 6px; width: 100%; padding: 5px 0 4px; cursor: pointer; }
+.rlist li button::before { content: counter(n, decimal-leading-zero); grid-row: 1 / span 2; align-self: start; padding-top: 4px; font: 500 9px/1 var(--font-mono); color: #8c3b2e; opacity: 0.85; }
+.rlist .rl-title { font: 600 13.5px/1.3 var(--font-display); color: var(--ink-title); }
+.rlist .rl-by { grid-column: 2; font: italic 400 11px/1.35 var(--font-display); color: var(--ink-soft); font-variant-numeric: lining-nums; }
+.rlist li button:hover .rl-title, .rlist li button:focus-visible .rl-title { color: #8c3b2e; text-decoration: underline; text-underline-offset: 2px; }
+.rlist .rl-blank { height: 21px; border-bottom: 1px solid #d6cbb4; }
+.reader .rlist .rl-empty { margin: 2px 0 6px; font: italic 400 12px/1.5 var(--font-display); color: var(--ink-soft); }
 .play-cards.is-compact .feature-card { padding: 5px 10px 6px; border-left-width: 2px; border-radius: var(--radius-md); }
 .play-cards.is-compact .fc-title { font-size: 13px; line-height: 1.25; }
 .play-cards.is-compact .fc-sub { margin-top: 0; font-size: 10.5px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

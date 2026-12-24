@@ -2371,6 +2371,116 @@
             <span class="portrait-sheet">${v ? `<img class="cs-emblem" src="images/emblems/${c.code}.webp?v=${encodeURIComponent(v)}" alt="" width="145" height="128" loading="lazy" decoding="async">` : ""}</span>
             <span class="cs-flag">${flagImg(c.code)}</span><span class="cs-name">${esc(countryLabel(c))}</span>${t.countryCounts(statsOf(c.stats).books, statsOf(c.stats).places).split(" · ").map((x) => `<span class="cs-n">${x}</span>`).join("")}</button></li>`; }).join("")}</ul>`;
   }
+  // ---------- a country's regions as a small map, and the reader's books there (12-24) ----------
+  // The country's page used to end in a column of rounded boxes, one to a region. It is now a small map drawn from the same
+  // outlines as the large one: every place the atlas has there as a faint dot, the places the reader has been to as red dots,
+  // the regions they have been in washed; a leader runs from each region to its name, and under the name "been / places".
+  // A click on a region or its name opens it, as the boxes did.
+  //   Far-off parts: a region (or a group of them) that does not touch the rest and would shrink the rest if it shared its frame
+  //   (Alaska, Hawaii, the Canaries, the Azores) is drawn in a small box of its own under the map, at its own scale.
+  //   Many regions: names for at most 16 (10 when the country is wide and the names go above and below it): the ones the reader
+  //   has been in first, then the ones with most places. The rest follow as an index in two columns, each still a button.
+  const rmapGeoCache = new Map();
+  function rmapGeo(m) {
+    const code = m.cfg.code; if (rmapGeoCache.has(code)) return rmapGeoCache.get(code);
+    const regs = m.geo.regions, raw = regs.reduce((b, r) => [Math.min(b[0], r.bbox[0]), Math.max(b[1], r.bbox[2])], [1e9, -1e9]);
+    const wrap = raw[1] - raw[0] > 180, lon = (x) => (wrap && x < 0 ? x + 360 : x); // a country across the antimeridian: its far side joins on
+    const box = new Map(regs.map((r) => { const whole = wrap && r.bbox[0] < 0 && r.bbox[2] > 0; return [r.id, whole ? [0, r.bbox[1], 360, r.bbox[3]] : [lon(r.bbox[0]), r.bbox[1], lon(r.bbox[2]), r.bbox[3]]]; }));
+    if (wrap) for (const r of regs) { const b = box.get(r.id); if (b[2] - b[0] >= 359) { let lo = 1e9, hi = -1e9; for (const ring of r.outline) for (const p of ring) { const x = lon(p[0]); if (x < lo) lo = x; if (x > hi) hi = x; } b[0] = lo; b[2] = hi; } }
+    const union = (rs) => rs.reduce((b, r) => { const x = box.get(r.id); return [Math.min(b[0], x[0]), Math.min(b[1], x[1]), Math.max(b[2], x[2]), Math.max(b[3], x[3])]; }, [1e9, 1e9, -1e9, -1e9]);
+    const kOf = (b) => Math.cos(((b[1] + b[3]) / 2) * Math.PI / 180), area = (b) => (b[2] - b[0]) * kOf(b) * (b[3] - b[1]);
+    const all = union(regs), k0 = kOf(all), near = Math.max(0.3, 0.03 * Math.hypot((all[2] - all[0]) * k0, all[3] - all[1]));
+    const gap = (a, b) => Math.hypot(Math.max(0, a[0] - b[2], b[0] - a[2]) * k0, Math.max(0, a[1] - b[3], b[1] - a[3]));
+    // groups of regions that touch (or nearly): the largest is the country proper
+    const group = new Map(regs.map((r, i) => [r.id, i]));
+    for (let again = true; again;) { again = false; for (const a of regs) for (const b of regs) { const ga = group.get(a.id), gb = group.get(b.id); if (ga !== gb && gap(box.get(a.id), box.get(b.id)) < near) { for (const r of regs) if (group.get(r.id) === gb) group.set(r.id, ga); again = true; } } }
+    const groups = [...new Set(group.values())].map((g) => regs.filter((r) => group.get(r.id) === g)).sort((a, b) => b.length - a.length || area(union(b)) - area(union(a)));
+    let main = groups[0]; const far = [];
+    for (const g of groups.slice(1)) { if (area(union([...main, ...g])) > 1.6 * area(union(main))) far.push(g); else main = [...main, ...g]; }
+    const out = far.length && far.length <= 4 ? { lon, main: { regs: main, box: union(main) }, insets: far.map((g) => ({ regs: g, box: union(g) })) } : { lon, main: { regs, box: all }, insets: [] };
+    rmapGeoCache.set(code, out); return out;
+  }
+  const rmapPathCache = new Map(); // "code|region|scale|x|y" -> path
+  function regionsMap(t, m) {
+    const W = 299, z = zh(), g = rmapGeo(m), code = m.cfg.code, num = (v) => (Math.round(v * 10) / 10).toString();
+    const stat = new Map(m.geo.regions.map((r) => [r.id, { n: 0, been: 0 }])), mine = [];
+    for (const p of places.values()) { if (p.country !== code || !formShown(p)) continue; const s = stat.get(p.region); if (!s) continue; s.n++; mine.push(p); if (me.visited.has(p.id)) s.been++; }
+    // a frame: a box of the country fitted into a rectangle of the drawing
+    const frame = (part, x, y, w, h) => { const b = part.box, k = Math.cos(((b[1] + b[3]) / 2) * Math.PI / 180), gw = Math.max((b[2] - b[0]) * k, 1e-6), gh = Math.max(b[3] - b[1], 1e-6), s = Math.min(w / gw, h / gh), ox = x + (w - gw * s) / 2, oy = y + (h - gh * s) / 2;
+      return { part, s, w: gw * s, h: gh * s, X: (lo) => ox + (g.lon(lo) - b[0]) * k * s, Y: (la) => oy + (b[3] - la) * s, ids: new Set(part.regs.map((r) => r.id)) }; };
+    const pathOf = (f, r) => { const key = `${code}|${r.id}|${f.s.toFixed(4)}|${num(f.X(0))}|${num(f.Y(0))}`; if (rmapPathCache.has(key)) return rmapPathCache.get(key);
+      const d = r.outline.map((ring) => { let s = "", lx = null, ly = null, n = 0; for (const p of ring) { const x = Math.round(f.X(p[0]) * 4) / 4, y = Math.round(f.Y(p[1]) * 4) / 4; if (x === lx && y === ly) continue; s += (s ? "L" : "M") + x + "," + y; lx = x; ly = y; n++; } return n > 2 ? s + "Z" : ""; }).join("");
+      rmapPathCache.set(key, d); return d; };
+    const mb = g.main.box, aspect = ((mb[2] - mb[0]) * Math.cos(((mb[1] + mb[3]) / 2) * Math.PI / 180)) / Math.max(mb[3] - mb[1], 1e-6), wide = aspect > 1.6;
+    const order = (a, b) => stat.get(b.id).been - stat.get(a.id).been || stat.get(b.id).n - stat.get(a.id).n || regionName(a).localeCompare(regionName(b));
+    const named = [...g.main.regs].sort(order).slice(0, wide ? 10 : 16);
+    const rest = g.main.regs.filter((r) => !named.includes(r)).sort((a, b) => stat.get(b.id).n - stat.get(a.id).n || regionName(a).localeCompare(regionName(b)));
+    // a name on at most two lines of about `room` px
+    const lines = (str, room) => { const per = Math.max(3, Math.floor(room / (z ? 10.8 : 5.7))); if (str.length <= per) return [str];
+      let a = "", b = ""; if (z || !str.includes(" ")) { const cut = Math.min(per, Math.ceil(str.length / 2)); a = str.slice(0, cut); b = str.slice(cut); } else { for (const w of str.split(" ")) { if (!b && (a + " " + w).trim().length <= per) a = (a + " " + w).trim(); else b = (b + " " + w).trim(); } if (!a) { a = b; b = ""; } }
+      if (b.length > per + 1) b = b.slice(0, per) + "…"; return b ? [a, b] : [a]; };
+    const cross = (a, b, c, d) => { const o = (p, q, r) => (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0]); return o(a, b, c) * o(a, b, d) < 0 && o(c, d, a) * o(c, d, b) < 0; };
+    let main, labels = [], top = 0, H = 0;
+    if (!wide) {
+      const COL = z ? 74 : 88, mw = W - COL * 2; main = frame(g.main, COL, 0, mw, 330);
+      const cx = (r) => main.X(r.centroid[0]), cy = (r) => main.Y(r.centroid[1]);
+      const half = Math.ceil(named.length / 2), byX = [...named].sort((a, b) => cx(a) - cx(b));
+      const sides = [byX.slice(0, half), byX.slice(half)].map((l) => l.sort((a, b) => cy(a) - cy(b)).map((r) => ({ r, tx: lines(regionName(r), COL - 12) })));
+      const tall = (l) => l.tx.length * 11 + 15, need = Math.max(...sides.map((s) => s.reduce((n, l) => n + tall(l), 0)), 0);
+      H = Math.max(main.h, need) + 8; main = frame(g.main, COL, 0, mw, H); // the map centred in the height the names need
+      sides.forEach((list, si) => { const side = si ? 1 : -1, ex = side < 0 ? COL - 5 : W - COL + 5;
+        const lay = () => { const free = (H - list.reduce((n, l) => n + tall(l), 0)) / (list.length + 1); let y = free; for (const l of list) { l.y = y + tall(l) / 2 - 2; y += tall(l) + free; } };
+        const seg = (l) => { const px = main.X(l.r.centroid[0]), mx = side < 0 ? Math.min(ex + 9, px) : Math.max(ex - 9, px); return [[mx, l.y], [px, main.Y(l.r.centroid[1])]]; };
+        lay(); for (let pass = 0, moved = true; moved && pass < 40; pass++) { moved = false; for (let i = 0; i + 1 < list.length; i++) { const a = seg(list[i]), b = seg(list[i + 1]); if (cross(a[0], a[1], b[0], b[1])) { [list[i], list[i + 1]] = [list[i + 1], list[i]]; lay(); moved = true; } } }
+        for (const l of list) { const s = seg(l), tx = side < 0 ? COL - 9 : W - COL + 9; labels.push({ r: l.r, tx: l.tx, x: tx, y: l.y - (l.tx.length - 1) * 5.5 - 3, anchor: side < 0 ? "end" : "start", lead: `M${ex},${num(l.y)} H${num(s[0][0])} L${num(s[1][0])},${num(s[1][1])}`, dot: s[1] }); } });
+    } else {
+      // a wide country: the map takes the whole width and the names stand in a row above and a row below it
+      const LH = 36, probe = frame(g.main, 4, 0, W - 8, 210), cyp = (r) => probe.Y(r.centroid[1]);
+      const byY = [...named].sort((a, b) => cyp(a) - cyp(b)), half = Math.ceil(named.length / 2), rows = [byY.slice(0, half), byY.slice(half)];
+      top = rows[0].length ? LH + 12 : 0; main = frame(g.main, 4, top, W - 8, probe.h); H = top + main.h + (rows[1].length ? LH + 12 : 4);
+      rows.forEach((row, ri) => { const up = ri === 0, slot = W / Math.max(row.length, 1), ey = up ? LH + 3 : top + main.h + 9;
+        const list = row.sort((a, b) => main.X(a.centroid[0]) - main.X(b.centroid[0])).map((r) => ({ r, tx: lines(regionName(r), slot - 6) }));
+        const xs = () => list.forEach((l, i) => { l.x = slot * (i + 0.5); });
+        const seg = (l) => { const py = main.Y(l.r.centroid[1]), my = up ? Math.min(ey + 7, py) : Math.max(ey - 7, py); return [[l.x, my], [main.X(l.r.centroid[0]), py]]; };
+        xs(); for (let pass = 0, moved = true; moved && pass < 40; pass++) { moved = false; for (let i = 0; i + 1 < list.length; i++) { const a = seg(list[i]), b = seg(list[i + 1]); if (cross(a[0], a[1], b[0], b[1])) { [list[i], list[i + 1]] = [list[i + 1], list[i]]; xs(); moved = true; } } }
+        for (const l of list) { const s = seg(l), y0 = up ? (l.tx.length === 1 ? 20 : 9) : top + main.h + 21; labels.push({ r: l.r, tx: l.tx, x: l.x, y: y0, anchor: "middle", lead: `M${num(l.x)},${num(ey)} V${num(s[0][1])} L${num(s[1][0])},${num(s[1][1])}`, dot: s[1] }); } });
+    }
+    // the far-off parts, each in a box of its own under the map
+    const BW = g.insets.length ? Math.min(92, (W - 8 * (g.insets.length - 1)) / g.insets.length) : 0, BH = 54, bx0 = (W - (BW * g.insets.length + 8 * (g.insets.length - 1))) / 2, by = H + 10;
+    const boxes = g.insets.map((part, i) => { const x = bx0 + i * (BW + 8), f = frame(part, x + 6, by + 5, BW - 12, BH - 10), been = part.regs.reduce((n, r) => n + stat.get(r.id).been, 0), n = part.regs.reduce((s, r) => s + stat.get(r.id).n, 0);
+      return { f, x, part, tx: lines(part.regs.map(regionName).join(z ? "、" : ", "), BW), been, n }; });
+    if (boxes.length) H = by + BH + 6 + Math.max(...boxes.map((b) => b.tx.length)) * 11 + 12;
+    const frames = [main, ...boxes.map((b) => b.f)], frameOf = (rid) => frames.find((f) => f.ids.has(rid));
+    const say = (r) => `${regionName(r)}: ${t.hereOfPlain(stat.get(r.id).been, stat.get(r.id).n)}`;
+    const land = (f, r) => `<path class="rm-land${stat.get(r.id).been ? " is-been" : ""}" data-region="${r.id}" d="${pathOf(f, r)}"><title>${esc(say(r))}</title></path>`;
+    const dot = (p, on) => { const f = frameOf(p.region); return f ? `<circle class="${on ? "rm-been" : "rm-pt"}" cx="${num(f.X(p.lon))}" cy="${num(f.Y(p.lat))}" r="${on ? 2.6 : 0.9}"/>` : ""; };
+    const count = (been, n, x, y, anchor) => `<text class="rm-n" x="${num(x)}" y="${num(y)}" text-anchor="${anchor}"><tspan${been ? ' class="is-on"' : ""}>${been}</tspan> / ${n}</text>`;
+    const name = (tx, x, y, anchor) => `<text class="rm-name" x="${num(x)}" y="${num(y)}" text-anchor="${anchor}">${tx.map((l, i) => `<tspan x="${num(x)}" dy="${i ? 11 : 0}">${esc(l)}</tspan>`).join("")}</text>`;
+    const svg = `<svg class="rmap" viewBox="0 0 ${W} ${Math.ceil(H)}" role="group" aria-label="${esc(t.introRegions(countryShort(m.cfg), z ? m.cfg.region_term.zh : m.cfg.region_term.en, m.geo.regions.length))}">
+      <g>${g.main.regs.map((r) => land(main, r)).join("")}</g>
+      ${boxes.map((b) => `<rect class="rm-box" x="${num(b.x)}" y="${num(by)}" width="${num(BW)}" height="${BH}"/><g>${b.part.regs.map((r) => land(b.f, r)).join("")}</g>`).join("")}
+      <g pointer-events="none">${mine.filter((p) => !me.visited.has(p.id)).map((p) => dot(p, false)).join("")}${mine.filter((p) => me.visited.has(p.id)).map((p) => dot(p, true)).join("")}</g>
+      ${labels.map((l) => `<g class="rm-label" data-region="${l.r.id}" tabindex="0" role="button" aria-label="${esc(say(l.r))}"><path class="rm-lead" d="${l.lead}"/><circle class="rm-end" cx="${num(l.dot[0])}" cy="${num(l.dot[1])}" r="1.3"/>${name(l.tx, l.x, l.y, l.anchor)}${count(stat.get(l.r.id).been, stat.get(l.r.id).n, l.x, l.y + (l.tx.length - 1) * 11 + 10, l.anchor)}</g>`).join("")}
+      ${boxes.map((b) => `<g class="rm-label" data-region="${b.part.regs[0].id}" tabindex="0" role="button" aria-label="${esc(b.part.regs.map(say).join("; "))}">${name(b.tx, b.x + BW / 2, by + BH + 13, "middle")}${count(b.been, b.n, b.x + BW / 2, by + BH + 13 + (b.tx.length - 1) * 11 + 10, "middle")}</g>`).join("")}
+    </svg>`;
+    const beenAll = mine.filter((p) => me.visited.has(p.id)).length;
+    return `<h3 class="rmap-head" data-jump-to="regions"><span>${t.introRegions(countryShort(m.cfg), z ? m.cfg.region_term.zh : m.cfg.region_term.en, m.geo.regions.length)}</span><b>${beenAll} / ${mine.length}</b></h3>
+      ${svg}
+      <p class="rmap-key"><span><i class="k-been"></i>${t.rmapBeen}</span><span><i class="k-pt"></i>${t.rmapPlaces}</span><span><i class="k-land"></i>${t.rmapRegions}</span></p>
+      ${rest.length ? `<ol class="rmap-index">${rest.map((r) => `<li><button data-region="${r.id}"><span>${esc(regionName(r))}</span><b${stat.get(r.id).been ? ' class="is-on"' : ""}>${stat.get(r.id).been ? `${stat.get(r.id).been} / ` : ""}${stat.get(r.id).n}</b></button></li>`).join("")}</ol>` : ""}`;
+  }
+  // the books of this country the reader has marked as read, as a library card: number, title, author and year, one to a ruled line
+  function hereReadList(t, ids) {
+    const list = ids.filter((id) => me.shelf[id] === "read").map((id) => books.get(id)).filter(Boolean);
+    const rows = list.map((b) => `<li><button data-book="${b.id}"><span class="rl-title">${esc(zh() ? b.title_zh || b.title : b.title)}</span><span class="rl-by">${esc(bookAuthor(b) || "")}${b.year ? ` · ${esc(b.year)}` : ""}</span></button></li>`).join("");
+    return `<section class="rlist" data-jump-to="books"><h3><span>${t.readHere(countryShort())}</span><b>${list.length} / ${ids.length}</b></h3>${list.length ? `<ol>${rows}</ol>` : `<p class="rl-empty">${t.readHereEmpty}</p><div class="rl-blank"></div><div class="rl-blank"></div>`}</section>`;
+  }
+  // what a country's page counts: its places and its books, with the forms that are switched on (the same sums as the line under the tickets)
+  function countryTally(m) {
+    const f = filtering(), ls = m ? (f ? m.data.lines.filter((l) => bookOn(l.book_id)) : m.data.lines) : [], ps = m ? m.data.places.filter(formShown) : [];
+    let ids = [...new Set([...ls.map((l) => l.book_id), ...ps.flatMap((p) => p.book_ids || [])])]; if (f) ids = ids.filter(bookOn);
+    return { ps, ids };
+  }
   function introRegions(t) {
     const m = mounted.get(cur().code);
     if (!m) return "";
@@ -2378,14 +2488,9 @@
     // goes straight to the places, as that region's own page would, instead of a list with a single entry (12-06)
     if (m.geo.regions.length === 1) {
       const rid = m.geo.regions[0].id;
-      return placeGroups([...places.values()].filter((p) => p.region === rid && formShown(p))) || `<p class="empty-note">${filtering() ? t.formsEmpty : t.regionEmpty}</p>`;
+      return `<span data-jump-to="regions"></span>` + (placeGroups([...places.values()].filter((p) => p.region === rid && formShown(p))) || `<p class="empty-note">${filtering() ? t.formsEmpty : t.regionEmpty}</p>`) + hereReadList(t, countryTally(m).ids);
     }
-    return `<h3 data-regions-head>${t.introRegions(countryShort(m.cfg), zh() ? m.cfg.region_term.zh : m.cfg.region_term.en, m.geo.regions.length)}</h3>
-        <ul class="story-list">${m.geo.regions.map((r) => {
-          const ps = [...places.values()].filter((p) => p.region === r.id && formShown(p));
-          return { r, n: [uniqueBookCount(ps), ps.length, uniqueLineCount(ps)] };
-        }).sort((a, b) => b.n[0] - a.n[0] || b.n[1] - a.n[1] || b.n[2] - a.n[2] || regionName(a.r).localeCompare(regionName(b.r)))
-          .map(({ r, n }) => `<li><button class="story-link" data-region="${r.id}"><span class="sl-kicker">${esc(regionKicker(r))}</span><span class="sl-title">${esc(regionName(r))}</span><span class="sl-meta">${t.booksPlacesExcerpts(n[0], n[1], n[2])}</span></button></li>`).join("")}</ul>`;
+    return regionsMap(t, m) + hereReadList(t, countryTally(m).ids);
   }
   // a country picked from the list: as a click on its outline, loading it first if it is not on the map yet
   function openCountry(code, button) {
@@ -2506,18 +2611,17 @@
   // book), on the face a title and a figure, centred. Each part keeps its printed border, drawn finer; no corner ornaments, Latin, name or number.
   // What they say is this country's, not the reader's whole record: how many of its places the reader has been to and how many
   // of its books they have read, out of what the page counts just below (same forms switched on). The tabs above already lead
-  // to My travels and My books, so these do not: a click moves down the page to the country's regions.
+  // to My travels and My books, so these do not: a click moves down the page, the first to the map of the country's regions
+  // and the second to the card of the books read there.
   function miniPlates(t) {
-    const m = mounted.get(cur().code), f = filtering();
-    const ls = m ? (f ? m.data.lines.filter((l) => bookOn(l.book_id)) : m.data.lines) : [], ps = m ? m.data.places.filter(formShown) : [];
-    let ids = [...new Set([...ls.map((l) => l.book_id), ...ps.flatMap((p) => p.book_ids || [])])]; if (f) ids = ids.filter(bookOn);
+    const { ps, ids } = countryTally(mounted.get(cur().code));
     const been = ps.filter((p) => me.visited.has(p.id)).length, read = ids.filter((id) => me.shelf[id] === "read").length;
     const P = "var(--plate-paper)", STAR = "M0,-3 Q.5,-.5 3,0 Q.5,.5 0,3 Q-.5,.5 -3,0 Q-.5,-.5 0,-3 Z";
     const seal = (inner) => `<svg class="bp-seal" viewBox="-13 -9 26 18" fill="none" aria-hidden="true"><ellipse rx="12.5" ry="8.5" fill="currentColor"/><ellipse rx="10.7" ry="6.7" stroke="${P}" stroke-width=".45"/>${inner}</svg>`;
     const compass = seal(`<path transform="rotate(45) scale(.95)" d="${STAR}" fill="${P}" opacity=".75"/><path transform="scale(1.75)" d="${STAR}" fill="${P}"/>`);
     const book = seal(`<path d="M0,-2.5 C-1.5,-3.5 -3.8,-3.5 -5.4,-2.7 V2.7 C-3.8,1.9 -1.5,1.9 0,2.9 C1.5,1.9 3.8,1.9 5.4,2.7 V-2.7 C3.8,-3.5 1.5,-3.5 0,-2.5 Z M0,-2.5 V2.9" stroke="${P}" stroke-width=".75" stroke-linejoin="round"/>`);
-    const plate = (cls, art, title, line) => `<button class="bookplate is-mini ${cls}" data-jump="regions"><i class="bp-frame is-stub"></i><i class="bp-frame is-face"></i><span class="bp-face"><span class="bp-stub" aria-hidden="true">${art}</span><span class="bp-title">${title}</span><span class="bp-line">${line}</span></span></button>`;
-    return `<div class="play-cards is-compact">${plate("is-warm", compass, t.herePlaces, t.hereOf(been, ps.length))}${plate("is-cool", book, t.hereBooks, t.hereOf(read, ids.length))}</div>`;
+    const plate = (cls, to, art, title, line) => `<button class="bookplate is-mini ${cls}" data-jump="${to}"><i class="bp-frame is-stub"></i><i class="bp-frame is-face"></i><span class="bp-face"><span class="bp-stub" aria-hidden="true">${art}</span><span class="bp-title">${title}</span><span class="bp-line">${line}</span></span></button>`;
+    return `<div class="play-cards is-compact">${plate("is-warm", "regions", compass, t.herePlaces, t.hereOf(been, ps.length))}${plate("is-cool", "books", book, t.hereBooks, t.hereOf(read, ids.length))}</div>`;
   }
   // a row of the wish list (a notebook leaf, 12-23): the place's name alone on the first line, and under it the kind's mark with
   // what the place has: its excerpts, the film shot there, or failing both the kind's name, so every row is two lines high
@@ -2654,10 +2758,12 @@
   reader.addEventListener("click", (e) => {
     const bk = e.target.closest("[data-shelf-book]");
     if (bk) return pullBook(bk);
+    const onMap = e.target.closest && e.target.closest(".rmap [data-region]"); // a region or its name on a country's small map
+    if (onMap) { remember(); return openRegion(onMap.dataset.region, true); }
     const t = e.target.closest("button");
     if (!t) return;
     if (t.dataset.shelfPage) { shelfPage += Number(t.dataset.shelfPage); return refresh(); }
-    if (t.dataset.jump) { const to = reader.querySelector("[data-regions-head]"); if (to) to.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); return; } // a country's small tickets: down to its regions
+    if (t.dataset.jump) { const to = reader.querySelector(`[data-jump-to="${t.dataset.jump}"]`); if (to) to.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); return; } // a country's small tickets: down the page
     if (t.dataset.back) return goBack();
     if (t.dataset.up) { forget(); goWorld(true); return setPanel(true); } // back among the countries: the list stays open
     if (t.dataset.tab || t.dataset.region || t.dataset.place || t.dataset.book || t.dataset.author) remember();
@@ -3073,7 +3179,12 @@
   reader.addEventListener("keydown", (e) => {
     const bk = e.target.closest && e.target.closest("[data-shelf-book]");
     if (bk && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); pullBook(bk); }
+    const onMap = e.target.closest && e.target.closest(".rmap [data-region]");
+    if (onMap && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); remember(); openRegion(onMap.dataset.region, true); }
   });
+  // on a country's small map a region and its name light together
+  const rmapHot = (e) => { const svg = e.target.closest && e.target.closest(".rmap"); reader.querySelectorAll(".rmap .is-hot").forEach((x) => x.classList.remove("is-hot")); const on = svg && e.type !== "mouseout" && e.type !== "focusout" && e.target.closest("[data-region]"); if (on) svg.querySelectorAll(`[data-region="${on.dataset.region}"]`).forEach((x) => x.classList.add("is-hot")); };
+  ["mouseover", "mouseout", "focusin", "focusout"].forEach((ev) => reader.addEventListener(ev, rmapHot));
   // the favourites bookshelf (js/shelf.js); newest favourite first
   function shelfHTML(faves) {
     const items = faves.map((b) => ({ id: b.id, title: zh() ? b.title_zh : b.title, author: b.author }));
