@@ -648,7 +648,8 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 .reader h3.rmap-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
 .rmap-head b { font: 500 11px/1 var(--font-mono); letter-spacing: 0.04em; color: var(--ink-soft); }
 .rmap { display: block; width: 100%; height: auto; margin: 4px 0 0; overflow: visible; --rm-land: #efe6d2; --rm-been: #e9cdb6; --rm-hot: #e0bfa0; --rm-line: #b8a98c; --rm-lead: #7c6a55; --rm-red: var(--accent, #b5412f); }
-.rmap [data-region] { cursor: pointer; }
+.rmap [data-region], .rmap [data-place] { cursor: pointer; }
+.rmap .rm-label[data-place]:hover .rm-name { fill: var(--rm-red); }
 .rmap .rm-land { fill: var(--rm-land); stroke: var(--rm-line); stroke-width: 0.6; stroke-linejoin: round; transition: fill 0.15s; }
 .rmap .rm-land.is-been { fill: var(--rm-been); }
 .rmap .rm-land.is-hot, .rmap .rm-land:hover { fill: var(--rm-hot); }
@@ -677,6 +678,27 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 .rmap-index button b { order: 2; font: 500 9px/1 var(--font-mono); color: var(--ink-soft); }
 .rmap-index button b.is-on { color: var(--accent, #b5412f); }
 .rmap-index button:hover span, .rmap-index button:focus-visible span { color: var(--accent, #b5412f); text-decoration: underline; text-underline-offset: 2px; }
+/* ---- a region's places as a gazetteer (12-24): see placeGroups() in app.js ---- */
+.reader h3.gz-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 22px 0 0; padding-bottom: 5px; border-bottom: 1.5px solid var(--ink-title); }
+.gz-head b { margin-left: 8px; font: 500 11px/1 var(--font-mono); letter-spacing: 0.04em; color: var(--ink-soft); }
+.gz-head i { font: italic 400 10.5px/1 var(--font-display); letter-spacing: 0.02em; text-transform: none; color: var(--ink-soft); opacity: 0.85; }
+.gazetteer { list-style: none; margin: 0; padding: 0; }
+.gazetteer li { border-bottom: 1px solid var(--paper-line); }
+.gazetteer button { all: unset; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 7px; width: 100%; padding: 6px 0 5px; cursor: pointer; }
+.gazetteer button > svg { flex: none; align-self: center; width: 13px; height: 13px; }
+.gazetteer .gz-name { flex: 1 1 0; min-width: 0; font: 600 14px/1.35 var(--font-display); color: var(--ink-title); }
+.gazetteer .gz-been, .gazetteer .gz-n { flex: none; font: 500 10px/1 var(--font-mono); letter-spacing: 0.02em; color: var(--ink-soft); font-variant-numeric: lining-nums; }
+.gazetteer .gz-been { color: var(--accent, #b5412f); }
+.gazetteer .gz-n { min-width: 14px; text-align: right; font-size: 11px; }
+.gazetteer .gz-film { flex: 0 0 100%; padding-left: 20px; font: italic 400 11.5px/1.4 var(--font-display); color: var(--ink-soft); }
+.gazetteer button:hover .gz-name, .gazetteer button:focus-visible .gz-name { color: var(--accent, #b5412f); text-decoration: underline; text-underline-offset: 2px; }
+/* the rest of a kind, behind "n more" */
+.gz-more > summary { display: inline-flex; align-items: center; gap: 6px; margin: 0; padding: 7px 0 6px; list-style: none; cursor: pointer; font: 500 10.5px/1 var(--font-mono); letter-spacing: 0.04em; color: var(--ink-soft); }
+.gz-more > summary::-webkit-details-marker { display: none; }
+.gz-more > summary::before { content: ""; width: 5px; height: 5px; border-right: 1.2px solid currentColor; border-bottom: 1.2px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform 0.15s; }
+.gz-more[open] > summary::before { transform: translateY(1px) rotate(-135deg); }
+.gz-more > summary:hover, .gz-more > summary:focus-visible { color: var(--accent, #b5412f); }
+.gz-more[open] > summary { width: 100%; border-bottom: 1px solid var(--paper-line); }
 /* ---- the books read in this country, as a library card ---- */
 .rlist { position: relative; margin: 22px 0 4px; padding: 12px 14px 14px; background: #fbf6ea; border: 1px solid #d9ccb2; box-shadow: 2px 3px 0 rgba(141, 128, 100, 0.18); }
 .reader .rlist h3 { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin: 0 0 10px; padding: 0 0 8px; border: 0; border-bottom: 1.5px solid rgba(140, 59, 46, 0.7); font: 700 10px/1.2 var(--font-display); letter-spacing: 0.2em; text-transform: uppercase; color: #8c3b2e; }
