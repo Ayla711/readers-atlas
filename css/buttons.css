@@ -1,0 +1,52 @@
+/* The Reader's Atlas: buttons and plain lists (12-24, Ayla: the rounded white boxes looked machine-made).
+   Loaded after style.css; it restyles what style.css lays out and changes no markup.
+
+   Every button is one thing: a small tab of paper with scooped corners and a hard shadow, made the way the tickets on the
+   world page are made. What differs from page to page is the paper:
+     a place's page   the travel ticket's greyed rose     (wishlist, plan a visit, been here)
+     a book's page    a chestnut brown, like kraft paper   (want to read, read, favourite; Ayla, 12-24, after blues and
+                                                       greens: the three papers stay in one warm family)
+     everywhere else  a buff                              (dialogs, the account, the row of tools, the journal)
+   A button that is on, and a button that commits, is the same tab a tone deeper with light lettering; a dialog's red
+   commitment keeps its red.
+   The selectors start at :root so they stand level with the two-class rules in style.css (":lang(zh) .btn", ".tour-actions
+   .ghost") and, coming later, win. */
+:root :is(.btn, .solid, .ghost, .dark, .lang-toggle) {
+  --tab-paper: #ece2cf; --tab-edge: #cfc0a3; --tab-ink: #5a4a36; --tab-on: #8a7556; --tab-on-edge: #6b5a40;
+  position: relative; isolation: isolate; height: auto; padding: 8px 13px 6px; border: 0; border-radius: 0; background: none; box-shadow: none;
+  font: 600 12.5px/1 var(--font-display); letter-spacing: 0.04em; color: var(--tab-ink); filter: drop-shadow(1.5px 2px 0 rgba(141, 128, 100, 0.24)); }
+:root:lang(zh) :is(.btn, .solid, .ghost, .dark, .lang-toggle) { padding: 7px 13px 7px; }
+:root :is(.solid, .ghost, .dark) { padding: 9px 16px 7px; }
+:root:lang(zh) :is(.solid, .ghost, .dark) { padding: 8px 16px 8px; }
+:root .lang-toggle, :root:lang(zh) .lang-toggle { padding: 6px 9px 5px; font-size: 11px; }
+:root .tour-btn.lang-toggle { padding-left: 0; padding-right: 0; }
+:root :is(.btn, .solid, .ghost, .dark, .lang-toggle)::before, :root :is(.btn, .solid, .ghost, .dark, .lang-toggle)::after { content: ""; position: absolute; z-index: -1; -webkit-mask-composite: source-in; mask-composite: intersect; }
+/* the paper's edge, then the paper inside it: the four corners scooped out of both */
+:root :is(.btn, .solid, .ghost, .dark, .lang-toggle)::before { inset: 0; background: var(--tab-edge);
+  -webkit-mask-image: radial-gradient(circle 4px at 0 0, #0000 97%, #000), radial-gradient(circle 4px at 100% 0, #0000 97%, #000), radial-gradient(circle 4px at 0 100%, #0000 97%, #000), radial-gradient(circle 4px at 100% 100%, #0000 97%, #000);
+  mask-image: radial-gradient(circle 4px at 0 0, #0000 97%, #000), radial-gradient(circle 4px at 100% 0, #0000 97%, #000), radial-gradient(circle 4px at 0 100%, #0000 97%, #000), radial-gradient(circle 4px at 100% 100%, #0000 97%, #000); }
+:root :is(.btn, .solid, .ghost, .dark, .lang-toggle)::after { inset: 1px; background: var(--tab-paper);
+  -webkit-mask-image: radial-gradient(circle 5px at -1px -1px, #0000 97%, #000), radial-gradient(circle 5px at calc(100% + 1px) -1px, #0000 97%, #000), radial-gradient(circle 5px at -1px calc(100% + 1px), #0000 97%, #000), radial-gradient(circle 5px at calc(100% + 1px) calc(100% + 1px), #0000 97%, #000);
+  mask-image: radial-gradient(circle 5px at -1px -1px, #0000 97%, #000), radial-gradient(circle 5px at calc(100% + 1px) -1px, #0000 97%, #000), radial-gradient(circle 5px at -1px calc(100% + 1px), #0000 97%, #000), radial-gradient(circle 5px at calc(100% + 1px) calc(100% + 1px), #0000 97%, #000); }
+:root :is(.btn, .solid, .ghost, .dark, .lang-toggle):hover { background: none; border: 0; }
+:root :is(.btn, .solid, .ghost, .dark, .lang-toggle):hover::after { filter: brightness(0.96); }
+:root :is(.btn, .solid, .ghost, .dark, .lang-toggle):active { transform: translate(1px, 1px); filter: drop-shadow(0.5px 1px 0 rgba(141, 128, 100, 0.24)); }
+:root :is(.btn, .solid, .ghost, .dark, .lang-toggle):focus-visible { outline: 2px solid var(--tab-on-edge); outline-offset: 3px; }
+:root :is(.btn, .solid, .ghost, .dark):disabled { opacity: 0.55; cursor: default; }
+/* on, and the buttons that commit */
+:root :is(.btn.is-on, .solid, .dark), :root :is(.btn.is-on, .solid, .dark):hover { color: #fbf6ea; background: none; }
+:root :is(.btn.is-on, .solid, .dark)::before { background: var(--tab-on-edge); }
+:root :is(.btn.is-on, .solid, .dark)::after { background: var(--tab-on); }
+:root .solid { --tab-on: #a8442f; --tab-on-edge: #86331f; }
+/* the paper of each kind of page */
+:root .actions:has([data-toggle]) .btn { --tab-paper: #e5d8cd; --tab-edge: #cbb9ab; --tab-ink: #6b4a3c; --tab-on: #a67b68; --tab-on-edge: #7c5747; }
+:root .actions:has([data-shelf]) .btn { --tab-paper: #dfcdb9; --tab-edge: #c0a88c; --tab-ink: #4f3a25; --tab-on: #8c6a47; --tab-on-edge: #6b4e31; }
+
+/* The lists that were columns of rounded boxes (a place's writers and books, My travels, My books) are ruled lines under one
+   heavier rule, like the gazetteer. The first-visit book page has its own list and is left alone. */
+.reader .place-list:not(.ob-page .place-list) { border-top: 1.5px solid var(--ink-title); margin-bottom: 4px; }
+.reader .place-list:not(.ob-page .place-list) button { margin: 0; padding: 7px 0 6px; border: 0; border-bottom: 1px solid var(--paper-line); border-radius: 0; background: none; box-shadow: none; font-size: 14px; line-height: 1.35; column-gap: 8px; }
+.reader .place-list:not(.ob-page .place-list) button:hover { box-shadow: none; }
+.reader .place-list:not(.ob-page .place-list) button:hover > span:not(.count) { color: #8c3b2e; text-decoration: underline; text-underline-offset: 2px; }
+.reader .place-list:not(.ob-page .place-list) .count { margin-top: 1px; font-size: 10.5px; }
+.reader .place-list:not(.ob-page .place-list) button:has(svg) .count { padding-left: 24px; }
