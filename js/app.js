@@ -2102,7 +2102,10 @@
     // on the world page the title already says "The World": the line under it describes the atlas
     // instead of repeating it (as on cartogram.earth); breadcrumbs start once you zoom in
     const parts = state.world ? [`<span class="crumb-sub">${t.worldSub}</span>`] : [`<button data-go="world">${t.crumbWorld}</button>`, `<button data-go="uk">${esc(countryLabel())}</button>`];
-    if (state.region) parts.push(`<button data-go="region">${esc(regionName(regions.get(state.region)))}</button>`);
+    // a place that bears its region's name (London in London, Vienna in Vienna): the region's crumb says what it is, in
+    // brackets, so the trail does not read "London › London" (12-24)
+    const twin = state.region && state.place && regionName(regions.get(state.region)) === placeName(places.get(state.place)), term = twin && (mounted.get(regionCountry.get(state.region)) || {}).cfg;
+    if (state.region) parts.push(`<button data-go="region">${esc(regionName(regions.get(state.region)))}${term && term.region_term ? (zh() ? `（${esc(term.region_term.zh)}）` : ` (${esc(term.region_term.en)})`) : ""}</button>`);
     if (state.place) parts.push(`<span>${esc(placeName(places.get(state.place)))}</span>`);
     if (state.book) parts.push(`<span>${esc(bookTitle(books.get(state.book)))}</span>`);
     if (state.author) parts.push(`<span>${esc(authorName(authors.get(state.author)))}</span>`);
@@ -2564,6 +2567,7 @@
   }
   // one such list: a heading and its places, the first five showing. The places come in the order given; count says how many
   // excerpts a place is credited with here. A book's page and an author's page list their places this way too (12-24).
+  // Only for lists the map at the left answers to (12-24): an author's books are not one, see authorBookList.
   function gazList(label, items, count) {
     if (!items.length) return "";
     const t = T(), SHOW = 5;
@@ -2806,6 +2810,8 @@
   reader.addEventListener("click", (e) => {
     const bk = e.target.closest("[data-shelf-book]");
     if (bk) return pullBook(bk);
+    const inPile = e.target.closest && e.target.closest("[data-pile-book]"); // a book in the pile on an author's page
+    if (inPile) { remember(); return openBook(inPile.dataset.pileBook); }
     const onMap = e.target.closest && e.target.closest(".rmap [data-region]"); // a region or its name on a country's small map
     if (onMap) { remember(); return openRegion(onMap.dataset.region, true); }
     const onMapPlace = e.target.closest && e.target.closest(".rmap [data-place]"); // a place's name on a region's small map
@@ -2814,6 +2820,7 @@
     if (!t) return;
     if (t.dataset.gzToggle !== undefined) { // the rest of a kind in a region's gazetteer: open or shut, the button always under the list
       const rest = t.previousElementSibling, open = rest.hidden; rest.hidden = !open; t.setAttribute("aria-expanded", String(open)); t.textContent = open ? t.dataset.less : t.dataset.more;
+      if (open && window.RA_SHELF && rest.classList.contains("book-pile")) RA_SHELF.fit(rest); // titles in a pile can only be fitted once it shows
       if (!open) t.scrollIntoView({ block: "nearest" }); // shut again: the button has moved up the page, keep it in sight
       return;
     }
@@ -2939,6 +2946,20 @@
     syncRoute();
     renderAuthor(aid);
   }
+  // An author's books are not an index (Ayla, 12-24: the ruled index is for lists the map at the left answers to; a writer's
+  // books have nothing there, and matter more than a key to the map). They are the books themselves, lying in a pile with
+  // their spines out, drawn by the pen of the shelf on My books (js/shelf.js, pile): a framed list with the years at the
+  // right "read like a menu", a typed catalogue card "like a student's". The author's name stands once, in the heading. In
+  // order of year when every book has a plain year (or "c. 1600"), else as the data has them. A book's thickness follows its
+  // length when its record has one (b.words; none has yet). More than twelve: the first ten, the rest a second pile behind "n more".
+  function authorBookList(t, a) {
+    if (!window.RA_SHELF || !RA_SHELF.pile) return `<h3>${t.authorBooksBy(esc(authorName(a)))}</h3><ul class="place-list">${a.books.map(bookRow).join("")}</ul>`;
+    const yr = (b) => { const m = /^(?:c\. ?)?(\d{3,4})(?![\d ]*(?:BC|s\b|th|st|nd|rd))/.exec(String(b.year || "")); return m ? Number(m[1]) : null; }; // 1949, c. 1600, 1934–1935; not 405 BC, 700s, 13th century
+    const list = a.books.every((b) => yr(b) !== null) ? [...a.books].sort((x, y) => yr(x) - yr(y)) : a.books, SHOW = 10;
+    const item = (b) => ({ id: b.id, title: (zh() ? b.title_zh || b.title : b.title) + (b.author !== a.name ? ` · ${zh() ? b.author_zh || b.author : b.author}` : ""), author: authorName(a), year: b.year, words: b.words });
+    const first = list.length > SHOW + 2 ? list.slice(0, SHOW) : list, rest = list.slice(first.length);
+    return `<h3>${t.authorBooksBy(esc(authorName(a)))}</h3><div class="book-pile">${RA_SHELF.pile(first.map(item))}</div>${rest.length ? `<div class="book-pile" hidden>${RA_SHELF.pile(rest.map(item))}</div><button class="gz-toggle" data-gz-toggle aria-expanded="false" data-more="${esc(t.blMore(rest.length))}" data-less="${esc(t.gzLess)}">${t.blMore(rest.length)}</button>` : ""}`;
+  }
   function renderAuthor(aid, keepScroll) {
     const t = T();
     const a = authors.get(aid);
@@ -2946,8 +2967,7 @@
     show(h(`
       <h2>${esc(authorName(a))}</h2>
       <p class="sub">${zh() ? `${esc(a.name)}，` : ""}${t.authorSub(a.books.length, ps.length)}</p>
-      <h3>${t.authorBooks}</h3>
-      <ul class="place-list">${a.books.map(bookRow).join("")}</ul>
+      ${authorBookList(t, a)}
       ${gazList(t.placesOnMap, ps, (p) => (linesByPlace.get(p.id) || []).length)}`), keepScroll);
   }
   function openBook(bid) {
@@ -3234,6 +3254,8 @@
   reader.addEventListener("keydown", (e) => {
     const bk = e.target.closest && e.target.closest("[data-shelf-book]");
     if (bk && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); pullBook(bk); }
+    const inPile = e.target.closest && e.target.closest("[data-pile-book]");
+    if (inPile && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); remember(); openBook(inPile.dataset.pileBook); }
     const onMap = e.target.closest && e.target.closest(".rmap [data-region]");
     if (onMap && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); remember(); openRegion(onMap.dataset.region, true); }
     const onMapPlace = e.target.closest && e.target.closest(".rmap [data-place]");

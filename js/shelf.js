@@ -263,8 +263,8 @@ window.RA_SHELF = (() => {
   // alike and a book never changes: layout, stamping colour, accent colour, a small device, and the title's lettering
   const ACCENTS = ["#3a2a22", "#7a2e22", "#2f3f55", "#33483a", "#c9a04a", "#efe3c8", "#8d5a3c"];
   const ON_DARK = ["#f8ecd2", "#e6c77e", "#f3d3c2", "#dbe7da", "#f8ecd2", "#e9d7ae"], ON_PALE = ["#3b2416", "#7a2e22", "#2f3f55", "#33483a", "#3b2416"];
-  function spine(b, x, y, w, h, lying) {
-    const [fill, dk, tint] = colourOf(b.author);
+  function spine(b, x, y, w, h, lying, opt) {   // opt (the pile, below): { col: its own colour set, maxFont: lettering up to this size }
+    const [fill, dk, tint] = (opt && opt.col) || colourOf(b.author);
     const k = hash(b.id), title = esc(b.title), pale = lum(fill) > 0.54;
     const layout = k % 8, device = (k >>> 3) % 6, typ = (k >>> 9) % 5;
     const stamp = (pale ? ON_PALE : ON_DARK)[(k >>> 6) % (pale ? ON_PALE.length : ON_DARK.length)];
@@ -322,7 +322,7 @@ window.RA_SHELF = (() => {
         g += `<text class="shelf-title" style="${face}fill:${tcol}" data-max="${lh - 5}" font-size="${Math.min(9.5 * shrink, fs)}" transform="translate(${lx + lw / 2} ${ly + lh / 2}) rotate(90)" text-anchor="middle" dominant-baseline="central">${title}</text>`;
       }
     } else {
-      g += `<text class="shelf-title" style="${face}fill:${tcol}" data-max="${lw - 5}" font-size="${(Math.min(8, lh * 0.8) * shrink).toFixed(1)}" x="${lx + lw / 2}" y="${ly + lh / 2 + 0.5}" text-anchor="middle" dominant-baseline="central">${title}</text>`;
+      g += `<text class="shelf-title" style="${face}fill:${tcol}" data-max="${lw - 5}" font-size="${(Math.min((opt && opt.maxFont) || 8, lh * 0.8) * shrink).toFixed(1)}" x="${lx + lw / 2}" y="${ly + lh / 2 + 0.5}" text-anchor="middle" dominant-baseline="central">${title}</text>`;
     }
     g += `<rect x="${x}" y="${y}" width="0" height="0" fill="${tint}"/>`;
     return g + `</g>`;
@@ -337,5 +337,42 @@ window.RA_SHELF = (() => {
       if (el.getComputedTextLength() > max) { el.setAttribute("textLength", max); el.setAttribute("lengthAdjust", "spacingAndGlyphs"); }
     }
   }
-  return { html, fit };
+  // An author's books as a pile on a table (12-24), for the author's page: the same books as on the shelf, drawn by the same pen,
+  // lying one on another with their spines out, in the order given (first on top). A book's thickness follows its length
+  // when the record has one (b.words), else a middling one from its id; its length along the table differs from book to
+  // book, and so does where it lies; each has a cloth of its own (on the shelf an author keeps one colour: here they are all
+  // one author's), never the same as the book above it, a cool one now and then. The year is pencilled beside each book.
+  // items: [{ id, title, author, year, words }]. Returns the markup; call fit(root) after, as for the shelf.
+  function pile(items) {
+    const PW = 300, L = 6, R = 262, TOP = 8;
+    let y = TOP, prev = null, cool = 0, s = "", px = null;
+    const rows = items.map((b, n) => {
+      const k = hash(b.id);
+      const t = b.words ? Math.round(Math.max(14, Math.min(40, 12 + b.words / 3400))) : 19 + (k % 10);
+      const w = Math.round((R - L) * (0.76 + ((k >>> 4) % 25) / 100));
+      // where it lies: a little in from the left, never more than 20, and never more than 12 to either side of the book above it
+      // (12-24: a book set far to one side of the rest looked placed on purpose)
+      let x = L + Math.min(R - L - w, Math.round(((k >>> 8) % 100) / 100 * 20));
+      if (px !== null) x = Math.max(L, Math.min(R - w, Math.max(px - 12, Math.min(px + 12, x))));
+      px = x;
+      let set = (n % 4 === 2 && cool++ % 2 === 0) ? COOL : PALETTE, i = (k >>> 2) % set.length;
+      if (set[i] === prev) i = (i + 1) % set.length;
+      prev = set[i];
+      const row = { b, x, y, w, t, col: set[i], k };
+      y += t + 0.4;
+      return row;
+    });
+    const base = y + 0.6, Hh = base + 12;
+    s += `<svg class="shelf shelf-pile" viewBox="0 0 ${PW} ${f1(Hh)}" xmlns="http://www.w3.org/2000/svg" role="list">` + DEFS;
+    // the table: one firm line, a fine one under it, and a little hatching where the pile stands
+    s += hatch(rows.length ? Math.min(...rows.map((r) => r.x)) + 4 : L, rows.length ? Math.max(...rows.map((r) => r.x + r.w)) - 2 : R, base + 1.2, 77);
+    for (const r of rows) {
+      // a book in the pile opens its page; it is not pulled out as one on the shelf is, so it carries another name
+      s += spine(r.b, r.x, r.y, r.w, r.t, true, { col: r.col, maxFont: 11.5 }).replace('data-shelf-book="', 'data-pile-book="');
+      if (r.b.year) s += `<text class="pile-year" x="${PW - 2}" y="${f1(r.y + r.t / 2 + 0.4)}" text-anchor="end" dominant-baseline="central">${esc(r.b.year)}</text><path d="${stroke(r.x + r.w + 4, r.y + r.t / 2, PW - 2 - String(r.b.year).length * 4.3 - 3, r.y + r.t / 2, r.k % 900, .25, 0)}" fill="none" stroke="${INK}" stroke-width=".3" stroke-dasharray=".4 2.2" stroke-linecap="round" opacity=".7"/>`;
+    }
+    s += sketch([[1, base], [PW - 1, base]], 4321, false, INK, HEAVY) + fine(stroke(3, base + 2.2, PW - 4, base + 2.2, 99, .3, 0), FINE, .6);
+    return s + `</svg>`;
+  }
+  return { html, fit, pile };
 })();
