@@ -348,7 +348,8 @@ window.RA_SHELF = (() => {
     let y = TOP, prev = null, cool = 0, s = "", px = null;
     const rows = items.map((b, n) => {
       const k = hash(b.id);
-      const t = b.words ? Math.round(Math.max(14, Math.min(40, 12 + b.words / 3400))) : 19 + (k % 10);
+      // b.short: a single poem, essay or story, not a volume (12-24): the thinnest there is
+      const t = b.short ? 13 : b.words ? Math.round(Math.max(13, Math.min(46, 5 + Math.sqrt(b.words) / 15))) : 19 + (k % 10);
       const w = Math.round((R - L) * (0.76 + ((k >>> 4) % 25) / 100));
       // where it lies: a little in from the left, never more than 20, and never more than 12 to either side of the book above it
       // (12-24: a book set far to one side of the rest looked placed on purpose)

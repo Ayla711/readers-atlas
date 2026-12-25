@@ -2956,7 +2956,7 @@
     if (!window.RA_SHELF || !RA_SHELF.pile) return `<h3>${t.authorBooksBy(esc(authorName(a)))}</h3><ul class="place-list">${a.books.map(bookRow).join("")}</ul>`;
     const yr = (b) => { const m = /^(?:c\. ?)?(\d{3,4})(?![\d ]*(?:BC|s\b|th|st|nd|rd))/.exec(String(b.year || "")); return m ? Number(m[1]) : null; }; // 1949, c. 1600, 1934–1935; not 405 BC, 700s, 13th century
     const list = a.books.every((b) => yr(b) !== null) ? [...a.books].sort((x, y) => yr(x) - yr(y)) : a.books, SHOW = 10;
-    const item = (b) => ({ id: b.id, title: (zh() ? b.title_zh || b.title : b.title) + (b.author !== a.name ? ` · ${zh() ? b.author_zh || b.author : b.author}` : ""), author: authorName(a), year: b.year, words: b.words });
+    const item = (b) => ({ id: b.id, title: (zh() ? b.title_zh || b.title : b.title) + (b.author !== a.name ? ` · ${zh() ? b.author_zh || b.author : b.author}` : ""), author: authorName(a), year: b.year, words: b.words, short: b.short });
     const first = list.length > SHOW + 2 ? list.slice(0, SHOW) : list, rest = list.slice(first.length);
     return `<h3>${t.authorBooksBy(esc(authorName(a)))}</h3><div class="book-pile">${RA_SHELF.pile(first.map(item))}</div>${rest.length ? `<div class="book-pile" hidden>${RA_SHELF.pile(rest.map(item))}</div><button class="gz-toggle" data-gz-toggle aria-expanded="false" data-more="${esc(t.blMore(rest.length))}" data-less="${esc(t.gzLess)}">${t.blMore(rest.length)}</button>` : ""}`;
   }
