@@ -345,7 +345,7 @@ window.RA_SHELF = (() => {
   // items: [{ id, title, author, year, words }]. Returns the markup; call fit(root) after, as for the shelf.
   function pile(items) {
     const PW = 300, L = 6, R = 262, TOP = 8;
-    let y = TOP, prev = null, cool = 0, s = "", px = null, pw = null;
+    let y = TOP, prev = null, cool = 0, s = "", px = null, pw = [];
     // the ids of a series differ in their last letter only, and hash() then differs in its low bits only: seven Harry Potters
     // came out as three of one length and four of another (12-25). The figures are stirred first, so one letter changes all.
     const stir = (h) => { h ^= h >>> 16; h = Math.imul(h, 0x85ebca6b); h ^= h >>> 13; h = Math.imul(h, 0xc2b2ae35); return (h ^ (h >>> 16)) >>> 0; };
@@ -353,15 +353,15 @@ window.RA_SHELF = (() => {
       const k = stir(hash(b.id));
       // b.short: a single poem, essay or story, not a volume (12-24): the thinnest there is
       const t = b.short ? 13 : b.words ? Math.round(Math.max(13, Math.min(46, 5 + Math.sqrt(b.words) / 15))) : 19 + (k % 10);
+      // two books one on the other may be of a length, as in any pile; a third may not (12-25: a block of books of one
+      // length and then a block of another is what must never be seen, and chance alone gave Jane Austen four): it is
+      // drawn 16 to 31 shorter or longer, to whichever side there is room
       let w = Math.round((R - L) * (0.76 + ((k >>> 4) % 25) / 100));
-      // never the length of the book above it, nor near it: at least 9 apart, to whichever side there is room
-      if (pw !== null && Math.abs(w - pw) < 9) { const d = 9 + (k >>> 12) % 8, lo = Math.round((R - L) * 0.76); w = (w >= pw ? pw + d <= R - L : pw - d < lo) ? pw + d : pw - d; }
-      pw = w;
+      if (pw.length === 2 && Math.max(w, pw[0], pw[1]) - Math.min(w, pw[0], pw[1]) < 16) { const d = 16 + (k >>> 12) % 16, m = (pw[0] + pw[1]) / 2; w = Math.round(m - d >= (R - L) * 0.76 ? m - d : m + d); }
       // where it lies: a little in from the left, never more than 20, and never more than 12 to either side of the book above it
       // (12-24: a book set far to one side of the rest looked placed on purpose)
       let x = L + Math.min(R - L - w, Math.round(((k >>> 8) % 100) / 100 * 20));
       if (px !== null) x = Math.max(L, Math.min(R - w, Math.max(px - 12, Math.min(px + 12, x))));
-      if (px !== null && Math.abs(x - px) < 3) x = Math.max(L, Math.min(R - w, x + (px + 4 <= R - w ? 4 : -4)));
       px = x;
       let set = (n % 4 === 2 && cool++ % 2 === 0) ? COOL : PALETTE, i = (k >>> 2) % set.length;
       if (set[i] === prev) i = (i + 1) % set.length;
@@ -371,7 +371,8 @@ window.RA_SHELF = (() => {
       // What is still long gets its room from the book, which is drawn shorter.
       const yr = String(b.year || "").replace(/\s*\([^)]*\)/g, "").split(/[;,]/)[0].replace(/^written\s+/i, "").replace(/century/g, "c.").trim();
       const room = PW - 2 - yr.length * 4.3 - 5;
-      if (yr && x + w > room) { w = Math.max(150, Math.round(room - x)); pw = w; }
+      if (yr && x + w > room) w = Math.max(150, Math.round(room - x));
+      pw = [pw[pw.length - 1], w].filter((v) => v != null);
       const row = { b, x, y, w, t, col: set[i], k, yr };
       y += t + 0.4;
       return row;
