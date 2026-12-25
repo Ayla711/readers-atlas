@@ -2465,6 +2465,10 @@
       ${boxes.map((b) => `<g class="rm-label" ${b.part.attr} tabindex="0" role="button" aria-label="${esc(b.part.aria)}">${name(b.tx, b.x + BW / 2, by + BH + 13, "middle")}${sub(b.part.sub, b.x + BW / 2, by + BH + 13 + (b.tx.length - 1) * 11 + 10, "middle")}</g>`).join("")}
     </svg>`;
   }
+  // Lands that have an entry of their own in the atlas but belong with another country (their own names say whose they are):
+  // on that country's small map each gets a box under the map, beside its far-off parts, drawn from the world's outline; a
+  // click opens the land's own page. (The Isle of Man is a Crown Dependency, not part of the United Kingdom: it stays out.)
+  const DEPENDENTS = { us: ["hi", "pr"], dk: ["gl", "fo"], fr: ["pf"] };
   const rmapOf = (been, n) => `<tspan${been ? ' class="is-on"' : ""}>${been}</tspan> / ${n}`;
   function regionsMap(t, m) {
     const z = zh(), g = rmapGeo(m), code = m.cfg.code;
@@ -2474,9 +2478,13 @@
     const named = [...g.main.regs].sort(order).slice(0, rmapWide(g.main.box) ? 10 : 16);
     const rest = g.main.regs.filter((r) => !named.includes(r)).sort((a, b) => stat.get(b.id).n - stat.get(a.id).n || regionName(a).localeCompare(regionName(b)));
     const say = (r) => `${regionName(r)}: ${t.hereOfPlain(stat.get(r.id).been, stat.get(r.id).n)}`, title = t.introRegions(countryShort(m.cfg), z ? m.cfg.region_term.zh : m.cfg.region_term.en, m.geo.regions.length);
+    const deps = (DEPENDENTS[code] || []).map((dc) => { const cfg = COUNTRIES.find((c) => c.code === dc), w = cfg && WORLD.find((x) => x.id === cfg.iso); if (!w) return null;
+      let box = [1e9, 1e9, -1e9, -1e9]; for (const ring of w.g) for (const p of ring) { const x = g.lon(p[0]); box = [Math.min(box[0], x), Math.min(box[1], p[1]), Math.max(box[2], x), Math.max(box[3], p[1])]; }
+      const name = countryShort(cfg).replace(/\s*[（(].*$/, ""), n = (cfg.stats && cfg.stats.places) || 0, there = mounted.has(dc), been = there ? [...places.values()].filter((p) => p.country === dc && me.visited.has(p.id)).length : 0;
+      return { area: { id: `dep:${dc}`, rings: w.g, on: been > 0, attr: `data-country="${dc}"`, title: countryShort(cfg) }, inset: { box, ids: [`dep:${dc}`], name, sub: there ? rmapOf(been, n) : String(n), attr: `data-country="${dc}"`, aria: `${countryShort(cfg)}: ${t.placesN ? t.placesN(n) : n}` } }; }).filter(Boolean);
     const svg = leaderMap({ key: code, lon: g.lon, aria: title, main: { box: g.main.box, ids: g.main.regs.map((r) => r.id) },
-      insets: g.insets.map((part) => ({ box: part.box, ids: part.regs.map((r) => r.id), name: part.regs.map(regionName).join(z ? "、" : ", "), sub: rmapOf(part.regs.reduce((n, r) => n + stat.get(r.id).been, 0), part.regs.reduce((n, r) => n + stat.get(r.id).n, 0)), attr: `data-region="${part.regs[0].id}"`, aria: part.regs.map(say).join("; ") })),
-      areas: m.geo.regions.map((r) => ({ id: r.id, rings: r.outline, on: stat.get(r.id).been > 0, attr: `data-region="${r.id}"`, title: say(r) })),
+      insets: deps.map((d) => d.inset).concat(g.insets.map((part) => ({ box: part.box, ids: part.regs.map((r) => r.id), name: part.regs.map(regionName).join(z ? "、" : ", "), sub: rmapOf(part.regs.reduce((n, r) => n + stat.get(r.id).been, 0), part.regs.reduce((n, r) => n + stat.get(r.id).n, 0)), attr: `data-region="${part.regs[0].id}"`, aria: part.regs.map(say).join("; ") }))).sort((a, b) => a.box[0] - b.box[0]),
+      areas: m.geo.regions.map((r) => ({ id: r.id, rings: r.outline, on: stat.get(r.id).been > 0, attr: `data-region="${r.id}"`, title: say(r) })).concat(deps.map((d) => d.area)),
       labels: named.map((r) => ({ name: regionName(r), lon: r.centroid[0], lat: r.centroid[1], sub: rmapOf(stat.get(r.id).been, stat.get(r.id).n), attr: `data-region="${r.id}"`, aria: say(r) })),
       dots: mine.map((p) => ({ lon: p.lon, lat: p.lat, on: me.visited.has(p.id), area: p.region })) });
     const beenAll = mine.filter((p) => me.visited.has(p.id)).length;
@@ -2816,6 +2824,8 @@
     if (onMap) { remember(); return openRegion(onMap.dataset.region, true); }
     const onMapPlace = e.target.closest && e.target.closest(".rmap [data-place]"); // a place's name on a region's small map
     if (onMapPlace) { remember(); return openPlace(onMapPlace.dataset.place, true); }
+    const onMapLand = e.target.closest && e.target.closest(".rmap [data-country]"); // a land with its own entry (Hawaii on the United States' map)
+    if (onMapLand) return openCountry(onMapLand.dataset.country);
     const t = e.target.closest("button");
     if (!t) return;
     if (t.dataset.gzToggle !== undefined) { // the rest of a kind in a region's gazetteer: open or shut, the button always under the list
@@ -3260,6 +3270,8 @@
     if (onMap && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); remember(); openRegion(onMap.dataset.region, true); }
     const onMapPlace = e.target.closest && e.target.closest(".rmap [data-place]");
     if (onMapPlace && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); remember(); openPlace(onMapPlace.dataset.place, true); }
+    const onMapLand = e.target.closest && e.target.closest(".rmap [data-country]");
+    if (onMapLand && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openCountry(onMapLand.dataset.country); }
   });
   // on a country's small map a region and its name light together
   const rmapHot = (e) => { const svg = e.target.closest && e.target.closest(".rmap"); reader.querySelectorAll(".rmap .is-hot").forEach((x) => x.classList.remove("is-hot")); const on = svg && e.type !== "mouseout" && e.type !== "focusout" && e.target.closest("[data-region]"); if (on) svg.querySelectorAll(`[data-region="${on.dataset.region}"]`).forEach((x) => x.classList.add("is-hot")); };

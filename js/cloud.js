@@ -64,8 +64,9 @@
   let editingName = false;   // the account card shows the name; the pencil beside it opens the field
   function paintButton() {
     if (!btn) return;
-    btn.hidden = !user;
-    if (!user) { btn.innerHTML = ""; return; }
+    btn.hidden = false;
+    // nobody signed in (12-24): the same round place holds a grey figure, and a click there opens the sign-in
+    if (!user) { btn.innerHTML = `<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13.25" fill="#fff" stroke="#d0d0d0" stroke-width="1"/><circle cx="14" cy="11.2" r="4.3" fill="#b4b4b4"/><path d="M5.6 23.4c1.2-4.3 4.4-6.4 8.4-6.4s7.2 2.1 8.4 6.4A13.2 13.2 0 0 1 14 27.2a13.2 13.2 0 0 1-8.4-3.8z" fill="#b4b4b4"/></svg>`; btn.setAttribute("aria-label", T().acctSignIn); btn.title = T().acctSignIn; return; }
     btn.innerHTML = P(mine(), 28);
     btn.setAttribute("aria-label", T().acctTitle);
     btn.title = T().acctTitle;
@@ -163,7 +164,7 @@
     editingName = false; paint();
     const pen = dlg.querySelector("[data-acct='name-edit']"); if (pen) pen.focus();
   });
-  if (btn) btn.addEventListener("click", () => { view = "account"; message = ""; pending = null; editingName = false; paint(); dlg.showModal(); });
+  if (btn) btn.addEventListener("click", () => { if (!user) return open(); view = "account"; message = ""; pending = null; editingName = false; paint(); dlg.showModal(); });
   dlg.addEventListener("submit", async (e) => {
     // only the two sign-in forms are handled here; the account card has nothing to submit
     if (e.target.id !== "account-email" && e.target.id !== "account-code") return;
