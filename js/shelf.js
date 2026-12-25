@@ -345,21 +345,34 @@ window.RA_SHELF = (() => {
   // items: [{ id, title, author, year, words }]. Returns the markup; call fit(root) after, as for the shelf.
   function pile(items) {
     const PW = 300, L = 6, R = 262, TOP = 8;
-    let y = TOP, prev = null, cool = 0, s = "", px = null;
+    let y = TOP, prev = null, cool = 0, s = "", px = null, pw = null;
+    // the ids of a series differ in their last letter only, and hash() then differs in its low bits only: seven Harry Potters
+    // came out as three of one length and four of another (12-25). The figures are stirred first, so one letter changes all.
+    const stir = (h) => { h ^= h >>> 16; h = Math.imul(h, 0x85ebca6b); h ^= h >>> 13; h = Math.imul(h, 0xc2b2ae35); return (h ^ (h >>> 16)) >>> 0; };
     const rows = items.map((b, n) => {
-      const k = hash(b.id);
+      const k = stir(hash(b.id));
       // b.short: a single poem, essay or story, not a volume (12-24): the thinnest there is
       const t = b.short ? 13 : b.words ? Math.round(Math.max(13, Math.min(46, 5 + Math.sqrt(b.words) / 15))) : 19 + (k % 10);
-      const w = Math.round((R - L) * (0.76 + ((k >>> 4) % 25) / 100));
+      let w = Math.round((R - L) * (0.76 + ((k >>> 4) % 25) / 100));
+      // never the length of the book above it, nor near it: at least 9 apart, to whichever side there is room
+      if (pw !== null && Math.abs(w - pw) < 9) { const d = 9 + (k >>> 12) % 8, lo = Math.round((R - L) * 0.76); w = (w >= pw ? pw + d <= R - L : pw - d < lo) ? pw + d : pw - d; }
+      pw = w;
       // where it lies: a little in from the left, never more than 20, and never more than 12 to either side of the book above it
       // (12-24: a book set far to one side of the rest looked placed on purpose)
       let x = L + Math.min(R - L - w, Math.round(((k >>> 8) % 100) / 100 * 20));
       if (px !== null) x = Math.max(L, Math.min(R - w, Math.max(px - 12, Math.min(px + 12, x))));
+      if (px !== null && Math.abs(x - px) < 3) x = Math.max(L, Math.min(R - w, x + (px + 4 <= R - w ? 4 : -4)));
       px = x;
       let set = (n % 4 === 2 && cool++ % 2 === 0) ? COOL : PALETTE, i = (k >>> 2) % set.length;
       if (set[i] === prev) i = (i + 1) % set.length;
       prev = set[i];
-      const row = { b, x, y, w, t, col: set[i], k };
+      // the year pencilled beside it is the short of what the record says (12-25: "1879–1880 (written); 1884 (Geneva)" ran
+      // over the book): nothing in brackets, nothing after a semicolon or comma, "century" as "c."; the book's page has it whole.
+      // What is still long gets its room from the book, which is drawn shorter.
+      const yr = String(b.year || "").replace(/\s*\([^)]*\)/g, "").split(/[;,]/)[0].replace(/^written\s+/i, "").replace(/century/g, "c.").trim();
+      const room = PW - 2 - yr.length * 4.3 - 5;
+      if (yr && x + w > room) { w = Math.max(150, Math.round(room - x)); pw = w; }
+      const row = { b, x, y, w, t, col: set[i], k, yr };
       y += t + 0.4;
       return row;
     });
@@ -370,7 +383,7 @@ window.RA_SHELF = (() => {
     for (const r of rows) {
       // a book in the pile opens its page; it is not pulled out as one on the shelf is, so it carries another name
       s += spine(r.b, r.x, r.y, r.w, r.t, true, { col: r.col, maxFont: 11.5 }).replace('data-shelf-book="', 'data-pile-book="');
-      if (r.b.year) s += `<text class="pile-year" x="${PW - 2}" y="${f1(r.y + r.t / 2 + 0.4)}" text-anchor="end" dominant-baseline="central">${esc(r.b.year)}</text><path d="${stroke(r.x + r.w + 4, r.y + r.t / 2, PW - 2 - String(r.b.year).length * 4.3 - 3, r.y + r.t / 2, r.k % 900, .25, 0)}" fill="none" stroke="${INK}" stroke-width=".3" stroke-dasharray=".4 2.2" stroke-linecap="round" opacity=".7"/>`;
+      if (r.yr) s += `<text class="pile-year" x="${PW - 2}" y="${f1(r.y + r.t / 2 + 0.4)}" text-anchor="end" dominant-baseline="central">${esc(r.yr)}</text><path d="${stroke(r.x + r.w + 4, r.y + r.t / 2, PW - 2 - r.yr.length * 4.3 - 3, r.y + r.t / 2, r.k % 900, .25, 0)}" fill="none" stroke="${INK}" stroke-width=".3" stroke-dasharray=".4 2.2" stroke-linecap="round" opacity=".7"/>`;
     }
     s += sketch([[1, base], [PW - 1, base]], 4321, false, INK, HEAVY) + fine(stroke(3, base + 2.2, PW - 4, base + 2.2, 99, .3, 0), FINE, .6);
     return s + `</svg>`;
