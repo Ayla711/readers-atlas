@@ -646,13 +646,18 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 [data-jump-to] { scroll-margin-top: 48px; } /* clear of the sticky back link when a ticket jumps here */
 /* ---- a country's regions as a small map (12-24): see regionsMap() in app.js ---- */
 .reader h3.rmap-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
-.rmap-head b { font: 500 11px/1 var(--font-mono); letter-spacing: 0.04em; color: var(--ink-soft); }
+.rmap-head b { flex: none; white-space: nowrap; font: 500 11px/1 var(--font-mono); letter-spacing: 0.04em; color: var(--ink-soft); }
 .rmap { display: block; width: 100%; height: auto; margin: 4px 0 0; overflow: visible; --rm-land: #efe6d2; --rm-been: #e9cdb6; --rm-hot: #e0bfa0; --rm-line: #b8a98c; --rm-lead: #7c6a55; --rm-red: var(--accent, #b5412f); }
 .rmap [data-region], .rmap [data-place] { cursor: pointer; }
 .rmap .rm-label[data-place]:hover .rm-name { fill: var(--rm-red); }
 .rmap .rm-land { fill: var(--rm-land); stroke: var(--rm-line); stroke-width: 0.6; stroke-linejoin: round; transition: fill 0.15s; }
 .rmap .rm-land.is-been { fill: var(--rm-been); }
 .rmap .rm-land.is-hot, .rmap .rm-land:hover { fill: var(--rm-hot); }
+/* a region filled from its closed shapes, its border drawn apart (.rm-edge): the fill's own line only shuts the seams between its parts */
+.rmap .rm-fill { stroke: var(--rm-land); }
+.rmap .rm-fill.is-been { stroke: var(--rm-been); }
+.rmap .rm-fill.is-hot, .rmap .rm-fill:hover { stroke: var(--rm-hot); }
+.rmap .rm-edge { fill: none; stroke: var(--rm-line); stroke-width: 0.6; stroke-linejoin: round; stroke-linecap: round; }
 .rmap .rm-box { fill: none; stroke: var(--rm-line); stroke-width: 0.7; }
 .rmap .rm-pt { fill: #8a7a62; opacity: 0.34; }
 .rmap .rm-been { fill: var(--rm-red); stroke: var(--paper-raised); stroke-width: 0.7; }

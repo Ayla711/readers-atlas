@@ -2419,6 +2419,12 @@
     const pathOf = (f, a) => { const key = `${spec.key}|${a.id}|${f.s.toFixed(4)}|${num(f.X(0))}|${num(f.Y(0))}`; if (rmapPathCache.has(key)) return rmapPathCache.get(key);
       const d = a.rings.map((ring) => { let s = "", lx = null, ly = null, n = 0; for (const p of ring) { const x = Math.round(f.X(p[0]) * 4) / 4, y = Math.round(f.Y(p[1]) * 4) / 4; if (x === lx && y === ly) continue; s += (s ? "L" : "M") + x + "," + y; lx = x; ly = y; n++; } return n > 2 ? s + "Z" : ""; }).join("");
       rmapPathCache.set(key, d); return d; };
+    // a region's border is a set of lines that do not each come back to where they began (tools/build_geo.py chains the edges
+    // one region alone has): closed as rings they cut across the land (12-26, Western Australia). So an area that has `lines`
+    // is filled from its closed rings and its border is drawn from the lines, left open.
+    const edgeOf = (f, a) => { const key = `${spec.key}|${a.id}|e|${f.s.toFixed(4)}|${num(f.X(0))}|${num(f.Y(0))}`; if (rmapPathCache.has(key)) return rmapPathCache.get(key);
+      const d = a.lines.map((line) => { let s = "", lx = null, ly = null, n = 0; for (const p of line) { const x = Math.round(f.X(p[0]) * 4) / 4, y = Math.round(f.Y(p[1]) * 4) / 4; if (x === lx && y === ly) continue; s += (s ? "L" : "M") + x + "," + y; lx = x; ly = y; n++; } return n > 1 ? s : ""; }).join("");
+      rmapPathCache.set(key, d); return d; };
     // a name on at most two lines of about `room` px
     const lines = (str, room) => { const per = Math.max(3, Math.floor(room / (/[\u3000-\u9fff]/.test(str) ? 10.8 : 5.7))); if (str.length <= per) return [str];
       let a = "", b = ""; if (!str.includes(" ")) { const cut = Math.min(per, Math.ceil(str.length / 2)); a = str.slice(0, cut); b = str.slice(cut); } else { for (const w of str.split(" ")) { if (!b && (a + " " + w).trim().length <= per) a = (a + " " + w).trim(); else b = (b + " " + w).trim(); } if (!a) { a = b; b = ""; } }
@@ -2453,13 +2459,14 @@
     const boxes = ins.map((part, i) => { const x = bx0 + i * (BW + 8); return { f: frame(part, x + 6, by + 5, BW - 12, BH - 10), x, part, tx: lines(part.name, BW) }; });
     if (boxes.length) H = by + BH + 6 + Math.max(...boxes.map((b) => b.tx.length)) * 11 + 12;
     const frames = [main, ...boxes.map((b) => b.f)], frameOf = (id) => frames.find((f) => f.ids.has(id)) || main;
-    const land = (a) => `<path class="rm-land${a.on ? " is-been" : ""}" ${a.attr || ""} d="${pathOf(frameOf(a.id), a)}">${a.title ? `<title>${esc(a.title)}</title>` : ""}</path>`;
+    const edge = (a) => (a.lines ? `<path class="rm-edge" d="${edgeOf(frameOf(a.id), a)}"/>` : "");
+    const land = (a) => `<path class="rm-land${a.lines ? " rm-fill" : ""}${a.on ? " is-been" : ""}" ${a.attr || ""} d="${pathOf(frameOf(a.id), a)}">${a.title ? `<title>${esc(a.title)}</title>` : ""}</path>`;
     const dot = (p) => { const f = frameOf(p.area); return `<circle class="${p.on ? "rm-been" : "rm-pt"}" cx="${num(f.X(p.lon))}" cy="${num(f.Y(p.lat))}" r="${p.on ? 2.6 : 0.9}"/>`; };
     const sub = (html, x, y, anchor) => `<text class="rm-n" x="${num(x)}" y="${num(y)}" text-anchor="${anchor}">${html}</text>`;
     const name = (tx, x, y, anchor) => `<text class="rm-name" x="${num(x)}" y="${num(y)}" text-anchor="${anchor}">${tx.map((l, i) => `<tspan x="${num(x)}" dy="${i ? 11 : 0}">${esc(l)}</tspan>`).join("")}</text>`;
     return `<svg class="rmap" viewBox="0 0 ${W} ${Math.ceil(H)}" role="group" aria-label="${esc(spec.aria)}">
-      <g>${spec.areas.filter((a) => frameOf(a.id) === main).map(land).join("")}</g>
-      ${boxes.map((b) => `<rect class="rm-box" x="${num(b.x)}" y="${num(by)}" width="${num(BW)}" height="${BH}"/><g>${spec.areas.filter((a) => frameOf(a.id) === b.f).map(land).join("")}</g>`).join("")}
+      <g>${spec.areas.filter((a) => frameOf(a.id) === main).map(land).join("")}</g><g pointer-events="none">${spec.areas.filter((a) => frameOf(a.id) === main).map(edge).join("")}</g>
+      ${boxes.map((b) => `<rect class="rm-box" x="${num(b.x)}" y="${num(by)}" width="${num(BW)}" height="${BH}"/><g>${spec.areas.filter((a) => frameOf(a.id) === b.f).map(land).join("")}</g><g pointer-events="none">${spec.areas.filter((a) => frameOf(a.id) === b.f).map(edge).join("")}</g>`).join("")}
       <g pointer-events="none">${spec.dots.filter((p) => !p.on).map(dot).join("")}${spec.dots.filter((p) => p.on).map(dot).join("")}</g>
       ${labels.map((l) => `<g class="rm-label" ${l.r.attr} tabindex="0" role="button" aria-label="${esc(l.r.aria)}"><path class="rm-lead" d="${l.lead}"/><circle class="rm-end" cx="${num(l.dot[0])}" cy="${num(l.dot[1])}" r="1.3"/>${name(l.tx, l.x, l.y, l.anchor)}${sub(l.r.sub, l.x, l.y + (l.tx.length - 1) * 11 + 10, l.anchor)}</g>`).join("")}
       ${boxes.map((b) => `<g class="rm-label" ${b.part.attr} tabindex="0" role="button" aria-label="${esc(b.part.aria)}">${name(b.tx, b.x + BW / 2, by + BH + 13, "middle")}${sub(b.part.sub, b.x + BW / 2, by + BH + 13 + (b.tx.length - 1) * 11 + 10, "middle")}</g>`).join("")}
@@ -2484,7 +2491,7 @@
       return { area: { id: `dep:${dc}`, rings: w.g, on: been > 0, attr: `data-country="${dc}"`, title: countryShort(cfg) }, inset: { box, ids: [`dep:${dc}`], name, sub: there ? rmapOf(been, n) : String(n), attr: `data-country="${dc}"`, aria: `${countryShort(cfg)}: ${t.placesN ? t.placesN(n) : n}` } }; }).filter(Boolean);
     const svg = leaderMap({ key: code, lon: g.lon, aria: title, main: { box: g.main.box, ids: g.main.regs.map((r) => r.id) },
       insets: deps.map((d) => d.inset).concat(g.insets.map((part) => ({ box: part.box, ids: part.regs.map((r) => r.id), name: part.regs.map(regionName).join(z ? "、" : ", "), sub: rmapOf(part.regs.reduce((n, r) => n + stat.get(r.id).been, 0), part.regs.reduce((n, r) => n + stat.get(r.id).n, 0)), attr: `data-region="${part.regs[0].id}"`, aria: part.regs.map(say).join("; ") }))).sort((a, b) => a.box[0] - b.box[0]),
-      areas: m.geo.regions.map((r) => ({ id: r.id, rings: r.outline, on: stat.get(r.id).been > 0, attr: `data-region="${r.id}"`, title: say(r) })).concat(deps.map((d) => d.area)),
+      areas: m.geo.regions.map((r) => { const closed = m.geo.units.filter((u) => u.r === r.id).flatMap((u) => u.g); return closed.length ? { id: r.id, rings: closed, lines: r.outline } : { id: r.id, rings: r.outline }; }).map((a, i) => ({ ...a, on: stat.get(a.id).been > 0, attr: `data-region="${a.id}"`, title: say(m.geo.regions[i]) })).concat(deps.map((d) => d.area)),
       labels: named.map((r) => ({ name: regionName(r), lon: r.centroid[0], lat: r.centroid[1], sub: rmapOf(stat.get(r.id).been, stat.get(r.id).n), attr: `data-region="${r.id}"`, aria: say(r) })),
       dots: mine.map((p) => ({ lon: p.lon, lat: p.lat, on: me.visited.has(p.id), area: p.region })) });
     const beenAll = mine.filter((p) => me.visited.has(p.id)).length;
@@ -2499,7 +2506,7 @@
   // most excerpts, 14 at most (10 when the region is wide). A click on a name opens the place. The full list follows as before.
   function regionMap(t, r, ps) {
     const m = mounted.get(regionCountry.get(r.id)); if (!m || !ps.length) return "";
-    const units = m.geo.units.filter((u) => u.r === r.id), parts = units.length > 1 ? units.map((u, i) => ({ id: `${r.id}:${i}`, rings: u.g, n: u.n })) : [{ id: r.id, rings: r.outline, n: "" }];
+    const units = m.geo.units.filter((u) => u.r === r.id), parts = units.length > 1 ? units.map((u, i) => ({ id: `${r.id}:${i}`, rings: u.g, n: u.n })) : units.length ? [{ id: r.id, rings: units[0].g, lines: r.outline, n: "" }] : [{ id: r.id, rings: r.outline, n: "" }];
     const g = rmapGeo(m), b = r.bbox, whole = b[0] < 0 && b[2] > 0 && g.lon(-1) > 0; // (a region lying across the antimeridian is drawn in its eastern frame)
     const box = whole ? [Math.min(...r.outline.flat().map((p) => g.lon(p[0]))), b[1], Math.max(...r.outline.flat().map((p) => g.lon(p[0]))), b[3]] : [g.lon(b[0]), b[1], g.lon(b[2]), b[3]];
     const been = ps.filter((p) => me.visited.has(p.id));
@@ -2508,7 +2515,7 @@
     const named = [...ps].sort((a, c) => me.visited.has(c.id) - me.visited.has(a.id) || count(c) - count(a) || placeName(a).localeCompare(placeName(c))).slice(0, rmapWide(box) ? 10 : 14);
     const under = (p) => (me.visited.has(p.id) ? `<tspan class="is-on">${t.rmapBeen}</tspan>` : esc(count(p) ? t.excerpts(count(p)) : typeLabel(p.place_type)));
     const svg = leaderMap({ key: `r:${r.id}`, lon: g.lon, aria: regionName(r), main: { box, ids: parts.map((a) => a.id) }, insets: [],
-      areas: parts.map((a) => ({ id: a.id, rings: a.rings, on: a.on, attr: "", title: a.n })),
+      areas: parts.map((a) => ({ id: a.id, rings: a.rings, lines: a.lines, on: a.on, attr: "", title: a.n })),
       labels: named.map((p) => ({ name: placeName(p), lon: p.lon, lat: p.lat, sub: under(p), attr: `data-place="${p.id}"`, aria: placeName(p) })),
       dots: ps.map((p) => ({ lon: p.lon, lat: p.lat, on: me.visited.has(p.id), area: parts[0].id })) });
     return `<h3 class="rmap-head"><span>${t.herePlaces}</span><b>${been.length} / ${ps.length}</b></h3>
