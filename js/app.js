@@ -89,8 +89,13 @@
 
   // ---------- projection (Web Mercator, world = 1000 units wide) ----------
   const W = 1000;
+  // The map stops at 85 deg N and at SOUTH. Mercator gives the last three degrees to 85 deg S as much height as it gives
+  // the fifteen from 60 to 75, all of it ice with nothing marked on it, and Antarctica stood far taller than on other maps
+  // (Ayla, 12-26). Nothing the atlas has lies beyond 82 deg S but the Pole, which no such map can show where it is: it
+  // stands on the last line, as it did at 85.
+  const SOUTH = -82;
   function project(lon, lat) {
-    const phi = Math.max(-85, Math.min(85, lat)) * Math.PI / 180;
+    const phi = Math.max(SOUTH, Math.min(85, lat)) * Math.PI / 180;
     return [
       (lon + 180) / 360 * W,
       W / (2 * Math.PI) * (Math.PI - Math.log(Math.tan(Math.PI / 4 + phi / 2))),
@@ -102,7 +107,7 @@
     for (let i = 0; i < ring.length; i++) {
       const [x, y0] = project(ring[i][0], ring[i][1]);
       // Antarctica's outline is closed by an edge along the pole, which Mercator cannot reach: that edge is drawn
-      // well below 85 deg S (where project() stops), so the land runs off the bottom of the map and does not end in a line
+      // well below SOUTH (where project() stops), so the land runs off the bottom of the map and does not end in a line
       const y = ring[i][1] <= -89.9 ? POLE_Y : y0;
       d += (i ? "L" : "M") + x.toFixed(2) + "," + y.toFixed(2);
     }
@@ -1611,7 +1616,15 @@
     }
     applyView();
   }
-  function zoomCountry(cfg, animate, dur) { fitBounds(...cfg.bounds, 30, animate, dur); }
+  // A country that reaches the foot of the map (Antarctica) and is fitted by its width has room to spare above and below it:
+  // centred, half of that room lay under the Pole as bare land. It is set down so that the last line is 56 px from the
+  // foot of the window (on a phone, where the legend lies across the foot of the map, clear above the legend), and the room
+  // goes to the sea north of it.
+  function zoomCountry(cfg, animate, dur) {
+    const v = boundsView(...cfg.bounds, 30);
+    if (cfg.bounds[1] <= SOUTH) { const low = size()[1] - (window.innerWidth <= 900 ? chromeInsets().b : 56) - v.k * project(0, cfg.bounds[1])[1]; if (low > v.y) v.y = low; }
+    tween(v, animate, dur);
+  }
   const WORLD_BOUNDS = [-170, -58, 180, 78];
   // the world page: Natural Earth cuts Russia (and Fiji) at the 180° line, so the view is centred on 0° and
   // keeps WORLD_EDGE degrees inside ±180 on both sides; the cut edges stay off screen (12-05). If the window
