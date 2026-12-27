@@ -3160,3 +3160,9 @@ Please do not upload an updated image here without consultation with the Author.
 | Kelmscott Manor | No Swan So Fine | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Kelmscott_Manor,_April_2022_11.jpg) |
 | Southport Island, Maine | Ted Kerwin | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Hendricks_Head_Light_-_Southport_Maine.jpg) |
 | City Lights Booksellers, San Francisco | Coolcaesar | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:City_Lights_Booksellers.jpg) |
+| Royal Observatory, Greenwich | Adusha | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Royal_observatory_Greenwich.JPG) |
+| Holyrood Palace, Edinburgh | 瑞丽江的河水 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Holyrood_Palace_-_aerial_-_2025-04-19_01_(cropped).jpg) |
+| Leith Central station, Leith Walk | LHOON | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Leith_Central_Station.jpg) |
+| Oregon State Hospital, Salem | Josh Partee | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5) | [Commons](https://commons.wikimedia.org/wiki/File:OSH-JoshPartee-8840-west-facade.jpg) |
+| Circus Circus, Las Vegas Strip | Alexander Migl | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Las_Vegas_Circus_Circus_P4220697.jpg) |
+| Palais-Royal, Paris | Beata Poznań | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Jardin_du_Palais-Royal,_30_August_2013.jpg) |
