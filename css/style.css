@@ -677,6 +677,9 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 .rmap-key .k-pt { width: 4px; height: 4px; border-radius: 50%; background: #8a7a62; opacity: 0.5; }
 .rmap-key .k-land { width: 12px; height: 8px; background: #e9cdb6; border: 1px solid #b8a98c; }
 /* the regions that have no name on the map, as an index in two columns */
+/* the world of places been (My travels): at this size the usual wash of a region been in hardly shows against the land, so a country been in is filled a shade deeper */
+.been-map .rmap { --rm-been: #dfb596; --rm-hot: #d6a482; }
+.been-map .rmap-key .k-land { background: #dfb596; }
 .rmap-index { margin: 10px 0 0; padding: 0; list-style: none; columns: 2; column-gap: 16px; }
 .rmap-index li { break-inside: avoid; }
 .rmap-index button { all: unset; box-sizing: border-box; display: flex; align-items: baseline; gap: 5px; width: 100%; cursor: pointer; font: 400 11.5px/1.75 var(--font-display); color: var(--ink-title); }

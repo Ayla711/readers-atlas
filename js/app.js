@@ -2446,7 +2446,7 @@
       const d = a.lines.map((line) => { let s = "", lx = null, ly = null, n = 0; for (const p of line) { const x = Math.round(f.X(p[0], p[1]) * 4) / 4, y = Math.round(f.Y(p[1], p[0]) * 4) / 4; if (x === lx && y === ly) continue; s += (s ? "L" : "M") + x + "," + y; lx = x; ly = y; n++; } return n > 1 ? s : ""; }).join("");
       rmapPathCache.set(key, d); return d; };
     // a name on at most two lines of about `room` px
-    const lines = (str, room) => { const per = Math.max(3, Math.floor(room / (/[\u3000-\u9fff]/.test(str) ? 10.8 : 5.7))); if (str.length <= per) return [str];
+    const lines = (str, room) => { const per = Math.max(3, Math.floor(room / (/[\u3000-\u9fff]/.test(str) ? 10.8 : 5.7))); if (str.length <= per + (str.includes(" ") ? 0 : 1)) return [str]; // (a single word one letter over is not cut in two: "Antar / ctica")
       let a = "", b = ""; if (!str.includes(" ")) { const cut = Math.min(per, Math.ceil(str.length / 2)); a = str.slice(0, cut); b = str.slice(cut); } else { for (const w of str.split(" ")) { if (!b && (a + " " + w).trim().length <= per) a = (a + " " + w).trim(); else b = (b + " " + w).trim(); } if (!a) { const cut = b.indexOf(" "); a = cut < 0 ? b : b.slice(0, cut); b = cut < 0 ? "" : b.slice(cut + 1); } }
       // a first word too long for the line used to take the whole name with it, off the page (12-26, "Craigenputtock,
       // Dumfriesshire"): it stands alone on the first line, without the comma after it if that is what is over, cut if it must be
@@ -3196,8 +3196,7 @@
         <p class="list-sub">${t.wishSub}</p>
         ${wish.length ? `<ol>${wish.map(wishRow).join("")}</ol>` : `<p class="empty-note">${t.wishEmpty}</p>`}
       </section>
-      <h3>${t.been}</h3>
-      ${visited.length ? `<ul class="place-list">${visited.map(beenRow).join("")}</ul>` : `<p class="empty-note">${t.beenEmpty}</p>`}
+      ${visited.length ? beenMap(t, visited) + beenList(t, visited) : `<h3>${t.been}</h3><p class="empty-note">${t.beenEmpty}</p>`}
       ${diarySection()}`), keepScroll);
     hydratePhotos(reader);
     paintRank();
@@ -3227,6 +3226,29 @@
     if (inp && inp.files[0]) { importDataFile(inp.files[0]); inp.value = ""; }
   });
   // a place I've been, with its diary cover and entry count
+  // The places the reader has been to, on a small map of the world (12-26), in the hand of the small maps of a country and
+  // a region: every country's outline, the ones the reader has been in washed, each place a red dot that opens it; names
+  // with leaders for the countries been in, ten at most (the ones with most places), and under each "been / places there".
+  // A country the atlas has opens on a click. The world is drawn flat, a degree the same length each way, the Pole a line.
+  function beenMap(t, visited) {
+    const z = zh(), by = new Map();
+    for (const p of visited) { if (!by.has(p.country)) by.set(p.country, []); by.get(p.country).push(p); }
+    const cfgOf = (code) => COUNTRIES.find((c) => c.code === code), isoBeen = new Set([...by.keys()].map((code) => (cfgOf(code) || {}).iso));
+    const plain = (cfg) => countryShort(cfg).replace(/\s*[（(].*$/, "");
+    const named = [...by.entries()].map(([code, ps]) => ({ cfg: cfgOf(code), ps })).filter((x) => x.cfg).sort((a, b) => b.ps.length - a.ps.length || plain(a.cfg).localeCompare(plain(b.cfg))).slice(0, 10);
+    const svg = leaderMap({ key: "been", lon: (x) => x, aria: t.been, main: { box: [-180, -90, 180, 84], ids: WORLD.map((w) => w.id) }, insets: [],
+      areas: WORLD.map((w) => { const cfg = OPEN.find((c) => c.iso === w.id); return { id: w.id, rings: w.g, on: isoBeen.has(w.id), attr: cfg ? `data-country="${cfg.code}"` : "", title: z ? w.name_zh || w.name : w.name }; }),
+      labels: named.map(({ cfg, ps }) => ({ name: plain(cfg), lon: ps.reduce((n, p) => n + p.lon, 0) / ps.length, lat: ps.reduce((n, p) => n + p.lat, 0) / ps.length, sub: rmapOf(ps.length, (cfg.stats && cfg.stats.places) || ps.length), attr: `data-country="${cfg.code}"`, aria: `${plain(cfg)}: ${t.hereOfPlain(ps.length, (cfg.stats && cfg.stats.places) || ps.length)}` })),
+      dots: visited.map((p) => ({ lon: p.lon, lat: p.lat, on: true, area: WORLD[0].id, attr: `data-place="${p.id}"`, title: placeName(p) })) });
+    return `<h3 class="rmap-head"><span>${t.been}</span><b>${visited.length}</b></h3>
+      <div class="been-map">${svg}
+      <p class="rmap-key"><span><i class="k-been"></i>${t.rmapBeen}</span><span><i class="k-land"></i>${t.rmapCountries}</span></p></div>`;
+  }
+  // and as a list under it, the first five showing when there are more than six, as a gazetteer's is (12-26: it ran the length of the page)
+  function beenList(t, visited) {
+    const SHOW = 5, first = visited.length > SHOW + 1 ? visited.slice(0, SHOW) : visited, rest = visited.slice(first.length);
+    return `<ul class="place-list">${first.map(beenRow).join("")}</ul>${rest.length ? `<ul class="place-list" hidden>${rest.map(beenRow).join("")}</ul><button class="gz-toggle" data-gz-toggle aria-expanded="false" data-more="${esc(t.gzMore(rest.length))}" data-less="${esc(t.gzLess)}">${t.gzMore(rest.length)}</button>` : ""}`;
+  }
   function beenRow(p) {
     const list = J.forPlace(p.id), cover = list.find((e) => e.photos.length)?.photos[0];
     const right = list.length ? T().jEntries(list.length) : "";
