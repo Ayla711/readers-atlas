@@ -3166,3 +3166,7 @@ Please do not upload an updated image here without consultation with the Author.
 | Oregon State Hospital, Salem | Josh Partee | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5) | [Commons](https://commons.wikimedia.org/wiki/File:OSH-JoshPartee-8840-west-facade.jpg) |
 | Circus Circus, Las Vegas Strip | Alexander Migl | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Las_Vegas_Circus_Circus_P4220697.jpg) |
 | Palais-Royal, Paris | Beata Poznań | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Jardin_du_Palais-Royal,_30_August_2013.jpg) |
+| Outer Circle, Regent's Park, London | Elisa.rolle | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Gloucester_Gate.jpg) |
+| Place du 18-Juin-1940, Paris | Ralf.treinen | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Paris_place_du_18_juin2.jpg) |
+| Forks, Washington | Sea Cow | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Forks_WA_NE.jpg) |
+| Newberry Library, Chicago | TonyTheTiger | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Washington_Square_Park_%26_Newberry_Library.JPG) |
