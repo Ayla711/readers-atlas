@@ -2410,7 +2410,7 @@
   //   main { box } and insets [{ box, ids (of areas), name, sub, attr, aria }]: the frame of the map proper and the boxed far-off parts
   //   areas [{ id, rings, on, attr, title }]: the outlines; "on" washes one; attr makes it something to click
   //   labels [{ name, lon, lat, sub, attr, aria }]: the names, each with a leader to its point and a small line under it
-  //   dots [{ lon, lat, on, area }]: the places
+  //   dots [{ lon, lat, on, area, attr, title }]: the places; attr makes one something to click, title names it on hover
   // A map that is not wide has its names in a column each side; a wide one takes the whole width, names in a row above and below.
   function leaderMap(spec) {
     const W = 299, z = zh(), num = (v) => (Math.round(v * 10) / 10).toString();
@@ -2427,7 +2427,10 @@
       rmapPathCache.set(key, d); return d; };
     // a name on at most two lines of about `room` px
     const lines = (str, room) => { const per = Math.max(3, Math.floor(room / (/[\u3000-\u9fff]/.test(str) ? 10.8 : 5.7))); if (str.length <= per) return [str];
-      let a = "", b = ""; if (!str.includes(" ")) { const cut = Math.min(per, Math.ceil(str.length / 2)); a = str.slice(0, cut); b = str.slice(cut); } else { for (const w of str.split(" ")) { if (!b && (a + " " + w).trim().length <= per) a = (a + " " + w).trim(); else b = (b + " " + w).trim(); } if (!a) { a = b; b = ""; } }
+      let a = "", b = ""; if (!str.includes(" ")) { const cut = Math.min(per, Math.ceil(str.length / 2)); a = str.slice(0, cut); b = str.slice(cut); } else { for (const w of str.split(" ")) { if (!b && (a + " " + w).trim().length <= per) a = (a + " " + w).trim(); else b = (b + " " + w).trim(); } if (!a) { const cut = b.indexOf(" "); a = cut < 0 ? b : b.slice(0, cut); b = cut < 0 ? "" : b.slice(cut + 1); } }
+      // a first word too long for the line used to take the whole name with it, off the page (12-26, "Craigenputtock,
+      // Dumfriesshire"): it stands alone on the first line, without the comma after it if that is what is over, cut if it must be
+      if (a.length > per + 1) a = a.replace(/[,，、;:]$/, ""); if (a.length > per + 1) a = a.slice(0, per) + "…";
       if (b.length > per + 1) b = b.slice(0, per) + "…"; return b ? [a, b] : [a]; };
     const cross = (a, b, c, d) => { const o = (p, q, r) => (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0]); return o(a, b, c) * o(a, b, d) < 0 && o(c, d, a) * o(c, d, b) < 0; };
     const wide = rmapWide(spec.main.box), named = spec.labels;
@@ -2462,6 +2465,8 @@
     const edge = (a) => (a.lines ? `<path class="rm-edge" d="${edgeOf(frameOf(a.id), a)}"/>` : "");
     const land = (a) => `<path class="rm-land${a.lines ? " rm-fill" : ""}${a.on ? " is-been" : ""}" ${a.attr || ""} d="${pathOf(frameOf(a.id), a)}">${a.title ? `<title>${esc(a.title)}</title>` : ""}</path>`;
     const dot = (p) => { const f = frameOf(p.area); return `<circle class="${p.on ? "rm-been" : "rm-pt"}" cx="${num(f.X(p.lon))}" cy="${num(f.Y(p.lat))}" r="${p.on ? 2.6 : 0.9}"/>`; };
+    // a place's dot is too small to click, so a place that can be opened (attr) has a ring of clear ground about it that can (12-26)
+    const hit = (p) => { const f = frameOf(p.area); return `<circle class="rm-hit" ${p.attr} cx="${num(f.X(p.lon))}" cy="${num(f.Y(p.lat))}" r="4.5">${p.title ? `<title>${esc(p.title)}</title>` : ""}</circle>`; };
     const sub = (html, x, y, anchor) => `<text class="rm-n" x="${num(x)}" y="${num(y)}" text-anchor="${anchor}">${html}</text>`;
     const name = (tx, x, y, anchor) => `<text class="rm-name" x="${num(x)}" y="${num(y)}" text-anchor="${anchor}">${tx.map((l, i) => `<tspan x="${num(x)}" dy="${i ? 11 : 0}">${esc(l)}</tspan>`).join("")}</text>`;
     return `<svg class="rmap" viewBox="0 0 ${W} ${Math.ceil(H)}" role="group" aria-label="${esc(spec.aria)}">
@@ -2469,6 +2474,7 @@
       ${boxes.map((b) => `<rect class="rm-box" x="${num(b.x)}" y="${num(by)}" width="${num(BW)}" height="${BH}"/><g>${spec.areas.filter((a) => frameOf(a.id) === b.f).map(land).join("")}</g><g pointer-events="none">${spec.areas.filter((a) => frameOf(a.id) === b.f).map(edge).join("")}</g>`).join("")}
       <g pointer-events="none">${spec.dots.filter((p) => !p.on).map(dot).join("")}${spec.dots.filter((p) => p.on).map(dot).join("")}</g>
       ${labels.map((l) => `<g class="rm-label" ${l.r.attr} tabindex="0" role="button" aria-label="${esc(l.r.aria)}"><path class="rm-lead" d="${l.lead}"/><circle class="rm-end" cx="${num(l.dot[0])}" cy="${num(l.dot[1])}" r="1.3"/>${name(l.tx, l.x, l.y, l.anchor)}${sub(l.r.sub, l.x, l.y + (l.tx.length - 1) * 11 + 10, l.anchor)}</g>`).join("")}
+      <g>${spec.dots.filter((p) => p.attr).map(hit).join("")}</g>
       ${boxes.map((b) => `<g class="rm-label" ${b.part.attr} tabindex="0" role="button" aria-label="${esc(b.part.aria)}">${name(b.tx, b.x + BW / 2, by + BH + 13, "middle")}${sub(b.part.sub, b.x + BW / 2, by + BH + 13 + (b.tx.length - 1) * 11 + 10, "middle")}</g>`).join("")}
     </svg>`;
   }
@@ -2517,7 +2523,7 @@
     const svg = leaderMap({ key: `r:${r.id}`, lon: g.lon, aria: regionName(r), main: { box, ids: parts.map((a) => a.id) }, insets: [],
       areas: parts.map((a) => ({ id: a.id, rings: a.rings, lines: a.lines, on: a.on, attr: "", title: a.n })),
       labels: named.map((p) => ({ name: placeName(p), lon: p.lon, lat: p.lat, sub: under(p), attr: `data-place="${p.id}"`, aria: placeName(p) })),
-      dots: ps.map((p) => ({ lon: p.lon, lat: p.lat, on: me.visited.has(p.id), area: parts[0].id })) });
+      dots: ps.map((p) => ({ lon: p.lon, lat: p.lat, on: me.visited.has(p.id), area: parts[0].id, attr: `data-place="${p.id}"`, title: placeName(p) })) });
     return `<h3 class="rmap-head"><span>${t.herePlaces}</span><b>${been.length} / ${ps.length}</b></h3>
       ${svg}
       <p class="rmap-key"><span><i class="k-been"></i>${t.rmapBeen}</span><span><i class="k-pt"></i>${t.rmapPlaces}</span>${units.length > 1 ? `<span><i class="k-land"></i>${t.rmapRegions}</span>` : ""}</p>`;
@@ -3281,7 +3287,7 @@
     if (onMapLand && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openCountry(onMapLand.dataset.country); }
   });
   // on a country's small map a region and its name light together
-  const rmapHot = (e) => { const svg = e.target.closest && e.target.closest(".rmap"); reader.querySelectorAll(".rmap .is-hot").forEach((x) => x.classList.remove("is-hot")); const on = svg && e.type !== "mouseout" && e.type !== "focusout" && e.target.closest("[data-region]"); if (on) svg.querySelectorAll(`[data-region="${on.dataset.region}"]`).forEach((x) => x.classList.add("is-hot")); };
+  const rmapHot = (e) => { const svg = e.target.closest && e.target.closest(".rmap"); reader.querySelectorAll(".rmap .is-hot").forEach((x) => x.classList.remove("is-hot")); const on = svg && e.type !== "mouseout" && e.type !== "focusout" && e.target.closest("[data-region],[data-place]"); if (on) svg.querySelectorAll(on.dataset.region ? `[data-region="${on.dataset.region}"]` : `[data-place="${on.dataset.place}"]`).forEach((x) => x.classList.add("is-hot")); };
   ["mouseover", "mouseout", "focusin", "focusout"].forEach((ev) => reader.addEventListener(ev, rmapHot));
   // the favourites bookshelf (js/shelf.js); newest favourite first
   function shelfHTML(faves) {

@@ -661,6 +661,8 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 .rmap .rm-box { fill: none; stroke: var(--rm-line); stroke-width: 0.7; }
 .rmap .rm-pt { fill: #8a7a62; opacity: 0.34; }
 .rmap .rm-been { fill: var(--rm-red); stroke: var(--paper-raised); stroke-width: 0.7; }
+.rmap .rm-hit { fill: var(--rm-red); fill-opacity: 0; transition: fill-opacity 0.15s; }
+.rmap .rm-hit.is-hot, .rmap .rm-hit:hover { fill-opacity: 0.22; }
 .rmap .rm-lead { fill: none; stroke: var(--rm-lead); stroke-width: 0.55; }
 .rmap .rm-end { fill: var(--rm-lead); }
 .rmap .rm-name { font: 600 10.5px/1 var(--font-display); fill: var(--ink-title); }
