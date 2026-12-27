@@ -3170,3 +3170,6 @@ Please do not upload an updated image here without consultation with the Author.
 | Place du 18-Juin-1940, Paris | Ralf.treinen | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Paris_place_du_18_juin2.jpg) |
 | Forks, Washington | Sea Cow | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Forks_WA_NE.jpg) |
 | Newberry Library, Chicago | TonyTheTiger | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Washington_Square_Park_%26_Newberry_Library.JPG) |
+| VDNKh metro station, Moscow | Pulux11 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Станция_метро_ВДНХ,_Москва_-_VDNKH_metro_station,_Moscow.jpg) |
+| Ephesus, Selçuk | Jordan Klein | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Ephesos_amphitheatre.jpg) |
+| Geirþjófsfjörður, Arnarfjörður | Progresschrome | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Iceland2008-WestFjords5.JPG) |

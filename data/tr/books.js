@@ -36,5 +36,7 @@ window.RA_DATA.books = [
   // —— 12-15: fifty authors found missing by the audit (tools/content/batches/add_authors_1215.py) ——
   { id: "human-landscapes", title: "Human Landscapes from My Country", title_zh: "我的同胞们的人间风景", title_orig: "Memleketimden İnsan Manzaraları", author: "Nâzım Hikmet", author_zh: "纳齐姆·希克梅特", author_orig: "Nâzım Hikmet", year: "1966–1967", orig_lang: "tr", form: "Poetry", public_domain: false, source_url: null, words: 73300, words_est: true },
   // —— 12-15: the other ten of the first sixty (tools/content/batches/add_authors_1215.py, authors2_1215.json) ——
-  { id: "yunus-emre-poems", title: "Poems", title_zh: "尤努斯·埃姆雷诗集", title_orig: "Yunus Emre Divanı", author: "Yunus Emre", author_zh: "尤努斯·埃姆雷", author_orig: "Yunus Emre", year: "13th–14th century", orig_lang: "tr", form: "Poetry", public_domain: true, source_url: "https://tr.wikisource.org/wiki/Aşkın_Aldı_Benden_Beni" }
+  { id: "yunus-emre-poems", title: "Poems", title_zh: "尤努斯·埃姆雷诗集", title_orig: "Yunus Emre Divanı", author: "Yunus Emre", author_zh: "尤努斯·埃姆雷", author_orig: "Yunus Emre", year: "13th–14th century", orig_lang: "tr", form: "Poetry", public_domain: true, source_url: "https://tr.wikisource.org/wiki/Aşkın_Aldı_Benden_Beni" },
+  // —— 12-27: five books from the novel-settings gap list for the other countries, one place each (tools/content/batches/add_shortlist3_1227.py) ——
+  { id: "tr-miles-gloriosus", title: "Miles Gloriosus", title_zh: "吹牛军人", title_orig: "Miles gloriosus", author: "Plautus", author_zh: "普劳图斯", author_orig: "Titus Maccius Plautus", year: "3rd century BC", orig_lang: "la", form: "Drama", public_domain: true, source_url: "https://la.wikisource.org/wiki/Miles_gloriosus", aliases: ["The Swaggering Soldier", "Pyrgopolynices", "Palaestrio"] }
 ];
