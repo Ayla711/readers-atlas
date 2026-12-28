@@ -45,6 +45,8 @@
 /* The lists that were columns of rounded boxes (a place's writers and books, My travels, My books) are ruled lines under one
    heavier rule, like the gazetteer. The first-visit book page has its own list and is left alone. */
 .reader .place-list:not(.ob-page .place-list) { border-top: 1.5px solid var(--ink-title); margin-bottom: 4px; }
+/* the rest of a list, opened under "n more", carries on from the first five: no rule of its own and no gap before it (Ayla, 12-28) */
+.reader .place-list + .place-list:not(.ob-page .place-list) { border-top: 0; margin-top: -4px; }
 .reader .place-list:not(.ob-page .place-list) button { margin: 0; padding: 7px 0 6px; border: 0; border-bottom: 1px solid var(--paper-line); border-radius: 0; background: none; box-shadow: none; font-size: 14px; line-height: 1.35; column-gap: 8px; }
 .reader .place-list:not(.ob-page .place-list) button:hover { box-shadow: none; }
 .reader .place-list:not(.ob-page .place-list) button:hover > span:not(.count) { color: #8c3b2e; text-decoration: underline; text-underline-offset: 2px; }
