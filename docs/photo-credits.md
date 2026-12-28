@@ -3173,3 +3173,5 @@ Please do not upload an updated image here without consultation with the Author.
 | VDNKh metro station, Moscow | Pulux11 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Станция_метро_ВДНХ,_Москва_-_VDNKH_metro_station,_Moscow.jpg) |
 | Ephesus, Selçuk | Jordan Klein | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Ephesos_amphitheatre.jpg) |
 | Geirþjófsfjörður, Arnarfjörður | Progresschrome | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Iceland2008-WestFjords5.JPG) |
+| Royal Palace of Aranjuez and its gardens | Fernando García from Madrid, España | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Commons](https://commons.wikimedia.org/wiki/File:Palacio_Real_de_Aranjuez_(5).jpg) |
+| Smolny Institute, St Petersburg | Godot13 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:RUS-2016-SPB-Smolny_Institute_02.jpg) |
