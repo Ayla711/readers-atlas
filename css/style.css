@@ -680,6 +680,8 @@ body:not(.panel-closed) .panel-handle, body.intro-running .panel-handle { opacit
 /* the world of places been (My travels): at this size the usual wash of a region been in hardly shows against the land, so a country been in is filled a shade deeper */
 .been-map .rmap { --rm-been: #dfb596; --rm-hot: #d6a482; }
 .been-map .rmap-key .k-land { background: #dfb596; }
+.been-map .rmap-key { margin-top: -4px; } /* the rule over the key sits close under the names below the map and their counts: the key belongs to the map (Ayla, 12-27) */
+.been-map { margin-bottom: 10px; } /* the key stood right on the heavy rule of the list under it (Ayla, 12-27) */
 .rmap-index { margin: 10px 0 0; padding: 0; list-style: none; columns: 2; column-gap: 16px; }
 .rmap-index li { break-inside: avoid; }
 .rmap-index button { all: unset; box-sizing: border-box; display: flex; align-items: baseline; gap: 5px; width: 100%; cursor: pointer; font: 400 11.5px/1.75 var(--font-display); color: var(--ink-title); }
