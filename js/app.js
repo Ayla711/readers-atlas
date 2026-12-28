@@ -3142,11 +3142,17 @@
     return { book: b, place: p };
   }
   let savedAsked = false, quietUntil = 0;
+  const savedTried = new Set(); // "book:<id>" / "place:<id>" already asked for
   function loadSaved() {
     if (!LOADER.index || !OPEN.some((c) => !mounted.has(c.code))) return 0;
     const miss = savedMissing(), n = miss.book.length + miss.place.length;
-    if (!n || savedAsked) return n;
+    // an id is asked for once: one the atlas no longer has (a book or place taken out or renamed since the reader kept it)
+    // is still missing after the fetch, and asking again on every redraw drew the page over and over, some hundred times
+    // in three seconds: a list opened under "more" shut again at once and the page would not scroll (12-28)
+    for (const kind of ["book", "place"]) miss[kind] = miss[kind].filter((id) => !savedTried.has(kind + ":" + id));
+    if (!(miss.book.length + miss.place.length) || savedAsked) return n;
     savedAsked = true;
+    for (const kind of ["book", "place"]) for (const id of miss[kind]) savedTried.add(kind + ":" + id);
     // mounting a country holds the page up for a moment: not while the opening animation is still fading out
     new Promise((go) => setTimeout(go, Math.max(0, quietUntil - performance.now()))).then(() => LOADER.index()).then((idx) => {
       const codes = new Set();
