@@ -3123,17 +3123,26 @@
     if (!el) return;
     el.hidden = false;
     const list = el.querySelector(".board-list"), t = T(), P = window.RA_PORTRAIT, u = CLOUD.user();
-    if (!r.places || !P) { list.innerHTML = ""; return; }
+    if (!r.places || !P) { list.innerHTML = ""; el.querySelector(".b-stand").innerHTML = ""; return; }
     const own = u ? ((RS.prefs.get("portrait", {}) || {})[u.id]) : null, mine = P.keys.includes(own) ? own : P.pick(u ? u.id : "");
     const me0 = CLOUD.name ? CLOUD.name() : "";
     let rows = (boardKept || []).filter((x) => x && x.places > 0);
     if (!rows.some((x) => x.me)) rows = rows.filter((x) => x.rank < r.places_rank || x.places > r.places).concat([{ rank: r.places_rank, places: r.places, me: true }]);
     const top = rows.filter((x, k) => k < 5 || x.me);
-    list.innerHTML = top.map((x, k) => {
-      const key = x.me ? mine : P.keys.includes(x.portrait) ? x.portrait : P.pick("reader " + k);
-      const gap = x.me && k === top.length - 1 && k > 0 && x.rank > top[k - 1].rank + 1;
-      return `${gap ? `<li class="board-gap" aria-hidden="true">···</li>` : ""}<li class="${x.me ? "is-me" : ""}${x.rank === 1 ? " is-top" : ""}"><span class="b-rank">${x.rank}</span><span class="b-face">${P(key, 28)}</span><span class="b-name">${x.me ? (me0 ? `${esc(me0)} <small>${t.boardYouTag}</small>` : t.boardYou) : typeof x.name === "string" && x.name.trim() ? esc(x.name.trim().slice(0, 24)) : t.boardReader}</span><span class="b-n">${t.boardPlaces(x.places)}</span></li>`;
-    }).join("");
+    // Set close, as portraits and one narrow block (12-31, Ayla: no long rules, nothing scattered): the first three stand side
+    // by side, the first in the middle and larger with a ring round it, under each its rank and its figure; any after them
+    // are close lines in a narrow block in the middle. The line under the heading says what is counted, so the figures stand
+    // bare. The reader's own name and figures are in the red-brown, and where they stand is at the right of the heading,
+    // which leaves the line under the board only for a reader on their own. Two readers leave the third stand empty, so
+    // that the first stays in the middle.
+    const who = (x) => (x.me ? me0 ? esc(me0) : t.boardYou : typeof x.name === "string" && x.name.trim() ? esc(x.name.trim().slice(0, 24)) : t.boardReader);
+    const face = (x, k, size) => `<span class="b-face">${P(x.me ? mine : P.keys.includes(x.portrait) ? x.portrait : P.pick("reader " + k), size)}</span>`;
+    const pod = top.slice(0, 3), rest = top.slice(3), cls = (x) => (x.me ? ` class="is-me"` : "");
+    list.innerHTML = `<ol class="bd-pod">${pod.map((x, k) => `<li${cls(x)}>${face(x, k, k ? 44 : 58)}<span class="b-name" title="${who(x)}">${who(x)}</span><span class="b-n" title="${esc(t.boardPlaces(x.places))}">${x.rank} · ${x.places}</span></li>`).join("")}${pod.length === 2 ? `<li aria-hidden="true"></li>` : ""}</ol>`
+      + (rest.length ? `<ol class="bd-rest">${rest.map((x, k) => `<li${cls(x)}><span class="b-rank">${x.rank}</span>${face(x, k + 3, 22)}<span class="b-name" title="${who(x)}">${who(x)}</span><span class="b-n" title="${esc(t.boardPlaces(x.places))}">${x.places}</span></li>`).join("")}</ol>` : "");
+    const many = r.places_readers > 1;
+    el.querySelector(".b-stand").innerHTML = many ? t.boardStand(r.places_rank, r.places_readers) : "";
+    el.querySelector(".rank-line").hidden = many;
   }
   if (CLOUD) CLOUD.onChange((u) => { if (!u) { rankKept = null; boardKept = null; rankAsk++; } });
   RS.onChange((k) => { if ((k === "prefs:name" || k === "prefs:portrait") && rankKept && reader.querySelector("[data-board]")) paintBoard(rankKept); });   // the reader's own row follows the account dialog
@@ -3203,9 +3212,9 @@
       </div>
       ${beenIn.length ? `<ul class="tregions">${beenIn.map(({ cfg, n, of }) => `<li>${flagImg(cfg.code)}<span class="tr-name">${esc(countryShort(cfg))}</span><span class="tr-bar" aria-hidden="true"><i style="width:${Math.round((n / of) * 100)}%"></i></span><span class="tr-n">${t.statRegions(n, of, zh() ? cfg.region_term.zh : cfg.region_term.en)}</span></li>`).join("")}</ul>` : ""}
       <section class="board" data-board hidden>
-        <h3>${t.boardTitle}</h3>
+        <h3 class="board-head"><span>${t.boardTitle}</span><b class="b-stand"></b></h3>
         <p class="list-sub">${t.boardSub}</p>
-        <ol class="board-list"></ol>
+        <div class="board-list"></div>
         <p class="rank-line" data-rank="places" role="status" hidden></p>
       </section>
       <h3>${t.trip}</h3>
