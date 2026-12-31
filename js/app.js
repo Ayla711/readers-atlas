@@ -2214,7 +2214,13 @@
     const at = [...n.attributes].filter((a) => a.name.startsWith("data-"));
     return at.length ? n.tagName.toLowerCase() + at.map((a) => `[${a.name}="${CSS.escape(a.value)}"]`).join("") : null;
   }
+  // a list's "n more" button: the rest of the list, just above it, open or shut
+  function setMore(btn, open) {
+    btn.previousElementSibling.hidden = !open; btn.setAttribute("aria-expanded", String(open)); btn.textContent = open ? btn.dataset.less : btn.dataset.more;
+  }
   function show(fragment, keepScroll) {
+    // the same page drawn again: the lists the reader has opened stay open (12-31: they shut whenever a country arrived)
+    const lists = () => [...reader.querySelectorAll("[data-gz-toggle]")], opened = keepScroll ? lists().map((b) => b.getAttribute("aria-expanded") === "true") : [];
     const top = scrollNow(), small = narrow(), start = small ? reader.getBoundingClientRect().top + window.scrollY : 0;
     // the control that had the focus goes with the old page: its successor takes it over (a note box with its
     // cursor), or on another page the heading does, so that the keyboard goes on from here and not from the page's top
@@ -2222,6 +2228,7 @@
     const key = had && controlKey(had), caret = had && had.tagName === "TEXTAREA" ? [had.selectionStart, had.selectionEnd, had.scrollTop] : null;
     panelOwed = false;
     reader.replaceChildren(fragment);
+    if (opened.includes(true)) { const now = lists(); if (now.length === opened.length) now.forEach((b, i) => { if (opened[i]) setMore(b, true); }); }
     if (window.RA_SHELF) RA_SHELF.fit(reader);
     if (window.RA_BOOKOPEN) RA_BOOKOPEN.hideSpine(reader);
     const back = upLink() || backLink();
@@ -2869,7 +2876,7 @@
     const t = e.target.closest("button");
     if (!t) return;
     if (t.dataset.gzToggle !== undefined) { // the rest of a kind in a region's gazetteer: open or shut, the button always under the list
-      const rest = t.previousElementSibling, open = rest.hidden; rest.hidden = !open; t.setAttribute("aria-expanded", String(open)); t.textContent = open ? t.dataset.less : t.dataset.more;
+      const rest = t.previousElementSibling, open = rest.hidden; setMore(t, open);
       if (open && window.RA_SHELF && rest.classList.contains("book-pile")) RA_SHELF.fit(rest); // titles in a pile can only be fitted once it shows
       if (!open) t.scrollIntoView({ block: "nearest" }); // shut again: the button has moved up the page, keep it in sight
       return;
@@ -3150,15 +3157,25 @@
     // is still missing after the fetch, and asking again on every redraw drew the page over and over, some hundred times
     // in three seconds: a list opened under "more" shut again at once and the page would not scroll (12-28)
     for (const kind of ["book", "place"]) miss[kind] = miss[kind].filter((id) => !savedTried.has(kind + ":" + id));
-    if (!(miss.book.length + miss.place.length) || savedAsked) return n;
+    if (savedAsked) return n;
+    if (!(miss.book.length + miss.place.length)) return 0; // only ids the atlas no longer has: nothing is on its way
     savedAsked = true;
     for (const kind of ["book", "place"]) for (const id of miss[kind]) savedTried.add(kind + ":" + id);
-    // mounting a country holds the page up for a moment: not while the opening animation is still fading out
-    new Promise((go) => setTimeout(go, Math.max(0, quietUntil - performance.now()))).then(() => LOADER.index()).then((idx) => {
+    // Only the country that holds the record is fetched, the first the index names, and it goes before the background
+    // loading (12-31: every country with a place or an excerpt of the book was fetched, and all that those needed, one file
+    // after another: eleven favourites took 28 countries and 19 seconds). What these countries need in turn comes after.
+    let cfgs = [];
+    LOADER.index().then((idx) => {
       const codes = new Set();
-      for (const kind of ["book", "place"]) for (const id of miss[kind]) for (const code of (idx && idx[kind] && idx[kind].get(id)) || []) codes.add(code);
-      return Promise.all([...codes].filter((code) => !mounted.has(code)).map((code) => ensureCountry(code, false, true).catch(() => {})));
-    }).then(() => { savedAsked = false; redrawSaved(); }, () => { savedAsked = false; });
+      for (const kind of ["book", "place"]) for (const id of miss[kind]) { const at = idx && idx[kind] && idx[kind].get(id); if (at) codes.add(at[0]); }
+      cfgs = OPEN.filter((c) => codes.has(c.code) && !mounted.has(c.code));
+      LOADER.warm(cfgs);
+      // mounting a country holds the page up for a moment: not while the opening animation is still fading out
+      return new Promise((go) => setTimeout(go, Math.max(0, quietUntil - performance.now())));
+    }).then(() => Promise.all(cfgs.map((c) => ensureCountry(c.code, true, true, true).catch(() => {})))).then(() => {
+      savedAsked = false; redrawSaved();
+      for (const c of cfgs) ensureNeeds(c, true);
+    }, () => { savedAsked = false; });
     return n;
   }
   function redrawSaved() {
@@ -3902,12 +3919,20 @@
   const REFRESH_WAIT = 200, REFRESH_MAX = 700;
   let refreshTimer = null, refreshSince = 0;
   const arrived = new Set(); // the countries mounted since the last update
+  // My travels shows the reader's own places only: the other countries, some two hundred, leave the page alone (12-31)
+  function keptArrived() {
+    const ids = [...me.visited, ...me.wishlist, ...me.itinerary.map((x) => x.place_id), ...J.all().map((e) => e.place_id)];
+    for (const code of new Set(ids.map((id) => places.get(id)).filter(Boolean).map((p) => p.country)))
+      if (arrived.has(code) || ((OPEN.find((c) => c.code === code) || {}).needs || []).some((n) => arrived.has(n))) return true;
+    return false;
+  }
   function refreshAfterMount() {
     const needs = cur().needs || [], mine = needs.some((n) => arrived.has(n)); // the country in view uses their books
+    const kept = state.tab === "travel" && keptArrived();
     arrived.clear();
     clearTimeout(refreshTimer); refreshTimer = null; refreshSince = 0;
     updateMarkers(); applyView(); // the intro needs no redrawing: its list of countries is counted at build time
-    if (state.tab === "travel") redrawPanel(); // its places and counts now include this country
+    if (kept) redrawPanel(); // a country with a place of the reader's has come, or one whose books such a country uses
     else if (state.tab === "map" && (state.book || state.author)) { redrawPanel(); refitIfMore(); } // this country may hold more of its places
     else if (state.tab === "map" && !state.world && mine) redrawPanel(); // a place, a region or the country itself: books it uses have come
     if (!results.hidden) runSearch(true); // a search in progress looks through the new country too
@@ -3941,12 +3966,13 @@
     const first = (cfg.needs || []).filter((n) => !mounted.has(n) && OPEN.some((c) => c.code === n));
     return Promise.all(first.map((n) => ensureCountry(n, true, quiet).catch(() => {})));
   }
-  function ensureCountry(code, alone, quiet) {
+  // soon: before what else is waiting to be loaded (what the reader asks for always is)
+  function ensureCountry(code, alone, quiet, soon) {
     // the reader's own request for a country the background loading has just mounted: show it now, not in a moment
     if (mounted.has(code)) { if (!quiet && refreshTimer) refreshAfterMount(); return Promise.resolve(); }
     const cfg = OPEN.find((c) => c.code === code);
     if (!cfg) return Promise.reject(new Error("no such country: " + code));
-    return (alone ? Promise.resolve() : ensureNeeds(cfg, quiet)).then(() => LOADER.load(cfg)).then(({ geo, data }) => {
+    return (alone ? Promise.resolve() : ensureNeeds(cfg, quiet)).then(() => LOADER.load(cfg, soon || !quiet)).then(({ geo, data }) => {
       mountCountry(cfg, geo, data, quiet);
       if (!quiet && refreshTimer) refreshAfterMount(); // mounted a moment ago by the background loading, with its update still waiting
     });
